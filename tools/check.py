@@ -134,7 +134,10 @@ def main():
             page.evaluate("TimelineGuesser.select(1)")
             page.wait_for_timeout(100)
             assert page.locator(".flag").count() == 1 and page.locator(".miss").count() == 1
-            assert page.locator(".answer.faded").count() == n - 1
+            if name == "phone":   # phones: the picked pair alone
+                assert page.locator(".answer").count() == 1, "phone: only the picked answer"
+            else:
+                assert page.locator(".answer.faded").count() == n - 1
             assert not page.is_visible("#actual"), "banner hidden while an event is picked"
             if page.evaluate("!!TimelineGuesser.rounds[1].ev.read"):   # results: the card links to the article
                 assert page.is_visible("#target-read"), "read more after lock-in"

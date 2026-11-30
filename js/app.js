@@ -1270,6 +1270,9 @@
       it.r = r; it.side = 1;
       return it;
     });
+    // Phones: a picked event shows alone with its guess (the rest hidden,
+    // not faded), sitting right under the line.
+    if (PHONE.matches && selected >= 0) truths = truths.filter(function (it) { return rounds.indexOf(it.r) === selected; });
     var offs = stack(truths, { '-1': 0, '1': vh - BOTTOM_CLEAR - axisY - GROUND_CLEAR });
     truths.forEach(function (it, i) {
       var r = it.r, top = axisY + GROUND_CLEAR + offs[i];
@@ -1755,7 +1758,7 @@
     $('panel-title').textContent = t(locked ? 'panel.byYear' : 'panel.events');
     var all = rounds.length && placedCount() === rounds.length, one = single();
     $('placed').textContent = !rounds.length ? ''
-      : locked ? t('round.order', { right: num(rounds.order.right), pairs: num(rounds.order.pairs) })
+      : locked ? ''
       : one ? t('panel.nth', { n: current() + 1, total: rounds.length })
       : t('panel.placed', { n: placedCount(), total: rounds.length });
     // In the panel, not over the line: lock in once all are placed (one at a

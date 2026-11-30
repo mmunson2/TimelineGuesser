@@ -193,7 +193,6 @@ window.STRINGS = {
 
   "round": {
     "lock": "Lock in",
-    "order": "{right} of {pairs} pairs in order",
     "results": "See results"
   },
 
