@@ -147,12 +147,12 @@ def main():
             exact = page.evaluate("TimelineGuesser.rounds.filter((r, i) => i % 2 === 0).every(r => r.points >= 500)")
             assert exact, "exact years should score full year points"
             assert 0 < total <= 1000 * n, total
-            shown = page.inner_text("#score").replace(",", "")
-            assert int(shown) == total, (shown, total)
 
             page.click("#panel-go")
             page.wait_for_timeout(300)
             assert page.is_visible("#results")
+            shown = page.inner_text("#results-total").replace(",", "")
+            assert int(shown) == total, (shown, total)
             page.screenshot(path=str(OUT / f"{name}-results.png"))
             print(f"{name}: {n} events, {total} points")
 

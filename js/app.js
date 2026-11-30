@@ -1616,7 +1616,6 @@
     placeTurn = -1;
     flyTo(fitView(), 0);
     select(0);
-    showScore();
   }
 
   function placedCount() {
@@ -1683,7 +1682,6 @@
     return rounds.reduce(function (s, r) { return s + (r.points || 0); }, 0);
   }
 
-  function showScore() { $('score').textContent = exploring() ? '' : num(locked ? totalPoints() : 0); }
 
   function select(i) {
     selected = single() ? current() : i;
@@ -1698,7 +1696,6 @@
   function refresh() {
     showTarget();
     showTray();
-    showScore();
     draw();
   }
 
