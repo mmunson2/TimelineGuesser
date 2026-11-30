@@ -259,14 +259,6 @@ main { flex: 1; display: flex; min-height: 0; }
 .final b { font-size: 44px; font-variant-numeric: tabular-nums; line-height: 1; }
 .final span { color: var(--text-dim); font-size: 13.5px; }
 
-.final .percent {
-  margin-left: auto;
-  font-size: 24px;
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-  color: var(--accent);
-}
-
 /* The run, event by event, in true order. */
 .tally { list-style: none; margin: 14px 0 0; padding: 0; counter-reset: tally; }
 .tally li {
@@ -470,7 +462,6 @@ main { flex: 1; display: flex; min-height: 0; }
 .now-name { display: block; margin-top: 4px; font-size: 18px; line-height: 1.25; }
 .now-fact { margin: 4px 0 0; font-size: 14px; line-height: 1.4; }
 .tray[hidden] { display: none; }
-.flag.fixed { cursor: default; opacity: .75; }
 .tray { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .tray li {
   display: grid;
@@ -636,4 +627,15 @@ main { flex: 1; display: flex; min-height: 0; }
     padding: 10px 12px 16px;
   }
   .tray { display: flex; }
+  /* The splash: a smaller logo over one row of four short buttons, so the
+     dev tile in the corner stays clear. */
+  .splash { padding: 8px; overflow: auto; }
+  .splash-card { grid-template-columns: repeat(4, 1fr); gap: 8px; width: min(600px, calc(100% - 120px)); padding: 12px 14px; }
+  .splash-logo { margin-bottom: 4px; }
+  .splash-logo svg { width: 282px; }
+  .splash-go button, .splash-levels button { padding: 6px 6px 7px; }
+  .splash-go button .icon { width: 24px; height: 24px; margin-bottom: 2px; }
+  .splash-go button b { font-size: 15px; }
+  .splash-go button span { font-size: 11.5px; }
+  .splash-dev.tile-btn { left: 8px; bottom: 8px; }
 }

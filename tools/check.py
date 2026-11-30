@@ -42,6 +42,16 @@ def main():
             page.goto((ROOT / "index.html").as_uri())
             page.wait_for_timeout(300)
             page.screenshot(path=str(OUT / f"{name}-splash.png"))
+            # The splash fits: every button on screen and the dev tile clear of the card.
+            fits = page.evaluate("""(() => {
+                const r = e => e.getBoundingClientRect(), card = r(document.querySelector('.splash-card')),
+                      dev = r(document.getElementById('splash-dev'));
+                const on = Array.from(document.querySelectorAll('.splash button')).every(b =>
+                    r(b).top >= 0 && r(b).bottom <= innerHeight && r(b).left >= 0 && r(b).right <= innerWidth);
+                const clear = dev.right <= card.left || dev.top >= card.bottom;
+                return on && clear;
+            })()""")
+            assert fits, f"{name}: splash doesn't fit"
 
             # Dev art page: one row per sprite, then back to the splash.
             page.click("#splash-dev")
@@ -97,6 +107,7 @@ def main():
                         page.click("#panel-go")
                         assert page.evaluate(f"TimelineGuesser.rounds[{i}].fixed")
                 page.wait_for_timeout(100)
+                assert page.locator(".flag").count() == 1, "phones show only the guess being placed"
                 sides = page.evaluate("TimelineGuesser.rounds.map(r => r.side)")
                 assert all(a == -b for a, b in zip(sides, sides[1:])), sides
             else:

@@ -1260,13 +1260,15 @@
     // The guesses, as flags above the line.
     var flags = $('flags');
     flags.textContent = '';
-    // Once locked in, only the picked event's guess shows.
-    var placed = rounds.filter(function (r, i) { return r.guess !== null && (!locked || i === selected); });
+    // Once locked in, only the picked event's guess shows; phones placing
+    // one at a time show only the current one (fixed guesses leave the line).
+    var one = single();
+    var placed = rounds.filter(function (r, i) { return r.guess !== null && (!locked || i === selected) && !(one && r.fixed); });
     // Each guess keeps the side it was given when placed (they take turns,
     // above and below); once locked in, the one guess shown sits above.
     var items = placed.map(function (r) {
       var it = flagItem(xOf(r.guess), r.ev.name, yearName(r.guess));
-      it.r = r; it.side = locked || LANDSCAPE.matches ? -1 : r.side || -1;
+      it.r = r; it.side = locked || one || LANDSCAPE.matches ? -1 : r.side || -1;
       return it;
     });
     var room = { '-1': axisY - artClear() - topClear(), '1': vh - BOTTOM_CLEAR - axisY - GROUND_CLEAR };
@@ -1280,7 +1282,6 @@
       var cls = 'flag';
       if (rounds.indexOf(r) === selected) cls += ' selected';
       if (locked) cls += ' ' + grade(r.points);
-      else if (r.fixed && single()) cls += ' fixed';
       g.setAttribute('class', cls);
       g.setAttribute('data-i', rounds.indexOf(r));
       g.appendChild(attrs(el('line'), { class: 'flag-stem', x1: it.x, x2: it.x, y1: under ? top : top + it.h, y2: axisY }));
@@ -1683,7 +1684,6 @@
       r.orderShare = order.shares[i];
       r.points = Math.round(ORDER_POINTS * r.orderShare * orderGate(r.err, r.ev) + yearPoints(r.err, r.ev));
     });
-    rounds.order = order;
     locked = true;
     selected = -1;
     if (PHONE.matches) {   // phones: no "Actual order", straight to the first event's miss
@@ -2093,10 +2093,8 @@
       li.querySelector('.points').textContent = t('results.points', { points: num(r.points) });
       list.appendChild(li);
     });
-    var o = rounds.order;
     $('results-total').textContent = num(totalPoints());
     $('results-max').textContent = t('results.outOf', { max: num(MAX_POINTS * rounds.length) });
-    $('results-order').textContent = t('results.order', { pct: Math.round(100 * o.right / Math.max(1, o.pairs)) });
     // The level as on the splash: its icon, named for screen readers.
     $('results-level-icon').setAttribute('href', '#ico-' + LEVEL_ICONS[level]);
     $('results-level').setAttribute('aria-label', modeName());

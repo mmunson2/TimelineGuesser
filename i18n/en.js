@@ -203,7 +203,6 @@ window.STRINGS = {
     "off": "{years} years off",
     "offOne": "1 year off",
     "exact": "Exact",
-    "order": "{pct}% in order",
     "points": "{points}",
     "look": "Look at the timeline",
     "again": "Play again"
