@@ -35,7 +35,7 @@ def main():
     errors = []
     with sync_playwright() as p:
         browser = p.chromium.launch(channel="chrome", headless=True)
-        for name, size in (("desktop", (1360, 820)), ("phone", (390, 844))):
+        for name, size in (("desktop", (1360, 820)), ("phone", (390, 844)), ("landscape", (844, 390))):
             page = browser.new_page(viewport={"width": size[0], "height": size[1]})
             page.on("pageerror", lambda e: errors.append(str(e)))
             page.on("console", lambda m: m.type == "error" and errors.append(m.text))
@@ -75,7 +75,7 @@ def main():
             assert n == min(10, page.evaluate("TimelineGuesser.events.length")), n
 
             box = page.locator("#line").bounding_box()
-            if name == "phone":
+            if name != "desktop":
                 # One at a time: no list; the card is in the panel; a tap
                 # places (and re-places) it; Lock in fixes it and deals the next.
                 assert not page.is_visible("#tray") and page.is_visible("#now"), "phone: card, no list"
@@ -122,19 +122,31 @@ def main():
             assert wide <= size[0], wide
             page.wait_for_timeout(100)
             page.screenshot(path=str(OUT / f"{name}-placed.png"))
-            if name == "phone":
+            if name == "landscape":   # no title bar; the line at the bottom, labels above it
+                assert not page.is_visible(".bar h1.logo") and page.is_visible("#reset")
+                line_y = page.evaluate("+document.getElementById('axis').getAttribute('y1')")
+                assert line_y > size[1] - 60, line_y
+                below = page.evaluate(f"Array.from(document.querySelectorAll('.flag-pill')).filter(p => +p.getAttribute('y') > {line_y}).length")
+                assert below == 0, f"landscape: {below} flags under the line"
+            if name != "desktop":
                 page.click("#panel-go")      # the last one: locks in the run
             else:
                 page.evaluate("TimelineGuesser.lockIn()")
             page.wait_for_timeout(800)
             assert page.evaluate("TimelineGuesser.rounds[0].points !== undefined"), "locked in"
             page.screenshot(path=str(OUT / f"{name}-locked.png"))
-            assert page.locator(".flag").count() == 0, "results show answers only"
-            assert page.is_visible("#actual"), "results: the Actual order banner"
+            if name != "desktop":   # no "Actual order": the first event's miss, picked
+                assert not page.is_visible("#actual"), "phone: no Actual order banner"
+                first = page.evaluate("TimelineGuesser.rounds.reduce((b, r, i, a) => r.ev.year < a[b].ev.year ? i : b, 0)")
+                assert page.evaluate("TimelineGuesser.selected") == first, "phone: first event picked"
+                assert page.locator(".miss").count() == 1
+            else:
+                assert page.locator(".flag").count() == 0, "results show answers only"
+                assert page.is_visible("#actual"), "results: the Actual order banner"
             page.evaluate("TimelineGuesser.select(1)")
             page.wait_for_timeout(100)
             assert page.locator(".flag").count() == 1 and page.locator(".miss").count() == 1
-            if name == "phone":   # phones: the picked pair alone
+            if name != "desktop":   # phones: the picked pair alone
                 assert page.locator(".answer").count() == 1, "phone: only the picked answer"
             else:
                 assert page.locator(".answer.faded").count() == n - 1
@@ -144,7 +156,10 @@ def main():
             page.screenshot(path=str(OUT / f"{name}-picked.png"))
             page.evaluate("TimelineGuesser.select(-1)")
             page.wait_for_timeout(100)
-            assert page.is_visible("#actual"), "banner back once unpicked"
+            if name != "desktop":
+                assert page.evaluate("TimelineGuesser.selected") == 1, "phone: a result stays picked"
+            else:
+                assert page.is_visible("#actual"), "banner back once unpicked"
 
             total = page.evaluate("TimelineGuesser.rounds.reduce((s, r) => s + r.points, 0)")
             exact = page.evaluate("TimelineGuesser.rounds.filter((r, i) => i % 2 === 0).every(r => r.points >= 500)")

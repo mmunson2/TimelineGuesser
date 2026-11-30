@@ -180,7 +180,11 @@
   // Phones (the CSS breakpoint) place one event at a time: no list, the
   // event's card in the panel, and Lock in fixes it (r.fixed) and deals the
   // next. The run locks in as usual after the last.
-  var PHONE = window.matchMedia('(max-width: 820px)');
+  var PHONE = window.matchMedia('(max-width: 820px), (orientation: landscape) and (max-height: 500px)');
+  // Phones held sideways (the same query in css/styles.css): no title bar,
+  // the line along the bottom and every label above it.
+  var LANDSCAPE = window.matchMedia('(orientation: landscape) and (max-height: 500px)');
+  var FOOT = 44;                 // landscape: px under the line, for the year numbers
   function single() { return PHONE.matches && mode === 'play' && !locked; }
   /** The event being placed in single mode: the first not yet fixed. */
   function exploreMax() { return PHONE.matches ? EXPLORE_MAX_PHONE : EXPLORE_MAX; }
@@ -327,6 +331,8 @@
   var DEEP_REPEAT = 320;         // ... kind does not repeat within this many px
   var HOSTS = SCENE.hosts || {}; // surface kind -> what it has beneath / beside it
   var ART_CLEAR = 104;           // labels start this far above the line, clear of the buildings ...
+  var ART_CLEAR_LANDSCAPE = 64;  // ... (sideways phones: less, the screen is short; tall art may reach the labels)
+  function artClear() { return LANDSCAPE.matches ? ART_CLEAR_LANDSCAPE : ART_CLEAR; }
   var GROUND_CLEAR = 80;         // ... and this far below it, clear of the art underground and seas
   var SKY_BANDS = 16;            // flat colour bands in the sky
   var SEA_DEPTH = 64;            // px a sea basin reaches below the line
@@ -1220,7 +1226,7 @@
    * Only while no event is picked: picking one shows its miss instead. */
   function placeActual() {
     // Hidden while a picked event shows its guess and years off.
-    var b = $('actual'), show = locked && !exploring() && rounds.length > 0 && !rounds[selected];
+    var b = $('actual'), show = locked && !exploring() && rounds.length > 0 && !rounds[selected] && !PHONE.matches && !LANDSCAPE.matches;
     b.hidden = !show;
     if (!show) return;
     var s = vw < 600 ? 2 : 3, w = ICON_INFO.actual.w * s, h = ICON_INFO.actual.h * s;
@@ -1228,12 +1234,20 @@
     svgEl.setAttribute('width', w); svgEl.setAttribute('height', h);
     svgEl.setAttribute('viewBox', '0 0 ' + ICON_INFO.actual.w + ' ' + ICON_INFO.actual.h);
     var card = $('target'), above = card.hidden ? 8 : card.offsetTop + card.offsetHeight + 8;
-    var below = axisY - ART_CLEAR - PILL_H - 8;
+    var below = axisY - artClear() - PILL_H - 8;
     b.style.top = Math.round(Math.max(above, (above + below - h) / 2)) + 'px';
   }
 
+  /** How far down the screen labels must stay: under the event card. */
+  function topClear() {
+    if (!LANDSCAPE.matches) return TOP_CLEAR;
+    var card = $('target');
+    return card.hidden ? 52 : card.offsetTop + card.offsetHeight + 8;
+  }
+
   function render() {
-    axisY = Math.round(exploring() ? vh / 2 : clamp(vh * 0.5, TOP_CLEAR + 60, vh - BOTTOM_CLEAR - 60));
+    axisY = Math.round(LANDSCAPE.matches ? vh - FOOT
+      : exploring() ? vh / 2 : clamp(vh * 0.5, TOP_CLEAR + 60, vh - BOTTOM_CLEAR - 60));
     attrs($('axis'), { x1: 0, x2: vw, y1: axisY, y2: axisY });
     drawScenery();
     renderAxisWater();
@@ -1252,14 +1266,16 @@
     // above and below); once locked in, the one guess shown sits above.
     var items = placed.map(function (r) {
       var it = flagItem(xOf(r.guess), r.ev.name, yearName(r.guess));
-      it.r = r; it.side = locked ? -1 : r.side || -1;
+      it.r = r; it.side = locked || LANDSCAPE.matches ? -1 : r.side || -1;
       return it;
     });
-    var room = { '-1': axisY - ART_CLEAR - TOP_CLEAR, '1': vh - BOTTOM_CLEAR - axisY - GROUND_CLEAR };
+    var room = { '-1': axisY - artClear() - topClear(), '1': vh - BOTTOM_CLEAR - axisY - GROUND_CLEAR };
     var off = stack(items, room);
+    // Landscape: the answers stack above the guess flags.
+    var flagsUp = items.reduce(function (m, it, i) { return Math.max(m, off[i] + it.h + 6); }, 0);
     items.forEach(function (it, i) {
       var r = it.r, under = it.side > 0;
-      var top = under ? axisY + GROUND_CLEAR + off[i] : axisY - ART_CLEAR - off[i] - it.h;
+      var top = under ? axisY + GROUND_CLEAR + off[i] : axisY - artClear() - off[i] - it.h;
       var g = el('g');
       var cls = 'flag';
       if (rounds.indexOf(r) === selected) cls += ' selected';
@@ -1280,15 +1296,15 @@
     if (!locked) return;
     var truths = rounds.map(function (r) {
       var it = flagItem(xOf(truthFor(r)), r.ev.name, trueName(r.ev));
-      it.r = r; it.side = 1;
+      it.r = r; it.side = LANDSCAPE.matches ? -1 : 1;
       return it;
     });
     // Phones: a picked event shows alone with its guess (the rest hidden,
     // not faded), sitting right under the line.
     if (PHONE.matches && selected >= 0) truths = truths.filter(function (it) { return rounds.indexOf(it.r) === selected; });
-    var offs = stack(truths, { '-1': 0, '1': vh - BOTTOM_CLEAR - axisY - GROUND_CLEAR });
+    var offs = stack(truths, { '-1': axisY - artClear() - topClear() - flagsUp, '1': vh - BOTTOM_CLEAR - axisY - GROUND_CLEAR });
     truths.forEach(function (it, i) {
-      var r = it.r, top = axisY + GROUND_CLEAR + offs[i];
+      var r = it.r, top = it.side < 0 ? axisY - artClear() - flagsUp - offs[i] - it.h : axisY + GROUND_CLEAR + offs[i];
       var g = el('g');
       var picked = rounds.indexOf(r) === selected;
       g.setAttribute('class', 'answer ' + grade(r.points) + (picked ? ' selected' : selected >= 0 ? ' faded' : ''));
@@ -1296,7 +1312,7 @@
       if (endYear(r.ev) !== r.ev.year) {
         g.appendChild(attrs(el('line'), { class: 'span', x1: xOf(r.ev.year), x2: xOf(endYear(r.ev)), y1: axisY, y2: axisY }));
       }
-      g.appendChild(attrs(el('line'), { class: 'answer-stem', x1: it.x, x2: it.x, y1: axisY, y2: top }));
+      g.appendChild(attrs(el('line'), { class: 'answer-stem', x1: it.x, x2: it.x, y1: axisY, y2: it.side < 0 ? top + it.h : top }));
       g.appendChild(attrs(el('circle'), { class: 'answer-foot', cx: it.x, cy: axisY, r: 4.5 }));
       pillText(g, it, top, 'answer-pill', 'answer-text');
       answers.appendChild(g);
@@ -1429,8 +1445,8 @@
     var g = $('explore');
     g.textContent = '';
     if (!exploring()) return;
-    var aboveBase = axisY - ART_CLEAR, belowBase = axisY + GROUND_CLEAR;
-    var levelsAbove = Math.max(1, Math.floor((aboveBase - 16 + LEVEL_GAP) / LEVEL));
+    var aboveBase = axisY - artClear(), belowBase = axisY + GROUND_CLEAR;
+    var levelsAbove = Math.max(1, Math.floor((aboveBase - (LANDSCAPE.matches ? 52 : 16) + LEVEL_GAP) / LEVEL));
     var levelsBelow = Math.max(0, Math.floor((vh - 16 - belowBase + LEVEL_GAP) / LEVEL));
     var shown = [], labelled = {};
     exploreLabels(levelsAbove, levelsBelow).forEach(function (l) {
@@ -1670,6 +1686,10 @@
     rounds.order = order;
     locked = true;
     selected = -1;
+    if (PHONE.matches) {   // phones: no "Actual order", straight to the first event's miss
+      select(firstByYear());
+      return;
+    }
     refresh();
     var years = [];
     rounds.forEach(function (r) { years.push(r.guess, r.ev.year, endYear(r.ev)); });
@@ -1700,11 +1720,26 @@
 
 
   function select(i) {
+    // Phones keep one result picked (no "Actual order" view to go back to),
+    // and fly to show its guess and true year together.
+    if (locked && PHONE.matches && mode === 'play') {
+      if (i < 0) return;
+      var r = rounds[i];
+      flyTo(viewFor([r.guess, r.ev.year, endYear(r.ev)]), 450);
+    }
     selected = single() ? current() : i;
     refresh();
   }
+  /** The round whose event comes first in true order. */
+  function firstByYear() {
+    var best = 0;
+    rounds.forEach(function (r, i) { if (r.ev.year < rounds[best].ev.year) best = i; });
+    return best;
+  }
+  LANDSCAPE.addEventListener('change', function () { draw(); });
   PHONE.addEventListener('change', function () {
     if (exploring()) draw();
+    if (locked && PHONE.matches && selected < 0) { select(firstByYear()); return; }
     if (mode === 'play' && rounds.length) select(single() ? current() : selected);
   });
 
@@ -2922,6 +2957,7 @@
     yearPoints: yearPoints,
     yearsOff: yearsOff,
     get rounds() { return rounds; },
+    get selected() { return selected; },
     get shown() { return exploreShown; },
     get scenery() { return scenePlacesShown(); },
     exploreSelect: exploreSelect,
