@@ -1,0 +1,332 @@
+[
+ {
+  "id": "casa-de-contratacion",
+  "qid": "Q1046537",
+  "name": "Castile founds the Casa de Contratación",
+  "year": 1503,
+  "date": "1503-01-20",
+  "kind": "founding",
+  "region": "Andalusia",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Seville",
+   "qid": "Q8717",
+   "lat": 37.3886,
+   "lon": -5.995
+  },
+  "people": [
+   "Q45859",
+   "Q590682"
+  ],
+  "themes": [
+   "trade",
+   "exploration"
+  ],
+  "facts": [
+   "It kept the Padrón Real, the secret master map from which every Spanish ship's chart was copied.",
+   "Amerigo Vespucci held its post of chief pilot, and its school trained navigators for ocean crossings.",
+   "It licensed emigrants and settled the estates of Spaniards who died overseas, and it later moved to Cádiz.",
+   "Queen Isabella set up this 'House of Trade' in an inland river port to control all commerce with the Indies."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Casa de Contratación (revision 1378519131)",
+    "url": "https://en.wikipedia.org/wiki/Casa_de_Contrataci%C3%B3n?oldid=1378519131"
+   },
+   {
+    "title": "Britannica: Casa de Contratación",
+    "url": "https://www.britannica.com/topic/Casa-de-Contratacion"
+   },
+   {
+    "title": "History Today: The Casa de Contratacion Established in Seville",
+    "url": "https://www.historytoday.com/archive/casa-de-contratacion-established-seville"
+   }
+  ],
+  "note": "Ordinances dated 20 January 1503 (History Today, Archivo General de Indias)."
+ },
+ {
+  "id": "potosi-silver-discovered",
+  "qid": "Q1055970",
+  "name": "Silver is found at Cerro Rico, Potosí",
+  "year": 1545,
+  "date": "1545",
+  "kind": "exploration",
+  "region": "Upper Peru",
+  "country": "Bolivia",
+  "realm": "Viceroyalty of Peru",
+  "place": {
+   "name": "Cerro Rico, Potosí",
+   "qid": "Q1055970",
+   "lat": -19.6197,
+   "lon": -65.7533
+  },
+  "people": [],
+  "themes": [
+   "trade",
+   "exploration"
+  ],
+  "facts": [
+   "One theory holds that the town's mint mark, its letters stacked on one another, gave rise to the dollar sign.",
+   "Its coins were pieces of eight, and Cervantes made the town's name a byword for 'extraordinary richness' in Don Quixote.",
+   "Forced indigenous labour worked it, and mercury used to extract the ore poisoned many of the miners.",
+   "An indigenous prospector, Diego Huallpa, is credited with finding the Andean 'Rich Mountain' that became Spain's greatest silver mine."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cerro Rico (revision 1368753199)",
+    "url": "https://en.wikipedia.org/wiki/Cerro_Rico?oldid=1368753199"
+   },
+   {
+    "title": "Wikipedia: Potosí (revision 1385442546)",
+    "url": "https://en.wikipedia.org/wiki/Potos%C3%AD?oldid=1385442546"
+   },
+   {
+    "title": "Library of Congress blog: A short story about Potosí, the largest South American silver mine",
+    "url": "https://blogs.loc.gov/international-collections/2022/08/a-short-story-about-potosi-the-largest-south-american-silver-mine-in-the-librarys-collections-part-1-loclr-blogint/"
+   }
+  ],
+  "note": "1545 in Wikipedia and the LoC; one older Spanish source has the first find in 1544 and the first vein registered in April 1545.",
+  "check": {
+   "skip": "Wikidata item is the mountain"
+  }
+ },
+ {
+  "id": "fugger-finances-charles-v-election",
+  "qid": "Q65103",
+  "name": "Jakob Fugger buys the imperial election for Charles",
+  "year": 1519,
+  "date": "1519-07-28",
+  "kind": "other",
+  "region": "Holy Roman Empire",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Frankfurt",
+   "qid": "Q1794",
+   "lat": 50.1106,
+   "lon": 8.6822
+  },
+  "people": [
+   "Q65103",
+   "Q32500"
+  ],
+  "themes": [
+   "trade",
+   "monarchy"
+  ],
+  "facts": [
+   "Rival candidates included Henry VIII and Francis I, who had already offered the voters hundreds of thousands of guilders.",
+   "The Welsers of Augsburg and three Italian bankers chipped in, but the Augsburg banker himself put up well over half.",
+   "What would now be called bribery was normal practice; only the sums, driven up by keen competition, were exceptional.",
+   "An Augsburg banker paid the seven prince-electors to choose a young Habsburg king of Spain as Holy Roman Emperor."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Jakob Fugger (revision 1386163285)",
+    "url": "https://en.wikipedia.org/wiki/Jakob_Fugger?oldid=1386163285"
+   },
+   {
+    "title": "Atlas Obscura: How Money in Politics Worked in 1519",
+    "url": "https://www.atlasobscura.com/articles/3973"
+   },
+   {
+    "title": "Deutsches Historisches Museum: Frankfurt and the election of the emperor",
+    "url": "https://www.dhm.de/mediathek/en/ida/frankfurt-en"
+   }
+  ],
+  "note": "Dated to the election itself, 28 July 1519 at Frankfurt. Totals vary by source (835,000-852,000 florins; Fugger share c. 543,000-550,000).",
+  "check": {
+   "skip": "qid is the banker"
+  }
+ },
+ {
+  "id": "antwerp-new-bourse",
+  "qid": "Q2127864",
+  "name": "Antwerp's new Bourse opens",
+  "year": 1531,
+  "date": "1531",
+  "kind": "building",
+  "region": "Brabant",
+  "country": "Belgium",
+  "realm": "Habsburg Netherlands",
+  "place": {
+   "name": "Handelsbeurs, Antwerp",
+   "qid": "Q2127864",
+   "lat": 51.2186,
+   "lon": 4.4053
+  },
+  "people": [
+   "Q17628998"
+  ],
+  "themes": [
+   "trade",
+   "architecture"
+  ],
+  "facts": [
+   "Its motto offered it 'for the use of traders of any nation and language', and each nation had its own spot in it.",
+   "Galleries ran round an open courtyard built over a street crossing, and its towers may have served as harbour lookouts.",
+   "Thomas Gresham copied it for London, where Elizabeth I renamed his copy the Royal Exchange.",
+   "Domien de Waghemakere designed this Gothic trading hall, the world's first purpose-built commodity exchange, in the Low Countries' great port."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Stock Exchange, Antwerp (revision 1329391632)",
+    "url": "https://en.wikipedia.org/wiki/Stock_Exchange,_Antwerp?oldid=1329391632"
+   },
+   {
+    "title": "The Low Countries: The Handelsbeurs in Antwerp, the world's first stock exchange",
+    "url": "https://www.the-low-countries.com/article/the-handelsbeurs-in-antwerp-the-worlds-first-stock-exchange/"
+   }
+  ]
+ },
+ {
+  "id": "great-debasement",
+  "qid": "Q3115946",
+  "name": "Henry VIII's Great Debasement of the coinage",
+  "year": 1544,
+  "date": "1544-05",
+  "end": "1551-10",
+  "span": true,
+  "kind": "law",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "London",
+   "qid": "Q84",
+   "lat": 51.5072,
+   "lon": -0.1275
+  },
+  "people": [
+   "Q38370"
+  ],
+  "themes": [
+   "trade",
+   "monarchy"
+  ],
+  "facts": [
+   "Merchants in the Low Countries spotted the newly minted groats within weeks and began offering less for them.",
+   "Silver wore off the nose of the king's portrait on the testoon, showing the copper beneath and earning him the nickname 'Old Coppernose'.",
+   "Good coins vanished from circulation as the bad ones spread - the effect later called Gresham's law.",
+   "To pay for wars with France and Scotland, the crown secretly cut the gold and silver in England's coins; it was undone under the boy-king Edward VI."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: The Great Debasement (revision 1380889490)",
+    "url": "https://en.wikipedia.org/wiki/The_Great_Debasement?oldid=1380889490"
+   },
+   {
+    "title": "The Royal Mint: Debasement and Tudor coinage",
+    "url": "https://www.royalmint.com/collect/coin-history-and-tradition/debasement-and-tudor-coinage/"
+   },
+   {
+    "title": "University of Toronto working paper (tecipa-417) on the Great Debasement",
+    "url": "https://www.economics.utoronto.ca/public/workingPapers/tecipa-417.pdf"
+   }
+  ],
+  "note": "Span: debased coin released into circulation May 1544; policy revoked October 1551. A secret indenture of May 1542 began stockpiling debased coin, and some historians start it then.",
+  "check": {
+   "skip": "policy; Wikidata item has no start date"
+  }
+ },
+ {
+  "id": "muscovy-company-chartered",
+  "qid": "Q1765656",
+  "name": "The Muscovy Company receives its royal charter",
+  "year": 1555,
+  "date": "1555-02-26",
+  "kind": "founding",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "London",
+   "qid": "Q84",
+   "lat": 51.5072,
+   "lon": -0.1275
+  },
+  "people": [
+   "Q82674",
+   "Q34417",
+   "Q603740",
+   "Q446591"
+  ],
+  "themes": [
+   "trade",
+   "exploration"
+  ],
+  "facts": [
+   "Its forerunner's first fleet sought a north-east passage to China; one commander and his crew were later found frozen aboard their ice-bound ship.",
+   "Its navigator reached the White Sea and travelled overland to the tsar, who invited English traders and promised them privileges.",
+   "It held the monopoly of England's trade with Russia for well over a century, and later sent Henry Hudson to look for the passage.",
+   "Mary I and Philip chartered this English company - the first major chartered joint-stock company - to trade with Ivan the Terrible's Russia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Muscovy Company (revision 1386032853)",
+    "url": "https://en.wikipedia.org/wiki/Muscovy_Company?oldid=1386032853"
+   },
+   {
+    "title": "Britannica: Muscovy Company",
+    "url": "https://www.britannica.com/topic/Muscovy-Company"
+   },
+   {
+    "title": "Lancaster University: The seal of the Muscovy Company, 1555",
+    "url": "https://www.lancaster.ac.uk/quakers/notes/muscovy.html"
+   }
+  ],
+  "note": "Charter dated 26 February 1555 (originally written 6 February 1554/5, later amended)."
+ },
+ {
+  "id": "stationers-company-charter",
+  "qid": "Q1013382",
+  "cid": "Q1013382-founding",
+  "name": "The Stationers' Company receives its royal charter",
+  "year": 1557,
+  "date": "1557-05-04",
+  "kind": "founding",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "London",
+   "qid": "Q84",
+   "lat": 51.5072,
+   "lon": -0.1275
+  },
+  "people": [
+   "Q82674",
+   "Q34417"
+  ],
+  "themes": [
+   "trade",
+   "law",
+   "learning"
+  ],
+  "facts": [
+   "The guild had begun among text-writers, illuminators and booksellers working by the walls of St Paul's Cathedral.",
+   "Its officers could seize 'offending books' and haul printers before the Bishop of London.",
+   "A member who entered a text in its register held the sole 'right to copy' it - the origin of the word copyright.",
+   "Mary I and Philip made London's guild of printers and booksellers a chartered company with a monopoly on book production."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Worshipful Company of Stationers and Newspaper Makers (revision 1375923359)",
+    "url": "https://en.wikipedia.org/wiki/Worshipful_Company_of_Stationers_and_Newspaper_Makers?oldid=1375923359"
+   },
+   {
+    "title": "Primary Sources on Copyright (1450-1900): Stationers' Charter, London (1557)",
+    "url": "https://copyrighthistory.org/cam/commentary/uk_1557/uk_1557_com_972007121517.html"
+   }
+  ],
+  "names": {
+   "fr": "Vénérable compagnie des Papetiers-Imprimeurs",
+   "de": "Worshipful Company of Stationers and Newspaper Makers"
+  },
+  "note": "Dated by the royal charter of 4 May 1557, not the guild's formation in 1403 (the gaps.csv and Wikidata date). An early misreading as 1556 was long repeated.",
+  "check": {
+   "skip": "Wikidata gives the 1403 formation; this event is the 1557 charter"
+  }
+ }
+]

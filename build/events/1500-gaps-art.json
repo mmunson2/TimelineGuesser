@@ -1,0 +1,553 @@
+[
+ {
+  "id": "madonna-of-bruges",
+  "qid": "Q567833",
+  "cid": "Q567833-artwork",
+  "name": "Bruges merchants buy Michelangelo's Madonna",
+  "year": 1504,
+  "date": "1504",
+  "circa": true,
+  "slack": 2,
+  "kind": "artwork",
+  "region": "Flanders",
+  "country": "Belgium",
+  "realm": "Habsburg Netherlands",
+  "place": {
+   "name": "Church of Our Lady, Bruges",
+   "qid": "Q917183",
+   "lat": 51.2047,
+   "lon": 3.2244
+  },
+  "people": [
+   "Q5592"
+  ],
+  "themes": [
+   "art",
+   "trade"
+  ],
+  "facts": [
+   "Retreating German soldiers smuggled it out wrapped in mattresses in a Red Cross lorry; it turned up in an Austrian salt mine.",
+   "Unusually, the Christ child stands almost unsupported, as if about to step away, while his mother gazes down and away.",
+   "Two wealthy cloth-merchant brothers paid a hundred ducats for it.",
+   "It was the only one of Michelangelo's sculptures to leave Italy in his lifetime."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Madonna of Bruges (revision 1311350198)",
+    "url": "https://en.wikipedia.org/wiki/Madonna_of_Bruges?oldid=1311350198"
+   },
+   {
+    "title": "Smarthistory: Michelangelo, Bruges Madonna",
+    "url": "https://smarthistory.org/?p=87641"
+   },
+   {
+    "title": "Finestre sull'Arte: Michelangelo's Madonna and other masterpieces at Our Lady's Church in Bruges",
+    "url": "https://www.finestresullarte.info/en/works-and-artists/michelangelo-s-madonna-and-other-masterpieces-at-our-lady-s-church-in-bruges"
+   }
+  ],
+  "names": {
+   "fr": "Madone de Bruges",
+   "de": "Brügger Madonna"
+  },
+  "note": "Carved c. 1501-1504 (some say 1503-1505); bought by the Mouscron brothers in 1504 (Wikipedia); given to the church later (1514 in some sources). Year 1504, slack 2."
+ },
+ {
+  "id": "school-of-athens",
+  "qid": "Q186953",
+  "cid": "Q186953-artwork",
+  "name": "Raphael paints The School of Athens",
+  "year": 1509,
+  "date": "1509",
+  "end": "1511",
+  "span": true,
+  "kind": "artwork",
+  "region": "Rome",
+  "country": "Vatican City",
+  "realm": "Papal States",
+  "place": {
+   "name": "Stanza della Segnatura, Apostolic Palace",
+   "qid": "Q145093",
+   "lat": 41.9036,
+   "lon": 12.4564
+  },
+  "people": [
+   "Q5597",
+   "Q80516"
+  ],
+  "themes": [
+   "art",
+   "learning"
+  ],
+  "facts": [
+   "The figure in white on the left, the only one looking straight out, is often said to be Hypatia or a nephew of the pope.",
+   "A surgeon has noted varicose veins in the legs of the brooding Heraclitus, thought to be a portrait of Michelangelo.",
+   "The painter slipped his own self-portrait in beside Ptolemy.",
+   "Plato points to the heavens and Aristotle to the earth, at the centre of a crowd of ancient thinkers painted for Pope Julius II."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: The School of Athens (revision 1384917727)",
+    "url": "https://en.wikipedia.org/wiki/The_School_of_Athens?oldid=1384917727"
+   },
+   {
+    "title": "Smarthistory: Raphael, School of Athens, fresco (Stanza della Segnatura)",
+    "url": "https://smarthistory.org/raphael-school-of-athens-2/"
+   },
+   {
+    "title": "Britannica: The School of Athens",
+    "url": "https://www.britannica.com/topic/The-School-of-Athens"
+   }
+  ],
+  "names": {
+   "fr": "L'École d'Athènes",
+   "de": "Die Schule von Athen"
+  },
+  "note": "Painted 1509-1511 (Wikipedia, Smarthistory; Britannica 1508-11); written as a span. Wikidata's 1512 is a year after completion.",
+  "check": {
+   "skip": "Wikidata P571 1512 postdates the 1509-1511 painting given by Wikipedia, Smarthistory and Britannica"
+  }
+ },
+ {
+  "id": "durer-melencolia",
+  "qid": "Q1362177",
+  "name": "Dürer engraves Melencolia I",
+  "year": 1514,
+  "date": "1514",
+  "kind": "artwork",
+  "region": "Franconia",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Nuremberg",
+   "qid": "Q2090",
+   "lat": 49.4539,
+   "lon": 11.0775
+  },
+  "people": [
+   "Q5580"
+  ],
+  "themes": [
+   "art",
+   "science"
+  ],
+  "facts": [
+   "Behind the brooding winged figure is a magic square, and a ladder climbs out of the frame.",
+   "A bat-like creature in the sky carries the title on its wings.",
+   "It is one of the artist's three 'master prints', with Knight, Death and the Devil and Saint Jerome in His Study.",
+   "Albrecht Dürer's famous engraving personifies melancholy among tools of carpentry and geometry."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Melencolia I (revision 1384297561)",
+    "url": "https://en.wikipedia.org/wiki/Melencolia_I?oldid=1384297561"
+   },
+   {
+    "title": "The Metropolitan Museum of Art: Albrecht Dürer, Melencolia I",
+    "url": "https://www.metmuseum.org/art/collection/search/336228"
+   },
+   {
+    "title": "National Gallery of Art: Melencolia I",
+    "url": "https://www.nga.gov/artworks/6640-melencolia-i"
+   }
+  ],
+  "note": "Dated 1514 on the plate. Chosen over Dürer's 1500 self-portrait.",
+  "names": {
+   "fr": "Melencolia",
+   "de": "Melencolia I"
+  }
+ },
+ {
+  "id": "titian-assunta",
+  "qid": "Q1899740",
+  "name": "Titian's Assumption of the Virgin is unveiled at the Frari",
+  "year": 1518,
+  "date": "1518-05-19",
+  "kind": "artwork",
+  "region": "Venice",
+  "country": "Italy",
+  "realm": "Republic of Venice",
+  "place": {
+   "name": "Santa Maria Gloriosa dei Frari, Venice",
+   "qid": "Q224961",
+   "lat": 45.4371,
+   "lon": 12.3264
+  },
+  "people": [
+   "Q47551"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "facts": [
+   "The friars kept asking about the huge figures; the painter said they had to be that size to be seen from afar.",
+   "It is painted on horizontal cedar planks whose joins can still be seen from the front.",
+   "A public holiday was chosen for the unveiling so that crowds could come, and the diarist Marino Sanuto noted it.",
+   "The largest altarpiece in Venice, it made its young painter the city's leading artist."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Assumption of the Virgin (Titian) (revision 1375400080)",
+    "url": "https://en.wikipedia.org/wiki/Assumption_of_the_Virgin_(Titian)?oldid=1375400080"
+   },
+   {
+    "title": "Britannica: Assumption (painting by Titian)",
+    "url": "https://www.britannica.com/topic/Assumption-painting-by-Titian"
+   }
+  ],
+  "names": {
+   "fr": "L'Assomption de la Vierge",
+   "de": "Mariä Himmelfahrt"
+  },
+  "note": "Painted 1515-1518 (Wikipedia; 1516-18 elsewhere); unveiled 19 May 1518.",
+  "check": {
+   "skip": "Wikidata P571 1517 is a year inside the painting; the event is the dated unveiling"
+  }
+ },
+ {
+  "id": "holbein-ambassadors",
+  "qid": "Q1212937",
+  "cid": "Q1212937-artwork",
+  "name": "Holbein paints The Ambassadors",
+  "year": 1533,
+  "date": "1533",
+  "kind": "artwork",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "London",
+   "qid": "Q84",
+   "lat": 51.5074,
+   "lon": -0.1278
+  },
+  "people": [
+   "Q48319",
+   "Q3175386",
+   "Q3103711"
+  ],
+  "themes": [
+   "art",
+   "science"
+  ],
+  "facts": [
+   "Its floor copies the Cosmati pavement in Westminster Abbey, perhaps a nod to Anne Boleyn's coming coronation.",
+   "A lute with a broken string lies beside a hymnal in Luther's translation.",
+   "Globes, a quadrant and sundials crowd the shelves between two Frenchmen, one a bishop.",
+   "Seen from the side, a strange smear between the men's feet becomes a skull."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: The Ambassadors (Holbein) (revision 1385337333)",
+    "url": "https://en.wikipedia.org/wiki/The_Ambassadors_(Holbein)?oldid=1385337333"
+   },
+   {
+    "title": "National Gallery: Hans Holbein the Younger, The Ambassadors, 1533",
+    "url": "https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors"
+   }
+  ],
+  "names": {
+   "fr": "Les Ambassadeurs",
+   "de": "Die Gesandten"
+  },
+  "note": "Dated 1533 beneath the signature (National Gallery)."
+ },
+ {
+  "id": "venus-of-urbino",
+  "qid": "Q727875",
+  "cid": "Q727875-artwork",
+  "name": "Titian's Venus of Urbino",
+  "year": 1538,
+  "date": "1538",
+  "circa": true,
+  "slack": 4,
+  "kind": "artwork",
+  "region": "Venice",
+  "country": "Italy",
+  "realm": "Republic of Venice",
+  "place": {
+   "name": "Venice",
+   "qid": "Q641",
+   "lat": 45.4397,
+   "lon": 12.3319
+  },
+  "people": [
+   "Q47551",
+   "Q1397788"
+  ],
+  "themes": [
+   "art"
+  ],
+  "facts": [
+   "Its buyer, the young heir to a duchy, called it simply 'the nude woman' and feared the painter would sell it to someone else.",
+   "In the background two maids rummage in a chest, which some read as a bride's trousseau.",
+   "It was one of the inspirations for Manet's Olympia.",
+   "A nude reclining on a bed with a little dog at her feet, by the great Venetian painter Titian, now in the Uffizi."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Venus of Urbino (revision 1388227144)",
+    "url": "https://en.wikipedia.org/wiki/Venus_of_Urbino?oldid=1388227144"
+   },
+   {
+    "title": "Uffizi Galleries: Venus of Urbino, Titian",
+    "url": "https://www.uffizi.it/en/artworks/venus-urbino-titian"
+   },
+   {
+    "title": "Finestre sull'Arte: Titian's Venus of Urbino, a masterpiece of ambiguity",
+    "url": "https://www.finestresullarte.info/en/works-and-artists/titian-s-venus-of-urbino-a-masterpiece-of-ambiguity"
+   }
+  ],
+  "names": {
+   "fr": "Vénus d'Urbin",
+   "de": "Venus von Urbino"
+  },
+  "note": "Probably begun 1532-1534 and in Titian's studio by late 1534; bought by Guidobaldo II della Rovere in 1538 (Uffizi). Year 1538 with slack 4 to cover the painting."
+ },
+ {
+  "id": "last-judgment-michelangelo",
+  "qid": "Q567861",
+  "name": "Michelangelo's Last Judgment is unveiled",
+  "year": 1541,
+  "date": "1541-10-31",
+  "kind": "artwork",
+  "region": "Rome",
+  "country": "Vatican City",
+  "realm": "Papal States",
+  "place": {
+   "name": "Sistine Chapel",
+   "qid": "Q2943",
+   "lat": 41.9029,
+   "lon": 12.4545
+  },
+  "people": [
+   "Q5592",
+   "Q133001",
+   "Q83159"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "facts": [
+   "A papal official who called its nudes fit for a bathhouse was painted into hell as Minos, with donkey's ears.",
+   "Saint Bartholomew holds his own flayed skin, whose face is usually taken as the artist's self-portrait.",
+   "Many of its naked figures were later partly covered with painted draperies.",
+   "Commissioned by Clement VII and finished under Paul III, it covers the altar wall of the chapel whose ceiling the same artist had painted."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: The Last Judgment (Michelangelo) (revision 1388605741)",
+    "url": "https://en.wikipedia.org/wiki/The_Last_Judgment_(Michelangelo)?oldid=1388605741"
+   },
+   {
+    "title": "Britannica: The Last Judgment (fresco by Michelangelo)",
+    "url": "https://www.britannica.com/topic/The-Last-Judgment"
+   },
+   {
+    "title": "Smarthistory: Michelangelo, Last Judgment, Sistine Chapel",
+    "url": "https://smarthistory.org/?p=3473"
+   }
+  ],
+  "names": {
+   "fr": "Le Jugement dernier",
+   "de": "Das Jüngste Gericht"
+  },
+  "note": "Painted 1536-1541; revealed 31 October 1541 (Britannica).",
+  "check": {
+   "skip": "Wikidata P571 gives 1600, which is wrong; Britannica and Wikipedia date it 1536-1541"
+  }
+ },
+ {
+  "id": "netherlandish-proverbs",
+  "qid": "Q533619",
+  "cid": "Q533619-artwork",
+  "name": "Bruegel paints the Netherlandish Proverbs",
+  "year": 1559,
+  "date": "1559",
+  "kind": "artwork",
+  "region": "Brabant",
+  "country": "Belgium",
+  "realm": "Habsburg Netherlands",
+  "place": {
+   "name": "Antwerp",
+   "qid": "Q12892",
+   "lat": 51.2194,
+   "lon": 4.4025
+  },
+  "people": [
+   "Q43270"
+  ],
+  "themes": [
+   "art",
+   "society"
+  ],
+  "facts": [
+   "Its original title was The Blue Cloak, or The Folly of the World.",
+   "The painter's son made at least sixteen copies of it.",
+   "A Flemish engraver had published a print of the same kind, with dozens of sayings, just before.",
+   "Villagers act out more than a hundred Dutch sayings literally, in Pieter Bruegel the Elder's panel now in Berlin."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Netherlandish Proverbs (revision 1378536885)",
+    "url": "https://en.wikipedia.org/wiki/Netherlandish_Proverbs?oldid=1378536885"
+   },
+   {
+    "title": "Google Arts & Culture (Gemäldegalerie, Staatliche Museen zu Berlin): The Dutch Proverbs",
+    "url": "https://artsandculture.google.com/asset/the-dutch-proverbs/CwGkTFwDGMmq9w"
+   }
+  ],
+  "names": {
+   "fr": "Les Proverbes flamands",
+   "de": "Die niederländischen Sprichwörter"
+  },
+  "note": "Dated 1559 on the panel. Bruegel was then working in Antwerp."
+ },
+ {
+  "id": "hunters-in-the-snow",
+  "qid": "Q500985",
+  "cid": "Q500985-artwork",
+  "name": "Bruegel paints The Hunters in the Snow",
+  "year": 1565,
+  "date": "1565",
+  "kind": "artwork",
+  "region": "Brabant",
+  "country": "Belgium",
+  "realm": "Habsburg Netherlands",
+  "place": {
+   "name": "Brussels",
+   "qid": "Q239",
+   "lat": 50.8467,
+   "lon": 4.3525
+  },
+  "people": [
+   "Q43270"
+  ],
+  "themes": [
+   "art",
+   "society"
+  ],
+  "facts": [
+   "The inn sign shows the vision of Saint Hubert or Saint Eustace, patron of hunters - and is coming loose from its bracket.",
+   "Jagged mountain peaks rise behind a valley in a country that has none.",
+   "Weary hunters and lean dogs trudge home with a single fox while villagers skate on the frozen ponds below.",
+   "Part of Pieter Bruegel the Elder's cycle of the seasons, it is now in Vienna."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: The Hunters in the Snow (revision 1385982643)",
+    "url": "https://en.wikipedia.org/wiki/The_Hunters_in_the_Snow?oldid=1385982643"
+   },
+   {
+    "title": "Kunsthistorisches Museum: Hunters in the Snow (Winter)",
+    "url": "https://www.khm.at/en/object/327"
+   }
+  ],
+  "names": {
+   "fr": "Chasseurs dans la neige",
+   "de": "Die Jäger im Schnee"
+  },
+  "note": "Signed and dated 1565 (KHM). Bruegel lived in Brussels; the series was for the Antwerp banker Nicolaes Jongelinck."
+ },
+ {
+  "id": "burial-count-orgaz",
+  "qid": "Q94802",
+  "cid": "Q94802-artwork",
+  "name": "El Greco paints The Burial of the Count of Orgaz",
+  "year": 1586,
+  "date": "1586-03-18",
+  "end": "1588",
+  "span": true,
+  "kind": "artwork",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Church of Santo Tomé, Toledo",
+   "qid": "Q3139146",
+   "lat": 39.8568,
+   "lon": -4.0281
+  },
+  "people": [
+   "Q301"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "facts": [
+   "The contract made the painter pay for his own materials, and a long quarrel over his fee followed.",
+   "The mourners are portraits of the leading clergy, jurists and scholars of the city.",
+   "In the legend it shows, Saint Stephen and Saint Augustine came down from heaven to lay a pious nobleman in his tomb.",
+   "This huge canvas, divided into heaven above and a funeral below, still hangs in its parish church in Toledo."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: The Burial of the Count of Orgaz (revision 1377243656)",
+    "url": "https://en.wikipedia.org/wiki/The_Burial_of_the_Count_of_Orgaz?oldid=1377243656"
+   },
+   {
+    "title": "Smarthistory: El Greco, Burial of the Count of Orgaz, 1586-88",
+    "url": "https://smarthistory.org/?p=7286"
+   },
+   {
+    "title": "Britannica: The Burial of the Count of Orgaz",
+    "url": "https://www.britannica.com/topic/Burial-of-the-Conde-de-Orgaz"
+   }
+  ],
+  "names": {
+   "fr": "L'Enterrement du comte d'Orgaz",
+   "de": "Begräbnis des Grafen von Orgaz"
+  },
+  "note": "Contract signed 18 March 1586; finished between late 1587 and spring 1588. Span 1586-1588."
+ },
+ {
+  "id": "calling-of-saint-matthew",
+  "qid": "Q969377",
+  "cid": "Q969377-artwork",
+  "name": "Caravaggio's Calling of Saint Matthew",
+  "year": 1600,
+  "date": "1600",
+  "circa": true,
+  "slack": 1,
+  "kind": "artwork",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Contarelli Chapel, San Luigi dei Francesi, Rome",
+   "qid": "Q3657340",
+   "lat": 41.8994,
+   "lon": 12.4747
+  },
+  "people": [
+   "Q42207"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "facts": [
+   "Christ's outstretched hand has been compared to Adam's in Michelangelo's Creation of Adam.",
+   "Scholars still argue whether the tax collector is the bearded man pointing at himself or the youth hunched over the coins.",
+   "It was the painter's first major church commission, won for him by his patron Cardinal del Monte.",
+   "A beam of light falls across a table of tax collectors as Jesus summons one of them, in a chapel of the French church in Rome."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: The Calling of Saint Matthew (revision 1376496896)",
+    "url": "https://en.wikipedia.org/wiki/The_Calling_of_Saint_Matthew?oldid=1376496896"
+   },
+   {
+    "title": "Britannica: Caravaggio - The Contarelli Chapel and other church commissions",
+    "url": "https://www.britannica.com/biography/Caravaggio/The-Contarelli-Chapel-and-other-church-commissions"
+   }
+  ],
+  "names": {
+   "fr": "La Vocation de saint Matthieu",
+   "de": "Die Berufung des Hl. Matthäus"
+  },
+  "note": "Contract July 1599 (Britannica: 23 July), final payment July 1600; installed by July 1600. Year 1600, slack 1."
+ }
+]

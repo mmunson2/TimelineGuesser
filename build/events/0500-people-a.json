@@ -1,0 +1,1235 @@
+[
+  {
+    "id": "death-theodoric-the-great",
+    "qid": "Q105105",
+    "cid": "Q105105-death",
+    "name": "Death of Theodoric the Great",
+    "year": 526,
+    "date": "0526-08-30",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Ravenna",
+      "qid": "Q13364",
+      "lat": 44.4161,
+      "lon": 12.2017
+    },
+    "people": [
+      "Q105105"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was planning an expedition against the Vandals, who had killed his sister Amalafrida, when he fell ill.",
+      "He died of dysentery, leaving his ten-year-old grandson Athalaric as king under his daughter Amalasuintha.",
+      "He was buried in a stone mausoleum in his capital; his bones were later scattered after Belisarius took the city.",
+      "The Ostrogothic king who ruled Italy after killing Odoacer, he lived on in legend as Dietrich von Bern."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Theodoric the Great (revision 1378143879)",
+        "url": "https://en.wikipedia.org/wiki/Theodoric_the_Great?oldid=1378143879"
+      },
+      {
+        "title": "Britannica: Theodoric",
+        "url": "https://www.britannica.com/eb/article-9026834/Theodoric"
+      }
+    ],
+    "names": {
+      "fr": "Théodoric le Grand",
+      "de": "Theoderich der Große"
+    }
+  },
+  {
+    "id": "death-columba",
+    "qid": "Q236326",
+    "cid": "Q236326-death",
+    "name": "Death of Saint Columba",
+    "year": 597,
+    "date": "0597-06-09",
+    "kind": "death",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Dál Riata",
+    "place": {
+      "name": "Iona",
+      "qid": "Q610",
+      "lat": 56.33,
+      "lon": -6.41
+    },
+    "people": [
+      "Q236326"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "A poem in his praise, written within a few years of his death, is the earliest vernacular poem in European history.",
+      "His relics were later divided between Scotland and Ireland, and one reliquary was carried before Scottish armies.",
+      "His life is known mainly from a Life written by Adomnán, one of his successors as abbot.",
+      "The Irish missionary, also called Colmcille, died at the island abbey he had founded in the Hebrides."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Columba (revision 1386533305)",
+        "url": "https://en.wikipedia.org/wiki/Columba?oldid=1386533305"
+      },
+      {
+        "title": "Britannica: St. Columba",
+        "url": "https://www.britannica.com/facts/Saint-Columba"
+      }
+    ],
+    "names": {
+      "fr": "Colomba d'Iona",
+      "de": "Columban von Iona"
+    },
+    "note": "Traditional date 9 June 597 (Britannica: 8/9 June); McCarthy argues for 593."
+  },
+  {
+    "id": "death-justinian-i",
+    "qid": "Q41866",
+    "cid": "Q41866-death",
+    "name": "Death of Justinian I",
+    "year": 565,
+    "date": "0565-11-14",
+    "kind": "death",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41866"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "He died in his sleep, childless, having outlived his wife Theodora by nearly twenty years.",
+      "His nephew Justin hurried to the palace with his wife Sophia to secure the throne as soon as the news came.",
+      "He was laid to rest in the Church of the Holy Apostles in his capital.",
+      "The emperor who reconquered Italy and North Africa and rebuilt Hagia Sophia died after a reign of almost four decades."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Justinian I (revision 1388248569)",
+        "url": "https://en.wikipedia.org/wiki/Justinian_I?oldid=1388248569"
+      },
+      {
+        "title": "Britannica: Justinian I",
+        "url": "https://www.britannica.com/biography/Justinian-I"
+      }
+    ],
+    "names": {
+      "fr": "Justinien",
+      "de": "Justinian I."
+    }
+  },
+  {
+    "id": "accession-justinian-i",
+    "qid": "Q41866",
+    "cid": "Q41866-accession-Q18577504",
+    "name": "Justinian I becomes Byzantine emperor",
+    "year": 527,
+    "date": "0527-04",
+    "end": "0565-11-14",
+    "kind": "accession",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41866"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had already been made caesar, heir-apparent, two years earlier.",
+      "Many sources say he was the real power behind his ageing, senile uncle long before.",
+      "He was crowned co-emperor with his uncle Justin I, and became sole ruler on Justin's death that August.",
+      "His reign would bring the Nika riots, a new law code and the reconquest of Italy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Justinian I (revision 1388248569)",
+        "url": "https://en.wikipedia.org/wiki/Justinian_I?oldid=1388248569"
+      },
+      {
+        "title": "Britannica: Justinian I",
+        "url": "https://www.britannica.com/biography/Justinian-I"
+      }
+    ],
+    "names": {
+      "fr": "Justinien",
+      "de": "Justinian I."
+    },
+    "note": "Crowned co-emperor 1 April 527 (Wikipedia) or 4 April (Britannica); date kept to the month. Sole emperor 1 August 527."
+  },
+  {
+    "id": "death-gregory-of-tours",
+    "qid": "Q67841",
+    "cid": "Q67841-death",
+    "name": "Death of Gregory of Tours",
+    "year": 594,
+    "date": "0594-11-17",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Tours",
+      "qid": "Q288",
+      "lat": 47.3928,
+      "lon": 0.6883
+    },
+    "people": [
+      "Q67841"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "Born Georgius Florentius, he was raised by his uncle, the bishop of Clermont.",
+      "He dealt with four Frankish kings, among them Chilperic and Guntram, and knew most of the leading Franks.",
+      "He added an epilogue to his great history in the year he died.",
+      "The bishop who wrote the Ten Books of Histories is called the father of French history."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Gregory of Tours (revision 1386533851)",
+        "url": "https://en.wikipedia.org/wiki/Gregory_of_Tours?oldid=1386533851"
+      },
+      {
+        "title": "Britannica: St. Gregory of Tours",
+        "url": "https://www.britannica.com/facts/Saint-Gregory-of-Tours"
+      }
+    ],
+    "names": {
+      "fr": "Grégoire de Tours",
+      "de": "Gregor von Tours"
+    },
+    "note": "Britannica: 17 November 594?; Catholic Encyclopedia: 593 or 594 (slack 1)."
+  },
+  {
+    "id": "death-pope-john-i",
+    "qid": "Q160916",
+    "cid": "Q160916-death",
+    "name": "Death of Pope John I",
+    "year": 526,
+    "date": "0526-05-18",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Ravenna",
+      "qid": "Q13364",
+      "lat": 44.4161,
+      "lon": 12.2017
+    },
+    "people": [
+      "Q160916",
+      "Q105105"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "With the monk Dionysius Exiguus he helped standardise how the Western Church calculated Easter.",
+      "He had been sent to Constantinople by an Arian king to win better treatment for Arians there.",
+      "On his return, Theodoric had him imprisoned on suspicion of conspiring with Emperor Justin.",
+      "The frail pope died in prison of neglect and ill-treatment, probably starved."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope John I (revision 1385557798)",
+        "url": "https://en.wikipedia.org/wiki/Pope_John_I?oldid=1385557798"
+      },
+      {
+        "title": "Britannica: Saint John I",
+        "url": "https://www.britannica.com/biography/Saint-John-I"
+      }
+    ],
+    "names": {
+      "fr": "Jean 1er",
+      "de": "Johannes I."
+    },
+    "note": "Wikipedia and Britannica: 18 May 526 (worklist 20 May; Catholic Encyclopedia 18 or 19 May)."
+  },
+  {
+    "id": "death-belisarius",
+    "qid": "Q174943",
+    "cid": "Q174943-death",
+    "name": "Death of Belisarius",
+    "year": 565,
+    "date": "0565-03",
+    "kind": "death",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q174943"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Only a few years earlier he had been tried for conspiracy against the emperor, then pardoned and restored to favour.",
+      "A later legend claimed he had been blinded and reduced to begging.",
+      "He may have died at his estate on the Asian shore across from the capital.",
+      "The general who conquered the Vandals and retook Rome died months before his master Justinian."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Belisarius (revision 1386290697)",
+        "url": "https://en.wikipedia.org/wiki/Belisarius?oldid=1386290697"
+      },
+      {
+        "title": "Britannica: Belisarius",
+        "url": "https://www.britannica.com/facts/Belisarius"
+      }
+    ],
+    "names": {
+      "fr": "Bélisaire",
+      "de": "Belisar"
+    },
+    "note": "Britannica and Wikipedia: March 565. Place: Constantinople (World History Encyclopedia); Wikipedia suggests his estate at Rufinianae across the Bosporus."
+  },
+  {
+    "id": "death-cassiodorus",
+    "qid": "Q192365",
+    "cid": "Q192365-death",
+    "name": "Death of Cassiodorus",
+    "year": 585,
+    "circa": true,
+    "slack": 5,
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Vivarium, near Scylletium (Squillace)",
+      "qid": "Q1084264",
+      "lat": 38.807,
+      "lon": 16.5933
+    },
+    "people": [
+      "Q192365"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "'Senator' was part of his surname, not his rank.",
+      "He succeeded Boethius at the Ostrogothic court and drafted official letters for its kings.",
+      "In retirement he founded a monastery on his family estates by the Ionian Sea and wrote guides to its monks' studies.",
+      "The statesman who served Theodoric the Great died at his monastery of Vivarium, in his nineties."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cassiodorus (revision 1386534361)",
+        "url": "https://en.wikipedia.org/wiki/Cassiodorus?oldid=1386534361"
+      },
+      {
+        "title": "Britannica: Cassiodorus",
+        "url": "https://www.britannica.com/biography/Cassiodorus"
+      }
+    ],
+    "names": {
+      "fr": "Cassiodore",
+      "de": "Cassiodor"
+    },
+    "note": "Britannica: c. 585; Wikipedia c. 583/585; others c. 580 (slack 5)."
+  },
+  {
+    "id": "death-empress-theodora",
+    "qid": "Q204843",
+    "cid": "Q204843-death",
+    "name": "Death of Empress Theodora",
+    "year": 548,
+    "date": "0548-06-28",
+    "kind": "death",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q204843",
+      "Q41866"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Her father had been a bear keeper for the Greens at the Hippodrome, and her mother a dancer and actress.",
+      "A chronicler recorded her death with a word usually translated as 'cancer'.",
+      "She was buried in the Church of the Holy Apostles; her husband outlived her by many years.",
+      "The empress who stiffened Justinian's resolve during the Nika riots died in the capital."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Theodora (wife of Justinian I) (revision 1388136649)",
+        "url": "https://en.wikipedia.org/wiki/Theodora_(wife_of_Justinian_I)?oldid=1388136649"
+      },
+      {
+        "title": "Britannica: Theodora",
+        "url": "https://britannica.com/facts/Theodora-Byzantine-empress-died-548"
+      }
+    ],
+    "names": {
+      "fr": "Théodora",
+      "de": "Theodora I."
+    }
+  },
+  {
+    "id": "death-pope-hormisdas",
+    "qid": "Q160931",
+    "cid": "Q160931-death",
+    "name": "Death of Pope Hormisdas",
+    "year": 523,
+    "date": "0523-08-06",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q160931"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "His Persian name was probably given in honour of an exiled Persian noble.",
+      "His son also became pope, as Silverius.",
+      "He ended the Acacian schism, and the reunion of Rome and Constantinople was ratified before a large crowd.",
+      "He was buried in Old St Peter's, though his tomb was destroyed when the new basilica was built."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Hormisdas (revision 1386863058)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Hormisdas?oldid=1386863058"
+      },
+      {
+        "title": "Britannica: Saint Hormisdas",
+        "url": "https://www.britannica.com/biography/Saint-Hormisdas"
+      }
+    ],
+    "names": {
+      "fr": "Hormisdas",
+      "de": "Hormisdas"
+    }
+  },
+  {
+    "id": "death-clotilde",
+    "qid": "Q232365",
+    "cid": "Q232365-death",
+    "name": "Death of Saint Clotilde",
+    "year": 545,
+    "date": "0545-06-03",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Tours",
+      "qid": "Q288",
+      "lat": 47.3928,
+      "lon": 0.6883
+    },
+    "people": [
+      "Q232365"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Her uncle Gundobad had killed her father, her brothers and her mother to take Burgundy.",
+      "In later legend she is invoked 'against sudden death and iniquitous husbands'.",
+      "After her husband died she spent her last years near the tomb of Saint Martin, giving her possessions to the poor.",
+      "The Burgundian princess had persuaded her husband Clovis to become a Catholic."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Clotilde (revision 1386533896)",
+        "url": "https://en.wikipedia.org/wiki/Clotilde?oldid=1386533896"
+      },
+      {
+        "title": "Catholic Encyclopedia (New Advent): St. Clotilda",
+        "url": "https://www.newadvent.org/cathen/04066a.htm"
+      }
+    ],
+    "names": {
+      "fr": "Sainte Clotilde, reine des Francs",
+      "de": "Chrodechild"
+    },
+    "note": "Wikipedia, Catholic Encyclopedia and Encyclopedia.com: 3 June 545 at Tours; Britannica's print article gives 548."
+  },
+  {
+    "id": "death-pope-silverius",
+    "qid": "Q149315",
+    "cid": "Q149315-death",
+    "name": "Death of Pope Silverius",
+    "year": 537,
+    "date": "0537-12-02",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Palmarola, Pontine Islands",
+      "qid": "Q128134",
+      "lat": 40.9,
+      "lon": 12.9667
+    },
+    "people": [
+      "Q149315",
+      "Q174943"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was the son of an earlier pope, Hormisdas, and was raised to the papacy by the Gothic king Theodahad.",
+      "Accused of offering to betray Rome to the besieging Goths, he was deposed by Belisarius.",
+      "His successor Vigilius was said to have promised Empress Theodora favours in exchange for the papacy.",
+      "Exiled to a desolate island, he starved to death; he is now the patron saint of Ponza."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Silverius (revision 1378710470)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Silverius?oldid=1378710470"
+      },
+      {
+        "title": "Britannica: Saint Silverius",
+        "url": "https://www.britannica.com/biography/Saint-Silverius"
+      }
+    ],
+    "names": {
+      "fr": "Silvère",
+      "de": "Silverius"
+    },
+    "note": "Wikipedia and Britannica: 2 December 537 (Britannica with a query, on 'Palmaria'); worklist has 20 June, his feast day. Place QID is Ponza, whose islands include Palmarola."
+  },
+  {
+    "id": "death-pope-vigilius",
+    "qid": "Q168734",
+    "cid": "Q168734-death",
+    "name": "Death of Pope Vigilius",
+    "year": 555,
+    "date": "0555-06-07",
+    "kind": "death",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Syracuse",
+      "qid": "Q13670",
+      "lat": 37.0692,
+      "lon": 15.2875
+    },
+    "people": [
+      "Q168734",
+      "Q41866"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He is considered the first pope of the Byzantine papacy.",
+      "He had served as the papal envoy in Constantinople and allied himself with Empress Theodora.",
+      "After refusing to sign Justinian's edict against the Three Chapters he was arrested and taken to Constantinople.",
+      "He died in Sicily on his way home to Rome, years after he had been taken away."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Vigilius (revision 1385568620)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Vigilius?oldid=1385568620"
+      },
+      {
+        "title": "Britannica: Vigilius",
+        "url": "https://www.britannica.com/biography/Vigilius"
+      }
+    ],
+    "names": {
+      "fr": "Vigile",
+      "de": "Vigilius"
+    }
+  },
+  {
+    "id": "birth-gregory-the-great",
+    "qid": "Q42827",
+    "cid": "Q42827-birth",
+    "name": "Birth of Pope Gregory the Great",
+    "year": 540,
+    "date": "0540",
+    "circa": true,
+    "slack": 2,
+    "kind": "birth",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q42827"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "His name, a Greek one, was later explained as meaning 'watchful'.",
+      "His father Gordianus was a senator and for a time Prefect of the City; his mother Silvia is also a saint.",
+      "He was born just after the city had been recaptured from the Ostrogoths, and shortly before plague swept Italy.",
+      "The future pope who sent Augustine to convert the English was born into a wealthy noble family."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Gregory I (revision 1386906835)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Gregory_I?oldid=1386906835"
+      },
+      {
+        "title": "Britannica: St. Gregory the Great",
+        "url": "https://www.britannica.com/summary/St-Gregory-the-Great"
+      }
+    ],
+    "names": {
+      "fr": "Grégoire Ier",
+      "de": "Gregor der Große"
+    },
+    "note": "Wikipedia and Britannica: born c. 540 in Rome (slack 2)."
+  },
+  {
+    "id": "death-justin-ii",
+    "qid": "Q183813",
+    "cid": "Q183813-death",
+    "name": "Death of Justin II",
+    "year": 578,
+    "date": "0578-10-04",
+    "kind": "death",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q183813"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "After the loss of Dara to the Persians he suffered fits of madness and had to be wheeled about on a mobile throne.",
+      "His physicians operated on him for bladder stones, and the wounds proved fatal.",
+      "Days before he died, in a lucid moment, he raised his general Tiberius to co-emperor.",
+      "Justinian's nephew, whose stand against the Avars and Persians cost the empire dearly, died in the capital."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Justin II (revision 1380138127)",
+        "url": "https://en.wikipedia.org/wiki/Justin_II?oldid=1380138127"
+      },
+      {
+        "title": "Britannica: Justin II",
+        "url": "https://www.britannica.com/biography/Justin-II"
+      }
+    ],
+    "names": {
+      "fr": "Justin II",
+      "de": "Justin II."
+    },
+    "note": "Britannica and Wikipedia's lead: 4 October 578; Livius and Wikipedia's body: 5 October."
+  },
+  {
+    "id": "accession-justin-ii",
+    "qid": "Q183813",
+    "cid": "Q183813-accession-Q18577504",
+    "name": "Justin II becomes Byzantine emperor",
+    "year": 565,
+    "date": "0565-11-15",
+    "end": "0578-10-04",
+    "kind": "accession",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Great Palace of Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q183813"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "The only witness to the old emperor's dying moments claimed a deathbed choice of heir; historians suspect he made it up.",
+      "The palace guards blocked the entrances overnight and the patriarch crowned him in the early morning, before the death was announced.",
+      "He paid off the state's debts and burned the treasury bonds, then stopped paying the Avars to keep the peace.",
+      "He was Justinian's nephew, and his wife Sophia was Theodora's niece."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Justin II (revision 1380138127)",
+        "url": "https://en.wikipedia.org/wiki/Justin_II?oldid=1380138127"
+      },
+      {
+        "title": "Britannica: Justin II",
+        "url": "https://www.britannica.com/biography/Justin-II"
+      }
+    ],
+    "names": {
+      "fr": "Justin II",
+      "de": "Justin II."
+    },
+    "note": "Justinian died in the night of 14 November 565; Justin was crowned next morning (Livius and Wikidata: 15 November; Britannica: November 565)."
+  },
+  {
+    "id": "death-fredegund",
+    "qid": "Q230898",
+    "cid": "Q230898-death",
+    "name": "Death of Fredegund",
+    "year": 597,
+    "date": "0597-12-08",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Paris",
+      "qid": "Q90",
+      "lat": 48.8567,
+      "lon": 2.3522
+    },
+    "people": [
+      "Q230898"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She began as a servant of the king's first wife, and persuaded him to send that wife to a convent.",
+      "Gregory of Tours paints her as murderous, and she was blamed for the killing of King Sigebert.",
+      "Her long feud with her sister-in-law Brunhilda dominated Frankish politics.",
+      "The queen of Chilperic I and regent for her son Chlothar II died of natural causes, unlike many of her rivals."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Fredegund (revision 1359726741)",
+        "url": "https://en.wikipedia.org/wiki/Fredegund?oldid=1359726741"
+      },
+      {
+        "title": "Britannica: Fredegund",
+        "url": "https://www.britannica.com/biography/Fredegund"
+      }
+    ],
+    "names": {
+      "fr": "Frédégonde",
+      "de": "Fredegunde"
+    },
+    "note": "Wikipedia: 8 December 597 in Paris; Britannica: 596 or 597 (slack 1)."
+  },
+  {
+    "id": "death-pope-felix-iv",
+    "qid": "Q162080",
+    "cid": "Q162080-death",
+    "name": "Death of Pope Felix IV",
+    "year": 530,
+    "date": "0530-09-22",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q162080"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He built the church of Santi Cosma e Damiano in the imperial forums, on land given by Queen Amalasuntha.",
+      "He approved the teachings of the Council of Orange on grace and original sin.",
+      "He tried to name his own successor, Boniface, and the Senate responded by forbidding such talk during a pope's lifetime.",
+      "He had been Theodoric's chosen candidate after John I died in the king's prison."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Felix IV (revision 1371742610)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Felix_IV?oldid=1371742610"
+      },
+      {
+        "title": "Britannica: Saint Felix IV",
+        "url": "https://www.britannica.com/biography/Saint-Felix-IV"
+      }
+    ],
+    "names": {
+      "fr": "Félix IV",
+      "de": "Felix III."
+    },
+    "note": "Britannica and Wikipedia: 22 September 530; the Vatican list gives 20 or 22 September."
+  },
+  {
+    "id": "death-charibert-i",
+    "qid": "Q243453",
+    "cid": "Q243453-death",
+    "name": "Death of Charibert I",
+    "year": 567,
+    "date": "0567-12",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of Paris",
+    "place": {
+      "name": "Paris",
+      "qid": "Q90",
+      "lat": 48.8567,
+      "lon": 2.3522
+    },
+    "people": [
+      "Q243453"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Gregory of Tours thought him one of the most dissolute Merovingians, though eloquent and learned in the law.",
+      "He kept four wives at once, two of them sisters, and became the first Merovingian king to be excommunicated.",
+      "He was buried in disgrace at Blaye, and his brothers agreed at first to hold his capital in common.",
+      "The son of Chlothar I had ruled from Paris since his father's kingdom was divided."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charibert I (revision 1383054195)",
+        "url": "https://en.wikipedia.org/wiki/Charibert_I?oldid=1383054195"
+      },
+      {
+        "title": "Britannica: Charibert I",
+        "url": "https://www.britannica.com/biography/Charibert-I"
+      }
+    ],
+    "names": {
+      "fr": "Caribert Ier",
+      "de": "Charibert I."
+    },
+    "note": "Wikipedia: December 567; Britannica: died 567 in Paris (worklist place Chelles; Paris used, as Britannica)."
+  },
+  {
+    "id": "death-pope-pelagius-ii",
+    "qid": "Q151908",
+    "cid": "Q151908-death",
+    "name": "Death of Pope Pelagius II",
+    "year": 590,
+    "date": "0590-02-07",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q151908"
+    ],
+    "themes": [
+      "church",
+      "disaster"
+    ],
+    "facts": [
+      "His father's name, Winigild, suggests he was of Ostrogothic descent.",
+      "Unable to get help from Emperor Maurice against the Lombards, he had to buy a truce.",
+      "He ordered the basilica of San Lorenzo fuori le Mura built over the place of Saint Lawrence's martyrdom.",
+      "He fell victim to the plague that struck Rome after a great Tiber flood, and Gregory the Great succeeded him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Pelagius II (revision 1381452497)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Pelagius_II?oldid=1381452497"
+      },
+      {
+        "title": "Britannica: Pelagius II",
+        "url": "https://www.britannica.com/biography/Pelagius-II"
+      }
+    ],
+    "names": {
+      "fr": "Pélage II",
+      "de": "Pelagius II."
+    },
+    "note": "Britannica and Wikipedia: 7 February 590 (worklist 9 February)."
+  },
+  {
+    "id": "death-pope-boniface-ii",
+    "qid": "Q103300",
+    "cid": "Q103300-death",
+    "name": "Death of Pope Boniface II",
+    "year": 532,
+    "date": "0532-10-17",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q103300"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "His father's name was Sigibuld.",
+      "Most of Rome's priests elected a rival, Dioscorus, who died only weeks later.",
+      "He had been named as successor by his predecessor, Felix IV, with the backing of the Ostrogothic king.",
+      "He was the first Germanic bishop of Rome."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Boniface II (revision 1371742630)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Boniface_II?oldid=1371742630"
+      },
+      {
+        "title": "Britannica: Boniface II",
+        "url": "https://www.britannica.com/biography/Boniface-II"
+      }
+    ],
+    "names": {
+      "fr": "Boniface II",
+      "de": "Bonifatius II."
+    }
+  },
+  {
+    "id": "death-pope-pelagius-i",
+    "qid": "Q170303",
+    "cid": "Q170303-death",
+    "name": "Death of Pope Pelagius I",
+    "year": 561,
+    "date": "0561-03",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q170303",
+      "Q41866"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Before becoming pope he had served as the papal envoy in Constantinople.",
+      "Rumours that he had a hand in his predecessor's death, and his switch to the emperor's side on the Three Chapters, dogged his reign.",
+      "He worked for the poor and for the victims of famine and war in Rome.",
+      "Justinian's own candidate for the papacy, he was buried in Old St Peter's after about five years."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Pelagius I (revision 1371676438)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Pelagius_I?oldid=1371676438"
+      },
+      {
+        "title": "Britannica: Pelagius I",
+        "url": "https://britannica.com/biography/Pelagius-I"
+      }
+    ],
+    "names": {
+      "fr": "Pélage Ier",
+      "de": "Pelagius I."
+    },
+    "note": "Wikipedia and Catholic Encyclopedia: 3 March 561; Britannica and Wikidata: 4 March (date kept to the month)."
+  },
+  {
+    "id": "death-pope-benedict-i",
+    "qid": "Q151902",
+    "cid": "Q151902-death",
+    "name": "Death of Pope Benedict I",
+    "year": 579,
+    "date": "0579-07-30",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q151902"
+    ],
+    "themes": [
+      "church",
+      "war"
+    ],
+    "facts": [
+      "The Greeks called him Bonosus.",
+      "His consecration waited nearly a year for the emperor's confirmation, as the Lombard advance cut Rome off from Constantinople.",
+      "Famine made fortified towns surrender to the Lombards, and the emperor sent grain ships from Egypt to feed Rome.",
+      "He died while the Lombards were besieging Rome, and was buried in Old St Peter's."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Benedict I (revision 1371741827)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Benedict_I?oldid=1371741827"
+      },
+      {
+        "title": "Britannica: Benedict I",
+        "url": "https://www.britannica.com/biography/Benedict-I"
+      }
+    ],
+    "names": {
+      "fr": "Benoît Ier",
+      "de": "Benedikt I."
+    },
+    "note": "The Lombard siege at his death is from Britannica and Encyclopedia.com, not the Wikipedia revision."
+  },
+  {
+    "id": "death-theodahad",
+    "qid": "Q312601",
+    "cid": "Q312601-death",
+    "name": "Death of Theodahad",
+    "year": 536,
+    "date": "0536-12",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Via Flaminia, on the road to Ravenna",
+      "qid": "Q374149",
+      "lat": 42.7303,
+      "lon": 12.5868
+    },
+    "people": [
+      "Q312601"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "A nephew of Theodoric the Great, he was better known for studying Plato than for fighting.",
+      "He had his cousin and co-ruler Amalasuintha imprisoned on an island in Lake Bolsena, where she was murdered.",
+      "After Naples fell to Belisarius the Gothic army deposed him and acclaimed Witiges.",
+      "Fleeing Rome for Ravenna, he was caught and killed by a Goth with a grudge over a woman he had wanted to marry."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Theodahad (revision 1386483025)",
+        "url": "https://en.wikipedia.org/wiki/Theodahad?oldid=1386483025"
+      },
+      {
+        "title": "Britannica: Theodahad",
+        "url": "https://www.britannica.com/biography/Theodahad"
+      }
+    ],
+    "names": {
+      "fr": "Théodat",
+      "de": "Theodahad"
+    }
+  },
+  {
+    "id": "death-liuvigild",
+    "qid": "Q313065",
+    "cid": "Q313065-death",
+    "name": "Death of Liuvigild",
+    "year": 586,
+    "date": "0586-04-21",
+    "kind": "death",
+    "region": "Spain",
+    "country": "Spain",
+    "realm": "Visigothic Kingdom",
+    "place": {
+      "name": "Toledo",
+      "qid": "Q5836",
+      "lat": 39.8667,
+      "lon": -4.0333
+    },
+    "people": [
+      "Q313065"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "His revised law code repealed old Roman laws forbidding marriage between Goths and Hispano-Romans.",
+      "He conquered the Suebi, ending their independence in Spain, and campaigned almost every year of his reign.",
+      "He put down the revolt of his own Catholic son Hermenegild and banished him.",
+      "According to Gregory of Tours, the Arian king repented on his deathbed and embraced the Catholic faith; his son Reccared succeeded."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Liuvigild (revision 1364854700)",
+        "url": "https://en.wikipedia.org/wiki/Liuvigild?oldid=1364854700"
+      },
+      {
+        "title": "Britannica: Leovigild",
+        "url": "https://www.britannica.com/biography/Leovigild"
+      }
+    ],
+    "names": {
+      "fr": "Léovigilde",
+      "de": "Leovigild"
+    },
+    "note": "Britannica: April or May 586 at Toledo; 21 April from Wikidata/Wikipedia infobox."
+  },
+  {
+    "id": "death-radegund",
+    "qid": "Q236974",
+    "cid": "Q236974-death",
+    "name": "Death of Saint Radegund",
+    "year": 587,
+    "date": "0587-08-13",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Poitiers",
+      "qid": "Q6616",
+      "lat": 46.5811,
+      "lon": 0.3353
+    },
+    "people": [
+      "Q236974"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Venantius Fortunatus wrote the hymn Vexilla Regis to celebrate a relic of the True Cross she obtained from the emperor.",
+      "Gregory of Tours attended her funeral, three days after her death.",
+      "After her death the nuns of her abbey rebelled for two years against the abbess the bishops appointed.",
+      "The Thuringian princess who had fled her husband Chlothar I died at the abbey she founded in Poitiers."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Radegund (revision 1386537219)",
+        "url": "https://en.wikipedia.org/wiki/Radegund?oldid=1386537219"
+      },
+      {
+        "title": "Britannica: St. Radegunda",
+        "url": "https://www.britannica.com/facts/St-Radegunda"
+      }
+    ],
+    "names": {
+      "fr": "Radegonde",
+      "de": "Radegundis"
+    }
+  },
+  {
+    "id": "birth-radegund",
+    "qid": "Q236974",
+    "cid": "Q236974-birth",
+    "name": "Birth of Saint Radegund",
+    "year": 520,
+    "date": "0520",
+    "circa": true,
+    "slack": 3,
+    "kind": "birth",
+    "region": "Thuringia",
+    "country": "Germany",
+    "realm": "Kingdom of Thuringia",
+    "place": {
+      "name": "Erfurt",
+      "qid": "Q1729",
+      "lat": 50.9781,
+      "lon": 11.0289
+    },
+    "people": [
+      "Q236974"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "Her uncle killed her father in battle and took her into his household.",
+      "As a child she was carried off to Gaul by a Frankish king, who later married her.",
+      "Jesus College, Cambridge, is formally named after her among others.",
+      "She was a daughter of Bertachar, one of the three kings of Thuringia, and became a Frankish queen and saint."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Radegund (revision 1386537219)",
+        "url": "https://en.wikipedia.org/wiki/Radegund?oldid=1386537219"
+      },
+      {
+        "title": "Encyclopedia.com: Radegund of Poitiers (518–587)",
+        "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/radegund-poitiers-518-587"
+      }
+    ],
+    "names": {
+      "fr": "Radegonde",
+      "de": "Radegundis"
+    },
+    "note": "Wikipedia: c. 520; Encyclopedia.com: 518 (or 519); Columbia Epistolae c. 525 (slack 3). Birthplace unrecorded: Erfurt (worklist) stands for Thuringia."
+  }
+]

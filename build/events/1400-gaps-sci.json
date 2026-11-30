@@ -1,0 +1,208 @@
+[
+ {
+  "id": "prague-orloj",
+  "qid": "Q729370",
+  "cid": "Q729370-artwork",
+  "name": "Prague astronomical clock",
+  "year": 1410,
+  "date": "1410-10-09",
+  "kind": "invention",
+  "region": "Bohemia",
+  "country": "Czech Republic",
+  "realm": "Kingdom of Bohemia",
+  "place": {
+   "name": "Old Town Hall, Prague",
+   "qid": "Q2332231",
+   "lat": 50.087,
+   "lon": 14.4207
+  },
+  "people": [
+   "Q465404",
+   "Q685774"
+  ],
+  "themes": [
+   "science",
+   "architecture"
+  ],
+  "facts": [
+   "A legend has the city councillors blind its maker so he could never build another - and he disabled it in revenge.",
+   "For centuries it was wrongly credited to a master clockmaker known as Hanuš.",
+   "It was made by the clockmaker Mikuláš of Kadaň and Jan Šindel, a university professor of mathematics and astronomy.",
+   "Its dial shows the positions of the Sun and Moon, and a skeleton representing Death strikes the hours on the wall of the Old Town Hall."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Prague astronomical clock (revision 1367158559)",
+    "url": "https://en.wikipedia.org/wiki/Prague_astronomical_clock?oldid=1367158559"
+   },
+   {
+    "title": "Radio Prague International: Prague's famous Orloj celebrates 600th anniversary",
+    "url": "https://english.radio.cz/node/8386286"
+   },
+   {
+    "title": "Linda Hall Library: Scientist of the Day - Prague Astronomical Clock",
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/prague-astronomical-clock/"
+   }
+  ],
+  "names": {
+   "fr": "horloge astronomique de Prague",
+   "de": "Prager Rathausuhr"
+  },
+  "note": "Date is the first recorded mention (9 Oct 1410). The calendar dial and sculptures came c. 1490, the Apostles later."
+ },
+ {
+  "id": "pacioli-summa",
+  "qid": "Q192803",
+  "cid": "Q192803-invention",
+  "group": "Q87620",
+  "name": "Pacioli prints the rules of double-entry bookkeeping",
+  "year": 1494,
+  "date": "1494-11",
+  "kind": "treatise",
+  "region": "Venice",
+  "country": "Italy",
+  "realm": "Republic of Venice",
+  "place": {
+   "name": "Venice",
+   "qid": "Q641",
+   "lat": 45.4375,
+   "lon": 12.3358
+  },
+  "people": [
+   "Q87620"
+  ],
+  "themes": [
+   "trade",
+   "science",
+   "learning"
+  ],
+  "facts": [
+   "Its author admitted he added nothing original, and much of its geometry was lifted from Piero della Francesca.",
+   "Dedicated to Guidobaldo da Montefeltro, Duke of Urbino, it was written in Italian rather than Latin for merchants' children.",
+   "It is thought to be the first printed work on algebra, and its fame took its author to Milan, where he befriended Leonardo da Vinci.",
+   "A section on merchants' accounts, with trial balances and balance sheets, made this Franciscan friar the 'father of accounting'."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Summa de arithmetica (revision 1384408701)",
+    "url": "https://en.wikipedia.org/wiki/Summa_de_arithmetica?oldid=1384408701"
+   },
+   {
+    "title": "History of Information: Pacioli Issues Summa de arithmetica",
+    "url": "https://historyofinformation.com/detail.php?id=1711"
+   },
+   {
+    "title": "ICAEW Library: Summa di arithmetica",
+    "url": "https://www.icaew.com/library/library-collection/historical-accounting-literature/highlights-of-the-collection/summa-di-arithmetica"
+   }
+  ],
+  "note": "Printed by Paganino Paganini, Venice, 10-20 Nov 1494 (History of Information). qid is the bookkeeping item from gaps.csv; the book is Q19321855. Group = Pacioli.",
+  "check": {
+   "prop": "P575"
+  }
+ },
+ {
+  "id": "first-semicolon",
+  "qid": "Q104394",
+  "cid": "Q104394-invention",
+  "name": "Aldus Manutius prints the first semicolon",
+  "year": 1496,
+  "date": "1496",
+  "circa": true,
+  "slack": 2,
+  "kind": "invention",
+  "region": "Venice",
+  "country": "Italy",
+  "realm": "Republic of Venice",
+  "place": {
+   "name": "Venice",
+   "qid": "Q641",
+   "lat": 45.4375,
+   "lon": 12.3358
+  },
+  "people": [
+   "Q213220",
+   "Q334188"
+  ],
+  "themes": [
+   "learning",
+   "society"
+  ],
+  "facts": [
+   "It is one of the least understood of the standard marks of punctuation.",
+   "In Greek the very same sign is a question mark.",
+   "The printer's grandson and namesake later explained how to use it, ranking it between the comma and the colon.",
+   "It first appears in Pietro Bembo's little Latin book on climbing Mount Etna."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Semicolon (revision 1388603443)",
+    "url": "https://en.wikipedia.org/wiki/Semicolon?oldid=1388603443"
+   },
+   {
+    "title": "Languagehat: The Birth of the Semicolon",
+    "url": "https://languagehat.com/the-birth-of-the-semicolon/"
+   },
+   {
+    "title": "European Science Editing: essay on Aldus Manutius (May 2013)",
+    "url": "https://europeanscienceediting.org.uk/wp-content/uploads/2016/11/may-2013-essay_manuzio.pdf"
+   }
+  ],
+  "names": {
+   "fr": "point-virgule",
+   "de": "Semikolon"
+  },
+  "note": "De Aetna is dated Feb 1495 Venetian style, i.e. 1496 (Wikipedia: 1496); Wikidata and some essays give 1494. Year 1496, slack 2."
+ },
+ {
+  "id": "lucena-chess-book",
+  "qid": "Q194506",
+  "cid": "Q194506-invention",
+  "name": "Lucena publishes the oldest surviving printed chess book",
+  "year": 1497,
+  "date": "1497",
+  "circa": true,
+  "slack": 1,
+  "kind": "treatise",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Salamanca",
+   "qid": "Q15695",
+   "lat": 40.965,
+   "lon": -5.6639
+  },
+  "people": [
+   "Q357782"
+  ],
+  "themes": [
+   "society",
+   "learning"
+  ],
+  "facts": [
+   "It is bound with an anti-feminist poem on love.",
+   "So many elementary errors led a chess historian to suggest it was put together in a hurry.",
+   "Some of its positions follow the old rules of the game and some the new, which were just taking their modern form.",
+   "It contains the smothered mate and the earliest record of the King's Gambit opening."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Luis Ramírez de Lucena (revision 1338338546)",
+    "url": "https://en.wikipedia.org/wiki/Luis_Ramírez_de_Lucena?oldid=1338338546"
+   },
+   {
+    "title": "Incunabula Short Title Catalogue (CERL): Lucena, Repetición de amores e arte de axedrez",
+    "url": "https://data.cerl.org/istc/il00317000"
+   },
+   {
+    "title": "ChessBase: Oldest chess book auctioned at Sotheby's",
+    "url": "https://en.chessbase.com/post/auction-sotheby-2026"
+   }
+  ],
+  "note": "Published in Salamanca 'around 1497' (ISTC: about 1496; Sotheby's: 1497); slack 1. qid is the King's Gambit row in gaps.csv (P575 1497), which first appears in this book.",
+  "check": {
+   "prop": "P575"
+  }
+ }
+]

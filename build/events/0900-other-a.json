@@ -1,0 +1,1222 @@
+[
+  {
+    "id": "treaty-saint-clair-sur-epte",
+    "qid": "Q1072330",
+    "cid": "Q1072330-treaty",
+    "name": "Treaty of Saint-Clair-sur-Epte",
+    "year": 911,
+    "date": "0911",
+    "kind": "treaty",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Saint-Clair-sur-Epte",
+      "qid": "Q752225",
+      "lat": 49.2075,
+      "lon": 1.6794
+    },
+    "people": [
+      "Q273773",
+      "Q187519"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "The deal was probably only spoken, and its terms are known from a chronicler writing a century later.",
+      "A Viking leader offered Flanders turned it down, wanting better farmland, and took the lands round Rouen instead.",
+      "Rollo agreed to be baptised and to guard the Seine against other Vikings in return for land from Charles the Simple, founding Normandy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Saint-Clair-sur-Epte (revision 1384696360)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Clair-sur-Epte?oldid=1384696360"
+      },
+      {
+        "title": "Britannica: Treaty of Saint-Clair-sur-Epte",
+        "url": "https://britannica.com/topic/Treaty-of-Saint-Clair-sur-Epte"
+      }
+    ],
+    "names": {
+      "fr": "traité de Saint-Clair-sur-Epte",
+      "de": "Vertrag von Saint-Clair-sur-Epte"
+    },
+    "note": "Exact date unknown; Wikipedia says likely autumn 911."
+  },
+  {
+    "id": "cluny-abbey-founded",
+    "qid": "Q220301",
+    "cid": "Q1529391-founding",
+    "name": "Cluny Abbey founded",
+    "year": 910,
+    "date": "0910",
+    "kind": "founding",
+    "region": "Burgundy",
+    "country": "France",
+    "realm": "Kingdom of West Francia",
+    "place": {
+      "name": "Cluny",
+      "qid": "Q220301",
+      "lat": 46.4341,
+      "lon": 4.6592
+    },
+    "people": [
+      "Q452753",
+      "Q826684"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Its founder gave away his own hunting preserve in the forests of Burgundy and asked nothing in return but prayer.",
+      "The charter made the monastery answerable to no local lord or bishop, only to the pope far away across the Alps.",
+      "Duke William the Pious of Aquitaine chose Berno as first abbot of the house that would lead a great reform of Benedictine monks."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cluny Abbey (revision 1387071660)",
+        "url": "https://en.wikipedia.org/wiki/Cluny_Abbey?oldid=1387071660"
+      },
+      {
+        "title": "Britannica: Cluny Abbey",
+        "url": "https://www.britannica.com/place/Cluny-Abbey"
+      }
+    ],
+    "names": {
+      "fr": "abbaye de Cluny",
+      "de": "Abtei Cluny"
+    },
+    "note": "Candidate was the Order of Cluny (Q1529391, 909); written as the abbey's founding. Wikipedia and Britannica give 910 (charter of 11 September 910); some sources date the donation 909."
+  },
+  {
+    "id": "christianization-kievan-rus",
+    "qid": "Q573211",
+    "cid": "Q573211-other",
+    "name": "Baptism of Kievan Rus'",
+    "year": 988,
+    "date": "0988",
+    "circa": true,
+    "slack": 1,
+    "kind": "religion",
+    "region": "Kievan Rus'",
+    "country": "Ukraine",
+    "realm": "Kievan Rus'",
+    "place": {
+      "name": "Kyiv",
+      "qid": "Q1899",
+      "lat": 50.45,
+      "lon": 30.5236
+    },
+    "people": [
+      "Q14974",
+      "Q2042216"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Only eight years earlier the same prince had raised a pantheon of pagan gods beside his palace.",
+      "The statue of the thunder god Perun was thrown into the Dnieper, and the people of the city were summoned to the river to be baptised.",
+      "Vladimir the Great accepted the faith as the price of marrying Anna, sister of the Byzantine emperor Basil II."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Christianization of Kievan Rus' (revision 1382547755)",
+        "url": "https://en.wikipedia.org/wiki/Christianization_of_Kievan_Rus%27?oldid=1382547755"
+      },
+      {
+        "title": "Christian History Institute: 988 Vladimir Adopts Christianity",
+        "url": "https://christianhistoryinstitute.org/magazine/article/vladimir-adopts-christianity"
+      }
+    ],
+    "names": {
+      "fr": "Christianisation de la Russie kiévienne",
+      "de": "Christianisierung der Rus"
+    },
+    "note": "The Primary Chronicle puts it under 988; some scholars argue for 987 or 989."
+  },
+  {
+    "id": "baptism-of-poland",
+    "qid": "Q60863552",
+    "cid": "Q60863552-other",
+    "name": "Baptism of Poland",
+    "year": 966,
+    "date": "0966-04-14",
+    "kind": "religion",
+    "region": "Poland",
+    "country": "Poland",
+    "realm": "Civitas Schinesghe",
+    "place": {
+      "name": "Poznań",
+      "qid": "Q268",
+      "lat": 52.4083,
+      "lon": 16.9336
+    },
+    "people": [
+      "Q53435",
+      "Q236462"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "It took place on Holy Saturday, the eve of Easter.",
+      "The ruler's Bohemian wife Dobrawa, a zealous Christian, is often credited with persuading him.",
+      "Mieszko I and his court took the faith from Rome, an act often seen as the beginning of the Polish state."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Christianization of Poland (revision 1377515705)",
+        "url": "https://en.wikipedia.org/wiki/Christianization_of_Poland?oldid=1377515705"
+      },
+      {
+        "title": "Britannica: Mieszko I",
+        "url": "https://www.britannica.com/biography/Mieszko-I"
+      }
+    ],
+    "note": "Julian 14 April 966 (Wikidata gives the Gregorian 19 April). The place is disputed: Poznań or Gniezno most likely; Poznań used."
+  },
+  {
+    "id": "de-administrando-imperio",
+    "qid": "Q463903",
+    "cid": "Q463903-culture",
+    "name": "De Administrando Imperio written",
+    "year": 950,
+    "date": "0950",
+    "circa": true,
+    "slack": 2,
+    "kind": "culture",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0125,
+      "lon": 28.98
+    },
+    "people": [
+      "Q41608",
+      "Q41847"
+    ],
+    "themes": [
+      "learning",
+      "monarchy"
+    ],
+    "facts": [
+      "Its Latin title was given only when it was first printed, many centuries later.",
+      "It describes the Hungarians, Pechenegs, Rus' and other neighbours, and how to play them off against each other.",
+      "The scholar-emperor Constantine VII wrote it as a secret handbook of statecraft for his son Romanos."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: De Administrando Imperio (revision 1379988579)",
+        "url": "https://en.wikipedia.org/wiki/De_Administrando_Imperio?oldid=1379988579"
+      },
+      {
+        "title": "University of Washington (D. Waugh): Constantine Porphyrogenitus, De Administrando Imperio",
+        "url": "https://faculty.washington.edu/dwaugh/rus/texts/constp.html"
+      }
+    ],
+    "names": {
+      "fr": "Traité sur l'administration de l'Empire",
+      "de": "De administrando imperio"
+    },
+    "note": "Internal dates point to 948-952; some scholars say after 952. c. 950 with slack 2."
+  },
+  {
+    "id": "rus-byzantine-treaty-911",
+    "qid": "Q4400909",
+    "cid": "Q4400909-treaty",
+    "name": "Oleg's treaty with Byzantium",
+    "year": 911,
+    "date": "0911-09-02",
+    "kind": "treaty",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0125,
+      "lon": 28.98
+    },
+    "people": [
+      "Q6131983",
+      "Q41618"
+    ],
+    "themes": [
+      "trade",
+      "law"
+    ],
+    "facts": [
+      "Almost every Rus' envoy named in it bears a Scandinavian name.",
+      "Its articles cover crimes, inheritance and ransom for the Rus' merchant colony in the imperial capital.",
+      "Its text survives only in the Primary Chronicle and is counted the earliest written source of Kievan Rus' law."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Rus'–Byzantine Treaty (911) (revision 1351812889)",
+        "url": "https://en.wikipedia.org/wiki/Rus%27%E2%80%93Byzantine_Treaty_(911)?oldid=1351812889"
+      },
+      {
+        "title": "University of Washington (D. Waugh): Suggested Chronology of Events in the pre-Kievan and Early Kievan Periods",
+        "url": "https://faculty.washington.edu/dwaugh/hstam443/K-chron2.html"
+      }
+    ],
+    "note": "Authenticity is debated (known only from the Primary Chronicle). Date from Wikidata."
+  },
+  {
+    "id": "rus-byzantine-treaty-944",
+    "qid": "Q2883179",
+    "cid": "Q2883179-treaty",
+    "name": "Igor's treaty with Byzantium",
+    "year": 944,
+    "date": "0944",
+    "circa": true,
+    "slack": 1,
+    "kind": "treaty",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0125,
+      "lon": 28.98
+    },
+    "people": [
+      "Q203501",
+      "Q41608"
+    ],
+    "themes": [
+      "trade",
+      "law"
+    ],
+    "facts": [
+      "Some of the Rus' envoys swore by their pagan gods while others invoked the Christian God.",
+      "Every Rus' ship had to carry its prince's charter, to tell peaceful merchants from raiders.",
+      "It followed a failed Rus' attack on Constantinople, and its terms were worse for the Rus' than those Oleg had won."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Rus'–Byzantine Treaty (945) (revision 1379031455)",
+        "url": "https://en.wikipedia.org/wiki/Rus%27%E2%80%93Byzantine_Treaty_(945)?oldid=1379031455"
+      },
+      {
+        "title": "University of Washington (D. Waugh): Suggested Chronology of Events in the pre-Kievan and Early Kievan Periods",
+        "url": "https://faculty.washington.edu/dwaugh/hstam443/K-chron2.html"
+      }
+    ],
+    "names": {
+      "fr": "traité de Constantinople"
+    },
+    "note": "Concluded in 944 or 945; Wikidata 944."
+  },
+  {
+    "id": "synod-of-ingelheim",
+    "qid": "Q319880",
+    "cid": "Q319880-council",
+    "name": "Synod of Ingelheim",
+    "year": 948,
+    "date": "0948-06-07",
+    "kind": "council",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "East Francia",
+    "place": {
+      "name": "Ingelheim am Rhein",
+      "qid": "Q159548",
+      "lat": 49.9747,
+      "lon": 8.0564
+    },
+    "people": [
+      "Q43915",
+      "Q193658",
+      "Q705613"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Christians were urged to keep lists of their ancestors, so nobles could check they were not marrying a kinsman.",
+      "A forged letter from the bishops of Reims was exposed when the bishops named in it stood up and denied it.",
+      "Kings Otto and Louis IV attended in person as the council confirmed Artald as archbishop of Reims and excommunicated his rival."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Synod of Ingelheim (revision 1294408353)",
+        "url": "https://en.wikipedia.org/wiki/Synod_of_Ingelheim?oldid=1294408353"
+      },
+      {
+        "title": "Acts of the Synod of Ingelheim, 948 AD (hoopla ebook listing)",
+        "url": "https://www.hoopladigital.com/ebook/acts-of-the-synod-of-ingelheim-948-ad-holy-roman-emperor-otto-i/16776349"
+      }
+    ],
+    "names": {
+      "fr": "Synode d'Ingelheim",
+      "de": "Universalsynode von Ingelheim"
+    }
+  },
+  {
+    "id": "regularis-concordia",
+    "qid": "Q3423708",
+    "name": "Regularis Concordia agreed at Winchester",
+    "year": 973,
+    "date": "0973",
+    "circa": true,
+    "slack": 3,
+    "kind": "law",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q543858",
+      "Q192925",
+      "Q332130"
+    ],
+    "themes": [
+      "church",
+      "law"
+    ],
+    "facts": [
+      "Its Easter rites include the 'Quem quaeritis', credited as the beginning of theatrical ritual in the church.",
+      "It even set the order in which bells were to be rung for Masses and feast days.",
+      "Bishop Æthelwold drew it up, helped by monks from Fleury and Ghent, as one common rule for every monastery in King Edgar's realm."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Regularis Concordia (Winchester) (revision 1359696487)",
+        "url": "https://en.wikipedia.org/wiki/Regularis_Concordia_(Winchester)?oldid=1359696487"
+      },
+      {
+        "title": "Cambridge Anthology of British Medieval Latin: Monastic Agreement of the Monks and Nuns of the English Nation (Regularis Concordia)",
+        "url": "https://www.cambridge.org/core/books/cambridge-anthology-of-british-medieval-latin/monastic-agreement-of-the-monks-and-nuns-of-the-english-nationregularis-concordia/B64AE51668252FD2EA5B5B0CC724B9A0"
+      }
+    ],
+    "names": {
+      "fr": "Regularis Concordia"
+    },
+    "check": {
+      "skip": "Wikidata has no date for the document; the Council of Winchester is dated c. 973"
+    },
+    "note": "Hand-added. Sanctioned by the Council of Winchester 'in about 973'; some date it 970-973."
+  },
+  {
+    "id": "new-minster-charter",
+    "qid": "Q60747159",
+    "name": "New Minster Charter",
+    "year": 966,
+    "date": "0966",
+    "kind": "culture",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "New Minster, Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q192925",
+      "Q543858"
+    ],
+    "themes": [
+      "art",
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Unusually for England, every page of it is written in gold.",
+      "Its frontispiece shows the king, between the Virgin Mary and Saint Peter, offering this very book up to Christ.",
+      "King Edgar gave it to a Winchester abbey to mark its monks taking the Benedictine rule in place of secular clergy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: New Minster Charter (revision 1379032414)",
+        "url": "https://en.wikipedia.org/wiki/New_Minster_Charter?oldid=1379032414"
+      },
+      {
+        "title": "British Library Medieval Manuscripts Blog: The New Minster Charter",
+        "url": "https://britishlibrary.typepad.co.uk/digitisedmanuscripts/2011/06/the-new-minster-charter.html"
+      }
+    ],
+    "note": "Hand-added. British Library Cotton MS Vespasian A VIII; Wikidata has no fr/de labels."
+  },
+  {
+    "id": "council-of-charroux",
+    "qid": "Q2991987",
+    "name": "Council of Charroux proclaims the Peace of God",
+    "year": 989,
+    "date": "0989-06-01",
+    "kind": "council",
+    "region": "France",
+    "country": "France",
+    "realm": "Duchy of Aquitaine",
+    "place": {
+      "name": "Charroux Abbey, Charroux",
+      "qid": "Q752775",
+      "lat": 46.1444,
+      "lon": 0.4036
+    },
+    "people": [
+      "Q708547",
+      "Q4142902"
+    ],
+    "themes": [
+      "church",
+      "society",
+      "law"
+    ],
+    "facts": [
+      "The abbey where the bishops met kept relics of the True Cross.",
+      "Anyone who stole a poor farmer's sheep, oxen, donkeys, goats or pigs was to be cursed by the church.",
+      "Bishops under the archbishop of Bordeaux excommunicated those who attacked churches, robbed the poor or struck unarmed clergy, trying to curb private wars."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Council of Charroux (revision 1367566389)",
+        "url": "https://en.wikipedia.org/wiki/Council_of_Charroux?oldid=1367566389"
+      },
+      {
+        "title": "Britannica: Peace of God",
+        "url": "https://www.britannica.com/topic/Peace-of-God"
+      }
+    ],
+    "names": {
+      "fr": "concile de Charroux"
+    },
+    "note": "Hand-added. Britannica gives c. 989 and names Le Puy (975) as the movement's first council."
+  },
+  {
+    "id": "mont-saint-michel-benedictines",
+    "qid": "Q651388",
+    "name": "Benedictine monks settle at Mont-Saint-Michel",
+    "year": 966,
+    "date": "0966",
+    "kind": "founding",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Mont-Saint-Michel",
+      "qid": "Q20892",
+      "lat": 48.636,
+      "lon": -1.5114
+    },
+    "people": [
+      "Q333359"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "The canons already there were told to become monks or leave; only one of them stayed.",
+      "The newcomers came from Saint-Wandrille and built the church now called Notre-Dame-sous-Terre.",
+      "Duke Richard I of Normandy, with the approval of the pope and King Lothair, installed the monks on the tidal island."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Mont-Saint-Michel Abbey (revision 1370257720)",
+        "url": "https://en.wikipedia.org/wiki/Mont-Saint-Michel_Abbey?oldid=1370257720"
+      },
+      {
+        "title": "World History Encyclopedia: Mont Saint Michel",
+        "url": "https://www.worldhistory.org/Mont-Saint-Michel/"
+      }
+    ],
+    "names": {
+      "fr": "abbaye du Mont-Saint-Michel",
+      "de": "Mont-Saint-Michel"
+    },
+    "check": {
+      "skip": "Wikidata P571 is 709, the first sanctuary; 966 is the Benedictine foundation"
+    },
+    "note": "Hand-added. 966 is counted as the abbey's founding year; the sanctuary dates from 709."
+  },
+  {
+    "id": "diploma-ottonianum",
+    "qid": "Q663147",
+    "name": "Diploma Ottonianum",
+    "year": 962,
+    "date": "0962-02-13",
+    "kind": "treaty",
+    "region": "Papal States",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q43915",
+      "Q172933"
+    ],
+    "themes": [
+      "church",
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "Historians still argue whether it was a win for the papacy or a political triumph for the emperor.",
+      "Future popes were to be elected by canon law, but consecrated only after pledging loyalty to the emperor's envoys.",
+      "Otto I confirmed the popes' lands granted by Pepin and Charlemagne, days after John XII crowned him emperor."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Diploma Ottonianum (revision 1385559388)",
+        "url": "https://en.wikipedia.org/wiki/Diploma_Ottonianum?oldid=1385559388"
+      },
+      {
+        "title": "Università di Ferrara, Storia medievale: Privilegium Othonis",
+        "url": "https://www.unife.it/letterefilosofia/culture/insegnamenti/storia-medievale/materiale-didattico/a-a-2021-2022/lezioni/lez-7-testo-e-documenti/privilegium-othonis"
+      }
+    ],
+    "names": {
+      "fr": "Privilegium Ottonianum",
+      "de": "Privilegium Ottonianum"
+    },
+    "check": {
+      "skip": "Wikidata has no date for the item"
+    },
+    "note": "Hand-added. Issued the day after the Roman synod of 12 February 962, so 13 February."
+  },
+  {
+    "id": "synod-of-rome-963",
+    "qid": "Q7662540",
+    "name": "Synod of Rome deposes Pope John XII",
+    "year": 963,
+    "date": "0963-11-06",
+    "kind": "council",
+    "region": "Papal States",
+    "country": "Vatican City",
+    "realm": "Papal States",
+    "place": {
+      "name": "St. Peter's Basilica, Rome",
+      "qid": "Q12512",
+      "lat": 41.9022,
+      "lon": 12.4534
+    },
+    "people": [
+      "Q43915",
+      "Q172933",
+      "Q227965"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Witnesses claimed the pope had drunk a toast to the Devil and called on Jupiter and Venus while playing dice.",
+      "The accused never appeared: he was said to be out hunting in the hills while he was tried in his own church.",
+      "Otto the Great presided, and the assembly replaced the pope with Leo VIII, still a layman."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Synod of Rome (963) (revision 1387812961)",
+        "url": "https://en.wikipedia.org/wiki/Synod_of_Rome_(963)?oldid=1387812961"
+      },
+      {
+        "title": "Schaff, History of the Christian Church, vol. IV: The Interference of Otho the Great (CCEL)",
+        "url": "https://www.ccel.org/ccel/schaff/hcc4.i.iv.xvii.html"
+      }
+    ],
+    "note": "Hand-added. Sat 6 November - 4 December 963; recorded by Liutprand of Cremona. No fr/de labels on Wikidata."
+  },
+  {
+    "id": "eamont-bridge-meeting",
+    "qid": "Q1276943",
+    "name": "Kings of Britain submit to Æthelstan at Eamont",
+    "year": 927,
+    "date": "0927-07-12",
+    "kind": "treaty",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Eamont Bridge, near Penrith",
+      "qid": "Q1276943",
+      "lat": 54.6515,
+      "lon": -2.742
+    },
+    "people": [
+      "Q170017",
+      "Q333748",
+      "Q422205",
+      "Q931900"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "It came months after the southern king seized York from the Vikings, a move that outraged the Northumbrians.",
+      "Afterwards the Welsh kings were summoned to Hereford, where a heavy tribute was set and the border fixed at the River Wye.",
+      "Constantine II of Alba, Hywel Dda and Ealdred of Bamburgh accepted Æthelstan as overlord, a moment often called the birth of the kingdom of England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Æthelstan (revision 1387592963)",
+        "url": "https://en.wikipedia.org/wiki/%C3%86thelstan?oldid=1387592963"
+      },
+      {
+        "title": "Wikipedia: Eamont Bridge (revision 1355711996)",
+        "url": "https://en.wikipedia.org/wiki/Eamont_Bridge?oldid=1355711996"
+      },
+      {
+        "title": "University of Cambridge: England's first king",
+        "url": "https://www.cam.ac.uk/stories/englands-first-king"
+      }
+    ],
+    "check": {
+      "skip": "qid is the village; Wikidata has no item for the meeting"
+    },
+    "note": "Hand-added. 12 July 927 per the Anglo-Saxon Chronicle; the king of Strathclyde (or Gwent) is uncertain."
+  },
+  {
+    "id": "ramsey-abbey-founded",
+    "qid": "Q2480691",
+    "name": "Ramsey Abbey founded",
+    "year": 969,
+    "date": "0969",
+    "kind": "founding",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Ramsey, Huntingdonshire",
+      "qid": "Q547659",
+      "lat": 52.4482,
+      "lon": -0.1012
+    },
+    "people": [
+      "Q1273281",
+      "Q3561432"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Legend says its site in the fens was revealed by the behaviour of a bull.",
+      "The Frankish scholar Abbo of Fleury later came to teach there and wrote a life of Saint Edmund for its monks.",
+      "Bishop Oswald of Worcester founded it on an island in the fens given by Æthelwine, ealdorman of East Anglia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ramsey Abbey (revision 1368214126)",
+        "url": "https://en.wikipedia.org/wiki/Ramsey_Abbey?oldid=1368214126"
+      },
+      {
+        "title": "British History Online (VCH Huntingdon vol. 1): Houses of Benedictine monks: The abbey of Ramsey",
+        "url": "https://prod.british-history.ac.uk/node/31239"
+      }
+    ],
+    "names": {
+      "fr": "abbaye de Ramsey",
+      "de": "Ramsey Abbey"
+    },
+    "note": "Hand-added. Part of the English Benedictine Reform."
+  },
+  {
+    "id": "translation-swithun",
+    "qid": "Q464363",
+    "name": "Saint Swithun's relics moved into the Old Minster",
+    "year": 971,
+    "date": "0971-07-15",
+    "kind": "religion",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Old Minster, Winchester",
+      "qid": "Q2193676",
+      "lat": 51.061,
+      "lon": -1.314
+    },
+    "people": [
+      "Q464363",
+      "Q543858"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "A later legend says a heavy downpour on the day of the move showed the saint's displeasure.",
+      "His head was later taken to Canterbury, and Peterborough claimed an arm.",
+      "Bishop Æthelwold moved the bishop's body from its almost forgotten grave to a shrine inside his new church at Winchester."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Swithun (revision 1386534200)",
+        "url": "https://en.wikipedia.org/wiki/Swithun?oldid=1386534200"
+      },
+      {
+        "title": "Winchester Cathedral: Tom Watson, The Cult of St Swithun (PDF)",
+        "url": "https://static.winchester-cathedral.org.uk/app/uploads/2024/07/Tom-Watson-The-Cult-of-St-Swithun.pdf"
+      }
+    ],
+    "check": {
+      "skip": "qid is the saint; Wikidata has no item for the translation"
+    },
+    "note": "Hand-added. The weather legend cannot be traced earlier than the 17th-18th century."
+  },
+  {
+    "id": "cuthbert-community-durham",
+    "qid": "Q746207",
+    "name": "Saint Cuthbert's community settles at Durham",
+    "year": 995,
+    "date": "0995",
+    "kind": "founding",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Durham",
+      "qid": "Q179815",
+      "lat": 54.7735,
+      "lon": -1.5762
+    },
+    "people": [
+      "Q1231359"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Legend says the monks followed two milkmaids looking for a dun-coloured cow.",
+      "The saint's coffin is said to have become immovable on a rocky loop of the River Wear, a sign the shrine belonged there.",
+      "Fleeing the Vikings, the monks carried Saint Cuthbert's body from Chester-le-Street, where it had rested for over a century."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Durham Cathedral (revision 1387134261)",
+        "url": "https://en.wikipedia.org/wiki/Durham_Cathedral?oldid=1387134261"
+      },
+      {
+        "title": "Durham World Heritage Site: Cuthbert's Move to Durham: Two Stories",
+        "url": "https://www.durhamworldheritagesite.com/history/st-cuthbert/body/durham"
+      }
+    ],
+    "check": {
+      "skip": "qid is the cathedral (P571 1093); the community moved to Durham in 995"
+    },
+    "note": "Hand-added. Led by Bishop Aldhun; the first stone White Church followed in 998."
+  },
+  {
+    "id": "canonisation-ulrich",
+    "qid": "Q714866",
+    "name": "Ulrich of Augsburg canonised by the pope",
+    "year": 993,
+    "date": "0993",
+    "kind": "religion",
+    "region": "Papal States",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Lateran Palace, Rome",
+      "qid": "Q848394",
+      "lat": 41.8867,
+      "lon": 12.5053
+    },
+    "people": [
+      "Q714866",
+      "Q228649"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "The bishop being honoured had died only twenty years before, and miracles were reported at his grave.",
+      "Until then saints were usually proclaimed by local bishops; the last such Western saint was named by an archbishop of Rouen.",
+      "Pope John XV declared the bishop of Augsburg a saint, the first saint known to have been canonised by a pope."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ulrich of Augsburg (revision 1386533906)",
+        "url": "https://en.wikipedia.org/wiki/Ulrich_of_Augsburg?oldid=1386533906"
+      },
+      {
+        "title": "Britannica: Saint Ulrich",
+        "url": "https://www.britannica.com/biography/Saint-Ulrich"
+      }
+    ],
+    "check": {
+      "skip": "qid is the saint; Wikidata has no item for the canonisation"
+    },
+    "note": "Hand-added. Ulrich's article gives 4 July 993 (his feast); Pope John XV's gives a Lateran synod of 31 January 993 with a bull of 3 February. Year only."
+  },
+  {
+    "id": "edgar-council-chester",
+    "qid": "Q42888121",
+    "name": "King Edgar's council at Chester",
+    "year": 973,
+    "date": "0973",
+    "kind": "treaty",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Chester",
+      "qid": "Q170263",
+      "lat": 53.19,
+      "lon": -2.89
+    },
+    "people": [
+      "Q192925",
+      "Q352800"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "The Scottish king is said to have been rewarded with Lothian, moving the frontier in his favour.",
+      "Later chroniclers claimed eight kings took the oars of the royal barge on the River Dee as a sign of submission.",
+      "Soon after his coronation at Bath, King Edgar met kings from Scotland, Strathclyde and Wales, who pledged to be his allies on sea and land."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: King Edgar's council at Chester (revision 1382110404)",
+        "url": "https://en.wikipedia.org/wiki/King_Edgar%27s_council_at_Chester?oldid=1382110404"
+      },
+      {
+        "title": "D. E. Thornton, Edgar and the eight kings, AD 973: Textus et dramatis personae (Early Medieval Europe)",
+        "url": "https://hdl.handle.net/11693/24776"
+      }
+    ],
+    "check": {
+      "skip": "Wikidata has no date for the item"
+    },
+    "note": "Hand-added. The rowing story is a twelfth-century embellishment; the Chronicle says six kings."
+  },
+  {
+    "id": "council-saint-basle",
+    "qid": "Q697789",
+    "name": "Council of Saint-Basle deposes Archbishop Arnulf of Reims",
+    "year": 991,
+    "date": "0991-06",
+    "kind": "council",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Basilica of Saint-Basle, Verzy, near Reims",
+      "qid": "Q839779",
+      "lat": 49.1464,
+      "lon": 4.1636
+    },
+    "people": [
+      "Q697789",
+      "Q172383",
+      "Q159575"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "The pope never accepted the verdict, and a later synod at Mouzon declared the whole process invalid.",
+      "The archbishop on trial was an illegitimate son of King Lothair, of the fallen Carolingian line, who had backed his uncle's bid for the throne.",
+      "Bishops meeting near Reims removed Arnulf for treason against Hugh Capet and gave his see to the scholar Gerbert of Aurillac."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Arnulf (archbishop of Reims) (revision 1366971138)",
+        "url": "https://en.wikipedia.org/wiki/Arnulf_(archbishop_of_Reims)?oldid=1366971138"
+      },
+      {
+        "title": "Catholic Encyclopedia: Synods of Reims",
+        "url": "https://www.catholic.com/encyclopedia/synods-of-reims"
+      }
+    ],
+    "check": {
+      "skip": "qid is Arnulf; Wikidata has no item for the council"
+    },
+    "note": "Hand-added. Wikipedia gives June 991; the Catholic Encyclopedia 17 June 991. Presided over by Archbishop Seguin of Sens."
+  },
+  {
+    "id": "anglo-viking-treaty-994",
+    "qid": "Q113588323",
+    "name": "Æthelred's treaty with Olaf Tryggvason",
+    "year": 994,
+    "date": "0994",
+    "kind": "treaty",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Andover",
+      "qid": "Q492805",
+      "lat": 51.2167,
+      "lon": -1.4667
+    },
+    "people": [
+      "Q183499",
+      "Q213801"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "An amnesty clause forgave all past slaughter and harrying: no one was to take revenge or ask compensation.",
+      "If a Viking killed an Englishman only he would be outlawed, but if the English killed more than eight Vikings it meant war.",
+      "Æthelred the Unready paid a huge Danegeld and stood sponsor at Olaf Tryggvason's confirmation, and Olaf kept his promise never to return in hostility."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Anglo-Viking treaty of 994 (revision 1356136559)",
+        "url": "https://en.wikipedia.org/wiki/Anglo-Viking_treaty_of_994?oldid=1356136559"
+      },
+      {
+        "title": "University of Bergen: 994, The Anglo-Saxon Chronicle",
+        "url": "https://www.hist.uib.no/grunnfag/kjelder/994_the.html"
+      }
+    ],
+    "names": {
+      "fr": "traité d'Æthelred II"
+    },
+    "note": "Hand-added. Place is Andover, where Olaf was confirmed; where the treaty (II Æthelred) was agreed is not recorded. Some date the treaty text to 991."
+  },
+  {
+    "id": "calne-floor-collapse",
+    "qid": "Q332130",
+    "name": "Floor collapses under the king's council at Calne",
+    "year": 978,
+    "date": "0978",
+    "kind": "disaster",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Calne",
+      "qid": "Q1235307",
+      "lat": 51.4353,
+      "lon": -2.0043
+    },
+    "people": [
+      "Q332130"
+    ],
+    "themes": [
+      "disaster",
+      "church"
+    ],
+    "facts": [
+      "It was one of three meetings called to settle a bitter quarrel over the monks' reforms after King Edgar's death.",
+      "Several men were killed when they fell into the room below.",
+      "The floor of the upper hall gave way beneath the Witan, and only Archbishop Dunstan, clinging to a beam, was left standing."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Dunstan (revision 1379095257)",
+        "url": "https://en.wikipedia.org/wiki/Dunstan?oldid=1379095257"
+      },
+      {
+        "title": "British History Online (VCH Wiltshire vol. 17): Calne: The town to c.1800",
+        "url": "https://www.british-history.ac.uk/node/11351"
+      }
+    ],
+    "check": {
+      "skip": "qid is Dunstan; Wikidata has no item for the council"
+    },
+    "note": "Hand-added. The Wikipedia text does not give the year; the Anglo-Saxon Chronicle and the VCH put it in 978."
+  },
+  {
+    "id": "odo-reforms-fleury",
+    "qid": "Q956741",
+    "name": "Odo of Cluny reforms Fleury Abbey",
+    "year": 930,
+    "date": "0930",
+    "kind": "religion",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Fleury Abbey, Saint-Benoît-sur-Loire",
+      "qid": "Q956741",
+      "lat": 47.8095,
+      "lon": 2.3059
+    },
+    "people": [
+      "Q454553",
+      "Q273273"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "The abbey's great treasure was the bones of Saint Benedict, brought there from Monte Cassino.",
+      "The monks met the reformer with spears and swords; after a standoff of three days he rode up on a donkey and they laid down their weapons.",
+      "Called in by King Rudolph, the abbot of Cluny brought the monks of Saint-Benoît-sur-Loire back to the strict Rule of Saint Benedict."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Odo of Cluny (revision 1385559467)",
+        "url": "https://en.wikipedia.org/wiki/Odo_of_Cluny?oldid=1385559467"
+      },
+      {
+        "title": "Encyclopedia.com (New Catholic Encyclopedia): Saint-Benoît-sur-Loire, Abbey of",
+        "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/saint-benoit-sur-loire-abbey"
+      }
+    ],
+    "names": {
+      "fr": "abbaye de Saint-Benoît-sur-Loire",
+      "de": "Fleury"
+    },
+    "check": {
+      "skip": "qid is the abbey (founded 651); the reform is dated 930"
+    },
+    "note": "Hand-added. Wikipedia gives 930; the New Catholic Encyclopedia says Fleury became a Cluniac reform centre after 930."
+  },
+  {
+    "id": "old-minster-winchester-dedicated",
+    "qid": "Q2193676",
+    "name": "Rebuilt Old Minster at Winchester dedicated",
+    "year": 980,
+    "date": "0980",
+    "kind": "building",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Old Minster, Winchester",
+      "qid": "Q2193676",
+      "lat": 51.061,
+      "lon": -1.314
+    },
+    "people": [
+      "Q543858"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "A neighbouring minster stood so close that the singing of the two sets of monks was said to blend hopelessly.",
+      "Many kings of Wessex lay buried in it, until the Normans pulled it down beside their new cathedral.",
+      "Bishop Æthelwold rebuilt the cathedral of Winchester on a vast scale, with a central tower, aisles, a crypt and a western forecourt, perhaps the largest church in Europe."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Old Minster, Winchester (revision 1332812963)",
+        "url": "https://en.wikipedia.org/wiki/Old_Minster,_Winchester?oldid=1332812963"
+      },
+      {
+        "title": "British History Online (VCH Hampshire vol. 5): Winchester: The cathedral",
+        "url": "https://prod.british-history.ac.uk/node/35135"
+      }
+    ],
+    "names": {
+      "fr": "Old Minster",
+      "de": "Old Minster (Winchester)"
+    },
+    "check": {
+      "skip": "Wikidata P571 is the 7th-century foundation; this is the 980 dedication"
+    },
+    "note": "Hand-added. Dedicated in 980 and again c. 993/994 when the whole work was finished."
+  },
+  {
+    "id": "cerne-abbey-founded",
+    "qid": "Q2820556",
+    "name": "Cerne Abbey founded",
+    "year": 987,
+    "date": "0987",
+    "kind": "founding",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Cerne Abbas, Dorset",
+      "qid": "Q539724",
+      "lat": 50.8118,
+      "lon": -2.4743
+    },
+    "people": [
+      "Q7486612",
+      "Q271377"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "Its monks venerated a hermit said to be a brother of King Edmund of East Anglia.",
+      "King Cnut later plundered it in an attack on the town, then became its benefactor.",
+      "Æthelmær the Stout founded it in Dorset, and Ælfric, the most prolific writer in Old English, taught there."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cerne Abbey (revision 1371738957)",
+        "url": "https://en.wikipedia.org/wiki/Cerne_Abbey?oldid=1371738957"
+      },
+      {
+        "title": "Dorset Historic Environment Record MDO700: Late Saxon Monastery, Cerne Abbey",
+        "url": "https://heritage.dorsetcouncil.gov.uk/Monument/MDO700"
+      }
+    ],
+    "names": {
+      "fr": "abbaye de Cerne"
+    },
+    "note": "Hand-added."
+  },
+  {
+    "id": "peterborough-abbey-refounded",
+    "qid": "Q1259104",
+    "name": "Peterborough Abbey refounded",
+    "year": 966,
+    "date": "0966",
+    "circa": true,
+    "slack": 4,
+    "kind": "founding",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Peterborough",
+      "qid": "Q1259104",
+      "lat": 52.5725,
+      "lon": -0.2394
+    },
+    "people": [
+      "Q543858"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Archbishop Dunstan gave the community a further revival a few years later.",
+      "Its new church was ringed by a palisade, a 'burgh', which in time gave the town its name.",
+      "Bishop Æthelwold of Winchester refounded the Benedictine abbey of Saint Peter from what was left of the earlier church."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Peterborough Cathedral (revision 1376637495)",
+        "url": "https://en.wikipedia.org/wiki/Peterborough_Cathedral?oldid=1376637495"
+      },
+      {
+        "title": "British History Online (VCH Northamptonshire vol. 2): Houses of Benedictine monks: The abbey of Peterborough",
+        "url": "https://archive.british-history.ac.uk/node/33316"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale de Peterborough",
+      "de": "Kathedrale von Peterborough"
+    },
+    "check": {
+      "skip": "qid is the cathedral (P571 1238); the refoundation is dated 966, perhaps c. 970"
+    },
+    "note": "Hand-added. Traditional date 966; the Cambridge Digital Atlas suggests c. 970, the cathedral's timeline 966-970. slack 4."
+  }
+]

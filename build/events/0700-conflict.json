@@ -1,0 +1,1435 @@
+[
+  {
+    "id": "battle-tours",
+    "qid": "Q173077",
+    "cid": "Q173077-battle",
+    "name": "Battle of Tours",
+    "year": 732,
+    "date": "0732-10-10",
+    "kind": "battle",
+    "region": "France",
+    "country": "France",
+    "realm": "Duchy of Aquitaine",
+    "place": {
+      "name": "Between Poitiers and Tours",
+      "qid": "Q6616",
+      "lat": 46.5802,
+      "lon": 0.3404
+    },
+    "people": [
+      "Q3301",
+      "Q220228",
+      "Q269536"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "Arabic writers call it the battle of the Highway of the Martyrs.",
+      "The Frankish army seems to have fought without heavy cavalry, and the invaders' governor of al-Andalus was killed in the fighting.",
+      "Charles Martel and Duke Odo of Aquitaine turned back an Umayyad army somewhere between Poitiers and Tours."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Tours (revision 1388070326)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Tours?oldid=1388070326"
+      },
+      {
+        "title": "Britannica: Battle of Tours",
+        "url": "https://www.britannica.com/event/Battle-of-Tours"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Poitiers",
+      "de": "Schlacht von Tours und Poitiers"
+    },
+    "note": "Britannica gives October 732; Wikipedia 10 October. Placed at Poitiers, as the exact site is unknown."
+  },
+  {
+    "id": "battle-covadonga",
+    "qid": "Q957186",
+    "cid": "Q957186-battle",
+    "name": "Battle of Covadonga",
+    "year": 722,
+    "circa": true,
+    "slack": 4,
+    "kind": "battle",
+    "region": "Asturias",
+    "country": "Spain",
+    "realm": "Kingdom of Asturias",
+    "place": {
+      "name": "Covadonga",
+      "qid": "Q1018048",
+      "lat": 43.3167,
+      "lon": -5.05
+    },
+    "people": [
+      "Q14655"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The defenders hid in a narrow mountain valley and showered the attackers with arrows and stones from the slopes.",
+      "Legend says a bishop of Seville came with the invaders to talk his fellow Christians into surrendering.",
+      "Pelagius's victory in the Picos de Europa is traditionally the founding moment of the Kingdom of Asturias and of the Reconquista."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Covadonga (revision 1379724709)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Covadonga?oldid=1379724709"
+      },
+      {
+        "title": "Britannica: Battle of Covadonga",
+        "url": "https://britannica.com/topic/Battle-of-Covadonga"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Covadonga",
+      "de": "Schlacht von Covadonga"
+    },
+    "note": "Wikipedia gives 722; the worklist (Wikidata) 718; Britannica about 720. Written as c. 722 with slack 4."
+  },
+  {
+    "id": "battle-guadalete",
+    "qid": "Q504172",
+    "cid": "Q504172-battle",
+    "name": "Battle of Guadalete",
+    "year": 711,
+    "date": "0711-07",
+    "kind": "battle",
+    "region": "Andalusia",
+    "country": "Spain",
+    "realm": "Visigothic Kingdom",
+    "place": {
+      "name": "Guadalete river",
+      "qid": "Q17812",
+      "lat": 36.7522,
+      "lon": -5.7933
+    },
+    "people": [
+      "Q243573",
+      "Q230497"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The invaders had landed at a rock that took its Arabic name, Jebel Tariq, from their commander.",
+      "The Visigothic king Roderic was killed, along with many of his nobles, opening the way to his capital, Toledo.",
+      "Tariq ibn Ziyad's mostly Berber army won the first great battle of the Muslim conquest of Spain."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Guadalete (revision 1378269639)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Guadalete?oldid=1378269639"
+      },
+      {
+        "title": "World History Encyclopedia: Battle of Guadelete, 711 CE",
+        "url": "https://www.worldhistory.org/image/11661/battle-of-guadelete-711-ce/"
+      }
+    ],
+    "names": {
+      "fr": "bataille du Guadalete",
+      "de": "Schlacht am Río Guadalete"
+    },
+    "note": "The site is unknown; placed on the Guadalete river (worklist had the generic Iberian Peninsula). Wikipedia gives July 711; the worklist's 19 July comes from one modern author."
+  },
+  {
+    "id": "battle-roncevaux",
+    "qid": "Q1233475",
+    "cid": "Q1233475-battle",
+    "name": "Battle of Roncevaux Pass",
+    "year": 778,
+    "date": "0778-08-15",
+    "kind": "battle",
+    "region": "Navarre",
+    "country": "Spain",
+    "realm": "Vasconia",
+    "place": {
+      "name": "Roncevaux Pass",
+      "qid": "Q1305618",
+      "lat": 43.0203,
+      "lon": -1.3239
+    },
+    "people": [
+      "Q3044",
+      "Q207535"
+    ],
+    "themes": [
+      "war",
+      "art"
+    ],
+    "facts": [
+      "It was revenge for the pulling down of Pamplona's city walls.",
+      "Among the dead was a commander named Roland, whose legend became a model for medieval knighthood.",
+      "Basques ambushed and wiped out the rearguard of Charlemagne's army as it crossed the Pyrenees home from Spain."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Roncevaux Pass (revision 1382489254)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass?oldid=1382489254"
+      },
+      {
+        "title": "Britannica: Battle of Roncesvalles",
+        "url": "https://www.britannica.com/topic/Battle-of-Roncesvalles"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Roncevaux",
+      "de": "Schlacht von Roncesvalles"
+    }
+  },
+  {
+    "id": "siege-constantinople-717",
+    "qid": "Q27900",
+    "cid": "Q27900-siege",
+    "name": "Arab siege of Constantinople",
+    "year": 717,
+    "date": "0717-07-15",
+    "kind": "siege",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "end": "0718-08-15",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0125,
+      "lon": 28.975
+    },
+    "people": [
+      "Q31974",
+      "Q31755"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "An unusually hard winter brought famine and disease to the besiegers' camp.",
+      "The defenders used Greek fire against the blockading fleet, and Christian crews of relief fleets deserted.",
+      "Leo III held the Theodosian Walls against Maslama's Umayyad army, which, harried by the Bulgars, gave up the next summer."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Constantinople (717–718) (revision 1371118294)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(717%E2%80%93718)?oldid=1371118294"
+      },
+      {
+        "title": "EBSCO Research Starters: Siege of Constantinople (717-718)",
+        "url": "https://www.ebsco.com/research-starters/history/siege-constantinople-717-718"
+      }
+    ],
+    "names": {
+      "fr": "siège de Constantinople",
+      "de": "Belagerung von Konstantinopel"
+    }
+  },
+  {
+    "id": "war-saxon",
+    "qid": "Q499909",
+    "cid": "Q499909-war",
+    "name": "Saxon Wars",
+    "year": 772,
+    "kind": "war",
+    "region": "Saxony",
+    "country": "Germany",
+    "realm": "Francia",
+    "end": "0804",
+    "place": {
+      "name": "Old Saxony (Paderborn)",
+      "qid": "Q2971",
+      "lat": 51.7181,
+      "lon": 8.7542
+    },
+    "people": [
+      "Q3044",
+      "Q320348"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "A Saxon raid that burned the church at Deventer gave the Franks their pretext.",
+      "Early on the invaders cut down the Irminsul, a sacred pagan pillar near Paderborn.",
+      "Charlemagne fought the Saxons for over thirty years; their leader Widukind was baptised and Saxony became Frankish and Christian."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Saxon Wars (revision 1379362721)",
+        "url": "https://en.wikipedia.org/wiki/Saxon_Wars?oldid=1379362721"
+      },
+      {
+        "title": "World History Encyclopedia: Saxon Wars",
+        "url": "https://www.worldhistory.org/Saxon_Wars/"
+      }
+    ],
+    "names": {
+      "fr": "guerre des Saxons",
+      "de": "Sachsenkriege Karls des Großen"
+    },
+    "note": "A war across all of Saxony; placed at Paderborn, near the Irminsul and the site of Charlemagne's Saxon assembly (worklist had Thuringia)."
+  },
+  {
+    "id": "battle-toulouse-721",
+    "qid": "Q652320",
+    "cid": "Q652320-battle",
+    "name": "Battle of Toulouse",
+    "year": 721,
+    "date": "0721-06-09",
+    "kind": "battle",
+    "region": "France",
+    "country": "France",
+    "realm": "Duchy of Aquitaine",
+    "place": {
+      "name": "Toulouse",
+      "qid": "Q7880",
+      "lat": 43.6045,
+      "lon": 1.444
+    },
+    "people": [
+      "Q269536",
+      "Q286280"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "A pope had sent blessed bread, and it was said none who ate it before the fight was hurt.",
+      "The attackers had grown careless after months outside the walls and were caught from behind and from the town at once.",
+      "Duke Odo of Aquitaine relieved his besieged capital and routed the Umayyad governor al-Samh."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Toulouse (721) (revision 1387814367)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Toulouse_(721)?oldid=1387814367"
+      },
+      {
+        "title": "James Fell, On this day in history: June 9",
+        "url": "https://jamesfell.substack.com/p/on-this-day-in-history-june-9"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Toulouse",
+      "de": "Schlacht von Toulouse"
+    }
+  },
+  {
+    "id": "battle-zab",
+    "qid": "Q289492",
+    "cid": "Q289492-battle",
+    "name": "Battle of the Zab",
+    "year": 750,
+    "date": "0750-01-25",
+    "kind": "battle",
+    "region": "Mesopotamia",
+    "country": "Iraq",
+    "realm": "Umayyad Caliphate",
+    "place": {
+      "name": "Great Zab river",
+      "qid": "Q756018",
+      "lat": 35.9911,
+      "lon": 43.3436
+    },
+    "people": [
+      "Q128371",
+      "Q4666107"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The winners' horsemen dismounted and knelt behind a wall of spears, with archers behind them.",
+      "When the losing caliph ordered his bridge of boats broken, many of his own men drowned.",
+      "The Abbasids crushed Marwan II's army, ending the Umayyad Caliphate."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the Zab (revision 1382223597)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Zab?oldid=1382223597"
+      },
+      {
+        "title": "Britannica: Battle of the Great Zab River",
+        "url": "https://britannica.com/topic/Battle-of-the-Great-Zab-River"
+      }
+    ],
+    "names": {
+      "fr": "bataille du Grand Zab",
+      "de": "Schlacht am Zab"
+    },
+    "note": "Worklist country was Turkey; the Great Zab battlefield is in Iraq."
+  },
+  {
+    "id": "battle-akroinon",
+    "qid": "Q128996",
+    "cid": "Q128996-battle",
+    "name": "Battle of Akroinon",
+    "year": 740,
+    "kind": "battle",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Akroinon (Afyonkarahisar)",
+      "qid": "Q166824",
+      "lat": 38.7578,
+      "lon": 30.5386
+    },
+    "people": [
+      "Q31755",
+      "Q41635"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "The emperor took the win as proof that his policy against holy images had God's favour.",
+      "It was the empire's first victory over the Arabs in a major pitched battle in decades; both enemy commanders fell.",
+      "Leo III and his son Constantine destroyed one division of a huge Umayyad raid in Phrygia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Akroinon (revision 1370431212)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Akroinon?oldid=1370431212"
+      },
+      {
+        "title": "HistoryAtlas: Akroinon, Battle of",
+        "url": "https://www.historyatlas.com/topics/akroinon-battle-of/"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Akroinon",
+      "de": "Schlacht bei Akroinon"
+    }
+  },
+  {
+    "id": "siege-narbonne-752",
+    "qid": "Q16169269",
+    "cid": "Q16169269-siege",
+    "name": "Pepin the Short takes Narbonne",
+    "year": 759,
+    "kind": "siege",
+    "region": "France",
+    "country": "France",
+    "realm": "al-Andalus",
+    "place": {
+      "name": "Narbonne",
+      "qid": "Q6555",
+      "lat": 43.1836,
+      "lon": 3.0042
+    },
+    "people": [
+      "Q81212"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The city's Count Miló had fled when the siege began and was given it back afterwards.",
+      "Civil war in al-Andalus left the garrison without relief, and the Gothic and Gallo-Roman townsfolk gave in.",
+      "Pepin the Short ended some forty years of Muslim rule in Septimania."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Narbonne (752–759) (revision 1387814507)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Narbonne_(752%E2%80%93759)?oldid=1387814507"
+      },
+      {
+        "title": "Legado Andalusí: Al-Andalus and Occitania",
+        "url": "https://www.legadoandalusi.es/magazine/al-andalus-and-occitania/?lang=en"
+      }
+    ],
+    "names": {
+      "fr": "siège de Narbonne"
+    },
+    "note": "Written as the fall of the city in 759, after a siege begun in 752.",
+    "check": {
+      "prop": "P582"
+    }
+  },
+  {
+    "id": "battle-bagdoura",
+    "qid": "Q4870380",
+    "cid": "Q4870380-battle",
+    "name": "Battle of Bagdoura",
+    "year": 741,
+    "date": "0741-10",
+    "kind": "battle",
+    "region": "Morocco",
+    "country": "Morocco",
+    "realm": "Umayyad Caliphate",
+    "place": {
+      "name": "Sebou river, near Fez",
+      "qid": "Q80985",
+      "lat": 34.0433,
+      "lon": -5.0033
+    },
+    "people": [
+      "Q6443238",
+      "Q2190780",
+      "Q6399606"
+    ],
+    "themes": [
+      "war",
+      "society"
+    ],
+    "facts": [
+      "Berber slingers brought down cavalry horses, sometimes just by hurling bags of pebbles at their heads.",
+      "The rebels opened their lines to let the enemy cavalry through, then closed them to cut it off from the infantry.",
+      "Rebel Berbers routed a fresh Syrian army sent by the caliph, ending caliphal rule in the far west of the Maghreb."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Bagdoura (revision 1383744693)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Bagdoura?oldid=1383744693"
+      },
+      {
+        "title": "HistoryAtlas: Bagdoura, Battle of",
+        "url": "https://historyatlas.com/topics/bagdoura-battle-of/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Bagdoura"
+    }
+  },
+  {
+    "id": "war-avar",
+    "qid": "Q3119173",
+    "cid": "Q3119173-war",
+    "name": "Charlemagne's Avar Wars",
+    "year": 788,
+    "kind": "war",
+    "region": "Pannonia",
+    "country": "Hungary",
+    "realm": "Avar Khaganate",
+    "end": "0803",
+    "place": {
+      "name": "Pannonian Basin",
+      "qid": "Q185032",
+      "lat": 46.5,
+      "lon": 20.0
+    },
+    "people": [
+      "Q3044",
+      "Q299645"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "On one campaign a horse plague killed about nine in ten of the king's horses.",
+      "A Slav commander raided the khagan's ring-shaped residence and carried off much of his treasure.",
+      "Charlemagne and his son Pippin of Italy broke the Avar Khaganate and took its western lands."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Avar Wars (revision 1374569442)",
+        "url": "https://en.wikipedia.org/wiki/Avar_Wars?oldid=1374569442"
+      },
+      {
+        "title": "Charlemagne.org: Conquest of the Avars",
+        "url": "https://www.charlemagne.org/ch19.htm"
+      }
+    ],
+    "names": {
+      "fr": "guerres des Francs contre les Avars"
+    }
+  },
+  {
+    "id": "siege-pavia-773",
+    "qid": "Q114717",
+    "cid": "Q114717-siege",
+    "name": "Siege of Pavia",
+    "year": 773,
+    "date": "0773-09",
+    "kind": "siege",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Kingdom of the Lombards",
+    "end": "0774-06",
+    "place": {
+      "name": "Pavia",
+      "qid": "Q6259",
+      "lat": 45.185,
+      "lon": 9.1542
+    },
+    "people": [
+      "Q3044",
+      "Q297520"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The besieger had married and then sent back one of the defending king's daughters.",
+      "The pope had begged for help after Lombard troops invaded papal lands.",
+      "Starved after ten months, King Desiderius opened the gates to Charlemagne, ending the Lombard kingdom."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Pavia (773–774) (revision 1382489465)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Pavia_(773%E2%80%93774)?oldid=1382489465"
+      },
+      {
+        "title": "The Past: The Siege of Pavia: Defeating the Lombards, 773-774",
+        "url": "https://the-past.com/feature/the-siege-of-pavia-defeating-the-lombards-773-774/"
+      }
+    ],
+    "names": {
+      "fr": "siège de Pavie",
+      "de": "Belagerung von Pavia"
+    }
+  },
+  {
+    "id": "battle-bagrevand",
+    "qid": "Q2137777",
+    "cid": "Q2137777-battle",
+    "name": "Battle of Bagrevand",
+    "year": 775,
+    "date": "0775-04-25",
+    "kind": "battle",
+    "region": "Armenia",
+    "country": "Turkey",
+    "realm": "Abbasid Caliphate",
+    "place": {
+      "name": "Bagrevand",
+      "qid": "Q2746547",
+      "lat": 39.7981,
+      "lon": 42.6744
+    },
+    "people": [
+      "Q6658947"
+    ],
+    "themes": [
+      "war",
+      "society"
+    ],
+    "facts": [
+      "Heavy taxes and the loss of their subsidies had driven the Armenian princes to revolt.",
+      "The Mamikonian family, long the leading house, was all but wiped out.",
+      "A caliphal army crushed rebel Armenian princes, starting a great migration of Armenians into Byzantium."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Bagrevand (revision 1370432954)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Bagrevand?oldid=1370432954"
+      },
+      {
+        "title": "Foreign Exchanges: Today in Caucasian history: the Battle of Bagrevand (775)",
+        "url": "https://www.foreignexchanges.news/p/today-in-caucasian-history-the-battle"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Bagrévand"
+    },
+    "note": "Worklist had no place; Bagrevand district (modern Eleşkirt area)."
+  },
+  {
+    "id": "battle-berre",
+    "qid": "Q1508114",
+    "cid": "Q1508114-battle",
+    "name": "Battle of the River Berre",
+    "year": 737,
+    "kind": "battle",
+    "region": "France",
+    "country": "France",
+    "realm": "al-Andalus",
+    "place": {
+      "name": "River Berre",
+      "qid": "Q2332816",
+      "lat": 43.0506,
+      "lon": 2.9242
+    },
+    "people": [
+      "Q3301",
+      "Q958303"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Many of the beaten army fled into the coastal lagoons.",
+      "The losers had come by sea from Spain to relieve a besieged city.",
+      "Charles Martel destroyed an Umayyad relief army near Narbonne but still could not take the city."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the River Berre (revision 1331065457)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_River_Berre?oldid=1331065457"
+      },
+      {
+        "title": "De Re Militari: The Battle of Berre River, 737 CE: The Account of the Fredegar Continuator",
+        "url": "https://deremilitari.org/tag/nimes/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de la Berre",
+      "de": "Schlacht an der Berre"
+    }
+  },
+  {
+    "id": "battle-soissons-718",
+    "qid": "Q1115943",
+    "cid": "Q1115943-battle",
+    "name": "Battle of Soissons",
+    "year": 718,
+    "circa": true,
+    "slack": 1,
+    "kind": "battle",
+    "region": "France",
+    "country": "France",
+    "realm": "Neustria",
+    "place": {
+      "name": "Soissons",
+      "qid": "Q167152",
+      "lat": 49.3817,
+      "lon": 3.3236
+    },
+    "people": [
+      "Q3301",
+      "Q109240",
+      "Q468187",
+      "Q269536"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Afterwards the victor spared all his enemies, and the defeated king served in his army.",
+      "The beaten king and the Duke of Aquitaine fled south of the Loire.",
+      "Charles Martel beat Chilperic II, Ragenfrid and Odo of Aquitaine, ending the Frankish civil war."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Soissons (718) (revision 1314516946)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Soissons_(718)?oldid=1314516946"
+      },
+      {
+        "title": "Britannica: battle of Soissons",
+        "url": "https://www.britannica.com/topic/battle-of-Soissons"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Néry",
+      "de": "Schlacht bei Soissons (718)"
+    },
+    "note": "Wikipedia 718; Britannica 719."
+  },
+  {
+    "id": "battle-nobles",
+    "qid": "Q4872968",
+    "cid": "Q4872968-battle",
+    "name": "Battle of the Nobles",
+    "year": 740,
+    "circa": true,
+    "slack": 1,
+    "kind": "battle",
+    "region": "Maghreb",
+    "country": "Algeria",
+    "realm": "Umayyad Caliphate",
+    "place": {
+      "name": "Chelif river, near Chlef",
+      "qid": "Q849561",
+      "lat": 36.1647,
+      "lon": 1.3317
+    },
+    "people": [
+      "Q6399606"
+    ],
+    "themes": [
+      "war",
+      "society"
+    ],
+    "facts": [
+      "The main army was away invading Sicily when the revolt broke out.",
+      "So many Arab aristocrats were slaughtered that the fight was named after them.",
+      "Rebel Berbers under Khalid ibn Hamid al-Zanati annihilated an Umayyad army in the Berber Revolt."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the Nobles (revision 1387478937)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Nobles?oldid=1387478937"
+      },
+      {
+        "title": "HistoryAtlas: The Ifriqiyan army safely gone, the great Berber revolt",
+        "url": "https://www.historyatlas.com/events/the-ifriqiyan-army-safely-gone-the-great-ber/"
+      }
+    ],
+    "names": {
+      "fr": "bataille des nobles"
+    },
+    "note": "Worklist placed it at Tangier (Morocco); most historians put it on the Chelif in Algeria."
+  },
+  {
+    "id": "battle-boarn",
+    "qid": "Q2038283",
+    "cid": "Q2038283-battle",
+    "name": "Battle of the Boarn",
+    "year": 734,
+    "kind": "battle",
+    "region": "Frisia",
+    "country": "Netherlands",
+    "realm": "Frisian Kingdom",
+    "place": {
+      "name": "Jirnsum",
+      "qid": "Q2177737",
+      "lat": 53.0768,
+      "lon": 5.7938
+    },
+    "people": [
+      "Q3301",
+      "Q2361444"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The estuary where it was fought later silted up and became farmland.",
+      "The defenders came by boat to surprise the invaders, but their king Poppo was killed.",
+      "Charles Martel's Franks beat the Frisians and made the lands west of the Lauwers vassals."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the Boarn (revision 1370598361)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Boarn?oldid=1370598361"
+      },
+      {
+        "title": "Frisia Coast Trail: The Boarn Supremacy",
+        "url": "https://frisiacoasttrail.blog/2020/10/08/the-boarn-supremacy/"
+      }
+    ],
+    "names": {
+      "fr": "bataille du Boarn",
+      "de": "Schlacht an der Boorne"
+    }
+  },
+  {
+    "id": "battle-cologne-716",
+    "qid": "Q2272823",
+    "cid": "Q2272823-battle",
+    "name": "Battle of Cologne",
+    "year": 716,
+    "kind": "battle",
+    "region": "Rhineland",
+    "country": "Germany",
+    "realm": "Austrasia",
+    "place": {
+      "name": "Cologne",
+      "qid": "Q365",
+      "lat": 50.9426,
+      "lon": 6.959
+    },
+    "people": [
+      "Q3301",
+      "Q560751"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The loser had just escaped from prison in the very city he was fighting outside.",
+      "It was the first battle of his command and the only one he ever lost.",
+      "Radbod of Frisia beat an ill-prepared Charles Martel, who fled to the Eifel hills."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Cologne (revision 1370109180)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Cologne?oldid=1370109180"
+      },
+      {
+        "title": "Medievalists.net: The Frankish War Machine of Charles Martel",
+        "url": "https://www.medievalists.net/2015/05/the-frankish-war-machine-of-charles-martel/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Cologne",
+      "de": "Schlacht von Köln 716"
+    }
+  },
+  {
+    "id": "battle-ambleve",
+    "qid": "Q2531046",
+    "cid": "Q2531046-battle",
+    "name": "Battle of Amblève",
+    "year": 716,
+    "kind": "battle",
+    "region": "Ardennes",
+    "country": "Belgium",
+    "realm": "Austrasia",
+    "place": {
+      "name": "Amel",
+      "qid": "Q159868",
+      "lat": 50.35,
+      "lon": 6.1667
+    },
+    "people": [
+      "Q3301",
+      "Q109240",
+      "Q468187"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The victor won back much of the ransom paid for Cologne.",
+      "He is said to have used a feigned retreat, among the hardest of tactics.",
+      "Charles Martel fell on the Neustrians of Chilperic II as they marched home from Cologne, his first great victory."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Amblève (revision 1379333523)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Ambl%C3%A8ve?oldid=1379333523"
+      },
+      {
+        "title": "Britannica: battle of Amblève",
+        "url": "https://www.britannica.com/topic/battle-of-Ambleve"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Amblève"
+    },
+    "note": "Worklist coordinates (50.48, 5.64) were near Liège; used Amel's."
+  },
+  {
+    "id": "battle-avignon-737",
+    "qid": "Q1747219",
+    "cid": "Q1747219-battle",
+    "name": "Charles Martel storms Avignon",
+    "year": 737,
+    "kind": "siege",
+    "region": "Provence",
+    "country": "France",
+    "realm": "Duchy of Provence",
+    "place": {
+      "name": "Avignon",
+      "qid": "Q6397",
+      "lat": 43.95,
+      "lon": 4.8167
+    },
+    "people": [
+      "Q3301",
+      "Q932424"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The Duke of Provence had let an Umayyad garrison in, probably as an ally against the Franks.",
+      "The attackers used rope ladders and battering rams, then burned the city to the ground.",
+      "Charles Martel's brother Childebrand laid siege until Charles arrived to take the city by assault."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Avignon (737) (revision 1246413932)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Avignon_(737)?oldid=1246413932"
+      },
+      {
+        "title": "HistoryNet: Under the Hammer: Charles Martel",
+        "url": "https://historynet.com/under-the-hammer-charles-martel/"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Avignon",
+      "de": "Schlacht bei Avignon"
+    }
+  },
+  {
+    "id": "battle-marcellae-792",
+    "qid": "Q1578852",
+    "cid": "Q1578852-battle",
+    "name": "Battle of Marcellae",
+    "year": 792,
+    "date": "0792-07-20",
+    "kind": "battle",
+    "region": "Bulgaria",
+    "country": "Bulgaria",
+    "realm": "First Bulgarian Empire",
+    "place": {
+      "name": "Markeli, near Karnobat",
+      "qid": "Q3396489",
+      "lat": 42.6376,
+      "lon": 26.8965
+    },
+    "people": [
+      "Q41661",
+      "Q249936"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The winners used a lasso on a long pole to drag riders out of the saddle.",
+      "They seized the emperor's treasury and even his tent.",
+      "Khan Kardam routed Constantine VI, who had to pay the Bulgarians tribute."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Marcellae (revision 1370448967)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Marcellae?oldid=1370448967"
+      },
+      {
+        "title": "History Collection: 10 Little-Known Battles of the Byzantine Empire",
+        "url": "https://historycollection.com/attacked-sides-10-little-known-battles-byzantine-empire/3/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Marcellae",
+      "de": "Schlacht von Marcellae"
+    }
+  },
+  {
+    "id": "siege-nicaea-727",
+    "qid": "Q398174",
+    "cid": "Q398174-siege",
+    "name": "Arab siege of Nicaea",
+    "year": 727,
+    "date": "0727-07",
+    "kind": "siege",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Nicaea (İznik)",
+      "qid": "Q739037",
+      "lat": 40.429,
+      "lon": 29.7195
+    },
+    "people": [
+      "Q6646622",
+      "Q31755"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "The caliph's son led the army, which sacked two fortresses on the way.",
+      "The city held out against constant attacks for forty days.",
+      "Leo III hailed its survival as divine approval of his campaign against the veneration of icons."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Nicaea (727) (revision 1370743990)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Nicaea_(727)?oldid=1370743990"
+      },
+      {
+        "title": "World History Encyclopedia: Leo III timeline",
+        "url": "https://worldhistory.org/timeline/Leo_III"
+      }
+    ],
+    "names": {
+      "fr": "siège de Nicée",
+      "de": "Belagerung von Nikäa"
+    },
+    "note": "The World History Encyclopedia timeline dates the victory 726; Wikipedia and Wikidata 727."
+  },
+  {
+    "id": "battle-compiegne-715",
+    "qid": "Q1130525",
+    "cid": "Q1130525-battle",
+    "name": "Battle of Compiègne",
+    "year": 715,
+    "date": "0715-09-26",
+    "kind": "battle",
+    "region": "France",
+    "country": "France",
+    "realm": "Neustria",
+    "place": {
+      "name": "Forest of Compiègne",
+      "qid": "Q2302755",
+      "lat": 49.38,
+      "lon": 2.8834
+    },
+    "people": [
+      "Q468187",
+      "Q437737"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The beaten side's leader was a boy, sent fleeing back to his grandmother Plectrude in Cologne.",
+      "It followed the death of the Frankish strongman Pepin of Herstal the winter before.",
+      "Ragenfrid, the Neustrians' new mayor of the palace, defeated Pepin's grandson Theudoald."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Compiègne (revision 1231416378)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Compi%C3%A8gne?oldid=1231416378"
+      },
+      {
+        "title": "KPU Pressbooks: The Ancient and Medieval World",
+        "url": "https://kpu.pressbooks.pub/ancientandmedievalworld/?p=85"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Compiègne"
+    },
+    "note": "Worklist longitude had the wrong sign (-2.82); used the forest's own coordinates."
+  },
+  {
+    "id": "battle-suntel",
+    "qid": "Q2923372",
+    "cid": "Q2923372-battle",
+    "name": "Battle of Süntel",
+    "year": 782,
+    "kind": "battle",
+    "region": "Saxony",
+    "country": "Germany",
+    "realm": "Old Saxony",
+    "place": {
+      "name": "Süntel hills",
+      "qid": "Q194975",
+      "lat": 52.2106,
+      "lon": 9.3336
+    },
+    "people": [
+      "Q320348"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Two of the king's envoys, four counts and about twenty nobles were killed.",
+      "Soon afterwards the king had thousands of rebels beheaded in a single day.",
+      "Widukind's Saxon rebels beat a Frankish detachment sent by Charlemagne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Süntel (revision 1382489270)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_S%C3%BCntel?oldid=1382489270"
+      },
+      {
+        "title": "De Re Militari: The years 782 to 784 from the Revised Annals of the Kingdom of the Franks",
+        "url": "https://www.deremilitari.org/RESOURCES/SOURCES/charlemagne2.htm"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Süntel",
+      "de": "Schlacht am Süntel"
+    }
+  },
+  {
+    "id": "battle-vincy",
+    "qid": "Q1784832",
+    "cid": "Q1784832-battle",
+    "name": "Battle of Vincy",
+    "year": 717,
+    "date": "0717-03-21",
+    "kind": "battle",
+    "region": "France",
+    "country": "France",
+    "realm": "Neustria",
+    "place": {
+      "name": "Les Rues-des-Vignes, near Cambrai",
+      "qid": "Q1099846",
+      "lat": 50.0953,
+      "lon": 3.2403
+    },
+    "people": [
+      "Q3301",
+      "Q109240",
+      "Q468187"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Afterwards the winner deposed the Bishop of Reims and installed his own man.",
+      "He chased the beaten king and his mayor all the way to Paris.",
+      "Charles Martel routed Chilperic II and Ragenfrid near Cambrai and set up a rival king, Clotaire IV."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Vincy (revision 1370592611)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Vincy?oldid=1370592611"
+      },
+      {
+        "title": "RallyPoint: On March 21, 717, the Battle of Vincy between Charles Martel and Ragenfrid took place",
+        "url": "https://rallypoint.com/shared-links/biography-of-charles-martel-frankish-military-leader-and-ruler"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Vinchy",
+      "de": "Schlacht von Vincy"
+    }
+  },
+  {
+    "id": "siege-trsat",
+    "qid": "Q3440376",
+    "cid": "Q3440376-siege",
+    "name": "Siege of Trsat",
+    "year": 799,
+    "kind": "siege",
+    "region": "Croatia",
+    "country": "Croatia",
+    "realm": "Duchy of Croatia",
+    "place": {
+      "name": "Trsat, Rijeka",
+      "qid": "Q2001926",
+      "lat": 45.3333,
+      "lon": 14.4667
+    },
+    "people": [
+      "Q2638450",
+      "Q1282974"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Einhard blamed the townspeople's treachery for the attacking commander's death.",
+      "Defenders under Duke Višeslav hurled spears, arrows and huge stones, then ambushed the fleeing attackers.",
+      "Croats beat a Frankish army and killed its leader, Duke Eric of Friuli."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Trsat (revision 1382489485)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Trsat?oldid=1382489485"
+      },
+      {
+        "title": "AR-Tour Rijeka: Siege of Trsat",
+        "url": "https://app.ar-tour.com/guides/rijeka-interesting-points/siege-of-trsat"
+      }
+    ],
+    "names": {
+      "fr": "siège de Trsat"
+    },
+    "note": "Some historians date Tarsatica's destruction to 800."
+  },
+  {
+    "id": "battle-otford",
+    "qid": "Q1770064",
+    "cid": "Q1770064-battle",
+    "name": "Battle of Otford",
+    "year": 776,
+    "circa": true,
+    "slack": 3,
+    "kind": "battle",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Kent",
+    "place": {
+      "name": "Otford, Kent",
+      "qid": "Q2426311",
+      "lat": 51.3097,
+      "lon": 0.1866
+    },
+    "people": [
+      "Q233573",
+      "Q888551"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The Anglo-Saxon Chronicle records it without saying who won.",
+      "Historians read the result from later charters, in which Kentish kings no longer mention their overlord.",
+      "The men of Kent fought Offa's Mercians near Sevenoaks and seem to have won back their independence for a few years."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Otford (776) (revision 1370452453)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Otford_(776)?oldid=1370452453"
+      },
+      {
+        "title": "Kent Archaeological Society: Notes on the History of Saxon Otford",
+        "url": "https://kentarchaeology.org.uk/journal/43/notes-history-saxon-otford"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Otford"
+    },
+    "note": "Manuscript A of the Chronicle has 773; others 774/775; 776 is the usual modern date."
+  },
+  {
+    "id": "siege-nimes-737",
+    "qid": "Q4871928",
+    "cid": "Q4871928-battle",
+    "name": "Charles Martel sacks Nîmes",
+    "year": 737,
+    "circa": true,
+    "slack": 1,
+    "kind": "siege",
+    "region": "France",
+    "country": "France",
+    "realm": "al-Andalus",
+    "place": {
+      "name": "Nîmes",
+      "qid": "Q42807",
+      "lat": 43.8367,
+      "lon": 4.3601
+    },
+    "people": [
+      "Q3301"
+    ],
+    "themes": [
+      "war",
+      "architecture"
+    ],
+    "facts": [
+      "The Roman amphitheatre had been turned into a fortress by the Visigoths, and it was wrecked too.",
+      "Agde, Béziers and Maguelonne were laid waste in the same campaign.",
+      "Unable to take Narbonne, Charles Martel destroyed the Umayyad-held cities of Septimania."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Nîmes (revision 1379357834)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_N%C3%AEmes?oldid=1379357834"
+      },
+      {
+        "title": "De Re Militari: The Battle of Berre River, 737 CE: The Account of the Fredegar Continuator",
+        "url": "https://deremilitari.org/tag/nimes/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Nîmes"
+    },
+    "note": "Worklist place QID was the Battle of Avignon item; used Nîmes. Wikidata 736; the article puts it just after Avignon in 737, in the campaigns of 736-737."
+  },
+  {
+    "id": "battle-kopidnadon",
+    "qid": "Q2237567",
+    "cid": "Q2237567-battle",
+    "name": "Battle of Kopidnadon",
+    "year": 788,
+    "date": "0788-09",
+    "kind": "battle",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Podandos, Cilician Gates",
+      "qid": "Q7124031",
+      "lat": 37.4278,
+      "lon": 34.8711
+    },
+    "people": [
+      "Q131002"
+    ],
+    "themes": [
+      "war",
+      "art"
+    ],
+    "facts": [
+      "Its name appears nowhere else; scholars place it at the western exit of the Cilician Gates.",
+      "Among the dead was an officer named Diogenes, perhaps the model for the epic hero Digenes Akritas.",
+      "An Abbasid army in Harun al-Rashid's first big raid beat two Byzantine thematic armies."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Kopidnadon (revision 1370445965)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Kopidnadon?oldid=1370445965"
+      },
+      {
+        "title": "Prosopography of the Byzantine Empire: Diogenes 1",
+        "url": "https://pbe.kcl.ac.uk/data/D22/F11.htm"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Kopidnadon",
+      "de": "Schlacht von Kopidnadon"
+    },
+    "note": "Worklist realm/country were both Turkey."
+  },
+  {
+    "id": "siege-merida-712",
+    "qid": "Q11949542",
+    "cid": "Q11949542-siege",
+    "name": "Conquest of Mérida",
+    "year": 713,
+    "date": "0713-06-30",
+    "kind": "siege",
+    "region": "Extremadura",
+    "country": "Spain",
+    "realm": "Visigothic Kingdom",
+    "place": {
+      "name": "Mérida",
+      "qid": "Q14323",
+      "lat": 38.9158,
+      "lon": -6.3333
+    },
+    "people": [
+      "Q301261"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The attackers hid troops in a quarry for an ambush outside the walls.",
+      "A battering ram broke a tower's stonework but stuck on solid mortar behind it.",
+      "After a siege of many months the Visigothic garrison surrendered to Musa ibn Nusayr."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Conquest of Mérida (712–713) (revision 1370612279)",
+        "url": "https://en.wikipedia.org/wiki/Conquest_of_M%C3%A9rida_(712%E2%80%93713)?oldid=1370612279"
+      },
+      {
+        "title": "EcuRed: Musa ibn Nusair",
+        "url": "https://www.ecured.cu/Musa_ibn_Nusair"
+      }
+    ],
+    "names": {
+      "fr": "siège de Mérida"
+    },
+    "note": "Siege began November 712; written as the surrender, 30 June 713.",
+    "check": {
+      "prop": "P582"
+    }
+  },
+  {
+    "id": "raid-lindisfarne",
+    "qid": "Q133850450",
+    "name": "Viking raid on Lindisfarne",
+    "year": 793,
+    "date": "0793-06-08",
+    "kind": "other",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Northumbria",
+    "place": {
+      "name": "Lindisfarne",
+      "qid": "Q213804",
+      "lat": 55.68,
+      "lon": -1.8025
+    },
+    "people": [],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "The Chronicle tells of fiery dragons and sheets of light in the sky beforehand.",
+      "The scholar Alcuin wrote that never before had such terror appeared in Britain.",
+      "Norse raiders plundered the island monastery founded by Saint Aidan, often seen as the start of the Viking Age."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sack of Lindisfarne (revision 1370729596)",
+        "url": "https://en.wikipedia.org/wiki/Sack_of_Lindisfarne?oldid=1370729596"
+      },
+      {
+        "title": "English Heritage: The Viking Raid on Lindisfarne",
+        "url": "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/"
+      }
+    ],
+    "names": {
+      "fr": "Sac de Lindisfarne"
+    },
+    "note": "Hand-added; not in the worklist."
+  }
+]

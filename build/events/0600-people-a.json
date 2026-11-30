@@ -1,0 +1,1230 @@
+[
+ {
+  "id": "death-gregory-the-great",
+  "qid": "Q42827",
+  "cid": "Q42827-death",
+  "name": "Death of Pope Gregory the Great",
+  "year": 604,
+  "date": "0604-03-12",
+  "kind": "death",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q42827"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "A senator's son and once prefect of his city, he turned his family's villa on the Caelian Hill into a monastery.",
+   "He was acclaimed a saint by the people of Rome immediately after his death.",
+   "He sent Augustine of Canterbury and Paulinus to convert the English.",
+   "The Western plainchant later named after him was attributed to him only centuries afterwards."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Gregory I (revision 1386906835)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Gregory_I?oldid=1386906835"
+   },
+   {
+    "title": "Britannica: St. Gregory the Great",
+    "url": "https://www.britannica.com/biography/Saint-Gregory-I"
+   }
+  ],
+  "names": {
+   "fr": "Grégoire Ier",
+   "de": "Gregor der Große"
+  }
+ },
+ {
+  "id": "birth-charles-martel",
+  "qid": "Q3301",
+  "cid": "Q3301-birth",
+  "name": "Birth of Charles Martel",
+  "year": 688,
+  "date": "0688",
+  "circa": true,
+  "slack": 2,
+  "kind": "birth",
+  "region": "Francia",
+  "country": "Belgium",
+  "realm": "Francia",
+  "place": {
+   "name": "Herstal",
+   "qid": "Q211033",
+   "lat": 50.6667,
+   "lon": 5.6333
+  },
+  "people": [
+   "Q3301"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "facts": [
+   "His mother Alpaida was the mistress, or possibly second wife, of a powerful Frankish statesman.",
+   "He was a great-grandson of Arnulf, bishop of Metz.",
+   "His brother Childebrand later became duke of Burgundy.",
+   "He was the son of Pepin of Herstal, and his later nickname means 'the Hammer'."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles Martel (revision 1388543632)",
+    "url": "https://en.wikipedia.org/wiki/Charles_Martel?oldid=1388543632"
+   },
+   {
+    "title": "Britannica: Charles Martel",
+    "url": "https://www.britannica.com/biography/Charles-Martel"
+   }
+  ],
+  "names": {
+   "fr": "Charles Martel",
+   "de": "Karl Martell"
+  },
+  "note": "Britannica: born c. 688; Wikipedia's infobox lists 676, 686, 688 or 690 (slack 2). Birthplace unrecorded: Herstal, his father's family seat (Wikidata)."
+ },
+ {
+  "id": "death-honorius-i",
+  "qid": "Q170502",
+  "cid": "Q170502-death",
+  "name": "Death of Pope Honorius I",
+  "year": 638,
+  "date": "0638-10-12",
+  "kind": "death",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q170502"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "He was a wealthy aristocrat from Campania, the son of a man with the honorary title of consul.",
+   "He sent Saint Birinus to convert the West Saxons and gave the pallium to the archbishops of York and Canterbury.",
+   "A later council in Constantinople anathematised him for following the Monothelites.",
+   "His condemnation became a key argument against papal infallibility at the First Vatican Council."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Honorius I (revision 1385558243)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Honorius_I?oldid=1385558243"
+   },
+   {
+    "title": "Britannica: Honorius I",
+    "url": "https://www.britannica.com/biography/Honorius-I"
+   }
+  ],
+  "names": {
+   "fr": "Honorius Ier",
+   "de": "Honorius I."
+  }
+ },
+ {
+  "id": "death-heraclius",
+  "qid": "Q41852",
+  "cid": "Q41852-death",
+  "name": "Death of Heraclius",
+  "year": 641,
+  "date": "0641-02-11",
+  "kind": "death",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "people": [
+   "Q41852"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "News that the pope had condemned his compromise doctrine, the Ecthesis, reached him when he was already old and ill.",
+   "With his dying breath he blamed the controversy on Patriarch Sergius.",
+   "He left the empire jointly to two sons by different wives, with his niece and second wife Martina as empress.",
+   "He had beaten Persia, then lost Syria and most of Egypt to the Arabs."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Heraclius (revision 1388048922)",
+    "url": "https://en.wikipedia.org/wiki/Heraclius?oldid=1388048922"
+   },
+   {
+    "title": "World History Encyclopedia: Heraclius",
+    "url": "https://www.worldhistory.org/Heraclius/"
+   }
+  ],
+  "names": {
+   "fr": "Héraclius",
+   "de": "Herakleios"
+  }
+ },
+ {
+  "id": "death-clovis-ii",
+  "qid": "Q309919",
+  "cid": "Q309919-death",
+  "name": "Death of Clovis II",
+  "year": 657,
+  "date": "0657",
+  "kind": "death",
+  "region": "Francia",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Saint-Denis",
+   "qid": "Q160506",
+   "lat": 48.9356,
+   "lon": 2.3539
+  },
+  "people": [
+   "Q309919"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "He was a minor for almost the whole of his reign, first under his mother Nanthild's regency.",
+   "His wife Balthild was an Anglo-Saxon who had been sold into slavery in Gaul.",
+   "All three of his sons became kings after him.",
+   "The historian Henri Pirenne said this king of Neustria and Burgundy 'died insane'."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Clovis II (revision 1359525487)",
+    "url": "https://en.wikipedia.org/wiki/Clovis_II?oldid=1359525487"
+   },
+   {
+    "title": "Britannica: Clovis II",
+    "url": "https://www.britannica.com/biography/Clovis-II"
+   }
+  ],
+  "names": {
+   "fr": "Clovis II",
+   "de": "Chlodwig II."
+  },
+  "note": "Britannica: died October or November 657. Place of death unrecorded; Saint-Denis is where he was buried."
+ },
+ {
+  "id": "death-columbanus",
+  "qid": "Q319653",
+  "cid": "Q319653-death",
+  "name": "Death of Columbanus",
+  "year": 615,
+  "date": "0615-11-21",
+  "kind": "death",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Lombard Kingdom",
+  "place": {
+   "name": "Bobbio",
+   "qid": "Q11498",
+   "lat": 44.7715,
+   "lon": 9.3864
+  },
+  "people": [
+   "Q319653"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "King Chlothar invited him back to Burgundy, but he only asked the king to protect his monks at Luxeuil.",
+   "He prepared for death in a cave above the Trebbia river.",
+   "His companion Gallus stayed behind in the Alps, where the abbey of Saint Gall later grew up.",
+   "This Irish missionary died at the monastery he had founded in the Lombard kingdom."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Columbanus (revision 1386533298)",
+    "url": "https://en.wikipedia.org/wiki/Columbanus?oldid=1386533298"
+   },
+   {
+    "title": "Britannica: Saint Columban",
+    "url": "https://www.britannica.com/biography/Saint-Columban"
+   }
+  ],
+  "names": {
+   "fr": "Colomban de Luxeuil",
+   "de": "Columban von Luxeuil"
+  },
+  "note": "Wikipedia and the Catholic Encyclopedia: 21 November; Britannica and the feast day: 23 November. Chose 21 November."
+ },
+ {
+  "id": "accession-ali",
+  "qid": "Q39619",
+  "cid": "Q39619-accession-Q180465",
+  "name": "Ali becomes caliph",
+  "year": 656,
+  "date": "0656",
+  "end": "0661-01",
+  "kind": "accession",
+  "region": "Arabia",
+  "country": "Saudi Arabia",
+  "realm": "Rashidun Caliphate",
+  "place": {
+   "name": "Medina",
+   "qid": "Q35484",
+   "lat": 24.47,
+   "lon": 39.61
+  },
+  "people": [
+   "Q39619"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "facts": [
+   "He was chosen after his predecessor was murdered by Egyptian rebels, and his election had no council.",
+   "Malik al-Ashtar may have been the first to pledge allegiance; Talha and Zubayr pledged too, then broke their oaths.",
+   "Muhammad's widow Aisha campaigned against him immediately.",
+   "He was the Prophet's cousin and son-in-law, and Shia Muslims revere him as the first Imam."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ali (revision 1388181200)",
+    "url": "https://en.wikipedia.org/wiki/Ali?oldid=1388181200"
+   },
+   {
+    "title": "Britannica: ʿAlī",
+    "url": "https://www.britannica.com/biography/Ali-Muslim-caliph"
+   }
+  ],
+  "names": {
+   "fr": "Ali ibn Abi Talib",
+   "de": "Alī"
+  }
+ },
+ {
+  "id": "death-arnulf-of-metz",
+  "qid": "Q337189",
+  "cid": "Q337189-death",
+  "name": "Death of Arnulf of Metz",
+  "year": 643,
+  "date": "0643",
+  "circa": true,
+  "slack": 3,
+  "kind": "death",
+  "region": "Francia",
+  "country": "France",
+  "realm": "Austrasia",
+  "place": {
+   "name": "Remiremont",
+   "qid": "Q504853",
+   "lat": 48.0169,
+   "lon": 6.59
+  },
+  "people": [
+   "Q337189"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "Before becoming a bishop he served the Austrasian court as a soldier and governor, once in charge of six provinces.",
+   "He retired to a mountain hermitage in the Vosges with his friend Romaric.",
+   "He was buried at the abbey of Remiremont.",
+   "Later chronicles made this bishop of Metz the earliest named ancestor of Charlemagne."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Arnulf of Metz (revision 1386534568)",
+    "url": "https://en.wikipedia.org/wiki/Arnulf_of_Metz?oldid=1386534568"
+   },
+   {
+    "title": "Britannica: Saint Arnulf of Metz",
+    "url": "https://www.britannica.com/biography/Saint-Arnulf-of-Metz"
+   }
+  ],
+  "names": {
+   "fr": "Arnoul de Metz",
+   "de": "Arnulf von Metz"
+  },
+  "note": "Wikipedia: died between 643 and 647; Britannica: 18 July 640?; Deutsche Biographie 640 (641, 643?). Written as c. 643, slack 3."
+ },
+ {
+  "id": "accession-abu-bakr",
+  "qid": "Q334923",
+  "cid": "Q334923-accession-Q180465",
+  "name": "Abu Bakr becomes the first caliph",
+  "year": 632,
+  "date": "0632-06",
+  "end": "0634-08-23",
+  "kind": "accession",
+  "region": "Arabia",
+  "country": "Saudi Arabia",
+  "realm": "Rashidun Caliphate",
+  "place": {
+   "name": "Saqifa of the Banu Sa'ida, Medina",
+   "qid": "Q35484",
+   "lat": 24.47,
+   "lon": 39.61
+  },
+  "people": [
+   "Q334923"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "facts": [
+   "The Ansar of Medina met in a clan's courtyard while the Prophet's family were preparing his burial.",
+   "Umar took his hand and swore allegiance, and the gathering broke up in a scuffle.",
+   "Ali refused to acknowledge him for six months.",
+   "He was Muhammad's father-in-law and closest friend, and spent his short reign crushing the Ridda revolts."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Abu Bakr (revision 1387982011)",
+    "url": "https://en.wikipedia.org/wiki/Abu_Bakr?oldid=1387982011"
+   },
+   {
+    "title": "Britannica: Abu Bakr",
+    "url": "https://www.britannica.com/biography/Abu-Bakr"
+   }
+  ],
+  "names": {
+   "fr": "Abou Bakr as-Siddiq",
+   "de": "Abū Bakr"
+  }
+ },
+ {
+  "id": "death-leo-ii-pope",
+  "qid": "Q103328",
+  "cid": "Q103328-death",
+  "name": "Death of Pope Leo II",
+  "year": 683,
+  "date": "0683-06-28",
+  "kind": "death",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q103328"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "A Sicilian, he was known as an eloquent preacher with an interest in music.",
+   "He confirmed the council that condemned Monothelitism, and the condemnation of his predecessor Honorius.",
+   "He moved martyrs' relics from the catacombs to churches inside the walls, apparently because of Lombard raids.",
+   "His remains were later put into a tomb with the first four popes of his name."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Leo II (revision 1366129813)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Leo_II?oldid=1366129813"
+   },
+   {
+    "title": "Britannica: Saint Leo II",
+    "url": "https://www.britannica.com/biography/Saint-Leo-II"
+   }
+  ],
+  "names": {
+   "fr": "Léon II",
+   "de": "Leo II."
+  },
+  "note": "Wikipedia and the Catholic Encyclopedia: 28 June; Britannica: 3 July (his former feast day). Chose 28 June."
+ },
+ {
+  "id": "accession-muawiya-i",
+  "qid": "Q181154",
+  "cid": "Q181154-accession-Q67497236",
+  "name": "Mu'awiya becomes the first Umayyad caliph",
+  "year": 661,
+  "date": "0661",
+  "end": "0680-04",
+  "kind": "accession",
+  "region": "Iraq",
+  "country": "Iraq",
+  "realm": "Umayyad Caliphate",
+  "place": {
+   "name": "Kufa",
+   "qid": "Q186234",
+   "lat": 32.03,
+   "lon": 44.4
+  },
+  "people": [
+   "Q181154"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "He bribed the commander of his rival's vanguard to desert.",
+   "Ali's son Hasan abdicated in return for a financial settlement.",
+   "Early Muslim sources called it 'the year of unity'.",
+   "He had been governor of Syria, and also received oaths of allegiance in ceremonies at Jerusalem."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mu'awiya I (revision 1388569806)",
+    "url": "https://en.wikipedia.org/wiki/Mu%27awiya_I?oldid=1388569806"
+   },
+   {
+    "title": "Britannica: Muʿāwiyah I",
+    "url": "https://www.britannica.com/biography/Muawiyah-I"
+   }
+  ],
+  "names": {
+   "fr": "Muʿāwiya Ier",
+   "de": "Muʿāwiya I."
+  },
+  "note": "He entered Kufa and received the Iraqis' allegiance in July or September 661; he also held ceremonies in Jerusalem (late 660/early 661 and July 661). Placed at Kufa."
+ },
+ {
+  "id": "accession-heraclius",
+  "qid": "Q41852",
+  "cid": "Q41852-accession-Q18577504",
+  "name": "Heraclius becomes Byzantine emperor",
+  "year": 610,
+  "date": "0610-10-05",
+  "end": "0641-02-11",
+  "kind": "accession",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Great Palace of Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "people": [
+   "Q41852"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "facts": [
+   "He and his father, the Exarch of Africa, had led a revolt against the unpopular emperor Phocas.",
+   "He was crowned in the Chapel of St Stephen in the Great Palace.",
+   "On the same day he married Fabia, who took the name Eudokia.",
+   "Persian armies held Mesopotamia and the Caucasus, and soon overran Syria."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Heraclius (revision 1388048922)",
+    "url": "https://en.wikipedia.org/wiki/Heraclius?oldid=1388048922"
+   },
+   {
+    "title": "De Imperatoribus Romanis: Heraclius",
+    "url": "https://roman-emperors.sites.luc.edu/heraclis.htm"
+   }
+  ],
+  "names": {
+   "fr": "Héraclius",
+   "de": "Herakleios"
+  }
+ },
+ {
+  "id": "death-martin-i-pope",
+  "qid": "Q172390",
+  "cid": "Q172390-death",
+  "name": "Death of Pope Martin I in exile",
+  "year": 655,
+  "date": "0655-09-16",
+  "kind": "death",
+  "region": "Crimea",
+  "country": "Ukraine",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Cherson",
+   "qid": "Q638445",
+   "lat": 44.6116,
+   "lon": 33.4933
+  },
+  "people": [
+   "Q172390"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "He was arrested in the Lateran together with Maximus the Confessor.",
+   "He was saved from execution in Constantinople by the pleas of a dying patriarch.",
+   "Emperor Constans II banished him for opposing Monothelitism.",
+   "He is the last pope recognised as a martyr."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Martin I (revision 1381503290)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Martin_I?oldid=1381503290"
+   },
+   {
+    "title": "Britannica: St. Martin I",
+    "url": "https://www.britannica.com/biography/Saint-Martin-I"
+   }
+  ],
+  "names": {
+   "fr": "Martin Ier",
+   "de": "Martin I."
+  }
+ },
+ {
+  "id": "death-john-iv-pope",
+  "qid": "Q199491",
+  "cid": "Q199491-death",
+  "name": "Death of Pope John IV",
+  "year": 642,
+  "date": "0642-10-12",
+  "kind": "death",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q199491"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "He was a Dalmatian, from Iadera, the son of an advocate.",
+   "He sent Abbot Martin with money to ransom captives taken by Slavs in Dalmatia and Istria.",
+   "He built an oratory at the Lateran for Dalmatian saints' relics, with a mosaic of himself holding it.",
+   "He condemned Monothelitism and wrote to the Irish about their date for Easter."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope John IV (revision 1371743133)",
+    "url": "https://en.wikipedia.org/wiki/Pope_John_IV?oldid=1371743133"
+   },
+   {
+    "title": "Britannica: John IV",
+    "url": "https://www.britannica.com/biography/John-IV-pope"
+   }
+  ],
+  "names": {
+   "fr": "Jean IV",
+   "de": "Johannes IV."
+  }
+ },
+ {
+  "id": "death-theodore-i-pope",
+  "qid": "Q104244",
+  "cid": "Q104244-death",
+  "name": "Death of Pope Theodore I",
+  "year": 649,
+  "date": "0649-05-14",
+  "kind": "death",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q104244"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "He is the only pope born in Jerusalem, the son of a bishop there.",
+   "He had fled to Rome with other Syrian clergy after the Muslim conquest of the Levant.",
+   "He planned a Lateran council against the Ecthesis but died before it met.",
+   "His successor Martin held the council instead."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Theodore I (revision 1371743136)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Theodore_I?oldid=1371743136"
+   },
+   {
+    "title": "Britannica: Theodore I",
+    "url": "https://www.britannica.com/biography/Theodore-I"
+   }
+  ],
+  "names": {
+   "fr": "Théodore Ier",
+   "de": "Theodor I."
+  },
+  "note": "Wikipedia: 14 May; Britannica: 13 May. Chose 14 May."
+ },
+ {
+  "id": "death-isidore-of-seville",
+  "qid": "Q166876",
+  "cid": "Q166876-death",
+  "name": "Death of Isidore of Seville",
+  "year": 636,
+  "date": "0636-04-04",
+  "kind": "death",
+  "region": "Spain",
+  "country": "Spain",
+  "realm": "Visigothic Kingdom",
+  "place": {
+   "name": "Seville",
+   "qid": "Q8717",
+   "lat": 37.3886,
+   "lon": -5.995
+  },
+  "people": [
+   "Q166876"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "facts": [
+   "He succeeded his elder brother Leander as archbishop and held the see for more than three decades.",
+   "His tomb was later handed over by a Muslim ruler of Seville to Ferdinand I of León.",
+   "His encyclopedia, the Etymologiae, helped standardise the full stop, comma and colon.",
+   "He has been called 'the last scholar of the ancient world'."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Isidore of Seville (revision 1386996061)",
+    "url": "https://en.wikipedia.org/wiki/Isidore_of_Seville?oldid=1386996061"
+   },
+   {
+    "title": "Britannica: St. Isidore of Sevilla",
+    "url": "https://www.britannica.com/biography/Saint-Isidore-of-Sevilla"
+   }
+  ],
+  "names": {
+   "fr": "Isidore de Séville",
+   "de": "Isidor von Sevilla"
+  }
+ },
+ {
+  "id": "birth-boniface",
+  "qid": "Q160445",
+  "cid": "Q160445-birth",
+  "name": "Birth of Saint Boniface",
+  "year": 675,
+  "date": "0675",
+  "circa": true,
+  "slack": 3,
+  "kind": "birth",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Wessex",
+  "place": {
+   "name": "Crediton",
+   "qid": "Q1139440",
+   "lat": 50.7924,
+   "lon": -3.6514
+  },
+  "people": [
+   "Q160445"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "He was born Wynfreth, into a respected and prosperous family.",
+   "Against his father's wishes he went as a boy to a monastery at Exeter, then to Nursling near Winchester.",
+   "Later tradition places his birth at Crediton in Devon.",
+   "He became the 'Apostle to the Germans' and archbishop of Mainz."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Saint Boniface (revision 1386643372)",
+    "url": "https://en.wikipedia.org/wiki/Saint_Boniface?oldid=1386643372"
+   },
+   {
+    "title": "Britannica: Saint Boniface",
+    "url": "https://www.britannica.com/biography/Saint-Boniface"
+   }
+  ],
+  "names": {
+   "fr": "Boniface de Mayence",
+   "de": "Bonifatius"
+  },
+  "note": "Britannica: c. 675 in Wessex; the Catholic Encyclopedia says not before 672-675 nor as late as 680. Crediton is later tradition."
+ },
+ {
+  "id": "birth-gregory-ii",
+  "qid": "Q103321",
+  "cid": "Q103321-birth",
+  "name": "Birth of Pope Gregory II",
+  "year": 669,
+  "date": "0669",
+  "circa": true,
+  "slack": 1,
+  "kind": "birth",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q103321"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "He was born into a noble Roman family, the son of Marcellus and Honesta.",
+   "A late chronicler made him a kinsman of the Savelli family, which is very likely unreliable.",
+   "He grew up to run the papal library before being elected pope.",
+   "As pope he defied the iconoclast emperor Leo III."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Gregory II (revision 1368251622)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Gregory_II?oldid=1368251622"
+   },
+   {
+    "title": "Britannica: Saint Gregory II",
+    "url": "https://www.britannica.com/biography/Saint-Gregory-II"
+   }
+  ],
+  "names": {
+   "fr": "Grégoire II",
+   "de": "Gregor II."
+  },
+  "note": "Wikipedia and Britannica give 669; the Cardinals of the Holy Roman Church and Catholic-Hierarchy mark it as approximate."
+ },
+ {
+  "id": "death-maurice-emperor",
+  "qid": "Q181764",
+  "cid": "Q181764-death",
+  "name": "Execution of Emperor Maurice",
+  "year": 602,
+  "date": "0602-11-27",
+  "kind": "death",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Chalcedon",
+   "qid": "Q337381",
+   "lat": 40.9844,
+   "lon": 29.0272
+  },
+  "people": [
+   "Q181764"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "His army mutinied when ordered to spend the winter beyond the Danube.",
+   "He was forced to watch his five younger sons executed before he was beheaded.",
+   "He died at the harbour of Eutropius, across the Bosporus from his capital.",
+   "The Persian king Khosrow II used the murder of his patron as the excuse for a long war."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Maurice (emperor) (revision 1386533911)",
+    "url": "https://en.wikipedia.org/wiki/Maurice_(emperor)?oldid=1386533911"
+   },
+   {
+    "title": "Today I Found Out: November 27th - Off With Their Heads",
+    "url": "https://www.todayifoundout.com/index.php/2014/11/day-history-november-27th-heads/"
+   }
+  ],
+  "names": {
+   "fr": "Maurice",
+   "de": "Maurikios"
+  },
+  "note": "Worklist had no place; Wikipedia: harbour of Eutropius at Chalcedon."
+ },
+ {
+  "id": "death-benedict-ii-pope",
+  "qid": "Q163787",
+  "cid": "Q163787-death",
+  "name": "Death of Pope Benedict II",
+  "year": 685,
+  "date": "0685-05-08",
+  "kind": "death",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q163787"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "As a boy he was sent to the schola cantorum and stood out for his singing.",
+   "He had waited about a year for the emperor's permission to be consecrated.",
+   "He symbolically adopted the sons of Emperor Constantine IV.",
+   "He was buried in St Peter's after a pontificate of about eleven months."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Benedict II (revision 1383777411)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Benedict_II?oldid=1383777411"
+   },
+   {
+    "title": "Britannica: Saint Benedict II",
+    "url": "https://www.britannica.com/biography/Saint-Benedict-II"
+   }
+  ],
+  "names": {
+   "fr": "Benoît II",
+   "de": "Benedikt II."
+  }
+ },
+ {
+  "id": "accession-marwan-i",
+  "qid": "Q298577",
+  "cid": "Q298577-accession-Q67497236",
+  "name": "Marwan I becomes Umayyad caliph",
+  "year": 684,
+  "date": "0684-06-22",
+  "end": "0685-04",
+  "kind": "accession",
+  "region": "Syria",
+  "country": "Syria",
+  "realm": "Umayyad Caliphate",
+  "place": {
+   "name": "Jabiyah",
+   "qid": "Q3607443",
+   "lat": 32.9189,
+   "lon": 35.9967
+  },
+  "people": [
+   "Q298577"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "He had despaired of the dynasty and was ready to recognise his rival in Mecca.",
+   "Loyalist Syrian tribal chiefs chose him over the young Khalid, son of Yazid, at a summit.",
+   "He married Yazid's widow to tie himself to the previous ruling line.",
+   "He founded the Marwanid house, which ruled until the dynasty fell."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Marwan I (revision 1387011487)",
+    "url": "https://en.wikipedia.org/wiki/Marwan_I?oldid=1387011487"
+   },
+   {
+    "title": "Britannica: Marwān I ibn al-Ḥakam",
+    "url": "https://www.britannica.com/biography/Marwan-I-ibn-al-Hakam"
+   }
+  ],
+  "names": {
+   "fr": "Marwān Ier",
+   "de": "Marwan I."
+  },
+  "note": "Chosen at the Jabiya summit on 22 June 684; formal oaths in Damascus in July or August."
+ },
+ {
+  "id": "accession-ibn-al-zubayr",
+  "qid": "Q307665",
+  "cid": "Q307665-accession-Q65997",
+  "name": "Ibn al-Zubayr claims the caliphate",
+  "year": 683,
+  "date": "0683",
+  "end": "0692",
+  "kind": "accession",
+  "region": "Arabia",
+  "country": "Saudi Arabia",
+  "realm": "Zubayrid Caliphate",
+  "place": {
+   "name": "Mecca",
+   "qid": "Q5806",
+   "lat": 21.4225,
+   "lon": 39.8233
+  },
+  "people": [
+   "Q307665"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "He was a grandson of Abu Bakr and the first child born to the Muslim emigrants in Medina.",
+   "The Kaaba was badly damaged when a Syrian army bombarded his stronghold.",
+   "When the Umayyad ruler Yazid died the besiegers withdrew, and he declared himself 'commander of the faithful'.",
+   "Most provinces accepted him, but his rule was nominal outside the Hejaz."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Abd Allah ibn al-Zubayr (revision 1386365773)",
+    "url": "https://en.wikipedia.org/wiki/Abd_Allah_ibn_al-Zubayr?oldid=1386365773"
+   },
+   {
+    "title": "Britannica: ʿAbd Allāh ibn al-Zubayr",
+    "url": "https://www.britannica.com/biography/Abd-Allah-ibn-al-Zubayr"
+   }
+  ],
+  "names": {
+   "fr": "Abdullah ibn az-Zubayr",
+   "de": "ʿAbdallāh ibn az-Zubair"
+  },
+  "note": "Proclaimed after Yazid's death (November 683); worklist realm 'Rashidun Caliphate' corrected. Britannica shows 683 for Yazid's death and the lifted siege, not the proclamation itself."
+ },
+ {
+  "id": "death-heraclius-constantine",
+  "qid": "Q41615",
+  "cid": "Q41615-death",
+  "name": "Death of Emperor Heraclius Constantine",
+  "year": 641,
+  "date": "0641-05-25",
+  "kind": "death",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Chalcedon",
+   "qid": "Q337381",
+   "lat": 40.9844,
+   "lon": 29.0272
+  },
+  "people": [
+   "Q41615"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "He reigned alone for only about three months, sharing the throne with his half-brother.",
+   "Fearing his stepmother Martina, he sent a vast sum to the army to secure his sons' succession.",
+   "He probably died of tuberculosis, but rumour said Martina had him poisoned.",
+   "He is often numbered Constantine III."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Heraclius Constantine (revision 1386251835)",
+    "url": "https://en.wikipedia.org/wiki/Heraclius_Constantine?oldid=1386251835"
+   },
+   {
+    "title": "Britannica: Constantine III",
+    "url": "https://www.britannica.com/biography/Constantine-III-Byzantine-emperor"
+   }
+  ],
+  "names": {
+   "fr": "Constantin III",
+   "de": "Konstantin III."
+  },
+  "note": "Wikipedia: 25 May 641 at Chalcedon; Britannica: April or May 641. Worklist had 24 May."
+ },
+ {
+  "id": "accession-yazdegerd-iii",
+  "qid": "Q208463",
+  "cid": "Q208463-accession-Q28108903",
+  "name": "Yazdegerd III becomes King of Kings of Persia",
+  "year": 632,
+  "date": "0632-06-16",
+  "end": "0651",
+  "kind": "accession",
+  "region": "Persia",
+  "country": "Iran",
+  "realm": "Sasanian Empire",
+  "place": {
+   "name": "Istakhr",
+   "qid": "Q862251",
+   "lat": 29.9817,
+   "lon": 52.9094
+  },
+  "people": [
+   "Q208463"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "He was a boy of about eight, installed by two rival magnates who agreed to end a civil war.",
+   "He was crowned in the temple of Anahita where he had been hiding, the same place the dynasty's founder had crowned himself.",
+   "He was among the few survivors of a massacre of his family by Kavad II.",
+   "He was the last Sasanian shah, killed by a miller near Merv."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Yazdegerd III (revision 1382582149)",
+    "url": "https://en.wikipedia.org/wiki/Yazdegerd_III?oldid=1382582149"
+   },
+   {
+    "title": "Britannica: Yazdegerd III",
+    "url": "https://www.britannica.com/biography/Yazdegerd-III"
+   }
+  ],
+  "names": {
+   "fr": "Yazdgard III",
+   "de": "Yazdegerd III."
+  },
+  "note": "Britannica gives the reign 632-651 but not the place; coronation at Istakhr from Wikipedia."
+ },
+ {
+  "id": "accession-constans-ii",
+  "qid": "Q41613",
+  "cid": "Q41613-accession-Q18577504",
+  "name": "Constans II becomes Byzantine emperor",
+  "year": 641,
+  "date": "0641-09",
+  "end": "0668-07-15",
+  "kind": "accession",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "people": [
+   "Q41613"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "He was about ten when he was crowned, amid rumours that his father had been poisoned.",
+   "Weeks later the general Valentinus deposed his uncle Heraclonas, leaving him sole emperor.",
+   "He told the senate that Heraclonas and Martina had eliminated his father.",
+   "He later became the first emperor to visit Rome since the fall of the West."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Constans II (revision 1387164930)",
+    "url": "https://en.wikipedia.org/wiki/Constans_II?oldid=1387164930"
+   },
+   {
+    "title": "De Imperatoribus Romanis: Constans II",
+    "url": "https://roman-emperors.sites.luc.edu/constan2.htm"
+   }
+  ],
+  "names": {
+   "fr": "Constant II",
+   "de": "Konstans II."
+  },
+  "note": "Crowned co-emperor September 641; sole emperor around 5 November 641."
+ },
+ {
+  "id": "birth-sergius-i",
+  "qid": "Q173086",
+  "cid": "Q173086-birth",
+  "name": "Birth of Pope Sergius I",
+  "year": 650,
+  "date": "0650",
+  "circa": true,
+  "slack": 3,
+  "kind": "birth",
+  "region": "Sicily",
+  "country": "Italy",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Palermo",
+   "qid": "Q2656",
+   "lat": 38.1157,
+   "lon": 13.3613
+  },
+  "people": [
+   "Q173086"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "His family were Syrians from Antioch who had settled in Sicily.",
+   "He was elected pope after two rival factions fought over the Lateran Palace.",
+   "As pope he baptised King Cædwalla of Wessex and ordained Willibrord bishop of the Frisians.",
+   "He refused the canons of the Quinisext Council, and the Roman people stopped the emperor from arresting him."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Sergius I (revision 1368544342)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Sergius_I?oldid=1368544342"
+   },
+   {
+    "title": "Catholic-Hierarchy: Pope Sergius I",
+    "url": "https://catholic-hierarchy.org/bishop/bsergi.html"
+   }
+  ],
+  "names": {
+   "fr": "Serge Ier",
+   "de": "Sergius I."
+  },
+  "note": "Wikipedia and Catholic-Hierarchy: c. 650, uncertain. Britannica gives Palermo but no year; the Vatican says Syria."
+ },
+ {
+  "id": "death-donus",
+  "qid": "Q103545",
+  "cid": "Q103545-death",
+  "name": "Death of Pope Donus",
+  "year": 678,
+  "date": "0678-04-11",
+  "kind": "death",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q103545"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "He was already elderly when chosen, the son of a Roman named Maurice.",
+   "He paved the atrium of St Peter's with large blocks of white marble.",
+   "He broke up a colony of Nestorian monks he found in a Syrian monastery in Rome.",
+   "Under him the archbishop of Ravenna returned to obedience, ending a schism."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Donus (revision 1361413442)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Donus?oldid=1361413442"
+   },
+   {
+    "title": "Britannica: Donus",
+    "url": "https://www.britannica.com/biography/Donus"
+   }
+  ],
+  "names": {
+   "fr": "Donus",
+   "de": "Donus"
+  },
+  "note": "Worklist had 14 April; Wikipedia and Britannica give 11 April."
+ }
+]

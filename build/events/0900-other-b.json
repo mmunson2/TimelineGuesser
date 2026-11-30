@@ -1,0 +1,1266 @@
+[
+  {
+    "id": "caliphate-cordoba-proclaimed",
+    "qid": "Q171740",
+    "name": "Abd al-Rahman III proclaims the Caliphate of Córdoba",
+    "year": 929,
+    "date": "0929-01",
+    "kind": "founding",
+    "region": "al-Andalus",
+    "country": "Spain",
+    "realm": "Emirate of Córdoba",
+    "place": {
+      "name": "Córdoba",
+      "qid": "Q5818",
+      "lat": 37.89,
+      "lon": -4.78
+    },
+    "people": [
+      "Q190418"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He had spent years of constant campaigning bringing rebel regions of his realm back under Umayyad control first.",
+      "The move answered the rival Fatimids of North Africa, who had already claimed the same title.",
+      "The emir of Córdoba took the title of caliph, setting himself level with the Abbasid rulers in Baghdad."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Umayyad state of Córdoba (revision 1384921914)",
+        "url": "https://en.wikipedia.org/wiki/Umayyad_state_of_C%C3%B3rdoba?oldid=1384921914"
+      },
+      {
+        "title": "Britannica: Caliphate of Córdoba",
+        "url": "https://www.britannica.com/place/Caliphate-of-Cordoba"
+      }
+    ],
+    "names": {
+      "fr": "califat de Cordoue",
+      "de": "Kalifat von Córdoba"
+    },
+    "note": "Hand-added. Britannica dates the proclamation 16 January 929, Wikipedia's Abd al-Rahman III article 17 January; month kept."
+  },
+  {
+    "id": "madinat-al-zahra-founded",
+    "qid": "Q211252",
+    "name": "Madinat al-Zahra founded",
+    "year": 936,
+    "date": "0936",
+    "kind": "founding",
+    "region": "al-Andalus",
+    "country": "Spain",
+    "realm": "Caliphate of Córdoba",
+    "place": {
+      "name": "Madinat al-Zahra, near Córdoba",
+      "qid": "Q211252",
+      "lat": 37.8861,
+      "lon": -4.8678
+    },
+    "people": [
+      "Q190418",
+      "Q284531"
+    ],
+    "themes": [
+      "architecture",
+      "monarchy"
+    ],
+    "facts": [
+      "Legend says it was named after the ruler's favourite wife, whose statue stood over the entrance.",
+      "One domed hall reportedly held a pool of liquid mercury that could be stirred to throw dazzling ripples of light.",
+      "Abd al-Rahman III built this palace-city west of Córdoba to match the dignity of his new title of caliph."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Madinat al-Zahra (revision 1386983859)",
+        "url": "https://en.wikipedia.org/wiki/Madinat_al-Zahra?oldid=1386983859"
+      },
+      {
+        "title": "Brown University, Archaeology: Madina al-Zahra (Spain)",
+        "url": "https://sites.brown.edu/archaeology/?p=202"
+      }
+    ],
+    "names": {
+      "fr": "Madinat Azahra",
+      "de": "Madinat Al-Zahra"
+    },
+    "check": {
+      "skip": "Wikidata gives only the century"
+    },
+    "note": "Hand-added. Historical sources give 936; major construction may not have begun until 940."
+  },
+  {
+    "id": "althing-established",
+    "qid": "Q131279",
+    "name": "Althing established at Þingvellir",
+    "year": 930,
+    "date": "0930",
+    "circa": true,
+    "slack": 1,
+    "kind": "law",
+    "region": "Iceland",
+    "country": "Iceland",
+    "realm": "Icelandic Commonwealth",
+    "place": {
+      "name": "Þingvellir",
+      "qid": "Q107370",
+      "lat": 64.2581,
+      "lon": -21.125
+    },
+    "people": [
+      "Q3480559"
+    ],
+    "themes": [
+      "law",
+      "society"
+    ],
+    "facts": [
+      "Public addresses were delivered from the Law Rock, where the assembly was also called to order and dissolved.",
+      "The laws adopted were brought by Úlfljótr, who had spent three years in Norway studying them.",
+      "Iceland's chieftains met at this open-air assembly to make laws and settle disputes; it is often called the world's oldest parliament."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Althing (revision 1382293908)",
+        "url": "https://en.wikipedia.org/wiki/Althing?oldid=1382293908"
+      },
+      {
+        "title": "Britannica: Althing",
+        "url": "https://www.britannica.com/topic/Althing"
+      }
+    ],
+    "names": {
+      "fr": "Althing",
+      "de": "Althing"
+    },
+    "note": "Hand-added. Britannica and Wikipedia both give c. 930."
+  },
+  {
+    "id": "erik-red-settles-greenland",
+    "qid": "Q172345",
+    "name": "Erik the Red leads settlers to Greenland",
+    "year": 985,
+    "date": "0985",
+    "circa": true,
+    "slack": 1,
+    "kind": "exploration",
+    "region": "Greenland",
+    "country": "Greenland",
+    "realm": "Norse Greenland",
+    "place": {
+      "name": "Brattahlíð",
+      "qid": "Q798672",
+      "lat": 61.156,
+      "lon": -45.516
+    },
+    "people": [
+      "Q172345"
+    ],
+    "themes": [
+      "exploration",
+      "society"
+    ],
+    "facts": [
+      "Of the ships that set out from Iceland, only about half arrived; some turned back and others were likely lost.",
+      "He had found the land while outlawed from Iceland for three years after a killing feud.",
+      "He gave the land an appealing name so that people would be tempted to follow him there."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Erik the Red (revision 1387156244)",
+        "url": "https://en.wikipedia.org/wiki/Erik_the_Red?oldid=1387156244"
+      },
+      {
+        "title": "Britannica: Erik the Red",
+        "url": "https://www.britannica.com/biography/Erik-the-Red"
+      }
+    ],
+    "names": {
+      "fr": "Erik le Rouge",
+      "de": "Erik der Rote"
+    },
+    "check": {
+      "skip": "the item is the person"
+    },
+    "note": "Hand-added. Wikipedia says summer 985; Britannica c. 985, and says Erik returned to Iceland in 985 or 986."
+  },
+  {
+    "id": "bjarni-sights-america",
+    "qid": "Q355228",
+    "name": "Bjarni Herjólfsson sights land west of Greenland",
+    "year": 986,
+    "date": "0986",
+    "circa": true,
+    "slack": 1,
+    "kind": "exploration",
+    "region": "North Atlantic",
+    "country": "Canada",
+    "realm": "Norse Greenland",
+    "place": {
+      "name": "Herjolfsnes, Greenland",
+      "qid": "Q16427626",
+      "lat": 59.9937,
+      "lon": -44.723
+    },
+    "people": [
+      "Q355228"
+    ],
+    "themes": [
+      "exploration"
+    ],
+    "facts": [
+      "He had sailed from Iceland to visit his parents, only to learn his father had gone off with Erik the Red.",
+      "Though his crew begged him to, he refused to land on the wooded coast and sailed on to find his father.",
+      "Leif Erikson later bought his ship to retrace the voyage to the forested lands he had seen."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bjarni Herjólfsson (revision 1338308035)",
+        "url": "https://en.wikipedia.org/wiki/Bjarni_Herj%C3%B3lfsson?oldid=1338308035"
+      },
+      {
+        "title": "Dictionary of Canadian Biography: Bjarni Herjolfsson",
+        "url": "https://www.biographi.ca/en/bio/bjarni_herjolfsson_1E.html"
+      }
+    ],
+    "names": {
+      "fr": "Bjarni Herjólfsson",
+      "de": "Bjarni Herjólfsson"
+    },
+    "check": {
+      "skip": "the item is the person"
+    },
+    "note": "Hand-added. Wikipedia gives summer 986 from the Saga of the Greenlanders; Britannica says about 985. Place is where he settled in Greenland; the sighting was off North America."
+  },
+  {
+    "id": "jelling-stone-raised",
+    "qid": "Q723999",
+    "name": "Harald Bluetooth raises the great Jelling stone",
+    "year": 965,
+    "date": "0965",
+    "circa": true,
+    "slack": 3,
+    "kind": "culture",
+    "region": "Denmark",
+    "country": "Denmark",
+    "realm": "Kingdom of Denmark",
+    "place": {
+      "name": "Jelling",
+      "qid": "Q835708",
+      "lat": 55.7558,
+      "lon": 9.4194
+    },
+    "people": [
+      "Q201041",
+      "Q314490"
+    ],
+    "themes": [
+      "monarchy",
+      "church",
+      "art"
+    ],
+    "facts": [
+      "A copy of its image of Christ appears inside the cover of Danish passports.",
+      "Its runes boast of winning Denmark and Norway and of making the Danes Christian, earning it the nickname 'Denmark's baptismal certificate'.",
+      "A king raised it in memory of his parents Gorm and Thyra; a photo of it inspired the name of a wireless technology."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Jelling stones (revision 1382399574)",
+        "url": "https://en.wikipedia.org/wiki/Jelling_stones?oldid=1382399574"
+      },
+      {
+        "title": "National Museum of Denmark: The monuments at Jelling",
+        "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling"
+      }
+    ],
+    "names": {
+      "fr": "pierres de Jelling",
+      "de": "Runensteine von Jelling"
+    },
+    "check": {
+      "skip": "Wikidata has no date for the stones"
+    },
+    "note": "Hand-added. The National Museum of Denmark gives 'around 965'."
+  },
+  {
+    "id": "archbishopric-magdeburg-founded",
+    "qid": "Q636389",
+    "name": "Archbishopric of Magdeburg founded",
+    "year": 968,
+    "date": "0968",
+    "slack": 1,
+    "kind": "founding",
+    "region": "Saxony",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Magdeburg",
+      "qid": "Q1733",
+      "lat": 52.1316,
+      "lon": 11.64
+    },
+    "people": [
+      "Q43915",
+      "Q77394"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "The Archbishop of Mainz long fought the plan, because it took territory from one of his own dioceses.",
+      "Its first archbishop, Adalbert, had earlier been a missionary bishop to the Rus'.",
+      "Otto the Great created it after defeating the Magyars, to spread Christianity among the Slavs east of the Elbe."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Archbishopric of Magdeburg (revision 1359499891)",
+        "url": "https://en.wikipedia.org/wiki/Archbishopric_of_Magdeburg?oldid=1359499891"
+      },
+      {
+        "title": "Britannica: Magdeburg",
+        "url": "https://www.britannica.com/place/Magdeburg-Germany"
+      }
+    ],
+    "names": {
+      "fr": "principauté archiépiscopale de Magdebourg",
+      "de": "Erzstift Magdeburg"
+    },
+    "note": "Hand-added. Wikipedia: established at the Synod of Ravenna (dated there 20 April 967), first archbishop elected autumn 968; Britannica: sanctioned 962, boundaries fixed 968; Wikidata 969. 968, the usual date, kept."
+  },
+  {
+    "id": "quedlinburg-abbey-founded",
+    "qid": "Q829708",
+    "name": "Quedlinburg Abbey founded",
+    "year": 936,
+    "date": "0936",
+    "kind": "founding",
+    "region": "Saxony",
+    "country": "Germany",
+    "realm": "East Francia",
+    "place": {
+      "name": "Quedlinburg",
+      "qid": "Q40623",
+      "lat": 51.7859,
+      "lon": 11.1368
+    },
+    "people": [
+      "Q234246",
+      "Q43915",
+      "Q150620"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Its community of canonesses was made up of unmarried daughters of the greatest noble and royal families.",
+      "A later emperor's gift to it is the first written record of Potsdam.",
+      "Queen Matilda had it founded on the castle hill as a memorial to her late husband, Henry the Fowler, who was buried there."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Quedlinburg Abbey (revision 1365739289)",
+        "url": "https://en.wikipedia.org/wiki/Quedlinburg_Abbey?oldid=1365739289"
+      },
+      {
+        "title": "Quedlinburg tourist information: History",
+        "url": "https://www.quedlinburg-info.de/en/history.html"
+      }
+    ],
+    "names": {
+      "fr": "abbaye de Quedlinbourg",
+      "de": "Kanonissenstift Quedlinburg"
+    },
+    "note": "Hand-added."
+  },
+  {
+    "id": "cairo-founded",
+    "qid": "Q85",
+    "name": "Fatimids found Cairo",
+    "year": 969,
+    "date": "0969",
+    "kind": "founding",
+    "region": "Egypt",
+    "country": "Egypt",
+    "realm": "Fatimid Caliphate",
+    "place": {
+      "name": "Cairo",
+      "qid": "Q85",
+      "lat": 30.0444,
+      "lon": 31.2358
+    },
+    "people": [
+      "Q559554",
+      "Q335443"
+    ],
+    "themes": [
+      "monarchy",
+      "architecture"
+    ],
+    "facts": [
+      "Its name is said to come partly from the planet Mars, 'the Conquering Star', rising when it was laid out.",
+      "It was built beside Fustat, the old capital, which it later replaced as the main city.",
+      "The general Jawhar laid out a new palace city for the caliph al-Mu'izz after conquering Egypt."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cairo (revision 1387914776)",
+        "url": "https://en.wikipedia.org/wiki/Cairo?oldid=1387914776"
+      },
+      {
+        "title": "Britannica: Fatimid dynasty",
+        "url": "https://www.britannica.com/topic/Fatimid-dynasty"
+      }
+    ],
+    "names": {
+      "fr": "Le Caire",
+      "de": "Kairo"
+    },
+    "note": "Hand-added. Founded 969 after the conquest of Egypt; the caliphate moved there in 973."
+  },
+  {
+    "id": "al-azhar-founded",
+    "qid": "Q312342",
+    "name": "Al-Azhar Mosque founded",
+    "year": 970,
+    "date": "0970-04",
+    "slack": 1,
+    "kind": "building",
+    "region": "Egypt",
+    "country": "Egypt",
+    "realm": "Fatimid Caliphate",
+    "place": {
+      "name": "Cairo",
+      "qid": "Q85",
+      "lat": 30.0457,
+      "lon": 31.2627
+    },
+    "people": [
+      "Q559554",
+      "Q335443"
+    ],
+    "themes": [
+      "church",
+      "learning",
+      "architecture"
+    ],
+    "facts": [
+      "Its name may come from an epithet of Fatimah, the Prophet's daughter, from whom the dynasty claimed descent.",
+      "It was the first mosque built in the city later called 'the City of a Thousand Minarets'.",
+      "The university that grew up around it is one of the oldest in the world still running."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Al-Azhar Mosque (revision 1383066401)",
+        "url": "https://en.wikipedia.org/wiki/Al-Azhar_Mosque?oldid=1383066401"
+      },
+      {
+        "title": "Egypt Today: Memory of the day, establishing Al-Azhar Mosque",
+        "url": "https://www.egypttoday.com/Article/4/100492/Memory-of-the-day-Establishing-Al-Azhar-Mosque-in-970"
+      }
+    ],
+    "names": {
+      "fr": "mosquée Al-Azhar",
+      "de": "Al-Azhar-Moschee"
+    },
+    "note": "Hand-added. Building began in April 970 (4 April in several sources); first prayers June 972; Wikidata says 971."
+  },
+  {
+    "id": "great-lavra-founded",
+    "qid": "Q546516",
+    "name": "Great Lavra founded on Mount Athos",
+    "year": 963,
+    "date": "0963",
+    "kind": "founding",
+    "region": "Macedonia",
+    "country": "Greece",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Great Lavra, Mount Athos",
+      "qid": "Q546516",
+      "lat": 40.1709,
+      "lon": 24.3827
+    },
+    "people": [
+      "Q361947",
+      "Q41625"
+    ],
+    "themes": [
+      "church",
+      "architecture"
+    ],
+    "facts": [
+      "Its founder died with several workers when a dome fell during building of the main church.",
+      "Its imperial patron promised to become a monk there, but became emperor and was murdered instead.",
+      "Athanasius founded it with money from his friend Nikephoros Phokas, starting organised monastic life on the Holy Mountain."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Great Lavra (revision 1383125607)",
+        "url": "https://en.wikipedia.org/wiki/Great_Lavra?oldid=1383125607"
+      },
+      {
+        "title": "World History Encyclopedia: Mount Athos",
+        "url": "https://www.worldhistory.org/Mount_Athos/"
+      }
+    ],
+    "names": {
+      "fr": "monastère de la Grande-Laure de l'Athos",
+      "de": "Kloster Megisti Lavra"
+    },
+    "check": {
+      "skip": "Wikidata gives only the century"
+    },
+    "note": "Hand-added. Most sources give 963; a few give 957 or 961."
+  },
+  {
+    "id": "varangian-guard-formed",
+    "qid": "Q1464130",
+    "name": "Varangian Guard formed",
+    "year": 988,
+    "date": "0988",
+    "circa": true,
+    "slack": 1,
+    "kind": "founding",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41833",
+      "Q14974"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "A later Byzantine writer called the emperor's axe-bearers 'the British nation', long in imperial service.",
+      "Their ruler was glad to be rid of his most unruly warriors, whom he could not pay anyway.",
+      "Vladimir of Kiev sent the emperor Basil thousands of warriors in return for marriage to Basil's sister Anna."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Varangian Guard (revision 1367469934)",
+        "url": "https://en.wikipedia.org/wiki/Varangian_Guard?oldid=1367469934"
+      },
+      {
+        "title": "World History Encyclopedia: Varangian Guard",
+        "url": "https://www.worldhistory.org/Varangian_Guard/"
+      }
+    ],
+    "names": {
+      "fr": "garde varangienne",
+      "de": "Warägergarde"
+    },
+    "note": "Hand-added. 988 is the presumptive date for the guard's formal institution; the troops may have arrived in winter 987/8 or early 989."
+  },
+  {
+    "id": "gero-cross",
+    "qid": "Q653601",
+    "name": "Gero Cross carved for Cologne",
+    "year": 967,
+    "date": "0967",
+    "circa": true,
+    "slack": 3,
+    "kind": "culture",
+    "region": "Rhineland",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Cologne Cathedral",
+      "qid": "Q4176",
+      "lat": 50.9414,
+      "lon": 6.9583
+    },
+    "people": [
+      "Q561828"
+    ],
+    "themes": [
+      "art",
+      "church"
+    ],
+    "facts": [
+      "It is carved in oak, painted and partly gilded, and taller than a man.",
+      "Unlike earlier images it shows Christ already dead, with slumped head and closed eyes.",
+      "An archbishop commissioned it; it is the oldest large sculpture of the crucified Christ north of the Alps."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Gero Cross (revision 1361391006)",
+        "url": "https://en.wikipedia.org/wiki/Gero_Cross?oldid=1361391006"
+      },
+      {
+        "title": "University of St Andrews, After Empire: Gero Crucifix",
+        "url": "https://arts.st-andrews.ac.uk/after-empire/2019/03/04/gero-crucifix/"
+      }
+    ],
+    "names": {
+      "fr": "Croix de Gero",
+      "de": "Gerokreuz"
+    },
+    "check": {
+      "skip": "Wikidata's 960 predates Gero's time as archbishop (969-976)"
+    },
+    "note": "Hand-added. Wikipedia c. 965-970; St Andrews c. 970s; Gero died 976, the latest possible date."
+  },
+  {
+    "id": "codex-vigilanus",
+    "qid": "Q127959530",
+    "name": "Codex Vigilanus completed at Albelda",
+    "year": 976,
+    "date": "0976",
+    "kind": "culture",
+    "region": "La Rioja",
+    "country": "Spain",
+    "realm": "Kingdom of Pamplona",
+    "place": {
+      "name": "San Martín de Albelda",
+      "qid": "Q7414883",
+      "lat": 42.3537,
+      "lon": -2.4795
+    },
+    "people": [],
+    "themes": [
+      "learning",
+      "law",
+      "art"
+    ],
+    "facts": [
+      "It brings together the canons of the Toledo councils, the Visigothic law code and a life of Mohammed.",
+      "Three monks compiled it, and their portraits appear in it alongside Gothic kings.",
+      "It holds the earliest known Hindu-Arabic numerals in the West, running from nine to one without a zero."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Codex Vigilanus (revision 1385559375)",
+        "url": "https://en.wikipedia.org/wiki/Codex_Vigilanus?oldid=1385559375"
+      },
+      {
+        "title": "History of Information: The Codex Vigilanus",
+        "url": "https://historyofinformation.com/detail.php?id=2220"
+      }
+    ],
+    "check": {
+      "skip": "Wikidata gives only the century"
+    },
+    "note": "Hand-added. First compiled 881, updated and finished 976."
+  },
+  {
+    "id": "bishopric-prague-founded",
+    "qid": "Q46082",
+    "name": "Bishopric of Prague founded",
+    "year": 973,
+    "date": "0973",
+    "kind": "founding",
+    "region": "Bohemia",
+    "country": "Czech Republic",
+    "realm": "Duchy of Bohemia",
+    "place": {
+      "name": "Prague",
+      "qid": "Q1085",
+      "lat": 50.0875,
+      "lon": 14.4214
+    },
+    "people": [
+      "Q456174",
+      "Q43915",
+      "Q150512",
+      "Q325292"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Its first bishop, Thietmar, was a Saxon who knew the Slavic language.",
+      "The new see was placed under the Archbishop of Mainz rather than Regensburg's Bavarian church.",
+      "Duke Boleslaus II and the emperors Otto I and Otto II together set up one bishopric for all of Bohemia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Archdiocese of Prague (revision 1380580119)",
+        "url": "https://en.wikipedia.org/wiki/Archdiocese_of_Prague?oldid=1380580119"
+      },
+      {
+        "title": "Britannica: Prague, History",
+        "url": "https://www.britannica.com/place/Prague/History"
+      }
+    ],
+    "names": {
+      "fr": "archidiocèse de Prague",
+      "de": "Erzbistum Prag"
+    },
+    "note": "Hand-added. The fact on Thietmar is from Britannica."
+  },
+  {
+    "id": "bishopric-poznan-founded",
+    "qid": "Q690311",
+    "name": "First bishop of Poland appointed at Poznań",
+    "year": 968,
+    "date": "0968",
+    "kind": "founding",
+    "region": "Greater Poland",
+    "country": "Poland",
+    "realm": "Civitas Schinesghe",
+    "place": {
+      "name": "Poznań",
+      "qid": "Q268",
+      "lat": 52.4083,
+      "lon": 16.9336
+    },
+    "people": [
+      "Q531063",
+      "Q53435"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Its first bishop, Jordan, was a foreigner, probably from Italy or the Rhineland.",
+      "He was most likely a missionary bishop answering directly to the pope.",
+      "It came two years after Mieszko I's baptism, and Jordan may have come with his Christian bride Doubravka."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Jordan (bishop of Poland) (revision 1285565048)",
+        "url": "https://en.wikipedia.org/wiki/Jordan_(bishop_of_Poland)?oldid=1285565048"
+      },
+      {
+        "title": "Polish Bishops' Conference: 1050th anniversary of the first bishopric in Poland",
+        "url": "https://episkopat.pl/doc/180648.celebrations-in-poznan-of-the-1050th-anniversary-of-the-first-bishopric-in-poland"
+      }
+    ],
+    "names": {
+      "fr": "archidiocèse de Poznań",
+      "de": "Erzbistum Posen"
+    },
+    "check": {
+      "skip": "Wikidata dates the modern archdiocese"
+    },
+    "note": "Hand-added. Polish and Czech annals give 968; some historians follow Thietmar of Merseburg and move it a year or two earlier."
+  },
+  {
+    "id": "ibn-fadlan-volga",
+    "qid": "Q200947",
+    "name": "Ibn Fadlan's embassy reaches the Volga Bulgars",
+    "year": 922,
+    "date": "0922-05-12",
+    "kind": "exploration",
+    "region": "Volga",
+    "country": "Russia",
+    "realm": "Volga Bulgaria",
+    "place": {
+      "name": "Bolghar",
+      "qid": "Q2486263",
+      "lat": 54.9774,
+      "lon": 49.0543
+    },
+    "people": [
+      "Q200947"
+    ],
+    "themes": [
+      "exploration",
+      "church"
+    ],
+    "facts": [
+      "His account inspired Michael Crichton's novel Eaters of the Dead.",
+      "He watched a Viking ship burial among the Rus' traders on the river and described it in detail.",
+      "Sent from Baghdad by the caliph to teach Islamic law to the Bulgars, he was scolded for not bringing the promised money for a fort."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ahmad ibn Fadlan (revision 1383629563)",
+        "url": "https://en.wikipedia.org/wiki/Ahmad_ibn_Fadlan?oldid=1383629563"
+      },
+      {
+        "title": "Encyclopaedia Iranica: Ebn Fażlān",
+        "url": "https://www.iranicaonline.org/?p=5044"
+      }
+    ],
+    "names": {
+      "fr": "Ibn Fadlân",
+      "de": "Ibn Fadlān"
+    },
+    "check": {
+      "skip": "the item is the person"
+    },
+    "note": "Hand-added. Left Baghdad 21 June 921, reached the Bulgar capital 12 May 922; the arrival is the event."
+  },
+  {
+    "id": "pannonhalma-founded",
+    "qid": "Q936285",
+    "name": "Pannonhalma Abbey founded",
+    "year": 996,
+    "date": "0996",
+    "kind": "founding",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Principality of Hungary",
+    "place": {
+      "name": "Pannonhalma",
+      "qid": "Q650015",
+      "lat": 47.5528,
+      "lon": 17.7611
+    },
+    "people": [
+      "Q298298",
+      "Q544145"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "It stands on the hill where Saint Martin of Tours was believed to have been born.",
+      "Its library still keeps the oldest surviving document with Hungarian words in it.",
+      "Prince Géza settled the first Benedictines in Hungary there; his son Stephen gave it estates."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pannonhalma Archabbey (revision 1371656452)",
+        "url": "https://en.wikipedia.org/wiki/Pannonhalma_Archabbey?oldid=1371656452"
+      },
+      {
+        "title": "UNESCO World Heritage: Millenary Benedictine Abbey of Pannonhalma",
+        "url": "https://whc.unesco.org/en/list/758"
+      }
+    ],
+    "names": {
+      "fr": "abbaye de Pannonhalma",
+      "de": "Territorialabtei Pannonhalma"
+    },
+    "check": {
+      "skip": "Wikidata gives only the century"
+    },
+    "note": "Hand-added. Britannica says 969, apparently a slip for 996."
+  },
+  {
+    "id": "brevnov-founded",
+    "qid": "Q959499",
+    "name": "Břevnov Monastery founded",
+    "year": 993,
+    "date": "0993",
+    "kind": "founding",
+    "region": "Bohemia",
+    "country": "Czech Republic",
+    "realm": "Duchy of Bohemia",
+    "place": {
+      "name": "Břevnov, Prague",
+      "qid": "Q959499",
+      "lat": 50.0844,
+      "lon": 14.3569
+    },
+    "people": [
+      "Q243427",
+      "Q456174"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "It has the oldest tradition of beer brewing in the Czech lands.",
+      "Its founder soon quarrelled with the ruler and left Bohemia the next year.",
+      "Bishop Adalbert of Prague founded the first Benedictine monastery for men in Bohemia, with Duke Boleslaus II."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Břevnov Monastery (revision 1324699471)",
+        "url": "https://en.wikipedia.org/wiki/B%C5%99evnov_Monastery?oldid=1324699471"
+      },
+      {
+        "title": "Prague City Tourism: Břevnov Monastery",
+        "url": "https://www.prague.eu/en/object/places/288/brevnov-monastery-brevnovsky-klaster"
+      }
+    ],
+    "names": {
+      "fr": "monastère de Břevnov",
+      "de": "Stift Břevnov"
+    },
+    "note": "Hand-added."
+  },
+  {
+    "id": "church-tithes-completed",
+    "qid": "Q618562",
+    "name": "Church of the Tithes completed in Kiev",
+    "year": 996,
+    "date": "0996",
+    "kind": "building",
+    "region": "Rus'",
+    "country": "Ukraine",
+    "realm": "Kievan Rus'",
+    "place": {
+      "name": "Kyiv",
+      "qid": "Q1899",
+      "lat": 50.4578,
+      "lon": 30.5175
+    },
+    "people": [
+      "Q14974",
+      "Q2042216"
+    ],
+    "themes": [
+      "church",
+      "architecture"
+    ],
+    "facts": [
+      "It stood where a Varangian and his son had been martyred.",
+      "The prince's grandmother Olga was reburied in it, and he and his Byzantine wife Anna were later buried there too.",
+      "Vladimir set aside a tenth of his income for the first stone church in his capital."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Church of the Tithes (revision 1372338120)",
+        "url": "https://en.wikipedia.org/wiki/Church_of_the_Tithes?oldid=1372338120"
+      },
+      {
+        "title": "Encyclopedia of Ukraine: Church of the Tithes",
+        "url": "https://www.encyclopediaofukraine.com/pages%5CC%5CH%5CChurchoftheTithes.htm"
+      }
+    ],
+    "names": {
+      "fr": "église de la Dîme",
+      "de": "Zehntkirche"
+    },
+    "note": "Hand-added. Built 989-996; the completion is the event."
+  },
+  {
+    "id": "gerona-beatus",
+    "qid": "Q3825037",
+    "name": "Girona Beatus completed",
+    "year": 975,
+    "date": "0975-07-06",
+    "kind": "culture",
+    "region": "León",
+    "country": "Spain",
+    "realm": "Kingdom of León",
+    "place": {
+      "name": "Tábara",
+      "qid": "Q1752406",
+      "lat": 41.8261,
+      "lon": -5.9589
+    },
+    "people": [
+      "Q2683647",
+      "Q99390228"
+    ],
+    "themes": [
+      "art",
+      "church"
+    ],
+    "facts": [
+      "It pairs a commentary on the Apocalypse with Jerome's commentary on the Book of Daniel.",
+      "Some horsemen's robes and bridles in its pictures betray Islamic influence.",
+      "Its painters signed it, among them Ende, 'woman painter and servant of God'."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Gerona Beatus (revision 1385983404)",
+        "url": "https://en.wikipedia.org/wiki/Gerona_Beatus?oldid=1385983404"
+      },
+      {
+        "title": "Princeton Index of Medieval Art: Girona Beatus",
+        "url": "https://ima.princeton.edu/digital-image-collections/view/46961"
+      }
+    ],
+    "names": {
+      "fr": "Beatus de Gérone"
+    },
+    "note": "Hand-added. Colophon: finished 6 July 975, most probably at Tábara; now in Girona Cathedral."
+  },
+  {
+    "id": "dagome-iudex",
+    "qid": "Q901164",
+    "name": "Mieszko I places his land under the Holy See (Dagome iudex)",
+    "year": 991,
+    "date": "0991",
+    "circa": true,
+    "slack": 1,
+    "kind": "law",
+    "region": "Poland",
+    "country": "Poland",
+    "realm": "Civitas Schinesghe",
+    "place": {
+      "name": "Gniezno",
+      "qid": "Q51432",
+      "lat": 52.5333,
+      "lon": 17.6
+    },
+    "people": [
+      "Q53435",
+      "Q289511"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "It survives only as a summary found in a papal register.",
+      "It sets the borders of the 'Gniezno state' from the Baltic to Kraków and the Oder.",
+      "It never names Poland: the land is given to the pope by 'Dagome' and his wife Ote and their sons."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Dagome iudex (revision 1385559385)",
+        "url": "https://en.wikipedia.org/wiki/Dagome_iudex?oldid=1385559385"
+      },
+      {
+        "title": "Gerard Labuda, on the Dagome iudex (Wielkopolska Digital Library)",
+        "url": "https://www.wbc.poznan.pl//Content/383044/469320.pdf"
+      }
+    ],
+    "names": {
+      "fr": "Dagome Iudex",
+      "de": "Dagome Iudex"
+    },
+    "note": "Hand-added. Usually dated 991 or 991/2. Place is the capital the document names."
+  },
+  {
+    "id": "treaty-bonn",
+    "qid": "Q468792",
+    "name": "Treaty of Bonn",
+    "year": 921,
+    "date": "0921-11-07",
+    "kind": "treaty",
+    "region": "Rhineland",
+    "country": "Germany",
+    "realm": "East Francia",
+    "place": {
+      "name": "Bonn",
+      "qid": "Q586",
+      "lat": 50.7353,
+      "lon": 7.1022
+    },
+    "people": [
+      "Q187519",
+      "Q150620"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "The pact did not hold: within two years one king had allied with the other's usurping rival.",
+      "Each recognised the other as king, one of the East Franks and one of the West.",
+      "Charles the Simple and Henry the Fowler sealed it on a ship anchored mid-Rhine, their border."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Bonn (revision 1233107407)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Bonn?oldid=1233107407"
+      },
+      {
+        "title": "City of Bonn: Timeline of Bonn history",
+        "url": "https://bonn.de/themen-entdecken/bildung-lernen/zeittafel.php?loc=en"
+      }
+    ],
+    "names": {
+      "fr": "traité de Bonn",
+      "de": "Vertrag von Bonn 921"
+    },
+    "check": {
+      "skip": "Wikidata has no date"
+    },
+    "note": "Hand-added."
+  },
+  {
+    "id": "cordoba-mihrab",
+    "qid": "Q33200",
+    "name": "Al-Hakam II's mihrab at the Great Mosque of Córdoba completed",
+    "year": 965,
+    "date": "0965-11",
+    "kind": "building",
+    "region": "al-Andalus",
+    "country": "Spain",
+    "realm": "Caliphate of Córdoba",
+    "place": {
+      "name": "Mosque–Cathedral of Córdoba",
+      "qid": "Q33200",
+      "lat": 37.8789,
+      "lon": -4.7793
+    },
+    "people": [
+      "Q284531",
+      "Q41625"
+    ],
+    "themes": [
+      "architecture",
+      "church",
+      "art"
+    ],
+    "facts": [
+      "The emperor in Constantinople sent a master mosaicist and a gift of tesserae.",
+      "A set of unique interlacing multifoil arches marks off the ruler's prayer space in front of it.",
+      "The caliph's southern extension of the prayer hall ended in this niche, covered in Byzantine-style gold mosaics."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Mosque–Cathedral of Córdoba (revision 1387058576)",
+        "url": "https://en.wikipedia.org/wiki/Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba?oldid=1387058576"
+      },
+      {
+        "title": "Arte en Córdoba: Al-Hakam II, the second expansion",
+        "url": "https://www.artencordoba.com/en/mosque-cordoba/the-mosque/second-extension-abd-al-hakam-ii/"
+      }
+    ],
+    "names": {
+      "fr": "mosquée-cathédrale de Cordoue",
+      "de": "Mezquita-Catedral"
+    },
+    "check": {
+      "skip": "Wikidata dates the first mosque (786)"
+    },
+    "note": "Hand-added. Domes and mihrab finished November or December 965; the extension ran 961-965."
+  },
+  {
+    "id": "otto-ii-marries-theophanu",
+    "qid": "Q835437",
+    "name": "Otto II marries the Byzantine princess Theophanu",
+    "year": 972,
+    "date": "0972-04-14",
+    "kind": "other",
+    "region": "Rome",
+    "country": "Vatican City",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Old St. Peter's Basilica, Rome",
+      "qid": "Q810126",
+      "lat": 41.9022,
+      "lon": 12.4533
+    },
+    "people": [
+      "Q150512",
+      "Q464081",
+      "Q181952"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Her dower charter, a scroll on purple-dyed parchment, survives in Wolfenbüttel.",
+      "The groom's father had first hoped for a daughter of a dead emperor, Romanos II.",
+      "The pope married them at St Peter's, marking Byzantium's recognition of the Ottonian empire."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Marriage Charter of Empress Theophanu (revision 1388244613)",
+        "url": "https://en.wikipedia.org/wiki/Marriage_Charter_of_Empress_Theophanu?oldid=1388244613"
+      },
+      {
+        "title": "Hérodote.net: almanach",
+        "url": "https://www.herodote.net/almanach-ID-715.php"
+      }
+    ],
+    "names": {
+      "fr": "Acte de mariage de l'impératrice Théophano",
+      "de": "Heiratsurkunde der Kaiserin Theophanu"
+    },
+    "check": {
+      "skip": "the item is the charter; Wikidata has no date"
+    },
+    "note": "Hand-added."
+  },
+  {
+    "id": "hagia-sophia-earthquake",
+    "qid": "Q12506",
+    "name": "Earthquake brings down part of Hagia Sophia's dome",
+    "year": 989,
+    "date": "0989",
+    "slack": 1,
+    "kind": "disaster",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Hagia Sophia, Constantinople",
+      "qid": "Q12506",
+      "lat": 41.0083,
+      "lon": 28.98
+    },
+    "people": [
+      "Q29761",
+      "Q41833"
+    ],
+    "themes": [
+      "disaster",
+      "architecture"
+    ],
+    "facts": [
+      "The repairs took until about five years later to finish.",
+      "The repaired church was said to be more handsome than before.",
+      "An Armenian architect, Trdat, builder of the cathedral at Ani, was summoned to rebuild it."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Trdat (architect) (revision 1362107050)",
+        "url": "https://en.wikipedia.org/wiki/Trdat_(architect)?oldid=1362107050"
+      },
+      {
+        "title": "World History Encyclopedia: Trdat the Architect",
+        "url": "https://www.worldhistory.org/Trdat_the_Architect/"
+      }
+    ],
+    "names": {
+      "fr": "Sainte-Sophie",
+      "de": "Hagia Sophia"
+    },
+    "check": {
+      "skip": "the item is the building"
+    },
+    "note": "Hand-added. Wikipedia 989 (October); World History Encyclopedia says 988."
+  },
+  {
+    "id": "einsiedeln-founded",
+    "qid": "Q125072234",
+    "name": "Einsiedeln Abbey founded",
+    "year": 934,
+    "date": "0934",
+    "kind": "founding",
+    "region": "Swabia",
+    "country": "Switzerland",
+    "realm": "Duchy of Swabia",
+    "place": {
+      "name": "Einsiedeln",
+      "qid": "Q68950",
+      "lat": 47.1267,
+      "lon": 8.7514
+    },
+    "people": [
+      "Q179195"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Legend says Christ himself came down to consecrate its church.",
+      "Its Black Madonna still draws hundreds of thousands of pilgrims a year.",
+      "Eberhard of Strasbourg built it at the forest hermitage of Meinrad, a monk murdered by robbers."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Einsiedeln Abbey (revision 1375419804)",
+        "url": "https://en.wikipedia.org/wiki/Einsiedeln_Abbey?oldid=1375419804"
+      },
+      {
+        "title": "Historisches Lexikon der Schweiz: Einsiedeln (Kloster)",
+        "url": "https://hls-dhs-dss.ch/de/articles/011491"
+      }
+    ],
+    "names": {
+      "fr": "abbaye d'Einsiedeln",
+      "de": "Benediktinerabtei Einsiedeln"
+    },
+    "check": {
+      "skip": "Wikidata gives only the century"
+    },
+    "note": "Hand-added. World History Encyclopedia gives 935 in one article."
+  }
+]

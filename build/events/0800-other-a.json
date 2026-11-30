@@ -1,0 +1,1150 @@
+[
+  {
+    "id": "relics-saint-mark-venice",
+    "qid": "Q172988",
+    "cid": "Q172988-building",
+    "name": "Saint Mark's relics reach Venice",
+    "year": 828,
+    "date": "0828",
+    "circa": true,
+    "slack": 1,
+    "kind": "building",
+    "region": "Venice",
+    "country": "Italy",
+    "realm": "Duchy of Venice",
+    "place": {
+      "name": "Venice",
+      "qid": "Q641",
+      "lat": 45.4397,
+      "lon": 12.3319
+    },
+    "people": [
+      "Q367311"
+    ],
+    "themes": [
+      "church",
+      "architecture"
+    ],
+    "facts": [
+      "The oldest surviving written account of the deed was set down long afterwards, so much of the story may be legend.",
+      "Two Venetian merchants are said to have carried the body of an evangelist out of Alexandria in Egypt.",
+      "The dying doge Giustiniano Participazio left orders in his will for a church to house the relics of Saint Mark, the city's new patron."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: St Mark's Basilica (revision 1387071884)",
+        "url": "https://en.wikipedia.org/wiki/St_Mark's_Basilica?oldid=1387071884"
+      },
+      {
+        "title": "Fitzwilliam Museum: The relics of St Mark",
+        "url": "https://fitzmuseum.cam.ac.uk/objects-and-artworks/highlights/context/stories-and-histories/the-relics-of-st-mark"
+      }
+    ],
+    "names": {
+      "fr": "basilique Saint-Marc",
+      "de": "Markusdom"
+    },
+    "note": "Wikipedia gives the translation of the relics as 828/829; the first church was finished by 836. Wikidata dates the basilica to 828."
+  },
+  {
+    "id": "cadaver-synod",
+    "qid": "Q1414811",
+    "cid": "Q1414811-other",
+    "name": "Cadaver Synod",
+    "year": 897,
+    "date": "0897-01",
+    "kind": "council",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Archbasilica of St. John Lateran, Rome",
+      "qid": "Q84090",
+      "lat": 41.8859,
+      "lon": 12.5062
+    },
+    "people": [
+      "Q238947",
+      "Q170499"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "A deacon was appointed to answer the charges on behalf of the defendant, who had been dead for months.",
+      "The accused was found guilty, stripped of his vestments, lost the three blessing fingers of his right hand, and was later thrown into the Tiber.",
+      "Pope Stephen VI had his predecessor's predecessor, Formosus, dug up and propped on a throne to stand trial."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cadaver Synod (revision 1388085694)",
+        "url": "https://en.wikipedia.org/wiki/Cadaver_Synod?oldid=1388085694"
+      },
+      {
+        "title": "National Geographic: The Vatican put a dead pope on trial",
+        "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/vatican-dead-pope-on-trial"
+      }
+    ],
+    "names": {
+      "fr": "concile cadavérique",
+      "de": "Leichensynode"
+    },
+    "note": "Wikipedia: 'probably around January 897'. Placed at the Lateran basilica (the worklist had the Lateran Palace next door)."
+  },
+  {
+    "id": "anglo-saxon-chronicle-compiled",
+    "qid": "Q212746",
+    "cid": "Q212746-culture",
+    "name": "Anglo-Saxon Chronicle is compiled",
+    "year": 892,
+    "date": "0892",
+    "circa": true,
+    "slack": 2,
+    "kind": "culture",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q83476"
+    ],
+    "themes": [
+      "learning",
+      "monarchy"
+    ],
+    "facts": [
+      "Its earliest entry is for Julius Caesar's invasions of Britain; one copy was still being added to under the Normans.",
+      "Copies of one original were sent to monasteries around England, which kept them up independently.",
+      "The lost first version, written in Old English, was produced in the scholarly circle around King Alfred the Great."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Anglo-Saxon Chronicle (revision 1388343312)",
+        "url": "https://en.wikipedia.org/wiki/Anglo-Saxon_Chronicle?oldid=1388343312"
+      },
+      {
+        "title": "Britannica: Alfred, king of Wessex",
+        "url": "https://www.britannica.com/biography/Alfred-king-of-Wessex"
+      }
+    ],
+    "names": {
+      "fr": "Chronique anglo-saxonne",
+      "de": "Angelsächsische Chronik"
+    },
+    "note": "Wikipedia dates the Common Stock to around 893 (Asser used it that year); the oldest copy's first scribe stops in late 891. Britannica says compilation began c. 890. Written as c. 892, Wikidata's year. Placed at Winchester, where the oldest manuscript was begun."
+  },
+  {
+    "id": "oaths-of-strasbourg",
+    "qid": "Q157082",
+    "cid": "Q157082-other",
+    "name": "Oaths of Strasbourg",
+    "year": 842,
+    "date": "0842-02-14",
+    "kind": "treaty",
+    "region": "Alsace",
+    "country": "France",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Strasbourg",
+      "qid": "Q6602",
+      "lat": 48.5733,
+      "lon": 7.7522
+    },
+    "people": [
+      "Q71231",
+      "Q152463",
+      "Q150735"
+    ],
+    "themes": [
+      "monarchy",
+      "learning"
+    ],
+    "facts": [
+      "The text survives because the historian Nithard, a cousin of one of the swearers, copied it into his account of the family quarrels.",
+      "Each king swore in the other's language so that his brother's soldiers could understand him.",
+      "Charles the Bald and Louis the German allied against their elder brother Lothair; the French part is the oldest deliberate text in a Romance language."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Oaths of Strasbourg (revision 1378333873)",
+        "url": "https://en.wikipedia.org/wiki/Oaths_of_Strasbourg?oldid=1378333873"
+      },
+      {
+        "title": "Britannica: Oath of Strasbourg",
+        "url": "https://www.britannica.com/topic/Oath-of-Strasbourg"
+      }
+    ],
+    "names": {
+      "fr": "Serments de Strasbourg",
+      "de": "Straßburger Eide"
+    }
+  },
+  {
+    "id": "plan-of-saint-gall",
+    "qid": "Q426702",
+    "cid": "Q426702-culture",
+    "name": "Plan of Saint Gall is drawn",
+    "year": 825,
+    "date": "0825",
+    "circa": true,
+    "slack": 5,
+    "kind": "culture",
+    "region": "Swabia",
+    "country": "Germany",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Reichenau Abbey",
+      "qid": "Q156439",
+      "lat": 47.6931,
+      "lon": 9.0631
+    },
+    "people": [
+      "Q1540559"
+    ],
+    "themes": [
+      "architecture",
+      "church",
+      "art"
+    ],
+    "facts": [
+      "It was made of five pieces of parchment sewn together, and its back was later reused for a Life of Saint Martin.",
+      "It is the only major architectural drawing to survive from the fall of Rome until the High Middle Ages.",
+      "The never-built design for a whole Benedictine monastery, brewery and bloodletting house included, was dedicated to the abbot Gozbert."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Plan of Saint Gall (revision 1386012287)",
+        "url": "https://en.wikipedia.org/wiki/Plan_of_Saint_Gall?oldid=1386012287"
+      },
+      {
+        "title": "History of Information: The Plan of St. Gall",
+        "url": "https://historyofinformation.com/detail.php?id=205"
+      }
+    ],
+    "names": {
+      "fr": "Plan de Saint-Gall",
+      "de": "St. Galler Klosterplan"
+    },
+    "note": "Wikipedia dates it 820–830; other sources say about 820. Placed at Reichenau, where its scribes worked (the worklist had the canton of St. Gallen, where it is kept)."
+  },
+  {
+    "id": "baptism-boris-bulgaria",
+    "qid": "Q1281955",
+    "cid": "Q1281955-other",
+    "name": "Baptism of Boris I of Bulgaria",
+    "year": 864,
+    "date": "0864",
+    "kind": "religion",
+    "region": "Bulgaria",
+    "country": "Bulgaria",
+    "realm": "First Bulgarian Empire",
+    "place": {
+      "name": "Pliska",
+      "qid": "Q318889",
+      "lat": 43.362,
+      "lon": 27.1254
+    },
+    "people": [
+      "Q311057"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "The khan took the Christian name Michael, after the reigning Byzantine emperor.",
+      "Rome and Constantinople both courted the realm, and its ruler had first hinted to Louis the German that he would accept the western rite.",
+      "A mission sent by the Patriarch Photios converted Khan Boris, his family and his nobles at Pliska."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Christianization of Bulgaria (revision 1387698689)",
+        "url": "https://en.wikipedia.org/wiki/Christianization_of_Bulgaria?oldid=1387698689"
+      },
+      {
+        "title": "Britannica: Boris I",
+        "url": "https://www.britannica.com/biography/Boris-I"
+      }
+    ],
+    "names": {
+      "fr": "Christianisation de la Bulgarie",
+      "de": "Christianisierung Bulgariens"
+    },
+    "note": "Wikipedia: late autumn 864. The worklist row is the whole Christianization; written as the baptism, which Wikidata dates 864."
+  },
+  {
+    "id": "arab-raid-rome",
+    "qid": "Q979633",
+    "cid": "Q979633-other",
+    "name": "Arab raid on Rome",
+    "year": 846,
+    "date": "0846",
+    "kind": "other",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Old St. Peter's Basilica, Rome",
+      "qid": "Q810126",
+      "lat": 41.9022,
+      "lon": 12.4533
+    },
+    "people": [],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "The raiders landed at Ostia and Porto and followed the Tiber inland.",
+      "They could not get inside the Aurelian Walls, but plundered the rich shrines that stood outside them.",
+      "The sack of Old St Peter's and St Paul's Outside the Walls led Pope Leo IV to wall in the Vatican hill."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Arab raid on Rome (revision 1388549378)",
+        "url": "https://en.wikipedia.org/wiki/Arab_raid_on_Rome?oldid=1388549378"
+      },
+      {
+        "title": "Fordham Medieval Sourcebook: Annals of Xanten",
+        "url": "https://sourcebooks.web.fordham.edu/source/xanten1.asp"
+      }
+    ],
+    "names": {
+      "fr": "sac de Rome"
+    }
+  },
+  {
+    "id": "book-of-kells",
+    "qid": "Q204221",
+    "name": "Book of Kells is made",
+    "year": 800,
+    "date": "0800",
+    "circa": true,
+    "slack": 5,
+    "kind": "culture",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Kingdom of Meath",
+    "place": {
+      "name": "Abbey of Kells",
+      "qid": "Q2363280",
+      "lat": 53.7262,
+      "lon": -6.8791
+    },
+    "people": [],
+    "themes": [
+      "art",
+      "church"
+    ],
+    "facts": [
+      "Thieves once tore it from its jewelled cover; it was found months later buried under a sod.",
+      "It was probably begun by Columban monks on Iona and carried to a new house in Ireland away from Viking raids.",
+      "This illuminated Latin Gospel book, now at Trinity College Dublin, is the pinnacle of Insular art."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Book of Kells (revision 1384742354)",
+        "url": "https://en.wikipedia.org/wiki/Book_of_Kells?oldid=1384742354"
+      },
+      {
+        "title": "Trinity College Dublin Library: Book of Kells",
+        "url": "https://www.tcd.ie/library/research-collections/book-of-kells.php"
+      }
+    ],
+    "names": {
+      "fr": "Livre de Kells",
+      "de": "Book of Kells"
+    },
+    "check": {
+      "prop": "P571"
+    },
+    "note": "Wikipedia: believed created c. 800; origin disputed between Iona and Kells. Wikidata P577 900 is not a creation date."
+  },
+  {
+    "id": "ordinatio-imperii",
+    "qid": "Q43974",
+    "name": "Ordinatio imperii",
+    "year": 817,
+    "date": "0817-07",
+    "kind": "law",
+    "region": "Francia",
+    "country": "Germany",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Aachen",
+      "qid": "Q1017",
+      "lat": 50.7762,
+      "lon": 6.0838
+    },
+    "people": [
+      "Q43974",
+      "Q150735"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "It was drawn up after a wooden gallery collapsed under the emperor and his court on Maundy Thursday, killing many.",
+      "Its effect on Bernard of Italy pushed him to plot rebellion, which ended with his blinding and death.",
+      "Louis the Pious named his eldest son Lothair sole heir to the empire, with his brothers as dependent kings."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis the Pious (revision 1387602192)",
+        "url": "https://en.wikipedia.org/wiki/Louis_the_Pious?oldid=1387602192"
+      },
+      {
+        "title": "Britannica: Ordinatio imperii",
+        "url": "https://www.britannica.com/topic/Ordinatio-imperii"
+      }
+    ],
+    "check": {
+      "skip": "qid is Louis the Pious; the decree has no Wikidata item"
+    },
+    "note": "Wikipedia: issued three months after the 9 April 817 collapse, so July 817."
+  },
+  {
+    "id": "synod-aachen-monastic-reform",
+    "qid": "Q2376096",
+    "name": "Synod of Aachen reforms the monasteries",
+    "year": 816,
+    "date": "0816-08",
+    "kind": "council",
+    "region": "Francia",
+    "country": "Germany",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Aachen",
+      "qid": "Q1017",
+      "lat": 50.7762,
+      "lon": 6.0838
+    },
+    "people": [
+      "Q712214",
+      "Q43974"
+    ],
+    "themes": [
+      "church",
+      "law"
+    ],
+    "facts": [
+      "The emperor himself sat in on the debates in his palace, and even intervened.",
+      "It set canons apart from monks and gave them a separate rule of their own.",
+      "Guided by Benedict of Aniane, it made the Rule of Saint Benedict the norm for every monastery and nunnery in the Frankish realm."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Synods of Aachen (816–819) (revision 1383735391)",
+        "url": "https://en.wikipedia.org/wiki/Synods_of_Aachen_(816%E2%80%93819)?oldid=1383735391"
+      },
+      {
+        "title": "Encyclopedia.com: Benedict of Aniane, St.",
+        "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benedict-aniane-st"
+      }
+    ],
+    "names": {
+      "fr": "concile d'Aix-la-Chapelle - 817",
+      "de": "Synoden von Aachen (816–819)"
+    },
+    "check": {
+      "skip": "Wikidata has no date for the synods item"
+    },
+    "note": "The first synod met in August 816; its monastic capitulary was adopted on 10 July 817."
+  },
+  {
+    "id": "council-paris-829",
+    "qid": "Q2992019",
+    "name": "Council of Paris",
+    "year": 829,
+    "date": "0829-06-06",
+    "kind": "council",
+    "region": "Paris",
+    "country": "France",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Paris",
+      "qid": "Q90",
+      "lat": 48.8567,
+      "lon": 2.3522
+    },
+    "people": [
+      "Q1617594",
+      "Q43974"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "It was one of four synods held on the same day across the empire, and the only one whose canons survive.",
+      "The bishops' report, drafted by Jonas of Orléans, said the priestly power in the Church weighed more than the royal.",
+      "Called by Louis the Pious and Lothair, it let the bishops claim the right to judge the king in spiritual matters."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Frankish synods of 829 (revision 1283371800)",
+        "url": "https://en.wikipedia.org/wiki/Frankish_synods_of_829?oldid=1283371800"
+      },
+      {
+        "title": "Catholic Answers Encyclopedia: Jonas of Orléans",
+        "url": "https://www.catholic.com/encyclopedia/jonas-of-orleans"
+      }
+    ],
+    "names": {
+      "fr": "concile de Paris"
+    },
+    "note": "Held on the octave of Pentecost (6 June) 829."
+  },
+  {
+    "id": "vikings-found-dublin",
+    "qid": "Q1761",
+    "name": "Vikings found Dublin",
+    "year": 841,
+    "date": "0841",
+    "kind": "founding",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Kingdom of Dublin",
+    "place": {
+      "name": "Dublin",
+      "qid": "Q1761",
+      "lat": 53.3497,
+      "lon": -6.2603
+    },
+    "people": [],
+    "themes": [
+      "trade",
+      "war"
+    ],
+    "facts": [
+      "The Irish annals note a ship fortress there, and the next year record that the heathens were still in it.",
+      "Its Norse name came from the Irish for a black pool where the Poddle met the Liffey.",
+      "The longphort grew into the longest-lived Norse kingdom in Ireland and a great slave-trading port."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: History of Dublin (revision 1381493758)",
+        "url": "https://en.wikipedia.org/wiki/History_of_Dublin?oldid=1381493758"
+      },
+      {
+        "title": "World History Encyclopedia: The Vikings in Ireland",
+        "url": "https://www.worldhistory.org/article/1162/"
+      }
+    ],
+    "names": {
+      "fr": "Dublin",
+      "de": "Dublin"
+    },
+    "note": "The longphort is first recorded in 841; the Kingdom of Dublin is dated from c. 853. Exact site still debated."
+  },
+  {
+    "id": "leonine-wall-completed",
+    "qid": "Q370350",
+    "name": "Leonine Wall is completed",
+    "year": 852,
+    "date": "0852-06-27",
+    "kind": "building",
+    "region": "Rome",
+    "country": "Vatican City",
+    "realm": "Papal States",
+    "place": {
+      "name": "Leonine City, Rome",
+      "qid": "Q370350",
+      "lat": 41.9031,
+      "lon": 12.4597
+    },
+    "people": [
+      "Q228205"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "Leo III had made a start, but the Romans pulled down what he built and used the stone in their own houses.",
+      "Its round corner tower still crowns the Vatican hill, and the area it enclosed is now the Vatican and the Borgo.",
+      "Pope Leo IV ringed St Peter's with the only extension ever made to Rome's walls, celebrated with a festival."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Leonine City (revision 1368609633)",
+        "url": "https://en.wikipedia.org/wiki/Leonine_City?oldid=1368609633"
+      },
+      {
+        "title": "Catholic Encyclopedia (New Advent): Pope St. Leo IV",
+        "url": "https://www.newadvent.org/cathen/09159a.htm"
+      }
+    ],
+    "names": {
+      "fr": "cité léonine",
+      "de": "Leoninische Mauer"
+    },
+    "check": {
+      "skip": "Wikidata has no date for the Leonine City"
+    },
+    "note": "Built 848–852; a festival marked completion on 27 June 852."
+  },
+  {
+    "id": "edict-of-pitres",
+    "qid": "Q1559370",
+    "name": "Edict of Pîtres",
+    "year": 864,
+    "date": "0864-06-25",
+    "kind": "law",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Pîtres",
+      "qid": "Q1072945",
+      "lat": 49.3194,
+      "lon": 1.2258
+    },
+    "people": [
+      "Q71231"
+    ],
+    "themes": [
+      "law",
+      "war",
+      "trade"
+    ],
+    "facts": [
+      "It cut the number of mints in the kingdom to three and set penalties for counterfeiting.",
+      "Selling horses to the Northmen was made punishable by death.",
+      "Charles the Bald ordered a mounted levy and fortified bridges across rivers to stop Viking longships."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edict of Pîtres (revision 1296429409)",
+        "url": "https://en.wikipedia.org/wiki/Edict_of_P%C3%AEtres?oldid=1296429409"
+      },
+      {
+        "title": "Fordham Medieval Sourcebook: Charles the Bald, Edict of Pistes",
+        "url": "https://sourcebooks.web.fordham.edu/source/864charlesbald-pistes.asp"
+      }
+    ],
+    "names": {
+      "fr": "Édit de Pîtres"
+    },
+    "note": "Wikipedia gives 25 June 864; some sources say 25 July."
+  },
+  {
+    "id": "capitulary-of-quierzy",
+    "qid": "Q670484",
+    "name": "Capitulary of Quierzy",
+    "year": 877,
+    "date": "0877-06-14",
+    "kind": "law",
+    "region": "Picardy",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Quierzy",
+      "qid": "Q176873",
+      "lat": 49.5714,
+      "lon": 3.1442
+    },
+    "people": [
+      "Q71231",
+      "Q182840",
+      "Q712257"
+    ],
+    "themes": [
+      "law",
+      "monarchy"
+    ],
+    "facts": [
+      "The emperor, distrusting his son, banned him from certain palaces and forests and made him swear not to rob his stepmother.",
+      "It was long, though wrongly, read as the law that made noble fiefs hereditary.",
+      "Before leaving for Italy, Charles the Bald left Louis the Stammerer in charge but kept vacant counties for the dead counts' sons."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Capitulary of Quierzy (revision 1344633579)",
+        "url": "https://en.wikipedia.org/wiki/Capitulary_of_Quierzy?oldid=1344633579"
+      },
+      {
+        "title": "Hérodote.net: 16 juin 877, Capitulaire de Quierzy",
+        "url": "https://www.herodote.net/16_juin_877-evenement-8770616.php"
+      }
+    ],
+    "names": {
+      "fr": "Capitulaire de Quierzy",
+      "de": "Kapitular von Quierzy"
+    },
+    "note": "Wikipedia gives 14 June 877; Hérodote gives 16 June."
+  },
+  {
+    "id": "treaty-alfred-guthrum",
+    "qid": "Q1849620",
+    "name": "Treaty of Alfred and Guthrum",
+    "year": 884,
+    "date": "0884",
+    "circa": true,
+    "slack": 5,
+    "kind": "treaty",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "London",
+      "qid": "Q84",
+      "lat": 51.5072,
+      "lon": -0.1275
+    },
+    "people": [
+      "Q83476",
+      "Q462987"
+    ],
+    "themes": [
+      "monarchy",
+      "law",
+      "trade"
+    ],
+    "facts": [
+      "It set the same blood price for a slain Englishman and a slain Dane.",
+      "The frontier ran up the Thames, the Lea, to Bedford, and up the Ouse to Watling Street.",
+      "Alfred of Wessex and the Viking king of East Anglia fixed their border and the terms of peaceful trade."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Alfred and Guthrum (revision 1363623003)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Alfred_and_Guthrum?oldid=1363623003"
+      },
+      {
+        "title": "Fordham Medieval Sourcebook: Alfred and Guthrum's Peace",
+        "url": "https://sourcebooks.web.fordham.edu/Halsall/source/guthrum.asp"
+      }
+    ],
+    "names": {
+      "fr": "traité entre Alfred et Guthrum",
+      "de": "Vertrag von Alfred und Guthrum"
+    },
+    "check": {
+      "skip": "Wikidata has no date; the treaty falls between 878 and Guthrum's death in 890"
+    },
+    "note": "Date unknown: after Wedmore (878) and before 890. Historians suggest 878, 879 or 886; written c. 884 with slack 5. Place is nominal: no place is recorded; London is on the border it drew."
+  },
+  {
+    "id": "alfred-restores-london",
+    "qid": "Q83476",
+    "name": "Alfred restores London",
+    "year": 886,
+    "date": "0886",
+    "kind": "founding",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "London",
+      "qid": "Q84",
+      "lat": 51.5072,
+      "lon": -0.1275
+    },
+    "people": [
+      "Q83476",
+      "Q272209"
+    ],
+    "themes": [
+      "monarchy",
+      "architecture"
+    ],
+    "facts": [
+      "The old Saxon trading town to the west was abandoned for a new burh inside the Roman walls.",
+      "Alfred entrusted the city to Æthelred of Mercia, who married his daughter Æthelflæd.",
+      "After it, Alfred began to style himself King of the Anglo-Saxons."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alfred the Great (revision 1379500950)",
+        "url": "https://en.wikipedia.org/wiki/Alfred_the_Great?oldid=1379500950"
+      },
+      {
+        "title": "London Museum: Vikings in London",
+        "url": "https://www.londonmuseum.org.uk/collections/london-stories/vikings/"
+      }
+    ],
+    "check": {
+      "skip": "qid is Alfred; Wikidata has no item for the restoration of London"
+    },
+    "note": "The Anglo-Saxon Chronicle records the occupation under 886; Alfred may have controlled the city some years earlier."
+  },
+  {
+    "id": "asser-life-of-alfred",
+    "qid": "Q428905",
+    "name": "Asser writes his Life of King Alfred",
+    "year": 893,
+    "date": "0893",
+    "kind": "culture",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q428905",
+      "Q83476"
+    ],
+    "themes": [
+      "learning",
+      "monarchy"
+    ],
+    "facts": [
+      "Its only manuscript burned in the Cotton library fire; the text is rebuilt from earlier transcriptions.",
+      "A later antiquary slipped into it the false story that the king founded the University of Oxford.",
+      "A Welsh monk from St David's, recruited to the king's court, wrote the main source for the life of Alfred the Great."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Asser (revision 1385558823)",
+        "url": "https://en.wikipedia.org/wiki/Asser?oldid=1385558823"
+      },
+      {
+        "title": "Britannica: Life of King Alfred",
+        "url": "https://britannica.com/topic/Life-of-King-Alfred"
+      }
+    ],
+    "names": {
+      "fr": "Asser",
+      "de": "Asser"
+    },
+    "check": {
+      "skip": "qid is Asser; Wikidata has no dated item for the Life"
+    },
+    "note": "Dated from Asser's mention of the king's age. Place is nominal: Alfred's court, at Winchester."
+  },
+  {
+    "id": "doom-book-alfred",
+    "qid": "Q1241793",
+    "name": "Alfred issues his law code",
+    "year": 893,
+    "date": "0893",
+    "circa": true,
+    "slack": 3,
+    "kind": "law",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q83476"
+    ],
+    "themes": [
+      "law",
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "One clause says that if a man kills another by letting a tree fall on him, the tree goes to the dead man's kin.",
+      "Its long prologue opens with a version of the Ten Commandments and rules from the law of Moses.",
+      "Alfred the Great gathered the older codes of Æthelberht of Kent, Ine of Wessex and Offa of Mercia into his Doom Book."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Doom book (revision 1378826215)",
+        "url": "https://en.wikipedia.org/wiki/Doom_book?oldid=1378826215"
+      },
+      {
+        "title": "Historical Society of the New York Courts: The Anglo-Saxon Dooms, Part 2: Kingdom of Wessex",
+        "url": "https://history.nycourts.gov/emergence-of-the-common-law-part-2-kingdom-of-wessex/"
+      }
+    ],
+    "check": {
+      "skip": "Wikidata has no date for the Doom book"
+    },
+    "note": "Wikipedia: c. 893; other sources say late in Alfred's reign. Place nominal (Winchester)."
+  },
+  {
+    "id": "alfred-pastoral-care",
+    "qid": "Q743813",
+    "name": "Alfred translates Gregory's Pastoral Care",
+    "year": 891,
+    "date": "0891",
+    "circa": true,
+    "slack": 4,
+    "kind": "culture",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q83476",
+      "Q428905"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "The king meant every bishop in his kingdom to receive a copy, for the sake of poorly educated clergy.",
+      "Its surviving copy at the Bodleian is claimed as the oldest book written in English.",
+      "Helped by Asser, Alfred the Great put Pope Gregory's guide for pastors into Old English, with a famous preface on learning."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pastoral Care (revision 1384741688)",
+        "url": "https://en.wikipedia.org/wiki/Pastoral_Care?oldid=1384741688"
+      },
+      {
+        "title": "Bodleian Library, Medieval Manuscripts: MS. Hatton 20",
+        "url": "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_6052"
+      }
+    ],
+    "check": {
+      "skip": "qid is Gregory's original (c. 590); Alfred's translation has no dated item"
+    },
+    "note": "The Bodleian dates its copy (Hatton 20) to 890–897, probably Winchester; the translation is dated to the early 890s."
+  },
+  {
+    "id": "council-tours-813",
+    "qid": "Q5176527",
+    "name": "Council of Tours orders sermons in the vernacular",
+    "year": 813,
+    "date": "0813",
+    "kind": "council",
+    "region": "Touraine",
+    "country": "France",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Tours",
+      "qid": "Q288",
+      "lat": 47.3928,
+      "lon": 0.6883
+    },
+    "people": [],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "Its ruling shows that ordinary people could no longer follow classical Latin.",
+      "Priests were told to preach in the rustic Roman tongue or in German.",
+      "It is often called the first official recognition of an early French language distinct from Latin."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Council of Tours (revision 1359529886)",
+        "url": "https://en.wikipedia.org/wiki/Council_of_Tours?oldid=1359529886"
+      },
+      {
+        "title": "Université Paul-Valéry Montpellier 3: Langues romanes (course notes)",
+        "url": "https://tefnout-pprod.univ-montp3.fr/langues-romanes/node/22/pdf"
+      }
+    ],
+    "names": {
+      "fr": "conciles de Tours",
+      "de": "Konzil von Tours"
+    },
+    "check": {
+      "skip": "qid covers all the Councils of Tours"
+    }
+  },
+  {
+    "id": "shaftesbury-abbey-founded",
+    "qid": "Q1128802",
+    "name": "Alfred founds Shaftesbury Abbey",
+    "year": 888,
+    "date": "0888",
+    "circa": true,
+    "slack": 2,
+    "kind": "founding",
+    "region": "Dorset",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "Shaftesbury Abbey",
+      "qid": "Q1128802",
+      "lat": 51.0053,
+      "lon": -2.1986
+    },
+    "people": [
+      "Q83476",
+      "Q20056428"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "By its dissolution it was the second-richest nunnery in England.",
+      "The bones of the murdered King Edward the Martyr were later brought there, making it a place of pilgrimage.",
+      "Alfred the Great made his daughter Æthelgifu its first abbess."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Shaftesbury Abbey (revision 1362411865)",
+        "url": "https://en.wikipedia.org/wiki/Shaftesbury_Abbey?oldid=1362411865"
+      },
+      {
+        "title": "British History Online (VCH Dorset): The abbey of Shaftesbury",
+        "url": "https://www.british-history.ac.uk/vch/dorset/vol2/pp73-79"
+      }
+    ],
+    "names": {
+      "fr": "abbaye de Shaftesbury",
+      "de": "Shaftesbury Abbey"
+    },
+    "note": "Wikipedia: founded in about 888; it must predate 893, when Asser wrote."
+  },
+  {
+    "id": "historia-brittonum",
+    "qid": "Q740004",
+    "name": "Historia Brittonum is written",
+    "year": 829,
+    "date": "0829",
+    "circa": true,
+    "slack": 1,
+    "kind": "culture",
+    "region": "Wales",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Gwynedd",
+    "place": {
+      "name": "Gwynedd",
+      "qid": "Q109128",
+      "lat": 52.8333,
+      "lon": -3.9167
+    },
+    "people": [
+      "Q886414"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "It is dated by a reference to the fourth year of King Merfyn of Gwynedd.",
+      "Later writers such as Geoffrey of Monmouth built on it.",
+      "Usually credited to Nennius, it is the first source to portray Arthur, as a war leader who fought twelve battles."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Historia Brittonum (revision 1386627226)",
+        "url": "https://en.wikipedia.org/wiki/Historia_Brittonum?oldid=1386627226"
+      },
+      {
+        "title": "Britannica: Historia Brittonum",
+        "url": "https://www.britannica.com/topic/Historia-Brittonum"
+      }
+    ],
+    "names": {
+      "fr": "Historia Brittonum",
+      "de": "Historia Brittonum"
+    },
+    "check": {
+      "skip": "Wikidata has no date for the work"
+    },
+    "note": "Wikipedia: about 829–30; Britannica: about 830. Place is nominal: the work names Merfyn of Gwynedd; where it was written is not recorded."
+  },
+  {
+    "id": "council-clovesho-803",
+    "qid": "Q655645",
+    "name": "Council of Clofesho abolishes the archbishopric of Lichfield",
+    "year": 803,
+    "date": "0803-10-12",
+    "kind": "council",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Mercia",
+    "place": {
+      "name": "Canterbury",
+      "qid": "Q29303",
+      "lat": 51.2783,
+      "lon": 1.0775
+    },
+    "people": [
+      "Q2397627",
+      "Q762675",
+      "Q741828"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "The Mercian king Coenwulf had written humbly to the pope asking him to settle the matter.",
+      "The former archbishop Hygeberht appears among those present as a mere abbot.",
+      "Archbishop Æthelhard announced Pope Leo III's ruling that no other archbishopric would ever stand in southern Britain beside Canterbury."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Councils of Clovesho (revision 1226948009)",
+        "url": "https://en.wikipedia.org/wiki/Councils_of_Clovesho?oldid=1226948009"
+      },
+      {
+        "title": "British Library Archives: Decree of a council of Clofesho, 12 October 803",
+        "url": "https://searcharchives.bl.uk/catalog/040-001102065"
+      }
+    ],
+    "names": {
+      "fr": "Conciles de Clofesho",
+      "de": "Konzil von Clovesho"
+    },
+    "check": {
+      "skip": "qid covers all the Councils of Clovesho"
+    },
+    "note": "The British Library record dates the decree 12 October 803. The site of Clofesho is unknown (somewhere in southern Mercia); placed nominally at Canterbury, whose rights the council restored."
+  },
+  {
+    "id": "gottschalk-condemned-quierzy",
+    "qid": "Q676775",
+    "name": "Gottschalk is condemned at Quierzy",
+    "year": 849,
+    "date": "0849",
+    "kind": "council",
+    "region": "Picardy",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Quierzy",
+      "qid": "Q176873",
+      "lat": 49.5714,
+      "lon": 3.1442
+    },
+    "people": [
+      "Q676775",
+      "Q712257",
+      "Q71231"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "He had already been beaten at Mainz the year before and sent to the archbishop of Reims.",
+      "He was whipped, made to burn his writings, and shut up in silence at Hautvillers.",
+      "Before Hincmar and Charles the Bald, the Saxon monk refused to give up his teaching of double predestination."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Gottschalk of Orbais (revision 1385559008)",
+        "url": "https://en.wikipedia.org/wiki/Gottschalk_of_Orbais?oldid=1385559008"
+      },
+      {
+        "title": "Britannica: Gottschalk of Orbais",
+        "url": "https://britannica.com/biography/Gottschalk-of-Orbais"
+      }
+    ],
+    "check": {
+      "skip": "qid is Gottschalk; Wikidata has no item for the council"
+    },
+    "note": "Schaff's encyclopedia: spring 849."
+  }
+]

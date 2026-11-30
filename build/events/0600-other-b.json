@@ -1,0 +1,861 @@
+[
+ {
+  "id": "etymologiae",
+  "qid": "Q665934",
+  "name": "Isidore of Seville compiles the Etymologiae",
+  "year": 630,
+  "date": "0630",
+  "circa": true,
+  "slack": 5,
+  "kind": "culture",
+  "region": "Hispania",
+  "country": "Spain",
+  "realm": "Visigothic Kingdom",
+  "place": {
+   "name": "Seville",
+   "qid": "Q8717",
+   "lat": 37.3886,
+   "lon": -5.995
+  },
+  "people": [
+   "Q166876",
+   "Q849117"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "facts": [
+   "Its author sent the unedited manuscript to his friend Braulio, Bishop of Saragossa, who split it into books - but copies were circulating before he could revise it.",
+   "Three of its books lean heavily on Pliny the Elder's Natural History, while sources such as Cassiodorus and Servius go unnamed.",
+   "It became so popular as a medieval textbook that some of the classics it summarised stopped being copied and were lost.",
+   "This Latin encyclopedia by a Visigothic bishop explains the origins of words, many of them wildly far-fetched."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Etymologiae (revision 1384741831)",
+    "url": "https://en.wikipedia.org/wiki/Etymologiae?oldid=1384741831"
+   },
+   {
+    "title": "World History Encyclopedia: Etymologiae",
+    "url": "https://www.worldhistory.org/Etymologiae/"
+   },
+   {
+    "title": "Britannica: Etymologiae",
+    "url": "https://www.britannica.com/topic/Etymologiae"
+   }
+  ],
+  "names": {
+   "fr": "Étymologies"
+  },
+  "note": "No single year: compiled towards the end of Isidore's life (he died 636) and dedicated to King Sisebut (d. 621); written as c. 630, slack 5."
+ },
+ {
+  "id": "fourth-council-toledo",
+  "qid": "Q1292787",
+  "name": "Council of Toledo under King Sisenand",
+  "year": 633,
+  "date": "0633-12-05",
+  "kind": "council",
+  "region": "Hispania",
+  "country": "Spain",
+  "realm": "Visigothic Kingdom",
+  "place": {
+   "name": "Church of Saint Leocadia, Toledo",
+   "qid": "Q5836",
+   "lat": 39.8567,
+   "lon": -4.0244
+  },
+  "people": [
+   "Q334811",
+   "Q166876"
+  ],
+  "themes": [
+   "church",
+   "learning",
+   "law"
+  ],
+  "facts": [
+   "Every bishop of Hispania attended, and the acts say nothing of allegiance to the bishop of Rome - only to the king.",
+   "It ordered every bishop to found a school in his cathedral city, teaching Greek, Hebrew and the liberal arts.",
+   "It imposed one uniform liturgy across the Visigothic kingdom and acted harshly against baptised Jews who returned to their faith.",
+   "The aged Isidore of Seville probably presided and drafted most of its decrees."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Fourth Council of Toledo (revision 1377939721)",
+    "url": "https://en.wikipedia.org/wiki/Fourth_Council_of_Toledo?oldid=1377939721"
+   },
+   {
+    "title": "Christian History Institute: Brilliant bishop Isidore held a church council in Toledo (5 Dec 633)",
+    "url": "https://christianhistoryinstitute.org/dailystory/permalink/brilliant-bishop-isidore-held-a-church-council-in-toledo"
+   },
+   {
+    "title": "Fordham Medieval Sourcebook: Council of Toledo IV, 633",
+    "url": "https://sourcebooks.web.fordham.edu/source/633Toledo.asp"
+   }
+  ],
+  "names": {
+   "fr": "IVe concile de Tolède"
+  }
+ },
+ {
+  "id": "dome-of-the-rock",
+  "qid": "Q172077",
+  "name": "Dome of the Rock is completed",
+  "year": 691,
+  "date": "0691",
+  "circa": true,
+  "slack": 1,
+  "kind": "building",
+  "region": "Palestine",
+  "country": "Israel",
+  "realm": "Umayyad Caliphate",
+  "place": {
+   "name": "Dome of the Rock, Temple Mount, Jerusalem",
+   "qid": "Q172077",
+   "lat": 31.778,
+   "lon": 35.2354
+  },
+  "people": [
+   "Q36788"
+  ],
+  "themes": [
+   "architecture",
+   "church",
+   "art"
+  ],
+  "facts": [
+   "Its octagonal plan and mosaics were modelled on nearby Byzantine churches and palaces.",
+   "Its inscriptions repeat that God has no companion, a pointed message to the city's Christians.",
+   "It was raised over the Foundation Stone while the caliph was fighting a rival caliph who held Mecca.",
+   "Abd al-Malik ordered this octagonal shrine, the oldest surviving work of Islamic architecture."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Dome of the Rock (revision 1386438333)",
+    "url": "https://en.wikipedia.org/wiki/Dome_of_the_Rock?oldid=1386438333"
+   },
+   {
+    "title": "Britannica: Dome of the Rock - Historical context and construction",
+    "url": "https://www.britannica.com/topic/Dome-of-the-Rock/Historical-context-and-construction"
+   }
+  ],
+  "names": {
+   "fr": "dôme du Rocher",
+   "de": "Felsendom"
+  },
+  "note": "Dedicatory inscription dated AH 72 (691-692); usually read as the completion date. Construction began c. 685-688."
+ },
+ {
+  "id": "umars-assurance",
+  "qid": "Q1131209",
+  "name": "Umar's Assurance to the people of Jerusalem",
+  "year": 637,
+  "date": "0637",
+  "circa": true,
+  "slack": 1,
+  "kind": "treaty",
+  "region": "Palestine",
+  "country": "Israel",
+  "realm": "Rashidun Caliphate",
+  "place": {
+   "name": "Jerusalem",
+   "qid": "Q1218",
+   "lat": 31.7789,
+   "lon": 35.2256
+  },
+  "people": [
+   "Q8467",
+   "Q317773"
+  ],
+  "themes": [
+   "church",
+   "law",
+   "society"
+  ],
+  "facts": [
+   "Its best-known text, preserved by the historian al-Tabari, lists Khalid ibn al-Walid and Mu'awiya among its witnesses.",
+   "It promised that churches would be neither occupied nor destroyed, and that no one would be forcibly converted.",
+   "In return the people had to pay taxes and expel the Byzantine soldiers.",
+   "The caliph travelled from Medina in person to give this guarantee to the city then called Aelia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Umar's Assurance (revision 1387139791)",
+    "url": "https://en.wikipedia.org/wiki/Umar%27s_Assurance?oldid=1387139791"
+   },
+   {
+    "title": "IslamiCity: Capture of Jerusalem - the Treaty of Umar",
+    "url": "https://islamicity.org/11511/capture-of-jerusalem-the-treaty-of-umar/"
+   }
+  ],
+  "names": {
+   "fr": "Pacte d'Umar"
+  },
+  "note": "Wikipedia: 637 or 638 (surrender of Jerusalem); written 637, slack 1. Authenticity of the versions is debated. Conflict's siege-jerusalem-636 covers the siege itself."
+ },
+ {
+  "id": "ecthesis",
+  "qid": "Q2528618",
+  "name": "Heraclius issues the Ecthesis",
+  "year": 638,
+  "date": "0638",
+  "kind": "religion",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Hagia Sophia, Constantinople",
+   "qid": "Q12506",
+   "lat": 41.0083,
+   "lon": 28.98
+  },
+  "people": [
+   "Q41852",
+   "Q142983"
+  ],
+  "themes": [
+   "church",
+   "law"
+  ],
+  "facts": [
+   "A copy was posted in the narthex of Hagia Sophia, and it was sent to all the eastern patriarchs.",
+   "Patriarch Sergius drafted it after his earlier formula of a single 'energy' in Christ was rejected by Sophronius of Jerusalem.",
+   "Pope Severinus condemned it outright, opening a breach between Rome and Constantinople.",
+   "This imperial statement declared that Christ, though of two natures, had only one will."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ecthesis (revision 1383422605)",
+    "url": "https://en.wikipedia.org/wiki/Ecthesis?oldid=1383422605"
+   },
+   {
+    "title": "Britannica: Monothelite",
+    "url": "https://www.britannica.com/topic/Monothelite"
+   }
+  ],
+  "names": {
+   "fr": "Ecthèse"
+  },
+  "check": {
+   "skip": "Wikidata has no date for the Ecthesis"
+  }
+ },
+ {
+  "id": "typos-of-constans",
+  "qid": "Q4457982",
+  "name": "Constans II issues the Typos",
+  "year": 648,
+  "date": "0648",
+  "kind": "law",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0125,
+   "lon": 28.98
+  },
+  "people": [
+   "Q41613"
+  ],
+  "themes": [
+   "church",
+   "law"
+  ],
+  "facts": [
+   "Its text survives because it was read out in full at a hostile synod in Rome.",
+   "Clergy who broke it were to be deposed, officials sacked, and ordinary citizens flogged and banished for life.",
+   "Rather than choose a side, the emperor simply banned all argument over whether Christ had one will or two.",
+   "Enforcing it led to the kidnapping of Pope Martin I, who died in exile in Crimea."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Typos of Constans (revision 1383424580)",
+    "url": "https://en.wikipedia.org/wiki/Typos_of_Constans?oldid=1383424580"
+   },
+   {
+    "title": "Encyclopedia.com: Typos",
+    "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/typos"
+   }
+  ],
+  "names": {
+   "fr": "Typos"
+  },
+  "note": "Some sources give September 647 or 648; Wikipedia gives 648."
+ },
+ {
+  "id": "edictum-rothari",
+  "qid": "Q1284512",
+  "name": "Edict of Rothari",
+  "year": 643,
+  "date": "0643-11-22",
+  "kind": "law",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Lombard Kingdom",
+  "place": {
+   "name": "Pavia",
+   "qid": "Q6259",
+   "lat": 45.185,
+   "lon": 9.1542
+  },
+  "people": [
+   "Q312621"
+  ],
+  "themes": [
+   "law",
+   "monarchy"
+  ],
+  "facts": [
+   "The army approved it in the old Germanic way, by clashing spears on shields.",
+   "Though written in Latin by a scribe named Ansoald, it kept dozens of untranslated Germanic words such as morgingab and gastald.",
+   "Its preamble traces the king's lineage back through eleven generations.",
+   "It was the first written code of Lombard law, mostly about compensation for wrongs, inheritance and duels."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edictum Rothari (revision 1376052135)",
+    "url": "https://en.wikipedia.org/wiki/Edictum_Rothari?oldid=1376052135"
+   },
+   {
+    "title": "Mapping Medieval Peoples (ÖAW): Promulgation of the Edictus Rothari, 22 November 643",
+    "url": "https://mmp.acdh-dev.oeaw.ac.at/archiv/event/detail/71"
+   },
+   {
+    "title": "Britannica: Edictum Rothari",
+    "url": "https://www.britannica.com/topic/Edictum-Rothari"
+   }
+  ],
+  "names": {
+   "fr": "Édit de Rothari",
+   "de": "Edictum Rothari"
+  }
+ },
+ {
+  "id": "greek-fire-invented",
+  "qid": "Q179537",
+  "name": "Greek fire is invented",
+  "year": 672,
+  "date": "0672",
+  "circa": true,
+  "slack": 1,
+  "kind": "invention",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0125,
+   "lon": 28.98
+  },
+  "people": [
+   "Q705149",
+   "Q41605"
+  ],
+  "themes": [
+   "science",
+   "war"
+  ],
+  "facts": [
+   "A later emperor warned his son never to reveal its recipe, claiming it had been revealed by an angel.",
+   "It burned on water and could reportedly be put out only with sand, strong vinegar or old urine.",
+   "The chronicler Theophanes credits it to Kallinikos, a refugee craftsman from Heliopolis in Syria.",
+   "Byzantine ships sprayed this incendiary liquid from tubes, and its exact formula has been lost."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Greek fire (revision 1386731350)",
+    "url": "https://en.wikipedia.org/wiki/Greek_fire?oldid=1386731350"
+   },
+   {
+    "title": "Britannica: Greek fire",
+    "url": "https://www.britannica.com/technology/Greek-fire"
+   }
+  ],
+  "names": {
+   "fr": "feu grégeois",
+   "de": "Griechisches Feuer"
+  },
+  "check": {
+   "skip": "Wikidata dates the weapon's use, not its invention"
+  },
+  "note": "Wikipedia (after Theophanes): developed c. 672. Britannica: invented under Constantine IV, first used against the Arab fleet c. 673."
+ },
+ {
+  "id": "third-council-dvin",
+  "qid": "Q20509623",
+  "name": "Council of Dvin breaks with the Georgian Church",
+  "year": 607,
+  "date": "0607",
+  "circa": true,
+  "slack": 3,
+  "kind": "council",
+  "region": "Armenia",
+  "country": "Armenia",
+  "realm": "Sasanian Armenia",
+  "place": {
+   "name": "Dvin",
+   "qid": "Q429059",
+   "lat": 40.0044,
+   "lon": 44.5783
+  },
+  "people": [
+   "Q2821837"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "It was called by Verthanes Qerthol, who ran the church between two catholicoi.",
+   "It healed a split inside the Armenian Church caused by a rival pro-Chalcedon catholicosate.",
+   "It condemned the Council of Chalcedon, following the teaching of Cyril of Alexandria on Christ's single nature.",
+   "It elected Abraham I as catholicos and left the Armenian and Georgian Churches formally divided."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Third Council of Dvin (revision 1382269333)",
+    "url": "https://en.wikipedia.org/wiki/Third_Council_of_Dvin?oldid=1382269333"
+   },
+   {
+    "title": "The Eastern Church: The Third Council of Dvin (607 AD)",
+    "url": "https://www.theeasternchurch.com/saints/third-council-of-dvin"
+   }
+  ],
+  "names": {
+   "fr": "Troisième concile de Dvin"
+  },
+  "note": "Wikipedia: 607 (or 609-610); written 607 c., slack 3."
+ },
+ {
+  "id": "hijra",
+  "qid": "Q131482",
+  "cid": "Q131482-other",
+  "name": "Hijra: Muhammad leaves Mecca for Medina",
+  "year": 622,
+  "date": "0622",
+  "kind": "religion",
+  "region": "Arabia",
+  "country": "Saudi Arabia",
+  "realm": "Hejaz",
+  "place": {
+   "name": "Medina",
+   "qid": "Q35484",
+   "lat": 24.47,
+   "lon": 39.61
+  },
+  "people": [
+   "Q9458",
+   "Q334923",
+   "Q39619"
+  ],
+  "themes": [
+   "church",
+   "society"
+  ],
+  "facts": [
+   "His cousin Ali slept in his bed under his green cloak to fool would-be assassins.",
+   "He hid for three days in a cave on Mount Thawr before riding north on camels bought by his companion.",
+   "Caliph Umar later made the year of this journey the first year of the Islamic calendar.",
+   "Muhammad and Abu Bakr left Mecca for the city then called Yathrib."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Hijrah (revision 1386297476)",
+    "url": "https://en.wikipedia.org/wiki/Hijrah?oldid=1386297476"
+   },
+   {
+    "title": "Britannica: Hijrah",
+    "url": "https://www.britannica.com/event/Hijrah-Islam"
+   }
+  ],
+  "names": {
+   "fr": "hégire",
+   "de": "Hidschra"
+  },
+  "note": "Julian equivalent of the epoch is 16 July 622; departure c. May-September 622 in different accounts, so date given as year only."
+ },
+ {
+  "id": "pantheon-consecrated-church",
+  "qid": "Q99309",
+  "name": "Pantheon is consecrated as a church",
+  "year": 609,
+  "date": "0609-05-13",
+  "kind": "religion",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Pantheon, Rome",
+   "qid": "Q99309",
+   "lat": 41.8986,
+   "lon": 12.4768
+  },
+  "people": [
+   "Q170505",
+   "Q31556"
+  ],
+  "themes": [
+   "church",
+   "architecture"
+  ],
+  "facts": [
+   "A Byzantine icon of the Virgin and Child, given for the occasion, still hangs above the high altar.",
+   "The emperor Phocas, who has a column of his own in the Forum nearby, handed the building to the pope.",
+   "Pope Boniface IV dedicated it to St Mary and the Martyrs - which is largely why it survives so well.",
+   "Hadrian's great domed temple to all the gods was turned to Christian worship."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pantheon, Rome (revision 1387187099)",
+    "url": "https://en.wikipedia.org/wiki/Pantheon,_Rome?oldid=1387187099"
+   },
+   {
+    "title": "Christian History Institute: Pope Boniface found a new use for the pagan Pantheon (13 May 609)",
+    "url": "https://christianhistoryinstitute.org/dailystory/permalink/pope-boniface-found-a-new-use-for-the-pagan-pantheon"
+   }
+  ],
+  "names": {
+   "fr": "Panthéon",
+   "de": "Pantheon"
+  },
+  "check": {
+   "skip": "Wikidata dates the Roman building, not its consecration as a church"
+  }
+ },
+ {
+  "id": "treaty-hudaybiyyah",
+  "qid": "Q1647162",
+  "name": "Treaty of al-Hudaybiya",
+  "year": 628,
+  "date": "0628-03",
+  "kind": "treaty",
+  "region": "Arabia",
+  "country": "Saudi Arabia",
+  "realm": "Hejaz",
+  "place": {
+   "name": "al-Hudaybiya, near Mecca",
+   "qid": "Q5806",
+   "lat": 21.4225,
+   "lon": 39.8233
+  },
+  "people": [
+   "Q9458",
+   "Q1440361",
+   "Q39619"
+  ],
+  "themes": [
+   "church",
+   "war"
+  ],
+  "facts": [
+   "Muhammad's followers, unarmed pilgrims, had sworn the Pledge of the Tree after a false rumour that Uthman had been killed.",
+   "The Meccan envoy Suhayl ibn Amr refused the words 'Messenger of God', so Muhammad struck them out himself.",
+   "It set a ten-year truce and let the Muslims make the pilgrimage to Mecca the following year.",
+   "Ali wrote out this pact between Medina and the Quraysh of Mecca."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of al-Hudaybiya (revision 1383386912)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_al-Hudaybiya?oldid=1383386912"
+   },
+   {
+    "title": "Britannica: Pact of Al-Hudaybiyah",
+    "url": "https://www.britannica.com/event/Pact-of-Al-Hudaybiyah"
+   }
+  ],
+  "names": {
+   "fr": "traité d'Houdaybiya",
+   "de": "Abkommen von Hudajbijjah"
+  },
+  "note": "al-Hudaybiya lies just outside Mecca; place uses Mecca's QID and coordinates."
+ },
+ {
+  "id": "farewell-sermon",
+  "qid": "Q17002699",
+  "cid": "Q17002699-other",
+  "name": "Muhammad's last sermon at Arafat",
+  "year": 632,
+  "date": "0632-03-06",
+  "kind": "religion",
+  "region": "Arabia",
+  "country": "Saudi Arabia",
+  "realm": "Hejaz",
+  "place": {
+   "name": "Mount Arafat",
+   "qid": "Q216894",
+   "lat": 21.3548,
+   "lon": 39.9839
+  },
+  "people": [
+   "Q9458"
+  ],
+  "themes": [
+   "church",
+   "law",
+   "society"
+  ],
+  "facts": [
+   "He declared the blood feuds and usury of the pre-Islamic age abolished, starting with claims of his own family.",
+   "The verse 'Today I have perfected for you your religion' is believed to have been recited during it.",
+   "It was given in the Uranah valley during the only Hajj he made, a few months before his death.",
+   "Muhammad addressed the pilgrims gathered at Mount Arafat."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Farewell Sermon (revision 1384817163)",
+    "url": "https://en.wikipedia.org/wiki/Farewell_Sermon?oldid=1384817163"
+   },
+   {
+    "title": "Britannica: Farewell Pilgrimage",
+    "url": "https://britannica.com/event/Farewell-Pilgrimage"
+   }
+  ],
+  "names": {
+   "de": "Mohammeds Abschiedspredigt"
+  },
+  "note": "9 Dhu al-Hijjah 10 AH = 6 March 632 (Wikipedia). Britannica dates the pilgrimage to 632 but has no separate sermon entry."
+ },
+ {
+  "id": "founding-kairouan",
+  "qid": "Q179570",
+  "name": "Uqba ibn Nafi founds Kairouan",
+  "year": 670,
+  "date": "0670",
+  "circa": true,
+  "slack": 1,
+  "kind": "founding",
+  "region": "Ifriqiya",
+  "country": "Tunisia",
+  "realm": "Umayyad Caliphate",
+  "place": {
+   "name": "Kairouan",
+   "qid": "Q179570",
+   "lat": 35.6833,
+   "lon": 10.1
+  },
+  "people": [
+   "Q423772"
+  ],
+  "themes": [
+   "church",
+   "war",
+   "learning"
+  ],
+  "facts": [
+   "Its name comes from a Persian word for a military column or caravan.",
+   "The site was chosen in a forest full of wild beasts, inland and safe from Berber attacks from the sea.",
+   "Its founder was later killed by the Berber leader Kusaila at Biskra.",
+   "Uqba ibn Nafi set up this military post, with its great mosque, for the Arab conquest of the West."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kairouan (revision 1386653376)",
+    "url": "https://en.wikipedia.org/wiki/Kairouan?oldid=1386653376"
+   },
+   {
+    "title": "Britannica: Kairouan",
+    "url": "https://www.britannica.com/place/Kairouan"
+   }
+  ],
+  "names": {
+   "fr": "Kairouan",
+   "de": "Kairouan"
+  }
+ },
+ {
+  "id": "baqt-treaty",
+  "qid": "Q1283007",
+  "name": "Baqt treaty between Egypt and Nubia",
+  "year": 652,
+  "date": "0652",
+  "circa": true,
+  "slack": 1,
+  "kind": "treaty",
+  "region": "Nubia",
+  "country": "Sudan",
+  "realm": "Kingdom of Makuria",
+  "place": {
+   "name": "Old Dongola",
+   "qid": "Q433112",
+   "lat": 18.2231,
+   "lon": 30.7439
+  },
+  "people": [
+   "Q423552"
+  ],
+  "themes": [
+   "trade",
+   "war",
+   "society"
+  ],
+  "facts": [
+   "No copy survives, and it may never have been written down at all.",
+   "The Nubians had to send hundreds of slaves north every year, in return for cargoes of wheat and lentils.",
+   "The Nubians also had to keep up a mosque for Muslim visitors in their country.",
+   "Lasting almost seven centuries, it is by some measures the longest-lived treaty in history."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Baqt (revision 1380194246)",
+    "url": "https://en.wikipedia.org/wiki/Baqt?oldid=1380194246"
+   },
+   {
+    "title": "EBSCO Research Starters: Christian Nubia and Muslim Egypt Sign Treaty",
+    "url": "https://www.ebsco.com/research-starters/history/christian-nubia-and-muslim-egypt-sign-treaty"
+   }
+  ],
+  "names": {
+   "fr": "Baqt"
+  },
+  "check": {
+   "skip": "Wikidata has no date for the treaty"
+  },
+  "note": "Followed Abd Allah ibn Sa'd's campaign of AH 31 (651/652) and the second battle of Dongola; written 652, slack 1."
+ },
+ {
+  "id": "visigothic-code",
+  "qid": "Q1246455",
+  "name": "Recceswinth publishes the Visigothic Code",
+  "year": 654,
+  "date": "0654",
+  "kind": "law",
+  "region": "Hispania",
+  "country": "Spain",
+  "realm": "Visigothic Kingdom",
+  "place": {
+   "name": "Toledo",
+   "qid": "Q5836",
+   "lat": 39.8567,
+   "lon": -4.0244
+  },
+  "people": [
+   "Q315447",
+   "Q334796",
+   "Q849117"
+  ],
+  "themes": [
+   "law",
+   "monarchy"
+  ],
+  "facts": [
+   "A translator later called its Latin a 'barbarous jargon', far from the idiom of Tacitus and Cicero.",
+   "It survived the Moorish conquest, since Christians were allowed to keep their own laws on paying tribute.",
+   "Begun by King Chindasuinth, it was enlarged by his son and edited by Braulio of Zaragoza.",
+   "It ended separate laws for Goths and Romans, making all subjects of the kingdom answer to one code."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Visigothic Code (revision 1352288964)",
+    "url": "https://en.wikipedia.org/wiki/Visigothic_Code?oldid=1352288964"
+   },
+   {
+    "title": "Britannica: Liber Judiciorum",
+    "url": "https://www.britannica.com/print/article/338991"
+   }
+  ],
+  "names": {
+   "fr": "Liber Iudiciorum",
+   "de": "Leges Visigothorum"
+  }
+ },
+ {
+  "id": "twelfth-council-toledo",
+  "qid": "Q892144",
+  "name": "Council of Toledo under King Erwig",
+  "year": 681,
+  "date": "0681-01-09",
+  "kind": "council",
+  "region": "Hispania",
+  "country": "Spain",
+  "realm": "Visigothic Kingdom",
+  "place": {
+   "name": "Toledo",
+   "qid": "Q5836",
+   "lat": 39.8567,
+   "lon": -4.0244
+  },
+  "people": [
+   "Q318645"
+  ],
+  "themes": [
+   "church",
+   "monarchy",
+   "law"
+  ],
+  "facts": [
+   "One of its first acts was to release the people from the laws of the previous king, Wamba, and curse all who opposed the new one.",
+   "It banned kings from naming bishops, though in practice they went on doing so.",
+   "It passed many laws against the Jews and ordered its anti-Jewish canons read in every church.",
+   "It gave the archbishop of Toledo the right to consecrate bishops across Spain, the start of his primacy."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Twelfth Council of Toledo (revision 1312126213)",
+    "url": "https://en.wikipedia.org/wiki/Twelfth_Council_of_Toledo?oldid=1312126213"
+   },
+   {
+    "title": "Ancient Pages: Twelfth Council of Toledo initiated by King Erwig, 9 January 681",
+    "url": "https://ancientpages.com/?p=19756"
+   },
+   {
+    "title": "Encyclopedia.com: Toledo, Councils of",
+    "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/toledo-councils"
+   }
+  ],
+  "names": {
+   "fr": "XIIe concile de Tolède"
+  },
+  "check": {
+   "skip": "Wikidata P585 gives 680, the year of Erwig's accession; the council opened 9 January 681"
+  },
+  "note": "Wikidata P585 says 680; Wikipedia, Ancient Pages and Encyclopedia.com all give 681 (opened 9 Jan 681). Erwig became king in 680."
+ },
+ {
+  "id": "seventeenth-council-toledo",
+  "qid": "Q964619",
+  "name": "Council of Toledo under King Egica",
+  "year": 694,
+  "date": "0694-11-09",
+  "kind": "council",
+  "region": "Hispania",
+  "country": "Spain",
+  "realm": "Visigothic Kingdom",
+  "place": {
+   "name": "Toledo",
+   "qid": "Q5836",
+   "lat": 39.8567,
+   "lon": -4.0244
+  },
+  "people": [
+   "Q318276"
+  ],
+  "themes": [
+   "church",
+   "society",
+   "law"
+  ],
+  "facts": [
+   "Its minutes are still the best source for this period of Spanish history.",
+   "The bishops ordered prayers for the king's queen and children, fearing for them once he died.",
+   "The king opened it claiming Iberian Jews were plotting with Jews overseas to overthrow Christian rule.",
+   "It decreed that the Jews of the Visigothic kingdom, except in Narbonensis, be stripped of their property and enslaved."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Seventeenth Council of Toledo (revision 1276410228)",
+    "url": "https://en.wikipedia.org/wiki/Seventeenth_Council_of_Toledo?oldid=1276410228"
+   },
+   {
+    "title": "Transcultural Medieval History (Konstanz): 694 - The Accusation of Jewish Collaboration in the Records of the Seventeenth Council of Toledo",
+    "url": "https://ojs.ub.uni-konstanz.de/transmed/index.php/tmh/article/view/17"
+   }
+  ],
+  "names": {
+   "fr": "XVIIe concile de Tolède"
+  }
+ }
+]

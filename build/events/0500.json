@@ -1,0 +1,56 @@
+[
+  {
+    "id": "battle-vouille",
+    "qid": "Q851504",
+    "cid": "Q851504-battle",
+    "name": "Battle of Vouillé",
+    "year": 507,
+    "date": "0507",
+    "kind": "battle",
+    "region": "Gaul",
+    "country": "France",
+    "realm": "Visigothic Kingdom",
+    "place": {"name": "Vouillé, near Poitiers", "qid": "Q751249", "lat": 46.5833, "lon": 0.3333},
+    "people": ["Q43482", "Q23693"],
+    "themes": ["war", "monarchy"],
+    "facts": [
+      "Clovis's Franks met a Visigothic army in the north of its territory, near Poitiers.",
+      "The Visigothic king Alaric II was killed - by Clovis himself, according to Gregory of Tours.",
+      "The victory handed the Franks most of Aquitaine, pushing the Visigoths south towards Spain."
+    ],
+    "sources": [
+      {"title": "Wikipedia: Battle of Vouillé (revision 1378017638)", "url": "https://en.wikipedia.org/wiki/Battle_of_Vouill%C3%A9?oldid=1378017638"},
+      {"title": "Britannica: Battle of Vouillé", "url": "https://britannica.com/topic/Battle-of-Vouille"},
+      {"title": "Mathisen & Shanzer (eds.), The Battle of Vouillé, 507 CE (De Gruyter, open access)", "url": "https://library.oapen.org/handle/20.500.12657/51748"}
+    ],
+    "names": {"fr": "bataille de Vouillé", "de": "Schlacht von Vouillé"}
+  },
+  {
+    "id": "death-benedict",
+    "qid": "Q44265",
+    "cid": "Q44265-death",
+    "name": "Death of Saint Benedict",
+    "year": 547,
+    "date": "0547-03-21",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {"name": "Monte Cassino", "qid": "Q334051", "lat": 41.49, "lon": 13.814},
+    "people": ["Q44265"],
+    "themes": ["church"],
+    "facts": [
+      "His Rule for monks, balancing prayer and work, became the model for monasteries across the West.",
+      "He died of a fever at the mountain-top monastery he founded, soon after his sister Scholastica.",
+      "Long after, a pope named him patron saint of Europe."
+    ],
+    "sources": [
+      {"title": "Wikipedia: Benedict of Nursia (revision 1386533271)", "url": "https://en.wikipedia.org/wiki/Benedict_of_Nursia?oldid=1386533271"},
+      {"title": "Britannica: St. Benedict", "url": "https://www.britannica.com/biography/Saint-Benedict-of-Nursia"}
+    ],
+    "names": {"fr": "Benoît de Nursie", "de": "Benedikt von Nursia"},
+    "note": "Britannica gives c. 547; 21 March 547 is the traditional date."
+  }
+]

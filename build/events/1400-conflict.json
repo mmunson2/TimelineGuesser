@@ -1,0 +1,2302 @@
+[
+ {
+  "id": "wars-of-the-roses",
+  "qid": "Q127751",
+  "cid": "Q127751-war",
+  "name": "Wars of the Roses",
+  "year": 1455,
+  "date": "1455-05-22",
+  "kind": "war",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "end": "1487",
+  "place": {
+   "name": "England",
+   "qid": "Q21",
+   "lat": 52.5,
+   "lon": -1.5
+  },
+  "people": [
+   "Q160337",
+   "Q312137",
+   "Q133028",
+   "Q675493"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "At the time and for long after, people simply called these the Civil Wars.",
+   "Two rival branches of the Plantagenet royal house fought for the throne, their badges later remembered as a white and a red rose.",
+   "The fighting ended when Henry Tudor won the crown and married the Yorkist heiress, uniting the two houses."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Wars of the Roses (revision 1388017372)",
+    "url": "https://en.wikipedia.org/wiki/Wars_of_the_Roses?oldid=1388017372"
+   },
+   {
+    "title": "Britannica: Wars of the Roses",
+    "url": "https://www.britannica.com/event/Wars-of-the-Roses"
+   }
+  ],
+  "names": {
+   "fr": "guerre des Deux-Roses",
+   "de": "Rosenkriege"
+  },
+  "note": "Start: First Battle of St Albans. Britannica ends the wars in 1485 (Bosworth) but notes many prefer 1487 (Stoke Field), which Wikipedia uses."
+ },
+ {
+  "id": "battle-agincourt",
+  "qid": "Q188495",
+  "cid": "Q188495-battle",
+  "name": "Battle of Agincourt",
+  "year": 1415,
+  "date": "1415-10-25",
+  "kind": "battle",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Azincourt",
+   "qid": "Q238339",
+   "lat": 50.4633,
+   "lon": 2.1414
+  },
+  "people": [
+   "Q131581"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It was fought on Saint Crispin's Day, as the English tried to march back to Calais.",
+   "The French king was too ill to command, so his constable and Armagnac nobles led the much larger French army.",
+   "Henry V's archers carried the day, and Shakespeare later made the battle the climax of a play."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Agincourt (revision 1387925342)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Agincourt?oldid=1387925342"
+   },
+   {
+    "title": "Britannica: Battle of Agincourt",
+    "url": "https://www.britannica.com/event/Battle-of-Agincourt"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Azincourt",
+   "de": "Schlacht von Azincourt"
+  }
+ },
+ {
+  "id": "hussite-wars",
+  "qid": "Q478301",
+  "cid": "Q478301-war",
+  "name": "Hussite Wars",
+  "year": 1419,
+  "date": "1419-07-30",
+  "kind": "war",
+  "region": "Bohemia",
+  "country": "Czech Republic",
+  "realm": "Kingdom of Bohemia",
+  "end": "1434",
+  "place": {
+   "name": "Prague",
+   "qid": "Q1085",
+   "lat": 50.0875,
+   "lon": 14.4214
+  },
+  "people": [
+   "Q215968",
+   "Q57124"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "The unrest grew out of the burning of a reformer for heresy at a church council.",
+   "The pope called crusades against the rebels, and crusaders came from all over Europe; every one failed.",
+   "The rebels fought from wagon forts and made early use of hand cannons, led for a time by the one-eyed Jan Žižka."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Hussite Wars (revision 1380410254)",
+    "url": "https://en.wikipedia.org/wiki/Hussite_Wars?oldid=1380410254"
+   },
+   {
+    "title": "Britannica: Czechoslovak history - The Hussite wars",
+    "url": "https://www.britannica.com/topic/Czechoslovak-history/The-Hussite-wars"
+   }
+  ],
+  "names": {
+   "fr": "croisades contre les hussites",
+   "de": "Hussitenkriege"
+  },
+  "note": "Start: the Defenestration of Prague (30 July 1419); place set to Prague rather than the worklist's 'Central Europe'. Ended with Lipany, 1434."
+ },
+ {
+  "id": "battle-bosworth",
+  "qid": "Q222013",
+  "cid": "Q222013-battle",
+  "name": "Battle of Bosworth Field",
+  "year": 1485,
+  "date": "1485-08-22",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Ambion Hill, near Market Bosworth",
+   "qid": "Q4741491",
+   "lat": 52.5911,
+   "lon": -1.4103
+  },
+  "people": [
+   "Q133028",
+   "Q675493"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The Stanleys held their men back, waiting to see which side was worth joining.",
+   "The challenger had landed in south-west Wales only a few weeks before and gathered support on the march.",
+   "Richard III died charging at Henry Tudor - the last English king killed in battle."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Bosworth Field (revision 1386473764)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Bosworth_Field?oldid=1386473764"
+   },
+   {
+    "title": "Britannica: Battle of Bosworth Field",
+    "url": "https://britannica.com/event/Battle-of-Bosworth-Field"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Bosworth",
+   "de": "Schlacht von Bosworth"
+  },
+  "note": "The exact site is disputed; place follows the worklist (Ambion Hill)."
+ },
+ {
+  "id": "italian-wars",
+  "qid": "Q273348",
+  "cid": "Q273348-war",
+  "name": "Italian Wars",
+  "year": 1494,
+  "date": "1494",
+  "kind": "war",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Italian states",
+  "end": "1559",
+  "place": {
+   "name": "Italian Peninsula",
+   "qid": "Q145694",
+   "lat": 42.0,
+   "lon": 14.0
+  },
+  "people": [
+   "Q134452"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The collapse of a league that had kept peace among the Italian states opened the door to foreign armies.",
+   "A French king marched south to claim the Kingdom of Naples, drawing in Spain and the Holy Roman Empire.",
+   "Machiavelli and Guicciardini wrote about these wars, in which the arquebus and siege guns came into their own."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Italian Wars (revision 1387725129)",
+    "url": "https://en.wikipedia.org/wiki/Italian_Wars?oldid=1387725129"
+   },
+   {
+    "title": "Britannica: Italian Wars",
+    "url": "https://www.britannica.com/event/Italian-Wars"
+   }
+  ],
+  "names": {
+   "fr": "guerres d'Italie",
+   "de": "Italienische Kriege"
+  },
+  "note": "Realm: no single state; the wars were fought across the Italian states."
+ },
+ {
+  "id": "siege-orleans",
+  "qid": "Q392213",
+  "cid": "Q392213-siege",
+  "name": "Siege of Orléans",
+  "year": 1428,
+  "date": "1428-10-12",
+  "kind": "siege",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "end": "1429-05-08",
+  "place": {
+   "name": "Orléans",
+   "qid": "Q6548",
+   "lat": 47.9025,
+   "lon": 1.9089
+  },
+  "people": [
+   "Q7226",
+   "Q348441"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Contemporaries believed that if this Loire city fell, the English regent could finish conquering all of France.",
+   "For half a year the English and their Burgundian allies seemed on the verge of taking it.",
+   "The siege collapsed nine days after Joan of Arc arrived with supplies."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Orléans (1428–1429) (revision 1384377997)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Orl%C3%A9ans_(1428%E2%80%931429)?oldid=1384377997"
+   },
+   {
+    "title": "Britannica: Siege of Orléans",
+    "url": "https://www.britannica.com/facts/Siege-of-Orleans"
+   }
+  ],
+  "names": {
+   "fr": "siège d'Orléans",
+   "de": "Belagerung von Orléans"
+  },
+  "note": "Wikipedia and Britannica give 12 October 1428; the worklist had 21 October."
+ },
+ {
+  "id": "fall-of-constantinople",
+  "qid": "Q160077",
+  "cid": "Q160077-siege",
+  "name": "Fall of Constantinople",
+  "year": 1453,
+  "date": "1453-05-29",
+  "kind": "siege",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "end": "1453-05-29",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.03,
+   "lon": 28.935
+  },
+  "people": [
+   "Q34503",
+   "Q37142"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Giant cannon battered breaches in walls that had kept the city safe for some eight hundred years.",
+   "The last emperor, Constantine XI Palaiologos, died in the defence.",
+   "The young sultan who took the city made it his new capital, and many historians end the Middle Ages here."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Fall of Constantinople (revision 1387679723)",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople?oldid=1387679723"
+   },
+   {
+    "title": "Britannica: Fall of Constantinople",
+    "url": "https://www.britannica.com/event/Fall-of-Constantinople-1453"
+   }
+  ],
+  "names": {
+   "fr": "chute de Constantinople",
+   "de": "Eroberung von Konstantinopel"
+  },
+  "note": "Date is the capture (29 May); the siege began on 6 April."
+ },
+ {
+  "id": "battle-towton",
+  "qid": "Q634629",
+  "cid": "Q634629-battle",
+  "name": "Battle of Towton",
+  "year": 1461,
+  "date": "1461-03-29",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Towton",
+   "qid": "Q1847094",
+   "lat": 53.8397,
+   "lon": -1.2683
+  },
+  "people": [
+   "Q160341",
+   "Q160337"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It was fought for hours in a snowstorm on Palm Sunday.",
+   "Yorkist archers used a strong wind to outrange their enemies and lure them out of their position.",
+   "Often called the largest and bloodiest battle on English soil, it secured the throne for Edward IV."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Towton (revision 1386788907)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Towton?oldid=1386788907"
+   },
+   {
+    "title": "Britannica: Battle of Towton",
+    "url": "https://www.britannica.com/event/Battle-of-Towton"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Towton",
+   "de": "Schlacht von Towton"
+  }
+ },
+ {
+  "id": "battle-grunwald",
+  "qid": "Q33570",
+  "cid": "Q33570-battle",
+  "name": "Battle of Grunwald",
+  "year": 1410,
+  "date": "1410-07-15",
+  "kind": "battle",
+  "region": "Prussia",
+  "country": "Poland",
+  "realm": "State of the Teutonic Order",
+  "place": {
+   "name": "Grunwald",
+   "qid": "Q1025864",
+   "lat": 53.4861,
+   "lon": 20.1247
+  },
+  "people": [
+   "Q54049",
+   "Q218186",
+   "Q330895"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Germans call it the Battle of Tannenberg, and Lithuanians the Battle of Žalgiris.",
+   "The Grand Master Ulrich von Jungingen and most of the Teutonic Order's leaders were killed or captured.",
+   "A Polish king and his cousin, the Grand Duke of Lithuania, led one of the largest battles of medieval Europe."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Grunwald (revision 1386209479)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Grunwald?oldid=1386209479"
+   },
+   {
+    "title": "Britannica: Battle of Grunwald",
+    "url": "https://www.britannica.com/event/Battle-of-Grunwald-1410"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Grunwald",
+   "de": "Schlacht bei Tannenberg"
+  },
+  "note": "Realm: the battlefield lay in the Teutonic Order's Prussia (worklist said Kingdom of Poland)."
+ },
+ {
+  "id": "battle-castillon",
+  "qid": "Q932613",
+  "cid": "Q932613-battle",
+  "name": "Battle of Castillon",
+  "year": 1453,
+  "date": "1453-07-17",
+  "kind": "battle",
+  "region": "Gascony",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Castillon-la-Bataille",
+   "qid": "Q269346",
+   "lat": 44.8517,
+   "lon": -0.0189
+  },
+  "people": [
+   "Q561173",
+   "Q175971"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The elderly English commander thought the enemy was retreating and charged a fortified camp without waiting for reinforcements.",
+   "It was the first major European battle won through heavy use of field artillery.",
+   "The defeat cost England Gascony, held by its kings for three centuries, and is counted the last battle of the Hundred Years' War."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Castillon (revision 1370108694)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Castillon?oldid=1370108694"
+   },
+   {
+    "title": "Britannica: Battle of Castillon",
+    "url": "https://www.britannica.com/event/Battle-of-Castillon"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Castillon",
+   "de": "Schlacht bei Castillon"
+  }
+ },
+ {
+  "id": "battle-ankara",
+  "qid": "Q209387",
+  "cid": "Q209387-battle",
+  "name": "Battle of Ankara",
+  "year": 1402,
+  "date": "1402-07",
+  "kind": "battle",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Ottoman Empire",
+  "place": {
+   "name": "Çubuk plain, near Ankara",
+   "qid": "Q6011484",
+   "lat": 40.15,
+   "lon": 32.95
+  },
+  "people": [
+   "Q8462",
+   "Q128358"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The sultan broke off a blockade of Constantinople and marched his army through the midsummer heat to meet the invader.",
+   "The victors had war elephants, and had camped where the Ottomans had been, using their abandoned water sources.",
+   "Bayezid I was captured by Timur and died in captivity, and his sons fought over what was left."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Ankara (revision 1385366682)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Ankara?oldid=1385366682"
+   },
+   {
+    "title": "Britannica: Battle of Ankara",
+    "url": "https://www.britannica.com/event/Battle-of-Ankara"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Ankara",
+   "de": "Schlacht bei Ankara"
+  },
+  "note": "Britannica and Wikidata give 20 July 1402, Wikipedia 28 July; date kept to the month."
+ },
+ {
+  "id": "battle-tewkesbury",
+  "qid": "Q1337059",
+  "cid": "Q1337059-battle",
+  "name": "Battle of Tewkesbury",
+  "year": 1471,
+  "date": "1471-05-04",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Tewkesbury",
+   "qid": "Q1000717",
+   "lat": 51.9864,
+   "lon": -2.1614
+  },
+  "people": [
+   "Q160341",
+   "Q231145",
+   "Q313262"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The meadow down to the river where many fled is still called Bloody Meadow.",
+   "Some defeated nobles sought sanctuary in the abbey that stood behind their lines.",
+   "The Lancastrian Prince of Wales was killed, and his captive father Henry VI died in the Tower soon after."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Tewkesbury (revision 1386473238)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Tewkesbury?oldid=1386473238"
+   },
+   {
+    "title": "Britannica: Battle of Tewkesbury",
+    "url": "https://www.britannica.com/event/Battle-of-Tewkesbury"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Tewkesbury",
+   "de": "Schlacht von Tewkesbury"
+  }
+ },
+ {
+  "id": "battle-varna",
+  "qid": "Q32832",
+  "cid": "Q32832-battle",
+  "name": "Battle of Varna",
+  "year": 1444,
+  "date": "1444-11-10",
+  "kind": "battle",
+  "region": "Bulgaria",
+  "country": "Bulgaria",
+  "realm": "Ottoman Empire",
+  "place": {
+   "name": "Varna",
+   "qid": "Q6506",
+   "lat": 43.2167,
+   "lon": 27.8833
+  },
+  "people": [
+   "Q131394",
+   "Q54053",
+   "Q242688"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "A crusade marched east after a truce with the sultan was broken.",
+   "The Ottoman sultan who won had abdicated earlier that year and came back to lead the army.",
+   "The young king of Poland and Hungary fell, and neither his head nor his body was ever found."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Varna (revision 1387533696)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Varna?oldid=1387533696"
+   },
+   {
+    "title": "Britannica: Battle of Varna",
+    "url": "https://www.britannica.com/facts/Battle-of-Varna"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Varna",
+   "de": "Schlacht bei Warna"
+  }
+ },
+ {
+  "id": "burgundian-wars",
+  "qid": "Q315342",
+  "cid": "Q315342-war",
+  "name": "Burgundian Wars",
+  "year": 1474,
+  "date": "1474",
+  "kind": "war",
+  "region": "Switzerland and Lorraine",
+  "country": "Switzerland",
+  "realm": "Burgundian State",
+  "end": "1477-01-05",
+  "place": {
+   "name": "Duchy of Lorraine",
+   "qid": "Q155019",
+   "lat": 48.6928,
+   "lon": 6.1836
+  },
+  "people": [
+   "Q151120"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The duke's agent in Alsace was captured and beheaded as an anti-Burgundian league formed.",
+   "The duke fled the field at Grandson, leaving his artillery and treasure to the Swiss.",
+   "Charles the Bold was beaten three times by the Swiss and their allies and died at Nancy."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Burgundian Wars (revision 1376549925)",
+    "url": "https://en.wikipedia.org/wiki/Burgundian_Wars?oldid=1376549925"
+   },
+   {
+    "title": "Britannica: Burgundian War",
+    "url": "https://www.britannica.com/event/Burgundian-War"
+   }
+  ],
+  "names": {
+   "fr": "guerre de Bourgogne",
+   "de": "Burgunderkriege"
+  },
+  "note": "Worklist country 'Kingdom of France' corrected; fighting was in Swiss lands, Alsace and Lorraine. Place kept as Lorraine (Nancy)."
+ },
+ {
+  "id": "battle-barnet",
+  "qid": "Q1428169",
+  "cid": "Q1428169-battle",
+  "name": "Battle of Barnet",
+  "year": 1471,
+  "date": "1471-04-14",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Barnet",
+   "qid": "Q2884709",
+   "lat": 51.6658,
+   "lon": -0.1989
+  },
+  "people": [
+   "Q160341",
+   "Q437571"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It was fought in thick fog at dawn on Easter Day, north of London.",
+   "Lancastrians shot at their own returning men by mistake, and cries of treason broke their line.",
+   "The Kingmaker, Earl of Warwick, was killed, and the returning king had his throne back."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Barnet (revision 1386472958)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Barnet?oldid=1386472958"
+   },
+   {
+    "title": "Britannica: Battle of Barnet",
+    "url": "https://www.britannica.com/event/Battle-of-Barnet"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Barnet",
+   "de": "Schlacht von Barnet"
+  }
+ },
+ {
+  "id": "battle-patay",
+  "qid": "Q648535",
+  "cid": "Q648535-battle",
+  "name": "Battle of Patay",
+  "year": 1429,
+  "date": "1429-06-18",
+  "kind": "battle",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Patay",
+   "qid": "Q670283",
+   "lat": 48.0483,
+   "lon": 1.6958
+  },
+  "people": [
+   "Q290247",
+   "Q971967",
+   "Q71125"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "French horsemen caught English longbowmen before they could set up their hidden position.",
+   "Lord Talbot and all but one of the senior English commanders were captured; Fastolf escaped and was blamed.",
+   "It is often credited to Joan of Arc, though she was with the main army and not at the fight; it opened the road to Reims."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Patay (revision 1382309133)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Patay?oldid=1382309133"
+   },
+   {
+    "title": "History of War: Battle of Patay, 18 June 1429",
+    "url": "https://www.historyofwar.org/articles/battles_patay.html"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Patay",
+   "de": "Schlacht bei Patay"
+  }
+ },
+ {
+  "id": "siege-belgrade-1456",
+  "qid": "Q244980",
+  "cid": "Q244980-siege",
+  "name": "Siege of Belgrade",
+  "year": 1456,
+  "date": "1456-07-04",
+  "kind": "siege",
+  "region": "Hungary",
+  "country": "Serbia",
+  "realm": "Kingdom of Hungary",
+  "end": "1456-07-22",
+  "place": {
+   "name": "Belgrade",
+   "qid": "Q3711",
+   "lat": 44.8167,
+   "lon": 20.4667
+  },
+  "people": [
+   "Q34503",
+   "Q242688",
+   "Q384428"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Hungarians call it the triumph of Nándorfehérvár, the castle known as the southern gate of their kingdom.",
+   "A relief force destroyed the besiegers' river flotilla on the Danube before breaking into the fortress.",
+   "The wounded sultan who had recently taken Constantinople had to retreat; the victorious John Hunyadi died of plague weeks later."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Belgrade (1456) (revision 1384653185)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Belgrade_(1456)?oldid=1384653185"
+   },
+   {
+    "title": "History Today: The Ottomans Defeated at Belgrade",
+    "url": "https://www.historytoday.com/archive/ottomans-defeated-belgrade"
+   }
+  ],
+  "names": {
+   "fr": "siège de Belgrade",
+   "de": "Belagerung von Belgrad"
+  }
+ },
+ {
+  "id": "battle-shrewsbury",
+  "qid": "Q166961",
+  "cid": "Q166961-battle",
+  "name": "Battle of Shrewsbury",
+  "year": 1403,
+  "date": "1403-07-21",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Battlefield, Shropshire",
+   "qid": "Q3811332",
+   "lat": 52.7475,
+   "lon": -2.7185
+  },
+  "people": [
+   "Q161866",
+   "Q471421",
+   "Q131581"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It was the first battle in which English archers fought each other on English soil.",
+   "The young Prince Henry, the future victor of Agincourt, fought on despite an arrow wound in the face.",
+   "Harry Hotspur was killed and the Percy rising against Henry IV collapsed."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Shrewsbury (revision 1388412450)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Shrewsbury?oldid=1388412450"
+   },
+   {
+    "title": "Britannica: Battle of Shrewsbury",
+    "url": "https://www.britannica.com/topic/Battle-of-Shrewsbury"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Shrewsbury",
+   "de": "Schlacht von Shrewsbury"
+  }
+ },
+ {
+  "id": "thirteen-years-war",
+  "qid": "Q315921",
+  "cid": "Q315921-war",
+  "name": "Thirteen Years' War",
+  "year": 1454,
+  "date": "1454-02-04",
+  "kind": "war",
+  "region": "Prussia",
+  "country": "Poland",
+  "realm": "State of the Teutonic Order",
+  "end": "1466-10-19",
+  "place": {
+   "name": "Pomerelia",
+   "qid": "Q326188",
+   "lat": 54.3667,
+   "lon": 18.633
+  },
+  "people": [
+   "Q53459"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "It is also called the War of the Cities.",
+   "Prussian nobles and towns rose against the Teutonic Knights and asked the Polish king for protection.",
+   "The Order ended up a Polish fief, and its Grand Masters had to pay homage to the king."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Thirteen Years' War (1454–1466) (revision 1370750673)",
+    "url": "https://en.wikipedia.org/wiki/Thirteen_Years%27_War_(1454%E2%80%931466)?oldid=1370750673"
+   },
+   {
+    "title": "Britannica: Thirteen Years' War",
+    "url": "https://www.britannica.com/EBchecked/topic/592554/Thirteen-Years-War"
+   }
+  ],
+  "names": {
+   "fr": "guerre de Treize Ans",
+   "de": "Dreizehnjähriger Krieg"
+  }
+ },
+ {
+  "id": "battle-nancy",
+  "qid": "Q316877",
+  "cid": "Q316877-siege",
+  "name": "Battle of Nancy",
+  "year": 1477,
+  "date": "1477-01-05",
+  "kind": "battle",
+  "region": "Lorraine",
+  "country": "France",
+  "realm": "Duchy of Lorraine",
+  "place": {
+   "name": "Nancy",
+   "qid": "Q40898",
+   "lat": 48.6953,
+   "lon": 6.1813
+  },
+  "people": [
+   "Q151120",
+   "Q441416"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The besiegers had camped outside the city through a harsh winter.",
+   "The allied centre made a long hidden march over snowy wooded slopes, then charged at the sound of Swiss horns.",
+   "The Duke of Burgundy was killed, and his mutilated body was found two days later."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Nancy (revision 1383077303)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Nancy?oldid=1383077303"
+   },
+   {
+    "title": "Britannica: battle of Nancy",
+    "url": "https://www.britannica.com/topic/battle-of-Nancy"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Nancy",
+   "de": "Schlacht bei Nancy"
+  },
+  "check": {
+   "skip": "Wikidata dates the item from the siege's start (22 October 1476); the battle was 5 January 1477"
+  }
+ },
+ {
+  "id": "battle-wakefield",
+  "qid": "Q906912",
+  "cid": "Q906912-battle",
+  "name": "Battle of Wakefield",
+  "year": 1460,
+  "date": "1460-12-30",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Sandal Magna, Wakefield",
+   "qid": "Q216638",
+   "lat": 53.6801,
+   "lon": -1.4922
+  },
+  "people": [
+   "Q312137",
+   "Q1285898",
+   "Q384856",
+   "Q231145"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Recent research suggests it was less a battle than a small ambush near a Yorkshire town.",
+   "Parliament had just named the Duke of York heir to the throne, disinheriting the queen's young son.",
+   "Richard of York, his son Edmund and the Earl of Salisbury were all captured and killed."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Wakefield (revision 1370786203)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Wakefield?oldid=1370786203"
+   },
+   {
+    "title": "Britannica: Battle of Wakefield",
+    "url": "https://www.britannica.com/topic/Battle-of-Wakefield"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Wakefield",
+   "de": "Schlacht von Wakefield"
+  },
+  "note": "Traditionally 30 December; Wikipedia notes the earliest accounts point to 29 December."
+ },
+ {
+  "id": "swabian-war",
+  "qid": "Q165136",
+  "cid": "Q165136-war",
+  "name": "Swabian War",
+  "year": 1499,
+  "date": "1499-01",
+  "kind": "war",
+  "region": "Switzerland",
+  "country": "Switzerland",
+  "realm": "Old Swiss Confederacy",
+  "end": "1499-09-22",
+  "place": {
+   "name": "Switzerland",
+   "qid": "Q39",
+   "lat": 46.7986,
+   "lon": 8.232
+  },
+  "people": [
+   "Q150726"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "In Germany it was called the Swiss War, and in Austria the War of the Engadin.",
+   "It began as a local quarrel over a valley and a mountain pass in the Grisons, then spread to Lake Constance and Alsace.",
+   "After defeat at Dornach, Emperor Maximilian I signed a peace at Basel that made the Swiss independent in all but name."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Swabian War (revision 1384913226)",
+    "url": "https://en.wikipedia.org/wiki/Swabian_War?oldid=1384913226"
+   },
+   {
+    "title": "Britannica: Swabian War",
+    "url": "https://www.britannica.com/topic/Swabian-War"
+   }
+  ],
+  "names": {
+   "fr": "guerre de Souabe",
+   "de": "Schwabenkrieg"
+  },
+  "note": "Wikipedia: battles from January to July 1499; worklist/Wikidata month February."
+ },
+ {
+  "id": "battle-st-albans-1455",
+  "qid": "Q842796",
+  "cid": "Q842796-battle",
+  "name": "First Battle of St Albans",
+  "year": 1455,
+  "date": "1455-05-22",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "St Albans",
+   "qid": "Q6226",
+   "lat": 51.7487,
+   "lon": -0.339
+  },
+  "people": [
+   "Q312137",
+   "Q459947",
+   "Q160337"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Unusually, most of the fighting took place in the streets of a town north of London.",
+   "The king's favourite, Edmund Beaufort, Duke of Somerset, was killed.",
+   "Henry VI was captured, and Richard of York was soon named Lord Protector; it is taken as the start of the Wars of the Roses."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: First Battle of St Albans (revision 1372030876)",
+    "url": "https://en.wikipedia.org/wiki/First_Battle_of_St_Albans?oldid=1372030876"
+   },
+   {
+    "title": "Britannica: battles of Saint Albans",
+    "url": "https://www.britannica.com/event/battles-of-Saint-Albans"
+   }
+  ],
+  "names": {
+   "fr": "première bataille de Saint-Albans",
+   "de": "Erste Schlacht von St Albans"
+  },
+  "note": "Worklist longitude was +0.339 (sign error); St Albans is at -0.339."
+ },
+ {
+  "id": "battle-stoke-field",
+  "qid": "Q1495481",
+  "cid": "Q1495481-battle",
+  "name": "Battle of Stoke Field",
+  "year": 1487,
+  "date": "1487-06-16",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "East Stoke, Nottinghamshire",
+   "qid": "Q2569395",
+   "lat": 53.035,
+   "lon": -0.888
+  },
+  "people": [
+   "Q675493",
+   "Q709506"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The rebels had crowned a boy pretender king in Dublin, claiming he was the Earl of Warwick.",
+   "The Earl of Lincoln, whom Richard III had named his heir, led the rebels and was killed.",
+   "Henry VII spared the boy, Lambert Simnel, and put him to work in the royal kitchens."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Stoke Field (revision 1370274765)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Stoke_Field?oldid=1370274765"
+   },
+   {
+    "title": "History of War: Battle of Stoke, 16 June 1487",
+    "url": "https://www.historyofwar.org/articles/battles_stoke.html"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Stoke",
+   "de": "Schlacht von Stoke"
+  },
+  "note": "Kitchen fact from Wikipedia: Lambert Simnel (same pinned revision date); Dublin coronation is in the battle article."
+ },
+ {
+  "id": "battle-kosovo-1448",
+  "qid": "Q698706",
+  "cid": "Q698706-battle",
+  "name": "Hunyadi's Battle of Kosovo",
+  "year": 1448,
+  "date": "1448-10-17",
+  "kind": "battle",
+  "region": "Serbia",
+  "country": "Kosovo",
+  "realm": "Serbian Despotate",
+  "end": "1448-10-20",
+  "place": {
+   "name": "Kosovo Polje",
+   "qid": "Q786124",
+   "lat": 42.63,
+   "lon": 21.12
+  },
+  "people": [
+   "Q242688",
+   "Q131394"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "It was fought on the Field of Blackbirds, where Serbs had faced the Ottomans two generations earlier.",
+   "A Hungarian regent led a crusader army to avenge the defeat at Varna four years before.",
+   "After three days, Murad II's victory ended hopes of saving Constantinople and cleared the way into Serbia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Kosovo (1448) (revision 1382566149)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Kosovo_(1448)?oldid=1382566149"
+   },
+   {
+    "title": "Britannica: Battle of Kosovo (1448)",
+    "url": "https://britannica.com/event/Battle-of-Kosovo-1448-Balkans"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Kosovo",
+   "de": "Schlacht auf dem Amselfeld"
+  },
+  "note": "Named for the commander to tell it apart from the battle of 1389 in 1300-conflict."
+ },
+ {
+  "id": "armagnac-burgundian-civil-war",
+  "qid": "Q1021160",
+  "cid": "Q1021160-war",
+  "name": "Armagnac–Burgundian Civil War",
+  "year": 1407,
+  "date": "1407-11-23",
+  "kind": "war",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "end": "1435",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3522
+  },
+  "people": [
+   "Q337057",
+   "Q298901"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Two cadet branches of the French royal family fought it out during a lull in the war with England.",
+   "It began when the Duke of Burgundy had his rival, the king's brother Louis of Orléans, murdered in a Paris street.",
+   "The murderer, John the Fearless, was himself killed years later on a bridge at Montereau."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Armagnac–Burgundian Civil War (revision 1383602974)",
+    "url": "https://en.wikipedia.org/wiki/Armagnac%E2%80%93Burgundian_Civil_War?oldid=1383602974"
+   },
+   {
+    "title": "Britannica: Louis I, duc d'Orléans",
+    "url": "https://britannica.com/biography/Louis-I-duc-dOrleans"
+   }
+  ],
+  "names": {
+   "fr": "guerre civile entre les Armagnacs et les Bourguignons",
+   "de": "Bürgerkrieg der Armagnacs und Bourguignons"
+  },
+  "note": "Start: the murder of Louis of Orléans in Paris (23 November 1407); place set to Paris. Britannica's page is the duke's biography (died 23 Nov 1407, killed by John the Fearless's agents)."
+ },
+ {
+  "id": "ottoman-conquest-otranto",
+  "qid": "Q695198",
+  "cid": "Q695198-battle",
+  "name": "Ottoman conquest of Otranto",
+  "year": 1480,
+  "date": "1480-08-11",
+  "kind": "siege",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Kingdom of Naples",
+  "end": "1481-09",
+  "place": {
+   "name": "Otranto",
+   "qid": "Q52174",
+   "lat": 40.15,
+   "lon": 18.4833
+  },
+  "people": [
+   "Q539183",
+   "Q436753"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "A fleet sailed across from Albania to the heel of Italy and besieged a small port of the Kingdom of Naples.",
+   "Tradition says more than eight hundred townsmen were beheaded for refusing to give up their faith; they were later made saints.",
+   "It was the Ottomans' first foothold in Italy, given up a year later after the death of Mehmed II."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ottoman conquest of Otranto (revision 1386768818)",
+    "url": "https://en.wikipedia.org/wiki/Ottoman_conquest_of_Otranto?oldid=1386768818"
+   },
+   {
+    "title": "Catholic Answers Magazine: How the 800 Martyrs of Otranto Saved Rome",
+    "url": "https://www.catholic.com/magazine/print-edition/how-the-800-martyrs-of-otranto-saved-rome"
+   }
+  ],
+  "names": {
+   "fr": "sac d'Otrante",
+   "de": "Otranto-Feldzug"
+  },
+  "check": {
+   "skip": "Wikidata dates the item from the Neapolitan recapture (September 1481); the city fell on 11 August 1480"
+  },
+  "note": "Weak second source (a Catholic magazine); replace with Britannica if found."
+ },
+ {
+  "id": "stand-on-the-ugra",
+  "qid": "Q25628",
+  "cid": "Q25628-battle",
+  "name": "Great Stand on the Ugra River",
+  "year": 1480,
+  "date": "1480-10-08",
+  "kind": "battle",
+  "region": "Russia",
+  "country": "Russia",
+  "realm": "Grand Duchy of Moscow",
+  "end": "1480-11-11",
+  "place": {
+   "name": "Ugra River",
+   "qid": "Q264040",
+   "lat": 54.5667,
+   "lon": 36.05
+  },
+  "people": [
+   "Q171185"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The two armies faced each other across a river for weeks, with very little fighting.",
+   "The khan of the Great Horde waited for Lithuanian allies who never came, then turned back.",
+   "Russian historians took it as the end of the Tatar yoke, after Ivan III stopped paying tribute."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Great Stand on the Ugra River (revision 1384546272)",
+    "url": "https://en.wikipedia.org/wiki/Great_Stand_on_the_Ugra_River?oldid=1384546272"
+   },
+   {
+    "title": "Britannica: Battle of the Ugra",
+    "url": "https://britannica.com/event/Battle-of-the-Ugra"
+   }
+  ],
+  "names": {
+   "fr": "grande halte sur la rivière Ougra",
+   "de": "Großes Gegenüberstehen an der Ugra"
+  },
+  "note": "Day dates (8 Oct to 11 Nov) from Wikipedia's infobox; mirrors also give 28 Nov as the end."
+ },
+ {
+  "id": "glyndwr-rebellion",
+  "qid": "Q4126360",
+  "cid": "Q4126360-revolt",
+  "name": "Glyndŵr Rebellion",
+  "year": 1400,
+  "date": "1400-09-16",
+  "kind": "revolt",
+  "region": "Wales",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "end": "1415",
+  "place": {
+   "name": "Wales",
+   "qid": "Q25",
+   "lat": 52.35,
+   "lon": -3.6333
+  },
+  "people": [
+   "Q317279",
+   "Q161866"
+  ],
+  "themes": [
+   "war",
+   "society"
+  ],
+  "facts": [
+   "It began with a quarrel between a Welsh landowner and a neighbouring English lord.",
+   "The rebel leader held a parliament at Machynlleth, planned two universities and allied with the King of France.",
+   "Owain Glyndŵr was never captured; he simply vanished, and his son accepted a royal pardon years later."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Glyndŵr rebellion (revision 1386001225)",
+    "url": "https://en.wikipedia.org/wiki/Glynd%C5%B5r_rebellion?oldid=1386001225"
+   },
+   {
+    "title": "Britannica: Owain Glyn Dŵr",
+    "url": "https://www.britannica.com/EBchecked/topic/235266"
+   }
+  ],
+  "names": {
+   "fr": "révolte des Gallois",
+   "de": "Rebellion von Owain Glyndŵr"
+  },
+  "note": "Realm: Wales was then ruled by the English crown. Wikipedia: 1400 to c. 1416 (pardon 1421); end kept as the worklist's 1415. 16 September 1400 is the proclamation at Glyndyfrdwy. Britannica page is the biography."
+ },
+ {
+  "id": "night-attack-targoviste",
+  "qid": "Q2022139",
+  "cid": "Q2022139-battle",
+  "name": "Night attack at Târgoviște",
+  "year": 1462,
+  "date": "1462-06-17",
+  "kind": "battle",
+  "region": "Wallachia",
+  "country": "Romania",
+  "realm": "Principality of Wallachia",
+  "place": {
+   "name": "Târgoviște",
+   "qid": "Q188673",
+   "lat": 44.9244,
+   "lon": 25.4572
+  },
+  "people": [
+   "Q43715",
+   "Q34503"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The prince had struck first by raiding across the Danube into Bulgaria.",
+   "His horsemen stormed the sultan's camp after dark in a failed attempt to kill him.",
+   "Marching on, the invaders found a forest of thousands of impaled prisoners left by Vlad the Impaler."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Night attack at Târgoviște (revision 1386348612)",
+    "url": "https://en.wikipedia.org/wiki/Night_attack_at_T%C3%A2rgovi%C8%99te?oldid=1386348612"
+   },
+   {
+    "title": "Ioan-Aurel Pop, on the night attack of 1462 (Babeș-Bolyai / BCU Cluj repository)",
+    "url": "https://dspace.bcucluj.ro/bitstream/123456789/181087/1/IoanAurelPop.pdf"
+   }
+  ],
+  "names": {
+   "fr": "attaque de nuit"
+  }
+ },
+ {
+  "id": "siege-rouen-1418",
+  "qid": "Q815203",
+  "cid": "Q815203-siege",
+  "name": "Siege of Rouen",
+  "year": 1418,
+  "date": "1418-07-29",
+  "kind": "siege",
+  "region": "Normandy",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "end": "1419-01-19",
+  "place": {
+   "name": "Rouen",
+   "qid": "Q30974",
+   "lat": 49.4431,
+   "lon": 1.1025
+  },
+  "people": [
+   "Q131581"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The besiegers chained off the Seine and ringed the city with fortified camps to starve it out.",
+   "Thousands of poor people expelled by the city were left to die in the ditch under its walls; on Christmas Day the king let priests bring them food.",
+   "Henry V took the capital of Normandy after about half a year."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Rouen (1418–1419) (revision 1370744848)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Rouen_(1418%E2%80%931419)?oldid=1370744848"
+   },
+   {
+    "title": "Britannica: siege of Rouen",
+    "url": "https://www.britannica.com/topic/siege-of-Rouen"
+   }
+  ],
+  "names": {
+   "fr": "siège de Rouen",
+   "de": "Belagerung von Rouen"
+  },
+  "note": "Wikipedia starts the siege on 29 July, Britannica and Wikidata on 31 July."
+ },
+ {
+  "id": "battle-vitkov-hill",
+  "qid": "Q181480",
+  "cid": "Q181480-battle",
+  "name": "Battle of Vítkov Hill",
+  "year": 1420,
+  "date": "1420-07-14",
+  "kind": "battle",
+  "region": "Bohemia",
+  "country": "Czech Republic",
+  "realm": "Kingdom of Bohemia",
+  "place": {
+   "name": "Vítkov Hill, Prague",
+   "qid": "Q11991502",
+   "lat": 50.0888,
+   "lon": 14.4514
+  },
+  "people": [
+   "Q215968",
+   "Q57124"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "It was fought in a vineyard planted by the father of the king whose crusaders attacked.",
+   "Tradition says the hilltop was held by a couple of dozen men and three women, armed mostly with guns and flails.",
+   "Its defender was Jan Žižka, and the hill and its Prague district were renamed Žižkov after him."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Vítkov Hill (revision 1382477320)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_V%C3%ADtkov_Hill?oldid=1382477320"
+   },
+   {
+    "title": "Expats.cz: The Battle of Vítkov Hill took place 600 years ago",
+    "url": "https://www.expats.cz/czech-news/article/the-battle-of-vitkov-hill-took-place-in-prague-600-years-ago"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Vítkov Hill",
+   "de": "Schlacht am Veitsberg"
+  },
+  "note": "Wikidata/worklist 12 June 1420 is the start of the siege of Prague; the assault on the hill was 14 July. Second source is a news site (weak)."
+ },
+ {
+  "id": "jack-cades-rebellion",
+  "qid": "Q4126349",
+  "cid": "Q4126349-revolt",
+  "name": "Jack Cade's Rebellion",
+  "year": 1450,
+  "date": "1450-05",
+  "kind": "revolt",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "end": "1450-07-12",
+  "place": {
+   "name": "Kent and London",
+   "qid": "Q48015",
+   "lat": 51.3,
+   "lon": -0.8
+  },
+  "people": [
+   "Q613385",
+   "Q160337"
+  ],
+  "themes": [
+   "society",
+   "war"
+  ],
+  "facts": [
+   "Men of the south-east complained of corrupt royal advisers and of recent defeats in France.",
+   "Once inside London the rebels began to loot, and the citizens drove them out in a bloody fight on London Bridge.",
+   "Its leader was caught in Sussex and died of his wounds before he could be tried."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Jack Cade's Rebellion (revision 1387556217)",
+    "url": "https://en.wikipedia.org/wiki/Jack_Cade%27s_Rebellion?oldid=1387556217"
+   },
+   {
+    "title": "Britannica: Cade's Rebellion",
+    "url": "https://www.britannica.com/event/Cades-Rebellion"
+   }
+  ]
+ },
+ {
+  "id": "battle-krbava-field",
+  "qid": "Q694379",
+  "cid": "Q694379-battle",
+  "name": "Battle of Krbava Field",
+  "year": 1493,
+  "date": "1493-09-09",
+  "kind": "battle",
+  "region": "Croatia",
+  "country": "Croatia",
+  "realm": "Kingdom of Croatia",
+  "place": {
+   "name": "Krbava field, Lika",
+   "qid": "Q65146934",
+   "lat": 44.6,
+   "lon": 15.7
+  },
+  "people": [
+   "Q686193"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Croatian nobles who had been fighting each other made peace to catch Ottoman raiders on their way home.",
+   "The ban of Croatia chose to fight in the open against experienced cavalry, and his army was destroyed.",
+   "Local tradition renamed the place the Field of Blood, and chroniclers called it the first dissolution of the kingdom."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Krbava Field (revision 1385825737)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Krbava_Field?oldid=1385825737"
+   },
+   {
+    "title": "Hungarian Historical Review: Miljan & Kekez, The Memory of the Battle of Krbava (1493)",
+    "url": "https://hunghist.org/index.php/hhr/article/view/299"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Corbavie",
+   "de": "Schlacht auf dem Krbava-Feld"
+  }
+ },
+ {
+  "id": "battle-hemmingstedt",
+  "qid": "Q656190",
+  "cid": "Q656190-battle",
+  "name": "Battle of Hemmingstedt",
+  "year": 1500,
+  "date": "1500-02-17",
+  "kind": "battle",
+  "region": "Holstein",
+  "country": "Germany",
+  "realm": "Peasant republic of Dithmarschen",
+  "place": {
+   "name": "Hemmingstedt",
+   "qid": "Q522133",
+   "lat": 54.1472,
+   "lon": 9.0719
+  },
+  "people": [
+   "Q157776",
+   "Q157789"
+  ],
+  "themes": [
+   "war",
+   "society"
+  ],
+  "facts": [
+   "A king and his brother tried to subdue a peasants' republic on the North Sea coast.",
+   "The defenders opened a dike sluice, and most of the invaders drowned on a flooded road.",
+   "The peasants buried the common soldiers but left the dead nobles to rot in the fields."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Hemmingstedt (revision 1375929854)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Hemmingstedt?oldid=1375929854"
+   },
+   {
+    "title": "World History Encyclopedia: Interview - Dithmarschen Republic",
+    "url": "https://worldhistory.org/article/2579"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Hemmingstedt",
+   "de": "Schlacht bei Hemmingstedt"
+  },
+  "note": "Weak second source (an interview article; result did not clearly show the year). Realm: Dithmarschen, then independent of the duchies."
+ },
+ {
+  "id": "battle-verneuil",
+  "qid": "Q425617",
+  "cid": "Q425617-battle",
+  "name": "Battle of Verneuil",
+  "year": 1424,
+  "date": "1424-08-17",
+  "kind": "battle",
+  "region": "Normandy",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Verneuil-sur-Avre",
+   "qid": "Q1073761",
+   "lat": 48.755,
+   "lon": 0.94
+  },
+  "people": [
+   "Q348441",
+   "Q633144",
+   "Q723212"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Milanese heavy cavalry charged through the English archers and rode off to loot the baggage train.",
+   "Left alone after the French broke, the Scots made a last stand and were given no quarter.",
+   "The English called it a second Agincourt; the earls of Douglas and Buchan were both killed."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Verneuil (revision 1382310759)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Verneuil?oldid=1382310759"
+   },
+   {
+    "title": "History Scotland: The Battle of Verneuil was fought on this day in history",
+    "url": "https://www.historyscotland.com/history/the-battle-of-verneuil-was-fought-on-this-day-in-history/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Verneuil",
+   "de": "Schlacht von Verneuil"
+  }
+ },
+ {
+  "id": "siege-harfleur",
+  "qid": "Q815148",
+  "cid": "Q815148-siege",
+  "name": "Siege of Harfleur",
+  "year": 1415,
+  "date": "1415-08-18",
+  "kind": "siege",
+  "region": "Normandy",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "end": "1415-09-22",
+  "place": {
+   "name": "Harfleur",
+   "qid": "Q623363",
+   "lat": 49.4942,
+   "lon": 0.1389
+  },
+  "people": [
+   "Q131581",
+   "Q3419314"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "It was the first time an English army made serious use of gunpowder artillery against a large town.",
+   "Dysentery swept through the besieging army and badly thinned its ranks.",
+   "After the port surrendered, Henry V marched his weakened army towards Calais and was intercepted at Agincourt."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Harfleur (revision 1371591778)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Harfleur?oldid=1371591778"
+   },
+   {
+    "title": "The National Archives blog: Baptism of fire, steel and stone - Henry V's army at the siege of Harfleur",
+    "url": "https://blog.nationalarchives.gov.uk/baptism-fire-steel-stone-henry-vs-army-siege-harfleur/"
+   }
+  ],
+  "names": {
+   "fr": "siège d'Harfleur",
+   "de": "Belagerung von Harfleur"
+  }
+ },
+ {
+  "id": "mad-war",
+  "qid": "Q777345",
+  "cid": "Q777345-revolt",
+  "name": "Mad War",
+  "year": 1485,
+  "date": "1485",
+  "kind": "revolt",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "end": "1488-08-19",
+  "place": {
+   "name": "France",
+   "qid": "Q142",
+   "lat": 47.0,
+   "lon": 2.0
+  },
+  "people": [
+   "Q232801",
+   "Q58514"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "In French it is la Guerre folle.",
+   "Great lords rose against the regent who ruled for her young brother after Louis XI's death.",
+   "The rebel leader, the king's cousin Louis of Orléans, later became king himself; the war ended with Brittany drawn into France."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mad War (revision 1370627338)",
+    "url": "https://en.wikipedia.org/wiki/Mad_War?oldid=1370627338"
+   },
+   {
+    "title": "Britannica: Mad War",
+    "url": "https://www.britannica.com/topic/Mad-War"
+   }
+  ],
+  "names": {
+   "fr": "guerre folle",
+   "de": "Guerre folle"
+  },
+  "note": "End: Treaty of Le Verger, 19 August 1488 (Hérodote). Britannica result showed no year (weak second source). Worklist country 'Kingdom of France' corrected."
+ },
+ {
+  "id": "first-ottoman-venetian-war",
+  "qid": "Q1154983",
+  "cid": "Q1154983-war",
+  "name": "First Ottoman–Venetian War",
+  "year": 1463,
+  "date": "1463-07-28",
+  "kind": "war",
+  "region": "Greece and the Adriatic",
+  "country": "Greece",
+  "realm": "Republic of Venice",
+  "end": "1479-01-25",
+  "place": {
+   "name": "Negroponte (Chalcis)",
+   "qid": "Q200133",
+   "lat": 38.4625,
+   "lon": 23.595
+  },
+  "people": [
+   "Q34503"
+  ],
+  "themes": [
+   "war",
+   "trade"
+  ],
+  "facts": [
+   "Turkish horsemen raided as far as Friuli, within sight of Venice's own lands.",
+   "The Ottoman navy grew fast enough to challenge Venice in the Aegean.",
+   "Venice lost its island colony of Negroponte and had to pay tribute to the sultan, though it gained Cyprus."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ottoman–Venetian War (1463–1479) (revision 1383063787)",
+    "url": "https://en.wikipedia.org/wiki/Ottoman%E2%80%93Venetian_War_(1463%E2%80%931479)?oldid=1383063787"
+   },
+   {
+    "title": "Britannica: Venetian-Turkish wars",
+    "url": "https://britannica.com/topic/Venetian-Turkish-wars"
+   }
+  ],
+  "names": {
+   "fr": "guerre vénéto-ottomane",
+   "de": "Zweiter Osmanisch-Venezianischer Krieg (1463–1479)"
+  },
+  "note": "Place moved from the worklist's Friuli to Negroponte, the war's chief loss; Friuli raids are in Britannica. Senate vote for war 28 July 1463."
+ },
+ {
+  "id": "war-castilian-succession",
+  "qid": "Q282135",
+  "cid": "Q282135-war",
+  "name": "War of the Castilian Succession",
+  "year": 1475,
+  "date": "1475",
+  "kind": "war",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "end": "1479-09-04",
+  "place": {
+   "name": "Crown of Castile",
+   "qid": "Q217196",
+   "lat": 40.4175,
+   "lon": -3.715
+  },
+  "people": [
+   "Q45859",
+   "Q12860",
+   "Q236882",
+   "Q299119"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The late king's daughter was nicknamed la Beltraneja by those who said she was not really his child.",
+   "She married her own uncle, the King of Portugal, while her rival was married to the heir of Aragon.",
+   "Isabella won the crown, while Portugal won at sea and kept its hold on the Atlantic route to Guinea's gold."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: War of the Castilian Succession (revision 1374319371)",
+    "url": "https://en.wikipedia.org/wiki/War_of_the_Castilian_Succession?oldid=1374319371"
+   },
+   {
+    "title": "Universidade Nova de Lisboa, Expansão (e-EVE): Treaty of Alcáçovas",
+    "url": "https://eve.fcsh.unl.pt/index.php/en/node/4987"
+   }
+  ],
+  "names": {
+   "fr": "Guerre de Succession de Castille",
+   "de": "Kastilischer Erbfolgekrieg"
+  },
+  "note": "Second source covers the treaty that ended the war (1479). Worklist country 'Crown of Castile' corrected."
+ },
+ {
+  "id": "battle-bauge",
+  "qid": "Q1785755",
+  "cid": "Q1785755-battle",
+  "name": "Battle of Baugé",
+  "year": 1421,
+  "date": "1421-03-22",
+  "kind": "battle",
+  "region": "Anjou",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Baugé",
+   "qid": "Q26768",
+   "lat": 47.541,
+   "lon": -0.105
+  },
+  "people": [
+   "Q723212"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "A Scottish army had become the mainstay of the Dauphin's defence of the lower Loire.",
+   "The English commander rushed into the attack with only part of his army and almost no archers.",
+   "Henry V's brother and heir, Thomas, Duke of Clarence, was killed."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Baugé (revision 1386731774)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Baug%C3%A9?oldid=1386731774"
+   },
+   {
+    "title": "History of War: Battle of Baugé, 21 March 1421",
+    "url": "https://www.historyofwar.org/articles/battles_bauge.html"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Baugé",
+   "de": "Schlacht von Baugé"
+  },
+  "note": "Wikipedia gives 22 March, History of War and Wikidata 21 March."
+ },
+ {
+  "id": "battle-formigny",
+  "qid": "Q1140646",
+  "cid": "Q1140646-battle",
+  "name": "Battle of Formigny",
+  "year": 1450,
+  "date": "1450-04-15",
+  "kind": "battle",
+  "region": "Normandy",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Formigny",
+   "qid": "Q326274",
+   "lat": 49.3372,
+   "lon": -0.8978
+  },
+  "people": [
+   "Q18655746",
+   "Q454053"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "A little-known English commander landed at Cherbourg with reinforcements and was out-manoeuvred.",
+   "It is one of the first recorded uses of field artillery on a European battlefield.",
+   "The last English field army in Normandy was destroyed, and the duchy's remaining strongholds soon fell."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Formigny (revision 1370440845)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Formigny?oldid=1370440845"
+   },
+   {
+    "title": "Britannica: Battle of Formigny",
+    "url": "https://www.britannica.com/event/Battle-of-Formigny"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Formigny",
+   "de": "Schlacht von Formigny"
+  }
+ },
+ {
+  "id": "granada-war",
+  "qid": "Q1552718",
+  "cid": "Q1552718-other",
+  "name": "Granada War",
+  "year": 1482,
+  "date": "1482-02-28",
+  "kind": "war",
+  "region": "Andalusia",
+  "country": "Spain",
+  "realm": "Emirate of Granada",
+  "end": "1492-01-02",
+  "place": {
+   "name": "Granada",
+   "qid": "Q8810",
+   "lat": 37.175,
+   "lon": -3.6
+  },
+  "people": [
+   "Q45859",
+   "Q12860",
+   "Q312763"
+  ],
+  "themes": [
+   "war",
+   "monarchy",
+   "church"
+  ],
+  "facts": [
+   "It was fought in seasonal campaigns, launched each spring and broken off in winter.",
+   "Christian artillery took towns quickly that would once have needed long sieges.",
+   "Boabdil handed over the city and the Alhambra to Ferdinand and Isabella, ending the last Muslim state in Iberia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Granada War (revision 1387844410)",
+    "url": "https://en.wikipedia.org/wiki/Granada_War?oldid=1387844410"
+   },
+   {
+    "title": "Christian History Institute: It Happened on January 2 - Granada fell",
+    "url": "https://christianhistoryinstitute.org/dailystory/permalink/granada-fell-bringing-all-of-spain-under-christian-rule"
+   }
+  ],
+  "names": {
+   "fr": "guerres de Grenade",
+   "de": "Belagerung von Granada"
+  },
+  "note": "Hand-taken from the worklist's family=other (rank 18) because it is a war; other slices should skip it. Second source covers the surrender (2 January 1492)."
+ },
+ {
+  "id": "siege-paris-1429",
+  "qid": "Q3485982",
+  "cid": "Q3485982-siege",
+  "name": "Joan of Arc's assault on Paris",
+  "year": 1429,
+  "date": "1429-09-08",
+  "kind": "siege",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "end": "1429-09",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8566,
+   "lon": 2.3518
+  },
+  "people": [
+   "Q7226",
+   "Q133372"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The newly crowned king's troops tried to take a capital held by the English and Burgundians, and much of its population sided with the defenders.",
+   "The attackers stormed towards the Porte Saint-Honoré across a water-filled moat.",
+   "Joan of Arc was wounded in the thigh by a crossbow bolt, and the king called off the attack."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Paris (1429) (revision 1386884868)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Paris_(1429)?oldid=1386884868"
+   },
+   {
+    "title": "Jeanne-darc.info: The attack on Paris",
+    "url": "https://www.jeanne-darc.info/?p=24630"
+   }
+  ],
+  "names": {
+   "fr": "siège de Paris"
+  },
+  "note": "Named for Joan to tell it from other sieges of Paris. Second source is an enthusiast site (weak)."
+ },
+ {
+  "id": "battle-kutna-hora",
+  "qid": "Q3493159",
+  "cid": "Q3493159-battle",
+  "name": "Battle of Kutná Hora",
+  "year": 1421,
+  "date": "1421-12-21",
+  "kind": "battle",
+  "region": "Bohemia",
+  "country": "Czech Republic",
+  "realm": "Kingdom of Bohemia",
+  "place": {
+   "name": "Kutná Hora",
+   "qid": "Q155975",
+   "lat": 49.9915,
+   "lon": 15.2195
+  },
+  "people": [
+   "Q215968",
+   "Q57124"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The Taborites fought with handguns, long thin cannon nicknamed snakes, and war wagons.",
+   "Encircled by the emperor's army in early winter, they formed their wagons into a column and charged, guns blazing.",
+   "Jan Žižka broke out, and the crusaders, harried by his raids, fled Bohemia within weeks."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Kutná Hora (revision 1382477607)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Kutn%C3%A1_Hora?oldid=1382477607"
+   },
+   {
+    "title": "Lovec pokladů: 22.12.1421 Battle of Kutná Hora",
+    "url": "https://www.lovecpokladu.cz/en/home/22-12-1421-bitva-u-kutne-hory-8360"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Kutná Hora"
+  },
+  "note": "Some sources put the breakout on 22 December. Second source is a Czech hobby magazine (weak)."
+ },
+ {
+  "id": "battle-vaslui",
+  "qid": "Q1073358",
+  "cid": "Q1073358-battle",
+  "name": "Battle of Vaslui",
+  "year": 1475,
+  "date": "1475-01-10",
+  "kind": "battle",
+  "region": "Moldavia",
+  "country": "Romania",
+  "realm": "Principality of Moldavia",
+  "place": {
+   "name": "Podul Înalt, near Vaslui",
+   "qid": "Q192269",
+   "lat": 46.605,
+   "lon": 27.745
+  },
+  "people": [
+   "Q218134",
+   "Q3826903"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "It is also called the battle of the High Bridge.",
+   "A widow of Murad II told a Venetian envoy it was the worst defeat the Ottomans had ever suffered.",
+   "Stephen the Great fasted for forty days afterwards, and the pope hailed him as a champion of Christ."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Vaslui (revision 1370592221)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Vaslui?oldid=1370592221"
+   },
+   {
+    "title": "Britannica: Vaslui",
+    "url": "https://britannica.com/print/article/623814"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Vaslui",
+   "de": "Schlacht bei Vaslui"
+  },
+  "note": "Britannica's page is the town entry, which mentions the battle."
+ },
+ {
+  "id": "cornish-rebellion",
+  "qid": "Q500395",
+  "cid": "Q500395-revolt",
+  "name": "Cornish Rebellion",
+  "year": 1497,
+  "date": "1497",
+  "kind": "revolt",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "end": "1497-06-17",
+  "place": {
+   "name": "Cornwall",
+   "qid": "Q23148",
+   "lat": 50.3,
+   "lon": -4.9
+  },
+  "people": [
+   "Q1396083",
+   "Q1860492",
+   "Q675493"
+  ],
+  "themes": [
+   "society",
+   "war"
+  ],
+  "facts": [
+   "A blacksmith from St Keverne and a Bodmin lawyer led the rising.",
+   "It was a protest against war taxes for a campaign against Scotland, after the king had also stopped legal tin mining in Cornwall.",
+   "The rebels marched to the edge of London and were beaten at Deptford Bridge; Henry VII had the leaders executed."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cornish rebellion of 1497 (revision 1380049447)",
+    "url": "https://en.wikipedia.org/wiki/Cornish_rebellion_of_1497?oldid=1380049447"
+   },
+   {
+    "title": "The Tudor Society: 17 June 1497 - Battle of Blackheath",
+    "url": "https://tudorsociety.com/17-june-1497-battle-of-blackheath"
+   }
+  ],
+  "names": {
+   "fr": "premier soulèvement cornique",
+   "de": "Schlacht von Deptford Bridge"
+  },
+  "check": {
+   "skip": "Wikidata gives 1496, the year the Scottish war taxes were planned; the rising was in 1497"
+  },
+  "note": "Name drops the article's year."
+ },
+ {
+  "id": "battle-northampton-1460",
+  "qid": "Q916295",
+  "cid": "Q916295-battle",
+  "name": "Battle of Northampton",
+  "year": 1460,
+  "date": "1460-07-10",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Delapré, Northampton",
+   "qid": "Q192240",
+   "lat": 52.2231,
+   "lon": -0.8842
+  },
+  "people": [
+   "Q160341",
+   "Q437571",
+   "Q1265605",
+   "Q936114",
+   "Q160337"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It was the first battle in England in which artillery was used, though rain made the royal guns useless.",
+   "Lord Grey of Ruthin changed sides and let the attackers into the royal camp.",
+   "The Duke of Buckingham died defending the king's tent, and Henry VI was captured by an archer."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Northampton (1460) (revision 1370451883)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Northampton_(1460)?oldid=1370451883"
+   },
+   {
+    "title": "Northamptonshire HER: Battle of Northampton (Wars of the Roses, 1460)",
+    "url": "https://her.northamptonshire.gov.uk/Monument/MNN10765"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Northampton",
+   "de": "Schlacht von Northampton"
+  }
+ },
+ {
+  "id": "battle-mortimers-cross",
+  "qid": "Q620585",
+  "cid": "Q620585-battle",
+  "name": "Battle of Mortimer's Cross",
+  "year": 1461,
+  "date": "1461-02-02",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Kingsland, near Mortimer's Cross",
+   "qid": "Q3784597",
+   "lat": 52.2482,
+   "lon": -2.81027
+  },
+  "people": [
+   "Q160341",
+   "Q361128",
+   "Q385679"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "At dawn a parhelion made three suns appear to rise, and the young commander told his frightened men it stood for the Holy Trinity.",
+   "He later took the sun in splendour as his badge.",
+   "Owen Tudor, grandfather of a future king, was captured in the rout and beheaded at Hereford."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Mortimer's Cross (revision 1386473419)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Mortimer%27s_Cross?oldid=1386473419"
+   },
+   {
+    "title": "History of War: Battle of Mortimer's Cross, 2 February 1461",
+    "url": "https://www.historyofwar.org/articles/battles_mortimerscross.html"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Mortimer's Cross",
+   "de": "Schlacht von Mortimer’s Cross"
+  },
+  "note": "Some sources give 3 February. Place: Kingsland, which the article names; worklist had only Herefordshire. Owen Tudor was Henry VII's grandfather (Wikipedia: Owen Tudor)."
+ },
+ {
+  "id": "battle-st-albans-1461",
+  "qid": "Q233416",
+  "cid": "Q233416-battle",
+  "name": "Second Battle of St Albans",
+  "year": 1461,
+  "date": "1461-02-17",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "St Albans",
+   "qid": "Q6226",
+   "lat": 51.755,
+   "lon": -0.3361
+  },
+  "people": [
+   "Q437571",
+   "Q231145",
+   "Q160337"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The northern army that came south lived largely on plunder, and many of its young lords had lost their fathers in the same town years before.",
+   "A wide outflanking march took the defenders by surprise and cut them off from London.",
+   "The Lancastrians freed Henry VI from Warwick's keeping, but failed to make use of their win."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Second Battle of St Albans (revision 1370736608)",
+    "url": "https://en.wikipedia.org/wiki/Second_Battle_of_St_Albans?oldid=1370736608"
+   },
+   {
+    "title": "Britannica: battles of Saint Albans",
+    "url": "https://www.britannica.com/event/battles-of-Saint-Albans"
+   }
+  ],
+  "names": {
+   "fr": "seconde bataille de Saint-Albans",
+   "de": "Zweite Schlacht von St Albans"
+  }
+ }
+]

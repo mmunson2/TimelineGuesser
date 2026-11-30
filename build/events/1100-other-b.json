@@ -1,0 +1,1635 @@
+[
+  {
+    "id": "chartres-cathedral-rebuilt",
+    "qid": "Q180274",
+    "cid": "Q180274-building",
+    "name": "Chartres Cathedral burns and is rebuilt",
+    "year": 1194,
+    "date": "1194-06-10",
+    "kind": "building",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Chartres",
+      "qid": "Q130272",
+      "lat": 48.4478,
+      "lon": 1.4878
+    },
+    "people": [],
+    "themes": [
+      "architecture",
+      "church",
+      "disaster"
+    ],
+    "facts": [
+      "A papal legate who happened to be in town spread word of the disaster, and gifts poured in from across Europe.",
+      "Only the crypt, the towers and the new west front survived the night-time blaze; the sculpted Royal Portal was built into the new church.",
+      "The rebuilt cathedral, home of a tunic said to be the Virgin Mary's, became a model of High Gothic, with most of its stained glass still intact."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Chartres Cathedral (revision 1381152165)",
+        "url": "https://en.wikipedia.org/wiki/Chartres_Cathedral?oldid=1381152165"
+      },
+      {
+        "title": "UNESCO World Heritage Centre: Chartres Cathedral",
+        "url": "https://whc.unesco.org/en/list/81/"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale Notre-Dame de Chartres",
+      "de": "Kathedrale von Chartres"
+    },
+    "check": {
+      "skip": "the item is the cathedral; Wikidata's date (1145) is the Royal Portal, not the fire and rebuilding"
+    }
+  },
+  {
+    "id": "erfurt-latrine-disaster",
+    "qid": "Q1350221",
+    "cid": "Q1350221-other",
+    "name": "Erfurt latrine disaster",
+    "year": 1184,
+    "date": "1184-07-26",
+    "kind": "disaster",
+    "region": "Holy Roman Empire",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Erfurt",
+      "qid": "Q1729",
+      "lat": 50.9781,
+      "lon": 11.0289
+    },
+    "people": [
+      "Q150953",
+      "Q86561",
+      "Q64484"
+    ],
+    "themes": [
+      "disaster",
+      "monarchy"
+    ],
+    "facts": [
+      "The young King Henry had come to settle a land feud between the Landgrave of Thuringia and the Archbishop of Mainz.",
+      "The upper floor of a building near the cathedral gave way under the crowd of nobles, dropping them into the cesspit below.",
+      "About sixty died, some drowning in sewage; the king and the archbishop survived by clinging on in a stone window alcove."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Erfurt latrine disaster (revision 1376757847)",
+        "url": "https://en.wikipedia.org/wiki/Erfurt_latrine_disaster?oldid=1376757847"
+      },
+      {
+        "title": "History (UK): The Erfurt Latrine Disaster",
+        "url": "https://www.history.co.uk/articles/the-erfurt-latrine-disaster"
+      }
+    ],
+    "names": {
+      "fr": "accident des latrines d'Erfurt",
+      "de": "Erfurter Latrinensturz"
+    }
+  },
+  {
+    "id": "monreale-cathedral-begun",
+    "qid": "Q1303856",
+    "cid": "Q1303856-building",
+    "name": "Monreale Cathedral begun",
+    "year": 1174,
+    "date": "1174",
+    "circa": true,
+    "slack": 2,
+    "kind": "building",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "Kingdom of Sicily",
+    "place": {
+      "name": "Monreale",
+      "qid": "Q207448",
+      "lat": 38.0819,
+      "lon": 13.2921
+    },
+    "people": [
+      "Q367387"
+    ],
+    "themes": [
+      "architecture",
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Legend says the Virgin appeared to the king in a dream as he slept under a carob tree while hunting, and gold found in its roots paid for the work.",
+      "It was more likely built to outshine the great cathedral being raised in Palermo by its archbishop, Walter Ophamil.",
+      "Its walls carry a vast spread of Byzantine-style glass mosaics, and William II of Sicily founded it as a royal abbey church."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Monreale Cathedral (revision 1385614252)",
+        "url": "https://en.wikipedia.org/wiki/Monreale_Cathedral?oldid=1385614252"
+      },
+      {
+        "title": "Britannica: Monastery of Monreale",
+        "url": "https://www.britannica.com/place/Monastery-of-Monreale"
+      }
+    ],
+    "names": {
+      "fr": "abbaye de Monreale",
+      "de": "Kathedrale von Monreale"
+    },
+    "note": "Wikipedia's lead and Britannica give 1174 (the monastery's charter); its history section says work started in 1172, as Wikidata does. Slack 2."
+  },
+  {
+    "id": "lisbon-cathedral-founded",
+    "qid": "Q432290",
+    "cid": "Q432290-building",
+    "name": "Lisbon Cathedral founded",
+    "year": 1147,
+    "date": "1147",
+    "circa": true,
+    "slack": 3,
+    "kind": "building",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "Kingdom of Portugal",
+    "place": {
+      "name": "Sé, Lisbon",
+      "qid": "Q585130",
+      "lat": 38.7099,
+      "lon": -9.133
+    },
+    "people": [
+      "Q587697"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "It went up after Portuguese troops and northern European crusaders took the city from the Moors.",
+      "Its first bishop was an English crusader, Gilbert of Hastings.",
+      "The Romanesque church, the oldest in the city, has survived many earthquakes and was later given a royal pantheon by Afonso IV."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Lisbon Cathedral (revision 1383640285)",
+        "url": "https://en.wikipedia.org/wiki/Lisbon_Cathedral?oldid=1383640285"
+      },
+      {
+        "title": "Columbia University, Mapping Gothic: Sé-Catedral de Lisboa",
+        "url": "https://mcid.mcah.columbia.edu/node/223535"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale Santa Maria Maior de Lisbonne",
+      "de": "Kathedrale von Lissabon"
+    },
+    "note": "Wikipedia and Columbia give 1147 (ca. 1147); some sources put the start of work at 1150, as Wikidata does. Slack 3."
+  },
+  {
+    "id": "bourges-cathedral-begun",
+    "qid": "Q207985",
+    "cid": "Q207985-building",
+    "name": "Bourges Cathedral begun",
+    "year": 1195,
+    "date": "1195",
+    "kind": "building",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Bourges",
+      "qid": "Q132404",
+      "lat": 47.0822,
+      "lon": 2.3992
+    },
+    "people": [],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "Archbishop Henri de Sully raised the money, and the king let the builders use part of the old city ramparts.",
+      "Work started with a lower church sunk where the ramparts had stood, which carries the east end above it.",
+      "Built at about the same time as Chartres, it is famed for the size and unity of its interior and its stained glass."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bourges Cathedral (revision 1368337327)",
+        "url": "https://en.wikipedia.org/wiki/Bourges_Cathedral?oldid=1368337327"
+      },
+      {
+        "title": "World History Encyclopedia: Bourges Cathedral",
+        "url": "https://www.worldhistory.org/Bourges_Cathedral/"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale Saint-Étienne de Bourges",
+      "de": "Kathedrale von Bourges"
+    }
+  },
+  {
+    "id": "cefalu-cathedral-begun",
+    "qid": "Q1354756",
+    "cid": "Q1354756-building",
+    "name": "Cefalù Cathedral begun",
+    "year": 1131,
+    "date": "1131",
+    "kind": "building",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "Kingdom of Sicily",
+    "place": {
+      "name": "Cefalù",
+      "qid": "Q235163",
+      "lat": 38.0398,
+      "lon": 14.0234
+    },
+    "people": [
+      "Q193901"
+    ],
+    "themes": [
+      "architecture",
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Tradition says the king vowed to build it after he escaped a storm at sea and landed on the town's beach.",
+      "Its fortress-like bulk was a statement of Norman power over the island.",
+      "Roger II brought mosaic masters from Constantinople, and set up sarcophagi for himself and his wife inside."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cefalù Cathedral (revision 1367269235)",
+        "url": "https://en.wikipedia.org/wiki/Cefal%C3%B9_Cathedral?oldid=1367269235"
+      },
+      {
+        "title": "Archnet: Duomo di Cefalù",
+        "url": "https://archnet.org/sites/10368"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale de Cefalù",
+      "de": "Kathedrale von Cefalù"
+    },
+    "note": "Construction began in 1131 (ceremonial founding on Pentecost, 7 June); a later cartulary dates Roger's founding vow to 1129."
+  },
+  {
+    "id": "massacre-of-the-latins",
+    "qid": "Q1246569",
+    "cid": "Q1246569-other",
+    "name": "Massacre of the Latins",
+    "year": 1182,
+    "date": "1182-04",
+    "kind": "other",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0125,
+      "lon": 28.98
+    },
+    "people": [
+      "Q41830",
+      "Q240604"
+    ],
+    "themes": [
+      "society",
+      "trade"
+    ],
+    "facts": [
+      "Genoese and Pisan merchants had come to dominate the city's sea trade, helped by the favour of the Latin-born regent, Maria of Antioch.",
+      "The violence broke out right after Andronikos Komnenos seized power on a wave of popular support.",
+      "Most of the Genoese and Pisans in the capital were killed or fled, leaving the field clear for their Venetian rivals."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Massacre of the Latins (revision 1383075358)",
+        "url": "https://en.wikipedia.org/wiki/Massacre_of_the_Latins?oldid=1383075358"
+      },
+      {
+        "title": "A. A. Vasiliev, History of the Byzantine Empire: The Comneni and the Crusades",
+        "url": "https://www.ellopos.net/elpenor/vasilief/crusades.asp?pg=7"
+      }
+    ],
+    "names": {
+      "fr": "massacre des Latins de Constantinople"
+    },
+    "note": "Wikipedia gives April 1182; one source gives May."
+  },
+  {
+    "id": "alexiad",
+    "qid": "Q177359",
+    "cid": "Q177359-culture",
+    "name": "Anna Komnene's Alexiad",
+    "year": 1148,
+    "date": "1148",
+    "circa": true,
+    "slack": 4,
+    "kind": "culture",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0125,
+      "lon": 28.98
+    },
+    "people": [
+      "Q179284"
+    ],
+    "themes": [
+      "learning",
+      "monarchy"
+    ],
+    "facts": [
+      "Its author was an imperial princess, writing about her father's reign.",
+      "It is written in an artificial classical Attic Greek, not the Greek people then spoke.",
+      "It is a key source for the First Crusade, seen from the Byzantine side, and quietly criticises the reigning emperor Manuel."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alexiad (revision 1384234635)",
+        "url": "https://en.wikipedia.org/wiki/Alexiad?oldid=1384234635"
+      },
+      {
+        "title": "EBSCO Research Starters: Anna Comnena",
+        "url": "https://ebsco.com/research-starters/biography/anna-comnena"
+      }
+    ],
+    "names": {
+      "fr": "Alexiade",
+      "de": "Alexiade"
+    },
+    "note": "Written around 1148 (Wikipedia, EBSCO); scholars' dates range from the 1130s to the early 1150s. Place: Constantinople, where Anna lived."
+  },
+  {
+    "id": "st-magnus-cathedral-begun",
+    "qid": "Q732112",
+    "cid": "Q732112-building",
+    "name": "St Magnus Cathedral begun",
+    "year": 1137,
+    "date": "1137",
+    "kind": "building",
+    "region": "Orkney",
+    "country": "United Kingdom",
+    "realm": "Earldom of Orkney (Kingdom of Norway)",
+    "place": {
+      "name": "Kirkwall",
+      "qid": "Q208329",
+      "lat": 58.9814,
+      "lon": -2.9599
+    },
+    "people": [
+      "Q2109400"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "It was built while the islands were ruled by Norse earls under the King of Norway.",
+      "Earl Rögnvald promised the islanders a stone minster to win them over in his fight for the earldom.",
+      "It was dedicated to his uncle, an earl murdered on Egilsay, whose relics were moved to it; it is now Scotland's oldest cathedral."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: St Magnus Cathedral (revision 1354860290)",
+        "url": "https://en.wikipedia.org/wiki/St_Magnus_Cathedral?oldid=1354860290"
+      },
+      {
+        "title": "Canmore: Kirkwall, Broad Street, St Magnus Cathedral",
+        "url": "https://canmore.org.uk/site/2484"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale Saint-Magnus",
+      "de": "St.-Magnus-Kathedrale"
+    }
+  },
+  {
+    "id": "worms-cathedral-consecrated",
+    "qid": "Q701996",
+    "cid": "Q701996-building",
+    "name": "Worms Cathedral consecrated",
+    "year": 1181,
+    "date": "1181-05-02",
+    "kind": "building",
+    "region": "Holy Roman Empire",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Worms",
+      "qid": "Q3852",
+      "lat": 49.6303,
+      "lon": 8.3597
+    },
+    "people": [],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "It stands on the highest point of the old city, on the site of a church laid out by Bishop Burchard.",
+      "Bishop Burchard II pulled down his predecessor's building and began the new Romanesque church.",
+      "Its western choir was the first polygonal choir in a major church, a shape soon copied by French Gothic builders."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Worms Cathedral (revision 1378863335)",
+        "url": "https://en.wikipedia.org/wiki/Worms_Cathedral?oldid=1378863335"
+      },
+      {
+        "title": "Structurae: Worms Cathedral",
+        "url": "https://structurae.net/en/structures/worms-cathedral"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale Saint-Pierre de Worms",
+      "de": "Wormser Dom"
+    },
+    "note": "Consecrated by Bishop Conrad II on 2 May 1181; the west choir and vaults came later."
+  },
+  {
+    "id": "founding-trinitarians",
+    "qid": "Q917518",
+    "cid": "Q917518-founding",
+    "name": "Founding of the Trinitarians",
+    "year": 1198,
+    "date": "1198-12-17",
+    "kind": "founding",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Cerfroid, Brumetz",
+      "qid": "Q840091",
+      "lat": 49.105,
+      "lon": 3.152
+    },
+    "people": [
+      "Q470597",
+      "Q128076"
+    ],
+    "themes": [
+      "church",
+      "society"
+    ],
+    "facts": [
+      "Its purpose was to ransom Christians held captive by Muslims, taken in crusading wars or by Mediterranean pirates.",
+      "Its founder, Brother John, had a vision of Christ with two captives; tradition names him John of Matha.",
+      "Innocent III approved its rule, and among its first missions, two English friars came back from Morocco with freed captives."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Trinitarians (revision 1385295946)",
+        "url": "https://en.wikipedia.org/wiki/Trinitarians?oldid=1385295946"
+      },
+      {
+        "title": "Britannica: Trinitarians",
+        "url": "https://www.britannica.com/topic/Trinitarians"
+      }
+    ],
+    "names": {
+      "fr": "ordre des Trinitaires",
+      "de": "Trinitarierorden"
+    },
+    "check": {
+      "skip": "Wikidata's inception (1194) is the traditional start of John of Matha's community; the order dates its founding from the papal approval"
+    },
+    "note": "John's community at Cerfroid began about 1193-94; Innocent III approved the order and its rule on 17 December 1198, and Britannica gives 1198 as its founding."
+  },
+  {
+    "id": "autun-cathedral-begun",
+    "qid": "Q611944",
+    "cid": "Q611944-building",
+    "name": "Autun Cathedral begun",
+    "year": 1120,
+    "date": "1120",
+    "circa": true,
+    "slack": 2,
+    "kind": "building",
+    "region": "Burgundy",
+    "country": "France",
+    "realm": "Duchy of Burgundy",
+    "place": {
+      "name": "Autun",
+      "qid": "Q190827",
+      "lat": 46.945,
+      "lon": 4.2992
+    },
+    "people": [],
+    "themes": [
+      "architecture",
+      "art",
+      "church"
+    ],
+    "facts": [
+      "It was built for crowds of pilgrims coming to venerate relics believed to be those of Lazarus, Jesus's friend.",
+      "Its tympanum of the Last Judgement is signed by a sculptor, Gislebertus, a rare thing in its day.",
+      "Canons who found the carving ugly plastered over it, which saved it from destruction."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Autun Cathedral (revision 1375912806)",
+        "url": "https://en.wikipedia.org/wiki/Autun_Cathedral?oldid=1375912806"
+      },
+      {
+        "title": "Columbia University, Mapping Gothic: Autun, Cathédrale Saint-Lazare",
+        "url": "https://mcid.mcah.columbia.edu/mapping-gothic/autun-cathedrale-saint-lazare"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale Saint-Lazare d'Autun",
+      "de": "Kathedrale von Autun"
+    },
+    "note": "Begun about 1120; consecrated 1130 or 1132 (sources differ)."
+  },
+  {
+    "id": "sens-cathedral-begun",
+    "qid": "Q489014",
+    "cid": "Q489014-building",
+    "name": "Sens Cathedral begun",
+    "year": 1135,
+    "date": "1135",
+    "circa": true,
+    "slack": 5,
+    "kind": "building",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Sens",
+      "qid": "Q212420",
+      "lat": 48.198,
+      "lon": 3.284
+    },
+    "people": [
+      "Q192236"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "Its archbishop, Henri Sanglier, was urged by Bernard of Clairvaux to live more austerely, and saved up for the building instead.",
+      "It was the first cathedral built in the Gothic style.",
+      "Its master mason's design was carried to Canterbury by William of Sens, and Thomas Becket's vestments are kept in its treasury."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sens Cathedral (revision 1371360228)",
+        "url": "https://en.wikipedia.org/wiki/Sens_Cathedral?oldid=1371360228"
+      },
+      {
+        "title": "Columbia University, Mapping Gothic: Sens, Cathédrale Saint-Étienne",
+        "url": "https://mcid.mcah.columbia.edu/node/64341"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale Saint-Étienne de Sens",
+      "de": "Kathedrale von Sens"
+    },
+    "note": "Wikipedia: choir begun between 1135 and 1140; Columbia: ca. 1130. Slack 5."
+  },
+  {
+    "id": "first-lateran-council",
+    "qid": "Q221729",
+    "cid": "Q221729-council",
+    "name": "First Council of the Lateran",
+    "year": 1123,
+    "date": "1123-03-18",
+    "kind": "council",
+    "region": "Papal States",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Lateran Palace, Rome",
+      "qid": "Q848394",
+      "lat": 41.8858,
+      "lon": 12.5058
+    },
+    "people": [
+      "Q170654"
+    ],
+    "themes": [
+      "church",
+      "law"
+    ],
+    "facts": [
+      "It was the first general council of the Church held in Western Europe.",
+      "It ratified the deal that ended the long quarrel between pope and emperor over who appointed bishops.",
+      "Callixtus II presided over hundreds of bishops and abbots; decrees were passed against simony and married clergy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: First Council of the Lateran (revision 1368838845)",
+        "url": "https://en.wikipedia.org/wiki/First_Council_of_the_Lateran?oldid=1368838845"
+      },
+      {
+        "title": "Britannica: First Lateran Council",
+        "url": "https://www.britannica.com/event/First-Lateran-Council"
+      }
+    ],
+    "names": {
+      "fr": "premier concile du Latran",
+      "de": "Erstes Laterankonzil"
+    }
+  },
+  {
+    "id": "treaty-of-wallingford",
+    "qid": "Q967289",
+    "cid": "Q967289-treaty",
+    "name": "Treaty of Wallingford",
+    "year": 1153,
+    "date": "1153",
+    "kind": "treaty",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Wallingford",
+      "qid": "Q988100",
+      "lat": 51.599,
+      "lon": -1.125
+    },
+    "people": [
+      "Q60849",
+      "Q102140"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "The sudden death of the king's son Eustace removed the main obstacle to a deal.",
+      "The king kept his crown for life but adopted his rival's son as heir; they sealed it with a kiss of peace in Winchester Cathedral.",
+      "It ended the long civil war between Stephen and Empress Matilda, and Henry later rewarded the town with a royal charter."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Wallingford (revision 1384889796)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Wallingford?oldid=1384889796"
+      },
+      {
+        "title": "Britannica: Treaty of Wallingford",
+        "url": "https://www.britannica.com/topic/Treaty-of-Wallingford"
+      }
+    ],
+    "names": {
+      "fr": "traité de Wallingford",
+      "de": "Vertrag von Wallingford"
+    },
+    "note": "Truce at Wallingford in summer; formal terms at Winchester in November and Westminster later. Wikidata gives 25 December."
+  },
+  {
+    "id": "third-lateran-council",
+    "qid": "Q338611",
+    "cid": "Q338611-council",
+    "name": "Third Council of the Lateran",
+    "year": 1179,
+    "date": "1179-03",
+    "kind": "council",
+    "region": "Papal States",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Lateran Palace, Rome",
+      "qid": "Q848394",
+      "lat": 41.8858,
+      "lon": 12.5058
+    },
+    "people": [
+      "Q160116"
+    ],
+    "themes": [
+      "church",
+      "law"
+    ],
+    "facts": [
+      "It cleared up the last traces of a schism with an imperial antipope.",
+      "It condemned the Cathar heresy and was the first general council to legislate against sodomy.",
+      "It ruled that only cardinals could elect a pope, by a two-thirds majority."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Third Council of the Lateran (revision 1365435933)",
+        "url": "https://en.wikipedia.org/wiki/Third_Council_of_the_Lateran?oldid=1365435933"
+      },
+      {
+        "title": "Britannica: Third Lateran Council",
+        "url": "https://www.britannica.com/event/Third-Lateran-Council"
+      }
+    ],
+    "names": {
+      "fr": "troisième concile du Latran",
+      "de": "Drittes Laterankonzil"
+    }
+  },
+  {
+    "id": "laudabiliter",
+    "qid": "Q1319101",
+    "cid": "Q1319101-culture",
+    "name": "Laudabiliter",
+    "year": 1155,
+    "date": "1155",
+    "circa": true,
+    "slack": 1,
+    "kind": "law",
+    "region": "Papal States",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q132845",
+      "Q102140"
+    ],
+    "themes": [
+      "church",
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "It was issued by the only Englishman ever to be pope.",
+      "No copy survives, and scholars have long argued over whether it existed at all.",
+      "It granted Henry II the right to invade Ireland and reform its Church, and the Anglo-Norman invaders later claimed it as their warrant."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Laudabiliter (revision 1388144715)",
+        "url": "https://en.wikipedia.org/wiki/Laudabiliter?oldid=1388144715"
+      },
+      {
+        "title": "R. E. Barton (UNCG): The papal bull Laudabiliter, 1155-1156",
+        "url": "https://uncg.edu/%7Erebarton/laudabiliter.htm"
+      }
+    ],
+    "names": {
+      "fr": "Laudabiliter",
+      "de": "Laudabiliter"
+    },
+    "note": "Usually dated 1155; some date it 1155-1156. Place: the papal curia (Rome); where it was issued is not recorded."
+  },
+  {
+    "id": "lubeck-cathedral-begun",
+    "qid": "Q3916007",
+    "cid": "Q3916007-building",
+    "name": "Lübeck Cathedral begun",
+    "year": 1173,
+    "date": "1173",
+    "kind": "building",
+    "region": "Holy Roman Empire",
+    "country": "Germany",
+    "realm": "Duchy of Saxony",
+    "place": {
+      "name": "Lübeck",
+      "qid": "Q1668684",
+      "lat": 53.8608,
+      "lon": 10.6858
+    },
+    "people": [
+      "Q105378"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "The bishop's seat had recently moved there from Oldenburg in Holstein.",
+      "Legend says the duke found the money after shooting a stag that carried a jewelled crucifix in its antlers.",
+      "Henry the Lion laid the foundation stone of the great brick church, which was badly bombed in the Second World War."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Lübeck Cathedral (revision 1354367164)",
+        "url": "https://en.wikipedia.org/wiki/L%C3%BCbeck_Cathedral?oldid=1354367164"
+      },
+      {
+        "title": "Dom zu Lübeck: History",
+        "url": "https://domzuluebeck.de/en/the-cathedral/history"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale de Lübeck",
+      "de": "Lübecker Dom"
+    }
+  },
+  {
+    "id": "vita-merlini",
+    "qid": "Q1244674",
+    "cid": "Q1244674-culture",
+    "name": "Geoffrey of Monmouth's Vita Merlini",
+    "year": 1150,
+    "date": "1150",
+    "circa": true,
+    "slack": 2,
+    "kind": "culture",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Oxford",
+      "qid": "Q34217",
+      "lat": 51.7519,
+      "lon": -1.2578
+    },
+    "people": [
+      "Q188344"
+    ],
+    "themes": [
+      "learning",
+      "art"
+    ],
+    "facts": [
+      "It is a Latin poem dedicated to Robert de Chesney, Bishop of Lincoln.",
+      "It tells of the prophet's madness and life as a wild man of the woods, and his talks with his sister and the bard Taliesin.",
+      "It holds an important early account of King Arthur's last journey to Avalon."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Vita Merlini (revision 1386627253)",
+        "url": "https://en.wikipedia.org/wiki/Vita_Merlini?oldid=1386627253"
+      },
+      {
+        "title": "Dictionary of Welsh Biography: Geoffrey of Monmouth",
+        "url": "https://biography.wales/article/s-SIEF-OFY-1090"
+      }
+    ],
+    "names": {
+      "fr": "Vita Merlini",
+      "de": "Vita Merlini"
+    },
+    "note": "Written around 1150, between Robert de Chesney's appointment (late 1148) and about 1151; Wikidata gives 1148. Place: Oxford, where Geoffrey was a canon; where he wrote it is not recorded."
+  },
+  {
+    "id": "treaty-of-venice",
+    "qid": "Q788050",
+    "cid": "Q788050-treaty",
+    "name": "Peace of Venice",
+    "year": 1177,
+    "date": "1177-07-24",
+    "kind": "treaty",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Republic of Venice",
+    "place": {
+      "name": "Venice",
+      "qid": "Q641",
+      "lat": 45.4397,
+      "lon": 12.3319
+    },
+    "people": [
+      "Q79789",
+      "Q160116"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "It followed the emperor's defeat by the Lombard League at Legnano.",
+      "Frederick Barbarossa abandoned his antipope and recognised Alexander III, who lifted his excommunication.",
+      "The emperor received the kiss of peace from the pope in front of St Mark's, and a long truce was agreed with Sicily."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Venice (revision 1381584483)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Venice?oldid=1381584483"
+      },
+      {
+        "title": "Britannica: Peace of Venice",
+        "url": "https://www.britannica.com/topic/Peace-of-Venice"
+      }
+    ],
+    "names": {
+      "fr": "paix de Venise",
+      "de": "Vertrag von Venedig"
+    }
+  },
+  {
+    "id": "constitutions-of-clarendon",
+    "qid": "Q940111",
+    "cid": "Q940111-other",
+    "name": "Constitutions of Clarendon",
+    "year": 1164,
+    "date": "1164-01",
+    "kind": "law",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Clarendon Palace",
+      "qid": "Q404530",
+      "lat": 51.0636,
+      "lon": -1.745
+    },
+    "people": [
+      "Q102140",
+      "Q192236"
+    ],
+    "themes": [
+      "law",
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "They were issued at a royal hunting lodge in Wiltshire.",
+      "Their main target was 'criminous clerks': clergy accused of crimes who could only be tried in Church courts.",
+      "Thomas Becket's resistance to them drove him into exile, and Henry II later dropped the two clauses most at odds with canon law."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Constitutions of Clarendon (revision 1343162811)",
+        "url": "https://en.wikipedia.org/wiki/Constitutions_of_Clarendon?oldid=1343162811"
+      },
+      {
+        "title": "Britannica: Constitutions of Clarendon",
+        "url": "https://www.britannica.com/print/article/119808"
+      }
+    ],
+    "names": {
+      "fr": "Constitutions de Clarendon",
+      "de": "Constitutions of Clarendon"
+    }
+  },
+  {
+    "id": "founding-gilbertines",
+    "qid": "Q770486",
+    "cid": "Q770486-founding",
+    "name": "Founding of the Gilbertine Order",
+    "year": 1131,
+    "date": "1131",
+    "circa": true,
+    "slack": 1,
+    "kind": "founding",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Sempringham",
+      "qid": "Q2279325",
+      "lat": 52.8786,
+      "lon": -0.3595
+    },
+    "people": [
+      "Q1271395"
+    ],
+    "themes": [
+      "church",
+      "society"
+    ],
+    "facts": [
+      "It began with seven women whom the local parish priest had taught in the village school.",
+      "It was the only religious order that was entirely English.",
+      "Each house held nuns, canons, lay sisters and lay brothers, sharing one church split by a wall."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Gilbertine Order (revision 1383322026)",
+        "url": "https://en.wikipedia.org/wiki/Gilbertine_Order?oldid=1383322026"
+      },
+      {
+        "title": "Britannica: Saint Gilbert of Sempringham",
+        "url": "https://www.britannica.com/biography/Saint-Gilbert-of-Sempringham"
+      }
+    ],
+    "names": {
+      "fr": "Ordre de Saint-Gilbert",
+      "de": "Gilbertiner"
+    },
+    "note": "Wikipedia: founded around 1130, the nuns' order in 1131; Britannica gives 1131."
+  },
+  {
+    "id": "manifestis-probatum",
+    "qid": "Q1232082",
+    "cid": "Q1232082-other",
+    "name": "Manifestis Probatum",
+    "year": 1179,
+    "date": "1179-05-23",
+    "kind": "law",
+    "region": "Portugal",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q160116",
+      "Q587697"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Its Latin title means 'Manifestly Proven'.",
+      "For decades the papacy had called Afonso Henriques a duke and his realm a land rather than a kingdom.",
+      "It is seen as the founding document of Portugal, recognising its independence from León; the pope was swayed by Afonso's conquests in the south."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Manifestis Probatum (revision 1369292702)",
+        "url": "https://en.wikipedia.org/wiki/Manifestis_Probatum?oldid=1369292702"
+      },
+      {
+        "title": "Wiedemann, The Papacy and Portugal (UCL Discovery)",
+        "url": "https://discovery-pp.ucl.ac.uk/id/eprint/1498618/4/Wiedemann_BGE%20Wiedemann%20-%20Papacy%20and%20Portugal%20AAM.pdf"
+      }
+    ],
+    "names": {
+      "fr": "Manifestis Probatum",
+      "de": "Manifestis probatum"
+    },
+    "check": {
+      "prop": "P577"
+    },
+    "note": "Place: the papal curia; the bull's place of issue is not given in the article."
+  },
+  {
+    "id": "omne-datum-optimum",
+    "qid": "Q733551",
+    "cid": "Q733551-culture",
+    "name": "Omne Datum Optimum",
+    "year": 1139,
+    "date": "1139-03-29",
+    "kind": "law",
+    "region": "Papal States",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q170386"
+    ],
+    "themes": [
+      "church",
+      "war"
+    ],
+    "facts": [
+      "Its Latin title, 'Every perfect gift', is a quotation from the Epistle of James.",
+      "The Grand Master Robert de Craon sought it because the order was already criticised for taking tithes and alms.",
+      "Pope Innocent II approved the Knights Templar's rule and put them under papal protection, free of homage and tithes."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Omne datum optimum (revision 1338540797)",
+        "url": "https://en.wikipedia.org/wiki/Omne_datum_optimum?oldid=1338540797"
+      },
+      {
+        "title": "History (UK): The Knights Templar 1095-1139",
+        "url": "https://www.history.co.uk/history-of-the-knights-templar/the-knights-templar-1095-1139"
+      }
+    ],
+    "names": {
+      "fr": "Omne datum optimum",
+      "de": "Omne datum optimum"
+    },
+    "check": {
+      "prop": "P577"
+    }
+  },
+  {
+    "id": "miroslav-gospel",
+    "qid": "Q41469",
+    "cid": "Q41469-culture",
+    "name": "Miroslav Gospel",
+    "year": 1180,
+    "date": "1180",
+    "circa": true,
+    "slack": 5,
+    "kind": "culture",
+    "region": "Serbia",
+    "country": "Montenegro",
+    "realm": "Principality of Hum",
+    "place": {
+      "name": "Kotor",
+      "qid": "Q171080",
+      "lat": 42.4247,
+      "lon": 18.7712
+    },
+    "people": [
+      "Q1285178"
+    ],
+    "themes": [
+      "art",
+      "church"
+    ],
+    "facts": [
+      "It was commissioned by Miroslav, prince of Hum and brother of the Grand Prince Stefan Nemanja.",
+      "It is one of the oldest surviving documents in the Serbian form of Church Slavonic, written in Cyrillic.",
+      "Its last pages are by the scribe Grigorije, and the richly illuminated book is now in the National Museum in Belgrade."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Miroslav Gospel (revision 1383745306)",
+        "url": "https://en.wikipedia.org/wiki/Miroslav_Gospel?oldid=1383745306"
+      },
+      {
+        "title": "Government of Serbia: Miroslav Gospel included in Memory of the World International Register",
+        "url": "https://www.srbija.gov.rs/vest/en/13570/miroslav-gospel-included-in-memory-of-the-world-international-register.php"
+      }
+    ],
+    "names": {
+      "fr": "Évangile de Miroslav",
+      "de": "Miroslav-Evangelium"
+    },
+    "note": "Usually dated about 1180; Wikipedia also says it was copied in Kotor between 1186 and 1190, others say Bijelo Polje 1180-1187. Slack 5. Place: Kotor, per Wikipedia."
+  },
+  {
+    "id": "cliges",
+    "qid": "Q1101434",
+    "cid": "Q1101434-culture",
+    "name": "Chrétien de Troyes's Cligès",
+    "year": 1176,
+    "date": "1176",
+    "circa": true,
+    "slack": 2,
+    "kind": "culture",
+    "region": "France",
+    "country": "France",
+    "realm": "County of Champagne",
+    "place": {
+      "name": "Troyes",
+      "qid": "Q5489",
+      "lat": 48.2989,
+      "lon": 4.0781
+    },
+    "people": [
+      "Q4302"
+    ],
+    "themes": [
+      "art"
+    ],
+    "facts": [
+      "Its hero is a Greek prince who goes to King Arthur's court to be knighted, as his father had.",
+      "He loves his uncle's wife, Fenice, who fakes her own death with a potion to escape her marriage.",
+      "It is the second of its author's five Arthurian romances, and some read it as a reworking of Tristan and Isolde."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cligès (revision 1361890045)",
+        "url": "https://en.wikipedia.org/wiki/Clig%C3%A8s?oldid=1361890045"
+      },
+      {
+        "title": "Project Gutenberg: Cliges, a romance by Chrétien de Troyes",
+        "url": "https://www.gutenberg.org/ebooks/2414"
+      }
+    ],
+    "names": {
+      "fr": "Cligès",
+      "de": "Cligès"
+    },
+    "note": "Dated around 1176. Place: Troyes, the poet's home town; where he wrote it is not recorded."
+  },
+  {
+    "id": "council-of-troyes",
+    "qid": "Q735058",
+    "cid": "Q735058-council",
+    "name": "Council of Troyes",
+    "year": 1129,
+    "date": "1129-01-13",
+    "kind": "council",
+    "region": "France",
+    "country": "France",
+    "realm": "County of Champagne",
+    "place": {
+      "name": "Troyes",
+      "qid": "Q5489",
+      "lat": 48.2989,
+      "lon": 4.0781
+    },
+    "people": [
+      "Q188411",
+      "Q297576"
+    ],
+    "themes": [
+      "church",
+      "war"
+    ],
+    "facts": [
+      "The pope did not come, but sent a legate, the Cardinal-Bishop of Albano.",
+      "Hugues de Payens came to ask for a rule for his young order of knights.",
+      "Under Bernard of Clairvaux's influence it gave the Templars a rule modelled on Saint Benedict's, adding a vow to defend the Holy Land."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Council of Troyes (1129) (revision 1347209517)",
+        "url": "https://en.wikipedia.org/wiki/Council_of_Troyes_(1129)?oldid=1347209517"
+      },
+      {
+        "title": "Fordham Medieval Sourcebook: The Primitive Rule of the Templars",
+        "url": "https://sourcebooks.web.fordham.edu/source/templars-primitiverule.asp"
+      }
+    ],
+    "names": {
+      "fr": "concile de Troyes de 1129",
+      "de": "Konzil von Troyes 1129"
+    }
+  },
+  {
+    "id": "sicily-earthquake-1169",
+    "qid": "Q4547554",
+    "cid": "Q4547554-disaster",
+    "name": "Great Sicily earthquake",
+    "year": 1169,
+    "date": "1169-02-04",
+    "kind": "disaster",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "Kingdom of Sicily",
+    "place": {
+      "name": "Catania",
+      "qid": "Q1903",
+      "lat": 37.5022,
+      "lon": 15.0872
+    },
+    "people": [],
+    "themes": [
+      "disaster"
+    ],
+    "facts": [
+      "It struck on the eve of the feast of Saint Agatha, the city's patron saint.",
+      "Catania, Lentini and Modica were wrecked, and the shock set off a tsunami along the Ionian coast.",
+      "Catania's cathedral collapsed on the crowds gathered for the feast, killing the bishop and many monks; thousands died in all."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: 1169 Sicily earthquake (revision 1366162910)",
+        "url": "https://en.wikipedia.org/wiki/1169_Sicily_earthquake?oldid=1366162910"
+      },
+      {
+        "title": "University of Catania (IRIS): study of the 1169 earthquake",
+        "url": "https://www.iris.unict.it/handle/20.500.11769/67599"
+      }
+    ],
+    "names": {
+      "fr": "Tremblement de terre de Catane de 1169"
+    }
+  },
+  {
+    "id": "verona-earthquake-1117",
+    "qid": "Q260775",
+    "cid": "Q260775-disaster",
+    "name": "Verona earthquake",
+    "year": 1117,
+    "date": "1117-01-03",
+    "kind": "disaster",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Kingdom of Italy (Holy Roman Empire)",
+    "place": {
+      "name": "Verona",
+      "qid": "Q2028",
+      "lat": 45.4386,
+      "lon": 10.9928
+    },
+    "people": [],
+    "themes": [
+      "disaster"
+    ],
+    "facts": [
+      "Part of the outer wall of the city's Roman arena fell.",
+      "It is the strongest earthquake recorded in northern Italy, and was felt from Pisa to Switzerland.",
+      "Milanese chronicler Landolfo reported that church synods had to be held in the open air, and aftershocks went on for months."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: 1117 Verona earthquake (revision 1379964113)",
+        "url": "https://en.wikipedia.org/wiki/1117_Verona_earthquake?oldid=1379964113"
+      },
+      {
+        "title": "INGV, Italian Archive of Historical Earthquake Data (ASMI): Guidoboni et al., the earthquake of 3 January",
+        "url": "https://emidius.mi.ingv.it/ASMI/study/GUAL005"
+      }
+    ],
+    "names": {
+      "fr": "séisme de 1117 à Vérone",
+      "de": "Erdbeben von Verona 1117"
+    },
+    "note": "Place: Verona, near the epicentre (the worklist's Isola della Scala is south of the city)."
+  },
+  {
+    "id": "bull-of-gniezno",
+    "qid": "Q1383311",
+    "cid": "Q1383311-culture",
+    "name": "Bull of Gniezno",
+    "year": 1136,
+    "date": "1136-07-07",
+    "kind": "religion",
+    "region": "Poland",
+    "country": "Poland",
+    "realm": "Duchy of Poland",
+    "place": {
+      "name": "Gniezno",
+      "qid": "Q51432",
+      "lat": 52.535,
+      "lon": 17.5826
+    },
+    "people": [
+      "Q170386",
+      "Q53441"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "Its Latin title is Ex commisso nobis.",
+      "It freed the Polish church from the authority of the Archbishop of Magdeburg, after the duke had sworn himself the emperor's vassal.",
+      "Its list of names is the earliest written record of the Polish language; the Nazis looted it and it spent decades in Moscow."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bull of Gniezno (revision 1354161501)",
+        "url": "https://en.wikipedia.org/wiki/Bull_of_Gniezno?oldid=1354161501"
+      },
+      {
+        "title": "Britannica: Polish language",
+        "url": "https://www.britannica.com/EBchecked/topic/467443/Polish-language"
+      }
+    ],
+    "names": {
+      "fr": "Bulle de Gniezno",
+      "de": "Ex commisso nobis"
+    },
+    "check": {
+      "prop": "P577"
+    },
+    "note": "Place: Gniezno, the see it concerns; the bull was issued by the papal curia."
+  },
+  {
+    "id": "treaty-of-benevento",
+    "qid": "Q1566410",
+    "cid": "Q1566410-treaty",
+    "name": "Treaty of Benevento",
+    "year": 1156,
+    "date": "1156-06-18",
+    "kind": "treaty",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Benevento",
+      "qid": "Q13437",
+      "lat": 41.1333,
+      "lon": 14.7833
+    },
+    "people": [
+      "Q132845",
+      "Q367415"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "The pope, shut out of Rome and with his Byzantine allies beaten, was trapped in a papal enclave as the Sicilian army approached.",
+      "A young notary, Matthew of Ajello, was one of its chief authors.",
+      "Adrian IV invested William I with Sicily, Apulia and Capua, and gave him special rights over the Sicilian church."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Benevento (revision 1196396432)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Benevento?oldid=1196396432"
+      },
+      {
+        "title": "Britannica: Concordat of Benevento",
+        "url": "https://www.britannica.com/topic/Concordat-of-Benevento"
+      }
+    ],
+    "names": {
+      "fr": "traité de Bénévent",
+      "de": "Vertrag von Benevent"
+    }
+  },
+  {
+    "id": "hama-earthquake-1157",
+    "qid": "Q13414866",
+    "cid": "Q13414866-disaster",
+    "name": "Hama earthquake",
+    "year": 1157,
+    "date": "1157-08-12",
+    "kind": "disaster",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "Seljuk Empire",
+    "place": {
+      "name": "Hama",
+      "qid": "Q173545",
+      "lat": 35.1333,
+      "lon": 36.75
+    },
+    "people": [],
+    "themes": [
+      "disaster"
+    ],
+    "facts": [
+      "It came after a whole year of foreshocks.",
+      "Far to the east, near the Euphrates, it destroyed the citadel that preceded al-Rahba.",
+      "It also damaged Christian monasteries and churches around Jerusalem, and most houses in nearby Shaizar collapsed."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: 1157 Hama earthquake (revision 1366159695)",
+        "url": "https://en.wikipedia.org/wiki/1157_Hama_earthquake?oldid=1366159695"
+      },
+      {
+        "title": "Earthquake Catalog of the Dead Sea: The 1157 CE quakes",
+        "url": "https://deadseaquake.info/EarthquakeCatalogOfTheDeadSea/1157CEQuakes.html"
+      }
+    ],
+    "note": "12 August per Wikipedia and Ibn al-Qalanisi; further shocks followed in August and September. The Shaizar detail is from the Dead Sea catalogue."
+  },
+  {
+    "id": "treaty-of-constance-1153",
+    "qid": "Q7837023",
+    "cid": "Q7837023-treaty",
+    "name": "Treaty of Constance between Barbarossa and the Pope",
+    "year": 1153,
+    "date": "1153-03-23",
+    "kind": "treaty",
+    "region": "Holy Roman Empire",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Constance",
+      "qid": "Q3834",
+      "lat": 47.6633,
+      "lon": 9.1753
+    },
+    "people": [
+      "Q79789",
+      "Q167610"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "The new German king promised to stop the Byzantine emperor Manuel from regaining a foothold in Italy.",
+      "He also promised to help the pope against rebels in Rome, in return for an imperial crowning.",
+      "Eugene III died first, so Frederick renewed its terms with Adrian IV when he was crowned."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Constance (1153) (revision 1332416894)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Constance_(1153)?oldid=1332416894"
+      },
+      {
+        "title": "Britannica: Treaty of Constance",
+        "url": "https://www.britannica.com/topic/Treaty-of-Constance"
+      }
+    ],
+    "names": {
+      "fr": "traité de Constance",
+      "de": "Vertrag von Konstanz"
+    },
+    "note": "Britannica gives 23 March 1153."
+  },
+  {
+    "id": "treaty-of-durham-1139",
+    "qid": "Q3536787",
+    "cid": "Q3536787-treaty",
+    "name": "Treaty of Durham between Stephen and David I",
+    "year": 1139,
+    "date": "1139-04-09",
+    "kind": "treaty",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Durham",
+      "qid": "Q179815",
+      "lat": 54.7833,
+      "lon": -1.5667
+    },
+    "people": [
+      "Q60849",
+      "Q216787",
+      "Q719846"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "It came only months after the Scots were routed at the Battle of the Standard.",
+      "A papal legate and the English queen, Matilda of Boulogne, the Scottish king's niece, helped broker it.",
+      "David's son Henry was made Earl of Northumberland, giving the Scots control of land down to the Tees."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Durham (1139) (revision 1344864124)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Durham_(1139)?oldid=1344864124"
+      },
+      {
+        "title": "Encyclopedia.com: Durham, treaties of",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/durham-treaties"
+      }
+    ],
+    "names": {
+      "fr": "traité de Durham"
+    }
+  },
+  {
+    "id": "peace-of-tamara",
+    "qid": "Q3088325",
+    "cid": "Q3088325-treaty",
+    "name": "Peace of Támara",
+    "year": 1127,
+    "date": "1127-06",
+    "kind": "treaty",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of Castile",
+    "place": {
+      "name": "Támara de Campos",
+      "qid": "Q1918493",
+      "lat": 42.2033,
+      "lon": -4.3936
+    },
+    "people": [
+      "Q81833",
+      "Q312767"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "It followed the young Castilian king's capture of the castle of Burgos.",
+      "The two kings met in a valley and agreed to restore Castile's old borders.",
+      "Alfonso the Battler of Aragon kept the Basque lands and La Rioja, but gave up his title of Emperor of Spain."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Peace of Támara (revision 1333827555)",
+        "url": "https://en.wikipedia.org/wiki/Peace_of_T%C3%A1mara?oldid=1333827555"
+      },
+      {
+        "title": "Argensola (Instituto de Estudios Altoaragoneses): article on the Pact of Támara",
+        "url": "https://revistas.iea.es/index.php/ARG/article/view/1568/1565"
+      }
+    ],
+    "names": {
+      "fr": "Pacte de Támara"
+    },
+    "note": "Wikipedia gives June 1127; a Spanish article gives July 1127."
+  },
+  {
+    "id": "concordat-of-worms",
+    "qid": "Q154439",
+    "name": "Concordat of Worms",
+    "year": 1122,
+    "date": "1122-09-23",
+    "kind": "treaty",
+    "region": "Holy Roman Empire",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Worms",
+      "qid": "Q3852",
+      "lat": 49.6303,
+      "lon": 8.3597
+    },
+    "people": [
+      "Q170654",
+      "Q151707"
+    ],
+    "themes": [
+      "church",
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "So many came that there was no room in the city, and the documents were signed outside its walls.",
+      "The emperor gave up investing bishops with ring and crosier, but could still hand them a sceptre for their lands.",
+      "Pope Callixtus II and Henry V ended the long Investiture Controversy over who appointed bishops."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Concordat of Worms (revision 1374620915)",
+        "url": "https://en.wikipedia.org/wiki/Concordat_of_Worms?oldid=1374620915"
+      },
+      {
+        "title": "Britannica: Concordat of Worms",
+        "url": "https://www.britannica.com/event/Concordat-of-Worms"
+      }
+    ]
+  }
+]

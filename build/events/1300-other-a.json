@@ -1,0 +1,1951 @@
+[
+ {
+  "id": "milan-cathedral-begun",
+  "qid": "Q18068",
+  "cid": "Q18068-building",
+  "name": "Building of Milan Cathedral begins",
+  "year": 1386,
+  "date": "1386",
+  "kind": "building",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Lordship of Milan",
+  "place": {
+   "name": "Milan",
+   "qid": "Q490",
+   "lat": 45.464,
+   "lon": 9.1906
+  },
+  "people": [
+   "Q357539"
+  ],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "facts": [
+   "Three buildings, including the archbishop's palace, were torn down to clear the site, and an old church was used as a stone quarry.",
+   "The work began just as the archbishop's cousin Gian Galeazzo Visconti took power, and he gave the builders marble from the Candoglia quarry tax-free.",
+   "Its last details were finished only in modern times, nearly six centuries later, making it the largest church in Italy outside the Vatican."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Milan Cathedral (revision 1384597154)",
+    "url": "https://en.wikipedia.org/wiki/Milan_Cathedral?oldid=1384597154"
+   },
+   {
+    "title": "Britannica: Milan Cathedral",
+    "url": "https://www.britannica.com/place/Milan-Cathedral"
+   }
+  ],
+  "names": {
+   "fr": "dôme de Milan",
+   "de": "Mailänder Dom"
+  },
+  "note": "Begun by Archbishop Antonio da Saluzzo; Britannica says it took five centuries, Wikipedia nearly six."
+ },
+ {
+  "id": "st-vitus-cathedral-begun",
+  "qid": "Q5949",
+  "cid": "Q5949-building",
+  "name": "Foundation stone of St Vitus Cathedral laid",
+  "year": 1344,
+  "date": "1344-11-21",
+  "kind": "building",
+  "region": "Bohemia",
+  "country": "Czech Republic",
+  "realm": "Kingdom of Bohemia",
+  "place": {
+   "name": "Prague Castle, Hradčany",
+   "qid": "Q744598",
+   "lat": 50.0908,
+   "lon": 14.4006
+  },
+  "people": [
+   "Q155167",
+   "Q155669"
+  ],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "facts": [
+   "The first master builder was a Frenchman, Matthias of Arras, summoned from the papal palace at Avignon.",
+   "It was meant as a coronation church and the resting place of the patron saint Wenceslaus.",
+   "The ceremony marked Prague's promotion to an archbishopric, and King John of Bohemia laid the stone."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: St. Vitus Cathedral (revision 1387185552)",
+    "url": "https://en.wikipedia.org/wiki/St._Vitus_Cathedral?oldid=1387185552"
+   },
+   {
+    "title": "Britannica: Saint Vitus's Cathedral",
+    "url": "https://www.britannica.com/place/Saint-Vituss-Cathedral"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale Saint-Guy de Prague",
+   "de": "Veitsdom"
+  }
+ },
+ {
+  "id": "dauphine-passes-to-france",
+  "qid": "Q151999",
+  "cid": "Q151999-other",
+  "name": "Dauphiné passes to the heir of France",
+  "year": 1349,
+  "date": "1349",
+  "kind": "treaty",
+  "region": "France",
+  "country": "France",
+  "realm": "Dauphiné of Viennois",
+  "place": {
+   "name": "Grenoble",
+   "qid": "Q1289",
+   "lat": 45.1715,
+   "lon": 5.7224
+  },
+  "people": [
+   "Q1390909",
+   "Q167782"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "The last independent ruler, Humbert II, was deep in debt and had no direct heir, so he sold his lands.",
+   "The terms kept wide self-government and tax exemptions for the region for about a century.",
+   "From then on the eldest son of the French king carried the region's title: le Dauphin."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Dauphiné (revision 1377168836)",
+    "url": "https://en.wikipedia.org/wiki/Dauphin%C3%A9?oldid=1377168836"
+   },
+   {
+    "title": "Britannica: Dauphiné",
+    "url": "https://www.britannica.com/place/Dauphine"
+   }
+  ],
+  "names": {
+   "fr": "Dauphiné",
+   "de": "Dauphiné"
+  },
+  "check": {
+   "skip": "the item is the region; Wikidata has no date for the transfer"
+  },
+  "note": "Place is the Dauphiné's capital; the transfer was agreed by treaty. Britannica names the future Charles V as buyer; other sources the treaty with Philip VI, in Charles's favour."
+ },
+ {
+  "id": "western-schism-begins",
+  "qid": "Q26189",
+  "cid": "Q26189-other",
+  "name": "Western Schism",
+  "year": 1378,
+  "date": "1378-09-20",
+  "kind": "religion",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Kingdom of Naples",
+  "place": {
+   "name": "Fondi",
+   "qid": "Q128084",
+   "lat": 41.35,
+   "lon": 13.4167
+  },
+  "people": [
+   "Q320371",
+   "Q171626"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "Months earlier the Roman crowd had used threats and rioting to push the cardinals into choosing an Italian pope.",
+   "French cardinals declared that election invalid, made out of fear, and chose Robert of Geneva instead.",
+   "With two rival popes, one in Rome and one back in Avignon, the kingdoms of Europe took sides for decades."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Western Schism (revision 1386299373)",
+    "url": "https://en.wikipedia.org/wiki/Western_Schism?oldid=1386299373"
+   },
+   {
+    "title": "Britannica: Urban VI",
+    "url": "https://www.britannica.com/biography/Urban-VI"
+   }
+  ],
+  "names": {
+   "fr": "grand schisme d'Occident",
+   "de": "Abendländisches Schisma"
+  },
+  "note": "Worklist placed it in Constantinople; it began with the election of Clement VII at Fondi. Britannica's Urban VI page gives 20 Sept 1378 and says thus began the Western Schism.",
+  "span": true,
+  "end": "1417"
+ },
+ {
+  "id": "university-pisa-chartered",
+  "qid": "Q645663",
+  "cid": "Q645663-founding",
+  "name": "University of Pisa founded",
+  "year": 1343,
+  "date": "1343-09-03",
+  "kind": "founding",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Republic of Pisa",
+  "place": {
+   "name": "Pisa",
+   "qid": "Q13375",
+   "lat": 43.7165,
+   "lon": 10.3985
+  },
+  "people": [
+   "Q170863"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "facts": [
+   "Students had gathered around masters in the city long before; the mathematician Fibonacci worked there in that earlier age.",
+   "A papal bull from Clement VI made its school a Studium Generale, so its degrees were recognised everywhere.",
+   "Its first teaching covered theology, civil law, canon law and medicine; Galileo later studied and taught there."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: University of Pisa (revision 1380389286)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Pisa?oldid=1380389286"
+   },
+   {
+    "title": "University of Pisa: History of the University of Pisa",
+    "url": "https://www.unipi.it/en/about-us/about-us/history-of-the-university-of-pisa/"
+   }
+  ],
+  "names": {
+   "fr": "Université de Pise",
+   "de": "Universität Pisa"
+  }
+ },
+ {
+  "id": "studium-florence-founded",
+  "qid": "Q820887",
+  "cid": "Q820887-founding",
+  "name": "Studium of Florence founded",
+  "year": 1321,
+  "date": "1321",
+  "kind": "founding",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7778,
+   "lon": 11.2595
+  },
+  "people": [],
+  "themes": [
+   "learning"
+  ],
+  "facts": [
+   "The city republic set up the school itself; its early teaching covered civil and canon law, literature and medicine.",
+   "Pope Clement VI later let it grant degrees and gave it the first faculty of theology in Italy.",
+   "Lorenzo the Magnificent moved it to Pisa, and it went back and forth between the two cities for decades."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: University of Florence (revision 1376854209)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Florence?oldid=1376854209"
+   },
+   {
+    "title": "University of Florence: History and profile",
+    "url": "https://www.unifi.it/en/university/who-we-are/history-and-profile"
+   }
+  ],
+  "names": {
+   "fr": "Université de Florence",
+   "de": "Universität Florenz"
+  },
+  "note": "The modern university dates from 1924; this is its forerunner, the Studio Fiorentino."
+ },
+ {
+  "id": "canterbury-tales-begun",
+  "qid": "Q191663",
+  "cid": "Q191663-culture",
+  "name": "Chaucer begins The Canterbury Tales",
+  "year": 1387,
+  "date": "1387",
+  "circa": true,
+  "slack": 2,
+  "kind": "culture",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "London",
+   "qid": "Q84",
+   "lat": 51.5072,
+   "lon": -0.1275
+  },
+  "people": [
+   "Q5683"
+  ],
+  "themes": [
+   "art"
+  ],
+  "facts": [
+   "Its stories are framed as a contest, with a free dinner as the prize, among travellers heading to a martyr's shrine.",
+   "The plan was four stories from each of some thirty pilgrims, two on the way out and two on the way back.",
+   "Most scholars think it was left unfinished when its author died, with only a fraction of the planned tales written."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: The Canterbury Tales (revision 1384220695)",
+    "url": "https://en.wikipedia.org/wiki/The_Canterbury_Tales?oldid=1384220695"
+   },
+   {
+    "title": "Britannica Kids: Geoffrey Chaucer",
+    "url": "https://kids.britannica.com/students/article/Geoffrey-Chaucer/273615"
+   }
+  ],
+  "names": {
+   "fr": "Les Contes de Cantorbéry",
+   "de": "Canterbury-Erzählungen"
+  },
+  "note": "Written between about 1387 and 1400; Britannica Kids: written mostly after 1387. Place is London, where Chaucer lived; the article gives none."
+ },
+ {
+  "id": "papacy-moves-to-avignon",
+  "qid": "Q202558",
+  "cid": "Q202558-other",
+  "name": "Papacy moves to Avignon",
+  "year": 1309,
+  "date": "1309-03-09",
+  "kind": "religion",
+  "region": "Provence",
+  "country": "France",
+  "realm": "Kingdom of Arles",
+  "place": {
+   "name": "Avignon",
+   "qid": "Q6397",
+   "lat": 43.95,
+   "lon": 4.8075
+  },
+  "people": [
+   "Q131463",
+   "Q130969"
+  ],
+  "themes": [
+   "church",
+   "monarchy"
+  ],
+  "facts": [
+   "A deadlocked conclave, pressed by the French king Philip IV, had chosen the archbishop of Bordeaux, who would not go to Rome.",
+   "The city then belonged to vassals of the pope inside the Holy Roman Empire, with France just across the Rhône.",
+   "Petrarch called the stay that followed a Babylonian captivity; seven popes in a row lived there."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Avignon Papacy (revision 1384913343)",
+    "url": "https://en.wikipedia.org/wiki/Avignon_Papacy?oldid=1384913343"
+   },
+   {
+    "title": "Britannica: Avignon papacy",
+    "url": "https://www.britannica.com/EBchecked/topic/45795/Avignon-papacy"
+   }
+  ],
+  "names": {
+   "fr": "Papauté d'Avignon",
+   "de": "Avignonesisches Papsttum"
+  },
+  "note": "Curia moved on 9 March 1309 (Wikipedia). Britannica dates the period 1309-77, Wikipedia 1309-76."
+ },
+ {
+  "id": "treaty-bretigny",
+  "qid": "Q1334924",
+  "cid": "Q1334924-treaty",
+  "name": "Treaty of Brétigny",
+  "year": 1360,
+  "date": "1360-05-08",
+  "kind": "treaty",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Brétigny, near Chartres",
+   "qid": "Q4981838",
+   "lat": 48.4209,
+   "lon": 1.5712
+  },
+  "people": [
+   "Q129247",
+   "Q169992"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It was drafted in a village near Chartres after an English army had failed to take Rheims and Paris.",
+   "The English king gained a greatly enlarged Aquitaine plus Calais and Ponthieu, to hold without doing homage.",
+   "In return he was to give up his claim to the French throne, and the captive French king was ransomed for three million crowns."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Brétigny (revision 1380608114)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Br%C3%A9tigny?oldid=1380608114"
+   },
+   {
+    "title": "Britannica: Treaty of Brétigny",
+    "url": "https://britannica.com/event/Treaty-of-Bretigny"
+   }
+  ],
+  "names": {
+   "fr": "traité de Brétigny",
+   "de": "Friede von Brétigny"
+  },
+  "note": "Drafted 8 May 1360, ratified as the Treaty of Calais on 24 October 1360."
+ },
+ {
+  "id": "black-death-reaches-england",
+  "qid": "Q4920638",
+  "cid": "Q4920638-disaster",
+  "name": "Black Death reaches England",
+  "year": 1348,
+  "date": "1348-06",
+  "kind": "disaster",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Melcombe Regis, Weymouth",
+   "qid": "Q748863",
+   "lat": 50.6188,
+   "lon": -2.4537
+  },
+  "people": [],
+  "themes": [
+   "disaster",
+   "society"
+  ],
+  "facts": [
+   "The first known case was a seaman who landed in Dorset on a ship from Gascony, an English possession in France.",
+   "It reached London by the autumn and covered the whole country by the following summer.",
+   "Historians now widely accept that it killed around half of the population; the name it is known by came only centuries later."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Black Death in England (revision 1377044914)",
+    "url": "https://en.wikipedia.org/wiki/Black_Death_in_England?oldid=1377044914"
+   },
+   {
+    "title": "History Today: The Black Death, Part II (Philip Ziegler)",
+    "url": "https://historytoday.com/node/51031"
+   },
+   {
+    "title": "Dorset History Centre: The Arrival of the Black Death in Dorset",
+    "url": "https://news.dorsetcouncil.gov.uk/dorset-history-centre-blog/?p=1340"
+   }
+  ],
+  "names": {
+   "fr": "peste noire en Angleterre"
+  },
+  "note": "The Grey Friars' chronicle of King's Lynn puts the landing shortly before 24 June 1348; one History Today article says late July or early August, and some sources name Bristol or Southampton."
+ },
+ {
+  "id": "tour-de-nesle-affair",
+  "qid": "Q2825957",
+  "cid": "Q2825957-other",
+  "name": "Tour de Nesle affair",
+  "year": 1314,
+  "date": "1314",
+  "kind": "other",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Tour de Nesle, Paris",
+   "qid": "Q1937108",
+   "lat": 48.8575,
+   "lon": 2.3372
+  },
+  "people": [
+   "Q70590",
+   "Q232267",
+   "Q228642",
+   "Q130969"
+  ],
+  "themes": [
+   "monarchy",
+   "society"
+  ],
+  "facts": [
+   "The queen of England noticed that embroidered purses she had given her sisters-in-law were being carried by two Norman knights.",
+   "The knights confessed under torture and were executed; two of the king's daughters-in-law had their heads shaved and were imprisoned for life.",
+   "The scandal cast doubt on the paternity of a princess and shook the last years of the House of Capet."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Tour de Nesle affair (revision 1345834785)",
+    "url": "https://en.wikipedia.org/wiki/Tour_de_Nesle_affair?oldid=1345834785"
+   },
+   {
+    "title": "National Geographic: The alleged affair that started a century-long war",
+    "url": "https://www.nationalgeographic.com/history/article/nesle-tower-affair-hundred-years-war"
+   }
+  ],
+  "names": {
+   "fr": "affaire de la tour de Nesle"
+  },
+  "note": "Some accounts give 19 April 1314 for the knights' confession."
+ },
+ {
+  "id": "first-jubilee-proclaimed",
+  "qid": "Q838794",
+  "cid": "Q838794-other",
+  "name": "Boniface VIII proclaims the first Jubilee",
+  "year": 1300,
+  "date": "1300-02-22",
+  "kind": "religion",
+  "region": "Rome",
+  "country": "Vatican City",
+  "realm": "Papal States",
+  "place": {
+   "name": "Old St Peter's Basilica, Rome",
+   "qid": "Q810126",
+   "lat": 41.9022,
+   "lon": 12.4533
+  },
+  "people": [
+   "Q134646"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "Crowds of pilgrims had already flocked to Rome at Christmas, and aged pilgrims claimed great pardons had been granted a hundred years before.",
+   "The bull promised full pardon of sins to penitents who visited the basilicas of St Peter and St Paul daily for a set number of days.",
+   "The painter Giotto and the poet Dante were among the pilgrims; the holy year was meant to come only once a century."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Jubilee in the Catholic Church (revision 1378130427)",
+    "url": "https://en.wikipedia.org/wiki/Jubilee_in_the_Catholic_Church?oldid=1378130427"
+   },
+   {
+    "title": "Order of the Holy Sepulchre (Vatican): The origins of the Jubilee",
+    "url": "https://www.oessh.va/content/ordineequestresantosepolcro/en/la-chiesa/notizie-dalla-chiesa-universale/le-origini-del-giubileo.html"
+   },
+   {
+    "title": "Senato della Repubblica: Antiquorum habet exhibition",
+    "url": "https://antiquorum-habet.senato.it/index.php/section/section_1_en"
+   }
+  ],
+  "names": {
+   "fr": "année sainte",
+   "de": "Jubeljahr"
+  }
+ },
+ {
+  "id": "council-vienne",
+  "qid": "Q543076",
+  "cid": "Q543076-council",
+  "name": "Council of Vienne",
+  "year": 1311,
+  "date": "1311-10-16",
+  "kind": "council",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of Arles",
+  "place": {
+   "name": "Vienne",
+   "qid": "Q26849",
+   "lat": 45.5256,
+   "lon": 4.8747
+  },
+  "people": [
+   "Q131463",
+   "Q130969"
+  ],
+  "themes": [
+   "church",
+   "law"
+  ],
+  "facts": [
+   "Every great prince was invited, but the only king who came was the French one, arriving in spring to press his case.",
+   "The pope then issued bulls dissolving the Knights Templar and confiscating their lands.",
+   "Its last act set up university chairs in Greek, Hebrew, Aramaic and Arabic."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Council of Vienne (revision 1383761237)",
+    "url": "https://en.wikipedia.org/wiki/Council_of_Vienne?oldid=1383761237"
+   },
+   {
+    "title": "Britannica: Council of Vienne",
+    "url": "https://www.britannica.com/event/Council-of-Vienne"
+   }
+  ],
+  "names": {
+   "fr": "concile de Vienne",
+   "de": "Konzil von Vienne"
+  },
+  "note": "Opened 16 October 1311, ended 1312; the bull Vox in excelso (22 March 1312) suppressed the Templars. Vienne then lay in the Kingdom of Arles, though the article calls it the Kingdom of France."
+ },
+ {
+  "id": "strasbourg-massacre",
+  "qid": "Q476345",
+  "cid": "Q476345-other",
+  "name": "Strasbourg massacre",
+  "year": 1349,
+  "date": "1349-02-14",
+  "kind": "other",
+  "region": "Alsace",
+  "country": "France",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Strasbourg",
+   "qid": "Q6602",
+   "lat": 48.5833,
+   "lon": 7.7458
+  },
+  "people": [],
+  "themes": [
+   "society",
+   "disaster"
+  ],
+  "facts": [
+   "As plague approached, rumours spread that Jews were poisoning wells, though two papal bulls had told clergy to preach against the charge.",
+   "The city council had sealed and guarded the Jewish quarter, but a guild revolt days earlier swept those protectors from power.",
+   "The community was led to its own cemetery and burned alive in a wooden house; only those accepting baptism, and some children and women, were spared."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Strasbourg massacre (revision 1387032150)",
+    "url": "https://en.wikipedia.org/wiki/Strasbourg_massacre?oldid=1387032150"
+   },
+   {
+    "title": "Fordham Medieval Sourcebook: The Black Death and the Jews (Jacob von Königshofen)",
+    "url": "https://sourcebooks.web.fordham.edu/jewish/1348-jewsblackdeath.asp"
+   },
+   {
+    "title": "Jewish Currents: The Plague and the Jews of Strasbourg",
+    "url": "https://jewishcurrents.org/the-plague-and-the-jews-of-strasbourg"
+   }
+  ],
+  "names": {
+   "fr": "pogrom de Strasbourg",
+   "de": "Judenpogrom in Straßburg 1349"
+  },
+  "note": "Death toll uncertain (hundreds to about two thousand); kept out of the facts."
+ },
+ {
+  "id": "basel-earthquake",
+  "qid": "Q672705",
+  "cid": "Q672705-disaster",
+  "name": "Basel earthquake",
+  "year": 1356,
+  "date": "1356-10-18",
+  "kind": "disaster",
+  "region": "Switzerland",
+  "country": "Switzerland",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Basel",
+   "qid": "Q78",
+   "lat": 47.5547,
+   "lon": 7.5906
+  },
+  "people": [],
+  "themes": [
+   "disaster"
+  ],
+  "facts": [
+   "It is remembered by a saint's name, because it struck on the feast of Luke the Evangelist.",
+   "Torches and candles knocked to the floor set the wooden houses ablaze, and fire destroyed the town inside its walls.",
+   "Every major church and castle for miles around was ruined; it is the strongest recorded earthquake in Central Europe."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: 1356 Basel earthquake (revision 1382404375)",
+    "url": "https://en.wikipedia.org/wiki/1356_Basel_earthquake?oldid=1382404375"
+   },
+   {
+    "title": "Fäh et al., The 1356 Basel earthquake: an interdisciplinary revision (Geophysical Journal International, 2009)",
+    "url": "https://doc.rero.ch/record/294016/files/178-1-351.pdf"
+   },
+   {
+    "title": "swissinfo.ch: Study pinpoints source of Central Europe's worst earthquake",
+    "url": "https://www.swissinfo.ch/eng/science/study-pinpoints-source-of-central-europe-s-worst-earthquake/2248672"
+   }
+  ],
+  "names": {
+   "fr": "séisme de 1356 de Bâle",
+   "de": "Basler Erdbeben 1356"
+  }
+ },
+ {
+  "id": "sarajevo-haggadah",
+  "qid": "Q1268253",
+  "cid": "Q1268253-culture",
+  "name": "Sarajevo Haggadah is made",
+  "year": 1350,
+  "date": "1350",
+  "circa": true,
+  "slack": 3,
+  "kind": "culture",
+  "region": "Catalonia",
+  "country": "Spain",
+  "realm": "Crown of Aragon",
+  "place": {
+   "name": "Barcelona",
+   "qid": "Q1492",
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  "people": [],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "facts": [
+   "It was probably a wedding gift: two families' coats of arms appear at the foot of the opening page.",
+   "Its pages are stained with wine from many Passover meals, and it opens with pictures of Bible scenes from the Creation to the death of Moses.",
+   "Carried out of Spain by expelled Jews, it later turned up in Italy and was sold to a museum in the Bosnian capital, where it was hidden in a mosque during the Second World War."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sarajevo Haggadah (revision 1385046901)",
+    "url": "https://en.wikipedia.org/wiki/Sarajevo_Haggadah?oldid=1385046901"
+   },
+   {
+    "title": "Google Arts & Culture: The Beauty and Trials of the First Jewish Illuminated Manuscript",
+    "url": "https://artsandculture.google.com/story/JAWxBJ3Q6tU8jA"
+   },
+   {
+    "title": "History of Information: The Sarajevo Haggadah, the Oldest Sephardic Haggadah",
+    "url": "https://historyofinformation.com/detail.php?id=1998"
+   }
+  ],
+  "names": {
+   "fr": "Haggadah de Sarajevo"
+  },
+  "note": "Made around 1350, most likely in Barcelona; the worklist placed it at its present home, the National Museum in Sarajevo."
+ },
+ {
+  "id": "turku-cathedral-consecrated",
+  "qid": "Q1187606",
+  "cid": "Q1187606-building",
+  "name": "Turku Cathedral consecrated",
+  "year": 1300,
+  "date": "1300",
+  "kind": "building",
+  "region": "Finland",
+  "country": "Finland",
+  "realm": "Kingdom of Sweden",
+  "place": {
+   "name": "Turku",
+   "qid": "Q38511",
+   "lat": 60.4524,
+   "lon": 22.2781
+  },
+  "people": [],
+  "themes": [
+   "church",
+   "architecture"
+  ],
+  "facts": [
+   "The bishop's seat moved downriver from Koroinen as the town grew into the country's main trading centre.",
+   "The new stone church replaced a wooden parish church on a mound by the Aura river.",
+   "It was dedicated to the Virgin Mary and to Saint Henry, the first bishop of Finland, whose relics were moved there the same year."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Turku Cathedral (revision 1369249737)",
+    "url": "https://en.wikipedia.org/wiki/Turku_Cathedral?oldid=1369249737"
+   },
+   {
+    "title": "Turku and Kaarina Parishes: History of Turku Cathedral",
+    "url": "https://turunseurakunnat.fi/en/turun-tuomiokirkko/history-of-turku-cathedral/"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale de Turku",
+   "de": "Dom von Turku"
+  },
+  "note": "The day is uncertain; the parish calls 17 June 1300 the most common estimate. Consecrated by Bishop Magnus I."
+ },
+ {
+  "id": "piers-plowman",
+  "qid": "Q1757630",
+  "cid": "Q1757630-culture",
+  "name": "Langland writes Piers Plowman",
+  "year": 1377,
+  "date": "1377",
+  "circa": true,
+  "slack": 5,
+  "kind": "culture",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Malvern Hills",
+   "qid": "Q1577855",
+   "lat": 52.0833,
+   "lon": -2.3333
+  },
+  "people": [
+   "Q467672"
+  ],
+  "themes": [
+   "art",
+   "church",
+   "society"
+  ],
+  "facts": [
+   "Its dreamer, Will, falls asleep and sees a tower on a hill and a dungeon in a valley, with a fair field full of folk between them.",
+   "In one fable the king is a cat and his people are rodents debating whether to bell it.",
+   "Written in unrhymed alliterative verse, its names were borrowed as pseudonyms by the rebels of the great English rising a few years later."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Piers Plowman (revision 1381282203)",
+    "url": "https://en.wikipedia.org/wiki/Piers_Plowman?oldid=1381282203"
+   },
+   {
+    "title": "Oxford Text Archive: The vision of Piers Plowman, a critical edition of the B-text (1377-1379)",
+    "url": "https://ota.bodleian.ox.ac.uk/repository/xmlui/handle/20.500.12024/3261?show=full"
+   },
+   {
+    "title": "Britannica: Piers Plowman",
+    "url": "https://www.britannica.com/print/article/329711"
+   }
+  ],
+  "names": {
+   "fr": "Pierre le laboureur",
+   "de": "Piers Plowman"
+  },
+  "check": {
+   "skip": "Wikidata gives 1370, the start of the range c. 1370-86 for all three versions"
+  },
+  "note": "Written c. 1370-86 in three versions; the year is the best-known B-text, c. 1377 (Wikipedia) or 1377-79 (Oxford edition). Place is the poem's opening setting."
+ },
+ {
+  "id": "unam-sanctam",
+  "qid": "Q383653",
+  "cid": "Q383653-culture",
+  "name": "Boniface VIII issues the bull Unam sanctam",
+  "year": 1302,
+  "date": "1302-11-18",
+  "kind": "religion",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8933,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q134646",
+   "Q130969"
+  ],
+  "themes": [
+   "church",
+   "law",
+   "monarchy"
+  ],
+  "facts": [
+   "It grew out of a quarrel over a king who had taxed his clergy half their yearly income.",
+   "It declared that every human being must submit to the pope to be saved, and that the spiritual power stands above the secular.",
+   "The original is lost; the text survives in the pope's registers in the Vatican Archives."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Unam sanctam (revision 1386369343)",
+    "url": "https://en.wikipedia.org/wiki/Unam_sanctam?oldid=1386369343"
+   },
+   {
+    "title": "Britannica: Unam sanctam",
+    "url": "https://www.britannica.com/topic/Unam-Sanctam"
+   },
+   {
+    "title": "Fordham Medieval Sourcebook: Boniface VIII, Unam Sanctam",
+    "url": "https://sourcebooks.web.fordham.edu/source/B8-unam.asp"
+   }
+  ],
+  "names": {
+   "fr": "Unam Sanctam",
+   "de": "Unam Sanctam"
+  },
+  "check": {
+   "prop": "P577"
+  }
+ },
+ {
+  "id": "christianization-lithuania",
+  "qid": "Q3503652",
+  "cid": "Q3503652-other",
+  "name": "Jogaila brings Catholic Christianity to Lithuania",
+  "year": 1387,
+  "date": "1387",
+  "kind": "religion",
+  "region": "Lithuania",
+  "country": "Lithuania",
+  "realm": "Grand Duchy of Lithuania",
+  "place": {
+   "name": "Vilnius",
+   "qid": "Q216",
+   "lat": 54.6872,
+   "lon": 25.28
+  },
+  "people": [
+   "Q54049"
+  ],
+  "themes": [
+   "church",
+   "monarchy"
+  ],
+  "facts": [
+   "Its ruler had been baptised in Kraków the year before, taking a Polish crown and a new name.",
+   "Altars and sacred groves were destroyed, and the snakes revered as household guardians were killed.",
+   "A new cathedral rose in the capital on the site of a pagan temple, and the last pagan state in Europe became Catholic."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Christianization of Lithuania (revision 1378090587)",
+    "url": "https://en.wikipedia.org/wiki/Christianization_of_Lithuania?oldid=1378090587"
+   },
+   {
+    "title": "Britannica: Lithuania - History",
+    "url": "https://www.britannica.com/place/Lithuania/History"
+   },
+   {
+    "title": "Lituanus: The Conversion of Lithuania 1387",
+    "url": "https://old.lituanus.org/1987/87_4_02.htm"
+   }
+  ],
+  "names": {
+   "fr": "Baptême de la Lituanie",
+   "de": "Christianisierung Litauens"
+  },
+  "note": "Jogaila returned in February 1387 and the nobles were baptised that spring; Samogitia followed only in 1413."
+ },
+ {
+  "id": "anglo-portuguese-treaty",
+  "qid": "Q1150265",
+  "cid": "Q1150265-treaty",
+  "name": "Anglo-Portuguese Treaty",
+  "year": 1373,
+  "date": "1373-06-16",
+  "kind": "treaty",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Old St Paul's Cathedral, London",
+   "qid": "Q2576524",
+   "lat": 51.5136,
+   "lon": -0.0983
+  },
+  "people": [
+   "Q129247",
+   "Q108442",
+   "Q237747"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It promised perpetual friendship between two seafaring kingdoms, sealed by an English king and a Portuguese king and queen.",
+   "It lapsed only while Portugal shared its crown with Spain, and later brought Wellington to fight Napoleon in the Peninsula.",
+   "Britain used it in the Second World War to gain bases in the Azores; it is the oldest treaty still in force."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Anglo-Portuguese Treaty of 1373 (revision 1364087133)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Portuguese_Treaty_of_1373?oldid=1364087133"
+   },
+   {
+    "title": "British Army: The oldest diplomatic alliance in the world celebrated with joint military parade",
+    "url": "https://www.army.mod.uk/news-and-events/news/2023/06/the-oldest-diplomatic-alliance-in-the-world-celebrated-with-joint-military-parade"
+   },
+   {
+    "title": "Cardiff University: The Treaty of London (1373) and the Anglo-Portuguese Alliance",
+    "url": "https://blogs.cardiff.ac.uk/history-at-cardiff/?p=27"
+   }
+  ],
+  "names": {
+   "fr": "traité anglo-portugais de 1373",
+   "de": "Englisch-Portugiesische Allianz von 1373"
+  },
+  "note": "Place from the British Army page: sealed at St Paul's Cathedral, London."
+ },
+ {
+  "id": "grote-mandrenke",
+  "qid": "Q6752",
+  "cid": "Q6752-disaster",
+  "name": "Saint Marcellus's flood (Grote Mandrenke)",
+  "year": 1362,
+  "date": "1362-01-16",
+  "kind": "disaster",
+  "region": "North Sea coast",
+  "country": "Germany",
+  "realm": "Duchy of Schleswig",
+  "place": {
+   "name": "Rungholt, North Frisia",
+   "qid": "Q639934",
+   "lat": 54.4667,
+   "lon": 8.7167
+  },
+  "people": [],
+  "themes": [
+   "disaster"
+  ],
+  "facts": [
+   "Its Low German nickname means the great drowning of men.",
+   "A storm at new moon drove the sea far inland from England and the Netherlands to Denmark, breaking islands apart and turning farmland into tidal flats.",
+   "It swept away the Frisian town of Rungholt, Ravenser Odd in Yorkshire and the harbour of Dunwich."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Saint Marcellus's flood (revision 1376179082)",
+    "url": "https://en.wikipedia.org/wiki/Saint_Marcellus%27s_flood?oldid=1376179082"
+   },
+   {
+    "title": "Land Schleswig-Holstein: 1362 - Grote Mandränke",
+    "url": "https://www.schleswig-holstein.de/DE/fachinhalte/L/landeskundegeschichte/Chronologie_Augenblicke_Landesgeschichte/1362_GroteMandraenke.html"
+   },
+   {
+    "title": "Scientific Reports (2024): Rungholt and the flood of 1362",
+    "url": "https://link.springer.com/article/10.1038/s41598-024-66245-0"
+   }
+  ],
+  "names": {
+   "fr": "Inondation du Saint-Marcel",
+   "de": "Zweite Marcellusflut"
+  },
+  "note": "Wikidata 15 January; the tide peaked on 16 January, St Marcellus's day. Rungholt chosen as place; the storm hit the whole North Sea coast."
+ },
+ {
+  "id": "peace-caltabellotta",
+  "qid": "Q661425",
+  "cid": "Q661425-treaty",
+  "name": "Peace of Caltabellotta",
+  "year": 1302,
+  "date": "1302-08-31",
+  "kind": "treaty",
+  "region": "Sicily",
+  "country": "Italy",
+  "realm": "Kingdom of Sicily",
+  "place": {
+   "name": "Caltabellotta",
+   "qid": "Q431148",
+   "lat": 37.5757,
+   "lon": 13.2186
+  },
+  "people": [
+   "Q367226",
+   "Q314331"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It ended a long war between the Houses of Anjou and Barcelona that began with a rising in Palermo.",
+   "The old kingdom was split: the island, renamed Trinacria, went to the Aragonese Frederick, and the mainland to the Angevin Charles II.",
+   "The idle Catalan mercenaries of Roger de Flor then took service with the Byzantine emperor."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Peace of Caltabellotta (revision 1352170414)",
+    "url": "https://en.wikipedia.org/wiki/Peace_of_Caltabellotta?oldid=1352170414"
+   },
+   {
+    "title": "Britannica: Peace of Caltabellotta",
+    "url": "https://www.britannica.com/topic/Peace-of-Caltabellotta"
+   }
+  ],
+  "names": {
+   "fr": "paix de Caltabellotta",
+   "de": "Friede von Caltabellotta"
+  }
+ },
+ {
+  "id": "dover-straits-earthquake",
+  "qid": "Q55600359",
+  "cid": "Q55600359-disaster",
+  "name": "Dover Straits earthquake and the Earthquake Synod",
+  "year": 1382,
+  "date": "1382-05-21",
+  "kind": "disaster",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Strait of Dover",
+   "qid": "Q159898",
+   "lat": 51.34,
+   "lon": 2.0
+  },
+  "people": [
+   "Q8007176",
+   "Q173893"
+  ],
+  "themes": [
+   "disaster",
+   "church"
+  ],
+  "facts": [
+   "It brought down the bell-tower of Canterbury Cathedral and damaged St Paul's and Westminster Abbey, as well as Bruges and Ghent.",
+   "It struck as bishops met at Blackfriars in London to judge the writings of John Wycliffe.",
+   "The archbishop turned it to his advantage, saying it foretold the purging of heresy from the kingdom, as the earth expels foul spirits."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: 1382 Dover Straits earthquake (revision 1366161073)",
+    "url": "https://en.wikipedia.org/wiki/1382_Dover_Straits_earthquake?oldid=1366161073"
+   },
+   {
+    "title": "British Geological Survey: Historic British earthquakes, 21/05/1382",
+    "url": "https://earthquakes.bgs.ac.uk/earthquakes/UKhistoric/13820521150000.html"
+   }
+  ],
+  "names": {
+   "de": "Erdbeben in der Straße von Dover 1382"
+  },
+  "note": "Epicentre from the BGS record (51.34 N, 2.0 E)."
+ },
+ {
+  "id": "white-book-rhydderch",
+  "qid": "Q1315675",
+  "cid": "Q1315675-culture",
+  "name": "White Book of Rhydderch is copied",
+  "year": 1350,
+  "date": "1350",
+  "circa": true,
+  "slack": 5,
+  "kind": "culture",
+  "region": "Wales",
+  "country": "United Kingdom",
+  "realm": "Principality of Wales",
+  "place": {
+   "name": "Strata Florida Abbey",
+   "qid": "Q1814107",
+   "lat": 52.2751,
+   "lon": -3.8394
+  },
+  "people": [],
+  "themes": [
+   "art",
+   "learning"
+  ],
+  "facts": [
+   "Five scribes, probably monks at a Cistercian abbey in Ceredigion, copied it for a local patron who was an expert in native law.",
+   "It holds the earliest collection of the Welsh tales now known as the Mabinogion, alongside saints' lives and a tale of Charlemagne.",
+   "It takes part of its name from its white binding, and was later split into two volumes."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: White Book of Rhydderch (revision 1388045388)",
+    "url": "https://en.wikipedia.org/wiki/White_Book_of_Rhydderch?oldid=1388045388"
+   },
+   {
+    "title": "National Library of Wales: History of the White Book of Rhydderch",
+    "url": "https://www.library.wales/discover/digital-gallery/manuscripts/the-middle-ages/white-book-of-rhydderch"
+   }
+  ],
+  "names": {
+   "fr": "Livre blanc de Rhydderch",
+   "de": "Weißes Buch des Rhydderch"
+  },
+  "note": "Dated only to the mid-fourteenth century (Wikipedia c. 1350); the National Library of Wales says mid-fourteenth century. Place is Strata Florida, where the scribes very likely worked; the worklist had its present home in Aberystwyth."
+ },
+ {
+  "id": "statute-of-labourers",
+  "qid": "Q1413849",
+  "name": "Statute of Labourers",
+  "year": 1351,
+  "date": "1351-02",
+  "kind": "law",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Westminster",
+   "qid": "Q62408",
+   "lat": 51.4995,
+   "lon": -0.1248
+  },
+  "people": [
+   "Q129247"
+  ],
+  "themes": [
+   "law",
+   "society"
+  ],
+  "facts": [
+   "With so many workers dead, labourers could bargain for higher pay, and landowners lamented the shift in power.",
+   "It capped wages at the levels paid a few years before the plague and limited workers' freedom to move for better terms.",
+   "Able-bodied men and women were made to work, with harsh penalties for idleness; resentment of it later fed the great English rising."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Statute of Labourers 1351 (revision 1384768054)",
+    "url": "https://en.wikipedia.org/wiki/Statute_of_Labourers_1351?oldid=1384768054"
+   },
+   {
+    "title": "Avalon Project (Yale Law School): The Statute of Laborers; 1351",
+    "url": "https://avalon.law.yale.edu/medieval/statlab.asp"
+   },
+   {
+    "title": "Fordham Medieval Sourcebook: Statute of Laborers, 1351",
+    "url": "https://sourcebooks.web.fordham.edu/seth/statute-labourers.asp"
+   }
+  ],
+  "note": "Passed at the first parliament after the Black Death, February 1351, re-enacting the Ordinance of Labourers (1349). Hand-added."
+ },
+ {
+  "id": "statutes-of-kilkenny",
+  "qid": "Q240435",
+  "name": "Statutes of Kilkenny",
+  "year": 1366,
+  "date": "1366-02",
+  "kind": "law",
+  "region": "Ireland",
+  "country": "Ireland",
+  "realm": "Lordship of Ireland",
+  "place": {
+   "name": "Kilkenny",
+   "qid": "Q109092",
+   "lat": 52.6506,
+   "lon": -7.2514
+  },
+  "people": [
+   "Q313846"
+  ],
+  "themes": [
+   "law",
+   "society"
+  ],
+  "facts": [
+   "Many settlers had become, as the saying went, more Irish than the Irish themselves, in law, dress, language and even their way of riding.",
+   "The acts banned marriage between settlers and the native Irish, the fostering of Irish children and the use of Irish names and dress.",
+   "They were the work of Edward III's son Lionel, Duke of Clarence, sent as viceroy to win back his Ulster lands."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Statutes of Kilkenny (revision 1383881706)",
+    "url": "https://en.wikipedia.org/wiki/Statutes_of_Kilkenny?oldid=1383881706"
+   },
+   {
+    "title": "History Today: Statute of Kilkenny",
+    "url": "https://www.historytoday.com/archive/months-past/statute-kilkenny"
+   },
+   {
+    "title": "CELT (University College Cork): A Statute of the Fortieth Year of King Edward III",
+    "url": "https://celt.ucc.ie/published/T300001-001/text001.html"
+   }
+  ],
+  "note": "Parliament opened 18 February 1366; CELT's title says A.D. 1367 (calendar style). Hand-added.",
+  "check": {
+   "skip": "Wikidata has no date for the statutes"
+  }
+ },
+ {
+  "id": "templars-arrested",
+  "qid": "Q685604",
+  "name": "Arrest of the Knights Templar in France",
+  "year": 1307,
+  "date": "1307-10-13",
+  "kind": "law",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Paris (and across France)",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3522
+  },
+  "people": [
+   "Q130969",
+   "Q208215"
+  ],
+  "themes": [
+   "church",
+   "monarchy",
+   "law"
+  ],
+  "facts": [
+   "The king was deep in debt and saw the order, answerable only to the Church, as both a rival and a source of money.",
+   "Officers across the kingdom opened sealed orders and struck at dawn on a Friday the thirteenth, taking the Grand Master Jacques de Molay.",
+   "The knights were charged with heresy, blasphemy and idolatry; a papal bull soon ordered arrests across Europe."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Trials of the Knights Templar (revision 1380561601)",
+    "url": "https://en.wikipedia.org/wiki/Trials_of_the_Knights_Templar?oldid=1380561601"
+   },
+   {
+    "title": "History Today: Knights Templar Arrested in France",
+    "url": "https://www.historytoday.com/node/47232"
+   },
+   {
+    "title": "HISTORY: Mass arrests of the Knights Templar",
+    "url": "https://www.history.com/this-day-in-history/october-13/mass-arrests-of-the-knights-templar"
+   }
+  ],
+  "check": {
+   "skip": "the item is the trials, which ran for years; Wikidata has no single date"
+  },
+  "note": "Hand-added. The suppression itself is under the Council of Vienne, and de Molay's execution is in people-a."
+ },
+ {
+  "id": "gregory-xi-returns-to-rome",
+  "qid": "Q169594",
+  "name": "Gregory XI returns the papacy to Rome",
+  "year": 1377,
+  "date": "1377-01-17",
+  "kind": "religion",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8933,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q169594",
+   "Q229190"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "The mystic Catherine of Siena had urged him to make the move, against the protests of the French king and most of the cardinals.",
+   "He sailed from Marseille, wintered on the coast at Corneto, then went up the Tiber from Ostia to the monastery of San Paolo.",
+   "He was the last of seven popes in a row to live in Avignon, and his death the next year split the Church."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Gregory XI (revision 1357282636)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Gregory_XI?oldid=1357282636"
+   },
+   {
+    "title": "Britannica: Gregory XI",
+    "url": "https://www.britannica.com/biography/Gregory-XI"
+   }
+  ],
+  "group": "Q169594",
+  "check": {
+   "skip": "the item is the pope; Wikidata has no property for the return"
+  },
+  "note": "Hand-added. Solemn entry into Rome on 17 January 1377 (Wikipedia, Britannica). Grouped with the pope's birth and death."
+ },
+ {
+  "id": "winchester-college-founded",
+  "qid": "Q1059517",
+  "name": "Winchester College founded",
+  "year": 1382,
+  "date": "1382-10-20",
+  "kind": "founding",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Winchester",
+   "qid": "Q172157",
+   "lat": 51.0632,
+   "lon": -1.308
+  },
+  "people": [
+   "Q723451"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "facts": [
+   "Its founder, a bishop and royal chancellor, wanted more priests after the plague had thinned their ranks.",
+   "It was built to feed scholars to the Oxford college the same bishop had founded, starting with seventy poor scholars.",
+   "Its prefects and its double foundation with a university college became the model for Eton and King's College, Cambridge."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Winchester College (revision 1387806742)",
+    "url": "https://en.wikipedia.org/wiki/Winchester_College?oldid=1387806742"
+   },
+   {
+    "title": "Winchester College: History",
+    "url": "https://www.winchestercollege.org/welcome/history/"
+   },
+   {
+    "title": "Britannica: Winchester College",
+    "url": "https://www.britannica.com/topic/Winchester-College"
+   }
+  ],
+  "note": "Hand-added. Charter of 20 October 1382 (one source); the school's own site gives 1382."
+ },
+ {
+  "id": "good-parliament",
+  "qid": "Q1420353",
+  "name": "Good Parliament",
+  "year": 1376,
+  "date": "1376-04-28",
+  "end": "1376-07-10",
+  "kind": "law",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Westminster",
+   "qid": "Q62408",
+   "lat": 51.4995,
+   "lon": -0.1248
+  },
+  "people": [
+   "Q7177905",
+   "Q451105",
+   "Q193752"
+  ],
+  "themes": [
+   "law",
+   "monarchy"
+  ],
+  "facts": [
+   "The Commons chose a Herefordshire knight, Peter de la Mare, to speak for them, a forerunner of the Speaker.",
+   "Lord Latimer, suspected of robbing the treasury, was tried in the earliest recorded impeachment, and the old king's mistress Alice Perrers was banished from court.",
+   "John of Gaunt undid much of its work that autumn and threw its spokesman into prison."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Good Parliament (revision 1364227287)",
+    "url": "https://en.wikipedia.org/wiki/Good_Parliament?oldid=1364227287"
+   },
+   {
+    "title": "The National Archives blog: The Good Parliament of 1376",
+    "url": "https://blog.nationalarchives.gov.uk/good-parliament"
+   },
+   {
+    "title": "History of Parliament: The 14th century origins of the parliamentary impeachment process",
+    "url": "https://historyofparliament.com/2020/01/16/14th-century-origins-of-the-parliamentary-impeachment-process/"
+   }
+  ],
+  "note": "Hand-added. Sat 28 April to 10 July 1376.",
+  "check": {
+   "skip": "Wikidata has no date for this parliament"
+  }
+ },
+ {
+  "id": "ely-tower-collapse",
+  "qid": "Q579004",
+  "name": "Central tower of Ely Cathedral collapses",
+  "year": 1322,
+  "date": "1322-02-13",
+  "kind": "disaster",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Ely Cathedral",
+   "qid": "Q579004",
+   "lat": 52.3986,
+   "lon": 0.2639
+  },
+  "people": [
+   "Q4708140"
+  ],
+  "themes": [
+   "architecture",
+   "disaster",
+   "church"
+  ],
+  "facts": [
+   "The Norman tower fell in the night with such a roar that the monks thought an earthquake had struck; digging for a new Lady Chapel may have been to blame.",
+   "The sacrist Alan of Walsingham did not rebuild it square, but widened the crossing into an eight-sided space.",
+   "Its timber lantern seems to balance on slender struts, and no trees big enough to build it the same way survive today."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ely Cathedral (revision 1387902435)",
+    "url": "https://en.wikipedia.org/wiki/Ely_Cathedral?oldid=1387902435"
+   },
+   {
+    "title": "Ely Cathedral: The Octagon",
+    "url": "https://www.elycathedral.org/about/history-heritage/the-octagon"
+   }
+  ],
+  "check": {
+   "skip": "the item is the cathedral; its Wikidata date is the start of building"
+  },
+  "note": "Hand-added. Night of 12-13 February 1322 (Wikipedia); the cathedral says 13 February."
+ },
+ {
+  "id": "jews-expelled-from-france",
+  "qid": "Q702758",
+  "name": "Philip IV expels the Jews from France",
+  "year": 1306,
+  "date": "1306-07",
+  "kind": "law",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3522
+  },
+  "people": [
+   "Q130969"
+  ],
+  "themes": [
+   "society",
+   "monarchy"
+  ],
+  "facts": [
+   "The royal treasury was nearly empty, and the king seized houses, lands and goods to sell at auction, keeping any buried treasure for himself.",
+   "He then made himself creditor in place of the Jewish moneylenders and collected their debts from Christian borrowers.",
+   "Within a decade his son Louis X let them return, partly because people complained that the new moneylenders were harsher."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: History of the Jews in France (revision 1386065531)",
+    "url": "https://en.wikipedia.org/wiki/History_of_the_Jews_in_France?oldid=1386065531"
+   },
+   {
+    "title": "Britannica: Philip IV - Conflict with the papacy",
+    "url": "https://www.britannica.com/biography/Philip-IV-king-of-France/Conflict-with-the-papacy"
+   },
+   {
+    "title": "Mechoulan, The Expulsion of the Jews from France in 1306 (University of Toronto working paper)",
+    "url": "https://www.economics.utoronto.ca/workingPapers/tecipa-209-1.pdf"
+   }
+  ],
+  "check": {
+   "skip": "the item is the history of the Jews in France; no single date"
+  },
+  "note": "Hand-added. Arrests and seizures in July 1306 (EBSCO); place is Paris, where the order was issued."
+ },
+ {
+  "id": "wilton-diptych",
+  "qid": "Q1813497",
+  "name": "Wilton Diptych is painted",
+  "year": 1395,
+  "date": "1395",
+  "circa": true,
+  "slack": 4,
+  "kind": "culture",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "London",
+   "qid": "Q84",
+   "lat": 51.5072,
+   "lon": -0.1275
+  },
+  "people": [
+   "Q81000"
+  ],
+  "themes": [
+   "art",
+   "monarchy",
+   "church"
+  ],
+  "facts": [
+   "A kneeling king is presented to the Virgin and Child by Edmund the Martyr, Edward the Confessor and John the Baptist, while eleven angels look on.",
+   "Its blues come from lapis lazuli, and the king's collar of broom pods recalls the plant that gave his Plantagenet dynasty its name.",
+   "Closed, it shows his badge of a white hart; it is one of very few English panel paintings to survive from the Middle Ages."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Wilton Diptych (revision 1372011471)",
+    "url": "https://en.wikipedia.org/wiki/Wilton_Diptych?oldid=1372011471"
+   },
+   {
+    "title": "National Gallery: 'The Wilton Diptych', about 1395-9",
+    "url": "https://www.nationalgallery.org.uk/paintings/english-or-french-the-wilton-diptych"
+   }
+  ],
+  "note": "Hand-added. Painted about 1395-9 for Richard II by an unknown English or French artist; place unknown, London used as the court's city."
+ },
+ {
+  "id": "westminster-hall-roof",
+  "qid": "Q114004148",
+  "name": "Richard II commissions the roof of Westminster Hall",
+  "year": 1393,
+  "date": "1393",
+  "kind": "building",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Westminster Hall, London",
+   "qid": "Q114004148",
+   "lat": 51.4997,
+   "lon": -0.1253
+  },
+  "people": [
+   "Q81000"
+  ],
+  "themes": [
+   "architecture",
+   "monarchy"
+  ],
+  "facts": [
+   "Oak was cut in royal forests in Hampshire, Surrey and Hertfordshire and hauled by horse teams, with the last stretch by water.",
+   "The carpenter Hugh Herland and the mason Henry Yevele did the work, and carved angels were set on the hammer beams.",
+   "The king who ordered it was deposed in the same hall before it was finished; it is the largest medieval timber roof in northern Europe."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Westminster Hall (revision 1380919188)",
+    "url": "https://en.wikipedia.org/wiki/Westminster_Hall?oldid=1380919188"
+   },
+   {
+    "title": "UK Parliament Living Heritage: The hammer-beam roof",
+    "url": "https://www.parliament.uk/about/living-heritage/building/palace/westminsterhall/architecture/the-hammer-beam-roof-"
+   }
+  ],
+  "check": {
+   "skip": "the item is the hall, built in 1097"
+  },
+  "note": "Hand-added. Commissioned 1393 (Parliament, Wikipedia); Historic England dates the remodelling 1394-1401."
+ },
+ {
+  "id": "new-college-oxford-founded",
+  "qid": "Q1376987",
+  "name": "New College, Oxford founded",
+  "year": 1379,
+  "date": "1379-11-26",
+  "kind": "founding",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "New College, Oxford",
+   "qid": "Q1376987",
+   "lat": 51.7543,
+   "lon": -1.2512
+  },
+  "people": [
+   "Q723451"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "facts": [
+   "Its site was the old city ditch by the walls, used for burials within living memory during the Black Death, and its founder promised to maintain the wall.",
+   "It was officially St Mary College of Winchester in Oxford, but a college for St Mary already existed, so people called it new.",
+   "Its founder, the Bishop of Winchester, gave it the motto Manners Makyth Man, and took both graduates and undergraduates."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: New College, Oxford (revision 1384237080)",
+    "url": "https://en.wikipedia.org/wiki/New_College,_Oxford?oldid=1384237080"
+   },
+   {
+    "title": "New College, Oxford: History",
+    "url": "https://www.new.ox.ac.uk/node/2524"
+   }
+  ],
+  "note": "Hand-added. The college gives formal foundation on 26 November 1379; Country Life says the royal licence was 30 June 1379."
+ },
+ {
+  "id": "congress-of-krakow",
+  "qid": "Q5160876",
+  "cid": "Q5160876-other",
+  "name": "Congress of Kraków",
+  "year": 1364,
+  "date": "1364-09",
+  "kind": "council",
+  "region": "Poland",
+  "country": "Poland",
+  "realm": "Kingdom of Poland",
+  "place": {
+   "name": "Kraków",
+   "qid": "Q31487",
+   "lat": 50.0614,
+   "lon": 19.9372
+  },
+  "people": [
+   "Q53457",
+   "Q155669",
+   "Q53998",
+   "Q546469"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "The Polish king hosted an emperor and the kings of Hungary, Denmark and Cyprus, nominally to plan a crusade against the Ottomans.",
+   "The city council laid on a famous banquet at the house of the merchant Mikołaj Wierzynek, later described in a poem by Guillaume de Machaut.",
+   "A chronicler claimed the feasting lasted three weeks; a restaurant in the old town still bears the merchant's name."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Congress of Kraków (revision 1333490297)",
+    "url": "https://en.wikipedia.org/wiki/Congress_of_Krak%C3%B3w?oldid=1333490297"
+   },
+   {
+    "title": "Charles University thesis: The Congress of Kraków of 1364",
+    "url": "https://dspace.cuni.cz/handle/20.500.11956/192177"
+   },
+   {
+    "title": "Ostrowski, Jews in Cracow (Heidelberg University digital library)",
+    "url": "https://digi.ub.uni-heidelberg.de/diglit/ostrowski1992/0026"
+   }
+  ],
+  "note": "Around 22-27 September 1364. Sources disagree; there may have been a separate meeting in 1363 for the wedding of Charles IV and Elizabeth of Pomerania.",
+  "names": {
+   "fr": "Congrès des rois à Cracovie",
+   "de": "Wierzynek-Fest"
+  }
+ },
+ {
+  "id": "treaty-trentschin",
+  "qid": "Q1414325",
+  "cid": "Q1414325-treaty",
+  "name": "Treaty of Trentschin",
+  "year": 1335,
+  "date": "1335-08-24",
+  "kind": "treaty",
+  "region": "Hungary",
+  "country": "Slovakia",
+  "realm": "Kingdom of Hungary",
+  "place": {
+   "name": "Trenčín Castle",
+   "qid": "Q678465",
+   "lat": 48.8942,
+   "lon": 18.0447
+  },
+  "people": [
+   "Q53457",
+   "Q155167",
+   "Q155669",
+   "Q213061"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "It was brokered by the Hungarian king, brother-in-law of the young Polish ruler, and signed on St Bartholomew's Day.",
+   "Poland's envoys gave up claims to Silesia, which the first Polish ruler had conquered long before.",
+   "In return King John of Bohemia dropped his claim to the Polish throne, and Silesia passed into the Bohemian crown and the Holy Roman Empire."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Trentschin (revision 1386918000)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Trentschin?oldid=1386918000"
+   },
+   {
+    "title": "Visegrád 1335 (Budapest, 2009), Hungaricana",
+    "url": "https://library.hungaricana.hu/en/view/MolDigiLib_VSK_Visegrad1335/?pg=23"
+   }
+  ],
+  "names": {
+   "fr": "traité de Trenčín",
+   "de": "Vertrag von Trentschin"
+  },
+  "note": "Provisional; Casimir ratified it in 1339 and it was confirmed at Namysłów in 1348."
+ },
+ {
+  "id": "codex-manesse",
+  "qid": "Q165353",
+  "cid": "Q165353-culture",
+  "name": "Codex Manesse is compiled",
+  "year": 1304,
+  "date": "1304",
+  "circa": true,
+  "slack": 4,
+  "kind": "culture",
+  "region": "Switzerland",
+  "country": "Switzerland",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Zürich",
+   "qid": "Q72",
+   "lat": 47.3769,
+   "lon": 8.5417
+  },
+  "people": [],
+  "themes": [
+   "art"
+  ],
+  "facts": [
+   "It was made for a patrician family of Zürich, whose name it carries.",
+   "It is the richest single source of the German love songs called Minnesang, with a painted portrait of each poet.",
+   "Some pictures play on a poet's name: Dietmar rides a mule because his name could be read as people's horse."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Codex Manesse (revision 1387431835)",
+    "url": "https://en.wikipedia.org/wiki/Codex_Manesse?oldid=1387431835"
+   },
+   {
+    "title": "Heidelberg University Library: Codex Manesse (Cod. Pal. germ. 848)",
+    "url": "https://digi.ub.uni-heidelberg.de/en/bpd/glanzlichter/codex_manesse.html"
+   }
+  ],
+  "names": {
+   "fr": "Codex Manesse",
+   "de": "Manessische Handschrift"
+  },
+  "note": "Main part completed c. 1304, addenda to c. 1340 (Wikipedia); Heidelberg gives Zürich, c. 1300 to c. 1340. Worklist placed it at its present home in Heidelberg."
+ },
+ {
+  "id": "treaty-kalisz-1343",
+  "qid": "Q573380",
+  "cid": "Q573380-treaty",
+  "name": "Treaty of Kalisz",
+  "year": 1343,
+  "date": "1343-07-08",
+  "kind": "treaty",
+  "region": "Poland",
+  "country": "Poland",
+  "realm": "Kingdom of Poland",
+  "place": {
+   "name": "Kalisz",
+   "qid": "Q52842",
+   "lat": 51.7575,
+   "lon": 18.08
+  },
+  "people": [
+   "Q53457",
+   "Q672408"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The papal court at Avignon had ruled that the disputed lands belonged to Poland, but the knights would not give them up.",
+   "The Polish king gave up his claims to Pomerelia, with Gdańsk, and to Chełmno Land.",
+   "In return the Teutonic Order handed back Kuyavia and Dobrzyń Land, which it had conquered a decade before."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Kalisz (1343) (revision 1352758446)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Kalisz_(1343)?oldid=1352758446"
+   },
+   {
+    "title": "Britannica: Treaty of Kalisz",
+    "url": "https://www.britannica.com/topic/Treaty-of-Kalisz"
+   }
+  ],
+  "names": {
+   "fr": "traité de Kalisz",
+   "de": "Vertrag von Kalisch"
+  },
+  "note": "Ratified with oaths on 23 July 1343 near Wierzbiczany."
+ },
+ {
+  "id": "palace-of-pedro-seville",
+  "qid": "Q498261",
+  "cid": "Q498261-other",
+  "name": "Peter of Castile builds his palace in the Alcázar of Seville",
+  "year": 1364,
+  "date": "1364",
+  "kind": "building",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Seville",
+   "qid": "Q8717",
+   "lat": 37.3886,
+   "lon": -5.995
+  },
+  "people": [
+   "Q310963",
+   "Q1267953"
+  ],
+  "themes": [
+   "architecture",
+   "monarchy"
+  ],
+  "facts": [
+   "A Christian king built it in the Mudéjar style, with stucco and a layout drawn straight from Islamic Andalusi palaces.",
+   "His ally, the Nasrid ruler of Granada, probably sent craftsmen, and it closely resembles the Alhambra.",
+   "A Latin inscription on the façade bears the year work began; an Arabic one inside gives its completion two years later."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alcázar of Seville (revision 1376954028)",
+    "url": "https://en.wikipedia.org/wiki/Alc%C3%A1zar_of_Seville?oldid=1376954028"
+   },
+   {
+    "title": "Texas Tech University Libraries: Alcázar of Seville",
+    "url": "https://exhibits.lib.ttu.edu/s/archlib/item/18910"
+   },
+   {
+    "title": "Google Arts & Culture (Ayuntamiento de Sevilla): A Walk Through the Royal Alcázar in Seville",
+    "url": "https://artsandculture.google.com/story/mAVxSW6XgETNJQ"
+   }
+  ],
+  "names": {
+   "fr": "alcazar de Séville",
+   "de": "Reales Alcázares"
+  },
+  "note": "Façade inscription 1364, Hall of Ambassadors inscription 1366 (Wikipedia); one source gives rebuilding 1364-1366."
+ },
+ {
+  "id": "wycliffe-bible",
+  "qid": "Q1626958",
+  "name": "Wycliffe's Bible translated into English",
+  "year": 1382,
+  "date": "1382",
+  "circa": true,
+  "slack": 3,
+  "kind": "religion",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Oxford",
+   "qid": "Q34217",
+   "lat": 51.7519,
+   "lon": -1.2578
+  },
+  "people": [
+   "Q173893"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "facts": [
+   "It was translated from the Latin Vulgate, first in a very literal version and later in a freer, more idiomatic one.",
+   "Readers caught with copies carrying Lollard material could be prosecuted, yet princes and kings owned illuminated copies.",
+   "More than two hundred copies survive, the most of any Middle English text, though few are complete Bibles."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Wycliffe's Bible (revision 1385176654)",
+    "url": "https://en.wikipedia.org/wiki/Wycliffe%27s_Bible?oldid=1385176654"
+   },
+   {
+    "title": "Britannica: John Wycliffe - Translation of the Bible",
+    "url": "https://www.britannica.com/biography/John-Wycliffe/Translation-of-the-Bible"
+   },
+   {
+    "title": "BYU Library exhibit: Early English Bible Translations",
+    "url": "https://exhibits.lib.byu.edu/kingjamesbible/early-translations.html"
+   }
+  ],
+  "note": "Hand-added. The translations appeared over roughly 1382-1395; year is the start. Wycliffe's own role is disputed; place is Oxford, where he and his circle worked.",
+  "check": {
+   "skip": "Wikidata has no date; the translations span c. 1382-1395"
+  }
+ }
+]

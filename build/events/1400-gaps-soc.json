@@ -1,0 +1,133 @@
+[
+ {
+  "id": "vienna-gesera",
+  "qid": "Q874870",
+  "name": "Vienna Gesera: Duke Albert V destroys Vienna's Jewish community",
+  "year": 1420,
+  "date": "1420-05-23",
+  "kind": "other",
+  "region": "Austria",
+  "country": "Austria",
+  "realm": "Duchy of Austria",
+  "place": {
+   "name": "Erdberg, Vienna",
+   "qid": "Q1224992",
+   "lat": 48.1925,
+   "lon": 16.4
+  },
+  "people": [
+   "Q157112"
+  ],
+  "themes": [
+   "society",
+   "church"
+  ],
+  "facts": [
+   "The duke needed money for his marriage to Elizabeth of Luxembourg and for his crusades against the Hussites.",
+   "The Jews were accused of arming the Hussites and of desecrating the host, a charge pinned on a sacristan of Enns.",
+   "The survivors were burned alive on the goose pasture at Erdberg, and the duke barred Jews from Austria for good.",
+   "Stones from the synagogue were taken to build the university."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Vienna Gesera (revision 1360584497)",
+    "url": "https://en.wikipedia.org/wiki/Vienna_Gesera?oldid=1360584497"
+   },
+   {
+    "title": "Jewish Virtual Library: Wiener Gesera",
+    "url": "https://www.jewishvirtuallibrary.org/wiener-gesera"
+   }
+  ],
+  "note": "The duke ordered the round-up on 23 May 1420; the persecution ended with the burning at Erdberg on 12 March 1421. Written as a span.",
+  "end": "1421-03-12",
+  "span": true
+ },
+ {
+  "id": "ospedale-degli-innocenti-opens",
+  "qid": "Q1257947",
+  "name": "Florence's foundling hospital, the Innocenti, takes in its first child",
+  "year": 1445,
+  "date": "1445-02",
+  "kind": "founding",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Piazza della Santissima Annunziata, Florence",
+   "qid": "Q866192",
+   "lat": 43.7766,
+   "lon": 11.2605
+  },
+  "people": [
+   "Q174330"
+  ],
+  "themes": [
+   "society",
+   "architecture"
+  ],
+  "facts": [
+   "It was built and run by the Silk Guild, one of the richest guilds in the city.",
+   "Brunelleschi had won the commission long before, and its round-arched loggia is a landmark of early Renaissance building.",
+   "Its spandrels carry della Robbia's blue terracotta roundels of swaddled babies.",
+   "Babies could later be left anonymously through a revolving wheel in a door."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ospedale degli Innocenti (revision 1387136276)",
+    "url": "https://en.wikipedia.org/wiki/Ospedale_degli_Innocenti?oldid=1387136276"
+   },
+   {
+    "title": "Irish Times: Bambino friendly, on the Museo degli Innocenti",
+    "url": "https://www.irishtimes.com/opinion/bambino-friendly-an-irishwoman-s-diary-on-the-museo-degli-innocenti-in-florence-1.3433773"
+   }
+  ],
+  "note": "Commissioned 1419, built from 1419; formally opened 1445, first foundling (Agata Smeralda) taken in 5 February 1445. Wikidata may give 1419 as inception.",
+  "check": {
+   "skip": "Wikidata P571 (1500) is wrong; commissioned 1419, opened 1445"
+  }
+ },
+ {
+  "id": "malleus-maleficarum-published",
+  "qid": "Q208556",
+  "name": "The Malleus Maleficarum, the 'Hammer of Witches', is printed",
+  "year": 1486,
+  "date": "1486",
+  "kind": "treatise",
+  "region": "Holy Roman Empire",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Speyer",
+   "qid": "Q6829",
+   "lat": 49.3172,
+   "lon": 8.4311
+  },
+  "people": [
+   "Q61019"
+  ],
+  "themes": [
+   "church",
+   "society",
+   "law"
+  ],
+  "facts": [
+   "Its author, a Dominican inquisitor, had been expelled from Innsbruck and called senile by the local bishop.",
+   "He printed a papal bull at its front to suggest the pope backed the book.",
+   "Theologians at Cologne condemned it for recommending illegal procedures, yet it sold widely.",
+   "It classed witchcraft as heresy and urged secular courts to use torture and the stake."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Malleus Maleficarum (revision 1381374559)",
+    "url": "https://en.wikipedia.org/wiki/Malleus_Maleficarum?oldid=1381374559"
+   },
+   {
+    "title": "Britannica: Malleus maleficarum",
+    "url": "https://www.britannica.com/print/article/360358"
+   }
+  ],
+  "note": "First printed at Speyer in 1486 (Wikipedia; Britannica c. 1486); EBSCO and Wikidata give 1487, so slack 1.",
+  "circa": true,
+  "slack": 1
+ }
+]

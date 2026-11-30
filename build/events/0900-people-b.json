@@ -1,0 +1,1816 @@
+[
+  {
+    "id": "death-otto-the-great",
+    "qid": "Q43915",
+    "cid": "Q43915-death",
+    "name": "Death of Otto the Great",
+    "year": 973,
+    "date": "0973-05-07",
+    "kind": "death",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Memleben",
+      "qid": "Q703786",
+      "lat": 51.2652,
+      "lon": 11.4901
+    },
+    "people": [
+      "Q43915"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He died at the same palace where his father Henry the Fowler had died years before.",
+      "Shortly before, his son had married the Byzantine princess Theophanu to settle a quarrel between the two empires.",
+      "His victory over the Magyars at the Lechfeld had made him a saviour of Christendom.",
+      "He had been crowned emperor in Rome by Pope John XII, following Charlemagne's example."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Otto the Great (revision 1383733910)",
+        "url": "https://en.wikipedia.org/wiki/Otto_the_Great?oldid=1383733910"
+      },
+      {
+        "title": "Britannica: Otto I",
+        "url": "https://www.britannica.com/biography/Otto-I"
+      }
+    ],
+    "names": {
+      "fr": "Otton le Grand",
+      "de": "Otto I."
+    }
+  },
+  {
+    "id": "birth-otto-the-great",
+    "qid": "Q43915",
+    "cid": "Q43915-birth",
+    "name": "Birth of Otto the Great",
+    "year": 912,
+    "date": "0912-11-23",
+    "kind": "birth",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "East Francia",
+    "place": {
+      "name": "Wallhausen",
+      "qid": "Q564351",
+      "lat": 51.4667,
+      "lon": 11.1833
+    },
+    "people": [
+      "Q43915"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the eldest son of Henry the Fowler and Matilda of Ringelheim.",
+      "As king he appeared at his coronation in Aachen in Frankish dress, though a Saxon by birth.",
+      "He would end the Hungarian raids on western Europe at the Battle of Lechfeld.",
+      "He became the first of the Saxon kings to be crowned emperor in Rome."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Otto the Great (revision 1383733910)",
+        "url": "https://en.wikipedia.org/wiki/Otto_the_Great?oldid=1383733910"
+      },
+      {
+        "title": "Britannica: Otto I",
+        "url": "https://www.britannica.com/biography/Otto-I"
+      }
+    ],
+    "names": {
+      "fr": "Otton le Grand",
+      "de": "Otto I."
+    },
+    "note": "Birthplace is not certain; Wallhausen is the usual suggestion."
+  },
+  {
+    "id": "death-edward-the-elder",
+    "qid": "Q187114",
+    "cid": "Q187114-death",
+    "name": "Death of Edward the Elder",
+    "year": 924,
+    "date": "0924-07-17",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of the Anglo-Saxons",
+    "place": {
+      "name": "Farndon, Cheshire",
+      "qid": "Q769166",
+      "lat": 53.0852,
+      "lon": -2.8781
+    },
+    "people": [
+      "Q187114"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He died just after putting down a Mercian and Welsh revolt at Chester.",
+      "Together with his sister Æthelflæd he had conquered the Viking-ruled south of England.",
+      "A chronicler judged him far inferior to his father in letters but more glorious in power.",
+      "He was the elder son of Alfred the Great, and was succeeded by his son Æthelstan."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edward the Elder (revision 1380954108)",
+        "url": "https://en.wikipedia.org/wiki/Edward_the_Elder?oldid=1380954108"
+      },
+      {
+        "title": "Britannica: Edward (Anglo-Saxon king)",
+        "url": "https://www.britannica.com/biography/Edward-Anglo-Saxon-king"
+      }
+    ],
+    "names": {
+      "fr": "Édouard l'Ancien",
+      "de": "Eduard der Ältere"
+    }
+  },
+  {
+    "id": "death-pope-john-xii",
+    "qid": "Q172933",
+    "cid": "Q172933-death",
+    "name": "Death of Pope John XII",
+    "year": 964,
+    "date": "0964-05-14",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q172933"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He died only months after a synod called by the emperor had declared him deposed.",
+      "He had won Rome back, driving out the rival pope Leo VIII and mutilating some of his enemies.",
+      "He had crowned Otto I emperor, then quarrelled bitterly with him.",
+      "He is almost universally counted among the worst popes in history."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope John XII (revision 1385502867)",
+        "url": "https://en.wikipedia.org/wiki/Pope_John_XII?oldid=1385502867"
+      },
+      {
+        "title": "Britannica: John XII",
+        "url": "https://www.britannica.com/biography/John-XII"
+      }
+    ],
+    "names": {
+      "fr": "Jean XII",
+      "de": "Johannes XII."
+    }
+  },
+  {
+    "id": "birth-pope-john-xii",
+    "qid": "Q172933",
+    "cid": "Q172933-birth",
+    "name": "Birth of Pope John XII",
+    "year": 934,
+    "date": "0934",
+    "circa": true,
+    "slack": 4,
+    "kind": "birth",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q172933"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was born in the aristocratic Via Lata quarter of Rome.",
+      "His father Alberic II, prince of the Romans, made the nobles swear to elect him pope.",
+      "His baptismal name was Octavian, and he kept it for his worldly decrees.",
+      "If he really was seventeen when elected, he may have been the youngest pope ever."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope John XII (revision 1385502867)",
+        "url": "https://en.wikipedia.org/wiki/Pope_John_XII?oldid=1385502867"
+      },
+      {
+        "title": "Britannica: John XII",
+        "url": "https://www.britannica.com/biography/John-XII"
+      }
+    ],
+    "names": {
+      "fr": "Jean XII",
+      "de": "Johannes XII."
+    },
+    "note": "Wikipedia gives c. 930/937 (his mother is uncertain); Britannica 937?. Written as 934 with slack 4 to cover the range."
+  },
+  {
+    "id": "death-edward-the-martyr",
+    "qid": "Q192920",
+    "cid": "Q192920-death",
+    "name": "Death of Edward the Martyr",
+    "year": 978,
+    "date": "0978-03-18",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Corfe Castle",
+      "qid": "Q13341461",
+      "lat": 50.6385,
+      "lon": -2.0573
+    },
+    "people": [
+      "Q192920"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He was killed on his stepmother Ælfthryth's estate in Dorset and hurriedly buried at Wareham.",
+      "A year later his body was carried in great ceremony to Shaftesbury Abbey.",
+      "Later writers blamed his stepmother, who wanted the crown for her son Æthelred.",
+      "He was soon revered as a saint, and his feast is still kept in the Book of Common Prayer."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edward the Martyr (revision 1380953587)",
+        "url": "https://en.wikipedia.org/wiki/Edward_the_Martyr?oldid=1380953587"
+      },
+      {
+        "title": "Britannica: Edward (king of England, the Martyr)",
+        "url": "https://www.britannica.com/EBchecked/topic/179584/Edward"
+      }
+    ],
+    "names": {
+      "fr": "Édouard le Martyr",
+      "de": "Eduard der Märtyrer"
+    }
+  },
+  {
+    "id": "accession-edward-the-martyr",
+    "qid": "Q192920",
+    "cid": "Q192920-accession-Q18810062",
+    "name": "Edward the Martyr becomes King of England",
+    "year": 975,
+    "date": "0975-07-08",
+    "kind": "accession",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "end": "0978-03-18",
+    "place": {
+      "name": "Kingston upon Thames",
+      "qid": "Q2321706",
+      "lat": 51.4103,
+      "lon": -0.2995
+    },
+    "people": [
+      "Q192920"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the eldest son of King Edgar, who had backed the monastic reform.",
+      "His claim was contested by supporters of his younger half-brother Æthelred.",
+      "Archbishop Dunstan was among his chief supporters.",
+      "Nobles used the change of king to win back lands seized for the monasteries."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edward the Martyr (revision 1380953587)",
+        "url": "https://en.wikipedia.org/wiki/Edward_the_Martyr?oldid=1380953587"
+      },
+      {
+        "title": "The Royal Family: Edward II 'The Martyr' (r. 975-978)",
+        "url": "https://www.royal.uk/edward-ii-martyr-r-975-978"
+      }
+    ],
+    "names": {
+      "fr": "Édouard le Martyr",
+      "de": "Eduard der Märtyrer"
+    },
+    "note": "Reign counted from Edgar's death on 8 July 975; a calendar gives his election as 19 July. A witan met at Kingston upon Thames, perhaps for his coronation."
+  },
+  {
+    "id": "death-eadred",
+    "qid": "Q191767",
+    "cid": "Q191767-death",
+    "name": "Death of King Eadred",
+    "year": 955,
+    "date": "0955-11-23",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Frome",
+      "qid": "Q1242441",
+      "lat": 51.2279,
+      "lon": -2.3215
+    },
+    "people": [
+      "Q191767"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He died in his early thirties, never having married.",
+      "When too ill to attend his council, he seems to have let Dunstan draft charters for him.",
+      "In his reign York expelled its last Viking king, Erik Bloodaxe.",
+      "He was succeeded in turn by his nephews Eadwig and Edgar."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Eadred (revision 1382307975)",
+        "url": "https://en.wikipedia.org/wiki/Eadred?oldid=1382307975"
+      },
+      {
+        "title": "Britannica: Eadred",
+        "url": "https://www.britannica.com/biography/Eadred"
+      }
+    ],
+    "names": {
+      "fr": "Eadred",
+      "de": "Eadred"
+    }
+  },
+  {
+    "id": "death-charles-the-simple",
+    "qid": "Q187519",
+    "cid": "Q187519-death",
+    "name": "Death of Charles the Simple",
+    "year": 929,
+    "date": "0929-10-07",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Péronne",
+      "qid": "Q217768",
+      "lat": 49.9292,
+      "lon": 2.9325
+    },
+    "people": [
+      "Q187519"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He died a prisoner, held in a castle by Herbert II of Vermandois.",
+      "He had been captured after losing the Battle of Soissons, where his rival Robert was killed.",
+      "His Queen Eadgifu fled with their infant son to her father in England.",
+      "His nickname, from the Latin Simplex, can also be read as 'the Straightforward'."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charles the Simple (revision 1382842504)",
+        "url": "https://en.wikipedia.org/wiki/Charles_the_Simple?oldid=1382842504"
+      },
+      {
+        "title": "Britannica: Charles III (king of France)",
+        "url": "https://www.britannica.com/biography/Charles-III-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Charles III le Simple",
+      "de": "Karl III."
+    }
+  },
+  {
+    "id": "death-wenceslaus-i-duke-of-bohemia",
+    "qid": "Q196527",
+    "cid": "Q196527-death",
+    "name": "Death of Saint Wenceslaus",
+    "year": 935,
+    "date": "0935-09-28",
+    "kind": "death",
+    "region": "Bohemia",
+    "country": "Czech Republic",
+    "realm": "Duchy of Bohemia",
+    "place": {
+      "name": "Stará Boleslav",
+      "qid": "Q3497265",
+      "lat": 50.1894,
+      "lon": 14.6672
+    },
+    "people": [
+      "Q196527"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He was invited by his younger brother to a feast of Saints Cosmas and Damian.",
+      "Three companions stabbed him, and his brother ran him through with a lance.",
+      "A nephew born that day was named Strachkvas, 'a dreadful feast'.",
+      "He became patron saint of the Czechs and the 'Good King' of a Christmas carol."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Wenceslaus I, Duke of Bohemia (revision 1386533696)",
+        "url": "https://en.wikipedia.org/wiki/Wenceslaus_I,_Duke_of_Bohemia?oldid=1386533696"
+      },
+      {
+        "title": "Radio Prague International: On September 28th Czechs celebrate St. Wenceslas Day",
+        "url": "https://english.radio.cz/node/8149860"
+      }
+    ],
+    "names": {
+      "fr": "Venceslas Ier de Bohême",
+      "de": "Wenzel von Böhmen"
+    },
+    "note": "Wikipedia: 'probably in 935'; Britannica gives 929, an older dating. 935 follows Wikipedia, Wikidata and Radio Prague."
+  },
+  {
+    "id": "death-eric-bloodaxe",
+    "qid": "Q213791",
+    "cid": "Q213791-death",
+    "name": "Death of Eric Bloodaxe",
+    "year": 954,
+    "date": "0954",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Northumbria",
+    "place": {
+      "name": "Stainmore",
+      "qid": "Q2412710",
+      "lat": 54.5279,
+      "lon": -2.2598
+    },
+    "people": [
+      "Q213791"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "One of his nicknames was 'Brother-Slayer'.",
+      "He had briefly been king of Norway before being driven out by his half-brother Haakon.",
+      "Betrayed by Earl Osulf of Bamburgh, he was killed on a Pennine pass with his son and brother.",
+      "He was the last Viking king to rule at York."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Eric Bloodaxe (revision 1374682904)",
+        "url": "https://en.wikipedia.org/wiki/Eric_Bloodaxe?oldid=1374682904"
+      },
+      {
+        "title": "Encyclopedia.com: Stainmore, battle of",
+        "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/stainmore-battle"
+      }
+    ],
+    "names": {
+      "fr": "Éric à la Hache sanglante",
+      "de": "Erik I."
+    }
+  },
+  {
+    "id": "death-louis-v-of-france",
+    "qid": "Q205289",
+    "cid": "Q205289-death",
+    "name": "Death of Louis V of France",
+    "year": 987,
+    "date": "0987-05-22",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Senlis",
+      "qid": "Q126668",
+      "lat": 49.2081,
+      "lon": 2.5875
+    },
+    "people": [
+      "Q205289"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was known as Louis the Lazy, though he reigned alone only about a year.",
+      "He died from a fall while hunting in the Forest of Halatte.",
+      "He was buried at the abbey of Saint-Corneille in Compiègne.",
+      "Dying childless, he was the last Carolingian king; Hugh Capet was elected in his place."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis V of France (revision 1358498562)",
+        "url": "https://en.wikipedia.org/wiki/Louis_V_of_France?oldid=1358498562"
+      },
+      {
+        "title": "Britannica: Louis V",
+        "url": "https://www.britannica.com/biography/Louis-V"
+      }
+    ],
+    "names": {
+      "fr": "Louis V de France",
+      "de": "Ludwig V."
+    },
+    "note": "The worklist places it at Compiègne (his burial); Wikipedia says the Forest of Halatte near Senlis. Britannica gives 21 or 22 May."
+  },
+  {
+    "id": "death-louis-iv-of-france",
+    "qid": "Q193658",
+    "cid": "Q193658-death",
+    "name": "Death of Louis IV of France",
+    "year": 954,
+    "date": "0954-09-10",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Reims",
+      "qid": "Q41876",
+      "lat": 49.2653,
+      "lon": 4.0286
+    },
+    "people": [
+      "Q193658"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His nickname, d'Outremer, meant 'from overseas': he grew up in exile in Wessex.",
+      "He was a grandson of Edward the Elder through his mother Eadgifu.",
+      "He spent much of his reign struggling against his powerful vassal Hugh the Great.",
+      "He died in his early thirties and was succeeded by his son Lothair."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis IV of France (revision 1380330886)",
+        "url": "https://en.wikipedia.org/wiki/Louis_IV_of_France?oldid=1380330886"
+      },
+      {
+        "title": "Britannica: Louis IV (king of France)",
+        "url": "https://www.britannica.com/biography/Louis-IV-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Louis IV d'Outremer",
+      "de": "Ludwig IV."
+    }
+  },
+  {
+    "id": "death-william-longsword",
+    "qid": "Q313017",
+    "cid": "Q313017-death",
+    "name": "Death of William Longsword",
+    "year": 942,
+    "date": "0942-12-17",
+    "kind": "death",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Picquigny",
+      "qid": "Q587061",
+      "lat": 49.9442,
+      "lon": 2.1436
+    },
+    "people": [
+      "Q313017"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the son of the Viking Rollo.",
+      "He was ambushed on an island in the Somme while at a peace conference.",
+      "His killers were followers of Arnulf, Count of Flanders.",
+      "His young son Richard, born to a Breton mistress, succeeded him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: William Longsword (revision 1380753837)",
+        "url": "https://en.wikipedia.org/wiki/William_Longsword?oldid=1380753837"
+      },
+      {
+        "title": "Britannica: William I (duke of Normandy)",
+        "url": "https://www.britannica.com/EBchecked/topic/644059/William-I"
+      }
+    ],
+    "names": {
+      "fr": "Guillaume Ier de Normandie",
+      "de": "Wilhelm I."
+    }
+  },
+  {
+    "id": "death-constantine-ii-of-scotland",
+    "qid": "Q333748",
+    "cid": "Q333748-death",
+    "name": "Death of Constantine II of Scotland",
+    "year": 952,
+    "date": "0952",
+    "kind": "death",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Alba",
+    "place": {
+      "name": "St Andrews",
+      "qid": "Q207736",
+      "lat": 56.3389,
+      "lon": -2.7989
+    },
+    "people": [
+      "Q333748"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He had given up the throne and retired to a Céli Dé monastery.",
+      "In his reign the name Alba first appears for his kingdom.",
+      "He had allied with Dublin and Strathclyde against Æthelstan and lost at Brunanburh.",
+      "Only William the Lion would reign longer over Scotland before the Union of the Crowns."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Constantine II of Scotland (revision 1377431753)",
+        "url": "https://en.wikipedia.org/wiki/Constantine_II_of_Scotland?oldid=1377431753"
+      },
+      {
+        "title": "Undiscovered Scotland: Constantine II",
+        "url": "https://www.undiscoveredscotland.co.uk/usbiography/monarchs/constantineii.html"
+      }
+    ],
+    "names": {
+      "fr": "Constantin II",
+      "de": "Konstantin II."
+    }
+  },
+  {
+    "id": "death-richard-i-of-normandy",
+    "qid": "Q333359",
+    "cid": "Q333359-death",
+    "name": "Death of Richard the Fearless",
+    "year": 996,
+    "date": "0996-11-20",
+    "kind": "death",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Fécamp",
+      "qid": "Q269732",
+      "lat": 49.7575,
+      "lon": 0.3792
+    },
+    "people": [
+      "Q333359"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He commissioned Dudo of Saint-Quentin to write the deeds of the first Norman dukes.",
+      "He was buried at the abbey he had founded, though a tomb opened in modern times held older bones.",
+      "He either introduced feudal tenure to Normandy or greatly expanded it.",
+      "His daughter Emma married two kings of England, Æthelred and Cnut."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Richard I of Normandy (revision 1375226086)",
+        "url": "https://en.wikipedia.org/wiki/Richard_I_of_Normandy?oldid=1375226086"
+      },
+      {
+        "title": "Britannica: Richard I (duke of Normandy)",
+        "url": "https://britannica.com/biography/Richard-I-duke-of-Normandy"
+      }
+    ],
+    "names": {
+      "fr": "Richard Ier de Normandie",
+      "de": "Richard I."
+    }
+  },
+  {
+    "id": "death-harald-bluetooth",
+    "qid": "Q201041",
+    "cid": "Q201041-death",
+    "name": "Death of Harald Bluetooth",
+    "year": 986,
+    "date": "0986",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "Denmark",
+    "country": "Poland",
+    "realm": "Kingdom of Denmark",
+    "place": {
+      "name": "Wolin",
+      "qid": "Q148505",
+      "lat": 53.9167,
+      "lon": 14.5
+    },
+    "people": [
+      "Q201041"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He was deposed by a rebellion led by his own son.",
+      "He probably died of wounds from that fighting, at Jomsborg according to Adam of Bremen.",
+      "His body was brought back to be buried at Roskilde.",
+      "He brought Christianity to Denmark, and a wireless standard is named after him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Harald Bluetooth (revision 1386433129)",
+        "url": "https://en.wikipedia.org/wiki/Harald_Bluetooth?oldid=1386433129"
+      },
+      {
+        "title": "Den Store Danske (lex.dk): Harald Blåtand",
+        "url": "https://lex.dk/Harald_Blåtand"
+      }
+    ],
+    "names": {
+      "fr": "Harald à la Dent bleue",
+      "de": "Harald Blauzahn"
+    },
+    "note": "985 or 986 in the sources; Wikipedia prefers 986. Jomsborg's site is unknown; placed at Wolin, the usual candidate."
+  },
+  {
+    "id": "birth-emma-of-normandy",
+    "qid": "Q40061",
+    "cid": "Q40061-birth",
+    "name": "Birth of Emma of Normandy",
+    "year": 984,
+    "date": "0984",
+    "circa": true,
+    "slack": 3,
+    "kind": "birth",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Rouen",
+      "qid": "Q30974",
+      "lat": 49.4428,
+      "lon": 1.0886
+    },
+    "people": [
+      "Q40061"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She was a daughter of Richard the Fearless and Gunnor.",
+      "In royal documents she was called Ælfgifu.",
+      "She was queen to both Æthelred the Unready and Cnut the Great.",
+      "Two of her sons, Harthacnut and Edward the Confessor, became kings of England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Emma of Normandy (revision 1384692944)",
+        "url": "https://en.wikipedia.org/wiki/Emma_of_Normandy?oldid=1384692944"
+      },
+      {
+        "title": "Encyclopedia.com: Emma of Normandy (c. 985–1052)",
+        "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/emma-normandy-c-985-1052"
+      }
+    ],
+    "names": {
+      "fr": "Emma de Normandie",
+      "de": "Emma von der Normandie"
+    },
+    "note": "Wikipedia c. 984, Encyclopedia.com c. 985, the British Library 'early 980s', worklist 987. Birthplace unrecorded: Rouen, her father's seat."
+  },
+  {
+    "id": "death-hugh-the-great",
+    "qid": "Q317933",
+    "cid": "Q317933-death",
+    "name": "Death of Hugh the Great",
+    "year": 956,
+    "date": "0956-06-16",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Dourdan",
+      "qid": "Q646609",
+      "lat": 48.5289,
+      "lon": 2.0108
+    },
+    "people": [
+      "Q317933"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was duke of the Franks and the most powerful magnate in the kingdom.",
+      "He refused the crown after his father died in battle at Soissons.",
+      "He brought the young Louis IV back from England to be king.",
+      "His son Hugh Capet founded a royal dynasty."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Hugh the Great (revision 1378515833)",
+        "url": "https://en.wikipedia.org/wiki/Hugh_the_Great?oldid=1378515833"
+      },
+      {
+        "title": "Britannica: Hugh the Great",
+        "url": "https://www.britannica.com/biography/Hugh-the-Great"
+      }
+    ],
+    "names": {
+      "fr": "Hugues le Grand",
+      "de": "Hugo der Große"
+    }
+  },
+  {
+    "id": "death-lothair-of-france",
+    "qid": "Q242832",
+    "cid": "Q242832-death",
+    "name": "Death of Lothair of France",
+    "year": 986,
+    "date": "0986-03-02",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Laon",
+      "qid": "Q167141",
+      "lat": 49.5644,
+      "lon": 3.6206
+    },
+    "people": [
+      "Q242832"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He died suddenly while planning an attack on the imperial city of Cambrai.",
+      "He was buried beside his father in Saint-Remi at Reims.",
+      "He had tried to win back Lotharingia from the Ottonians.",
+      "He was the last Carolingian king but one; his son Louis reigned only a year after him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Lothair of France (revision 1385106499)",
+        "url": "https://en.wikipedia.org/wiki/Lothair_of_France?oldid=1385106499"
+      },
+      {
+        "title": "Britannica: Lothar (king of France)",
+        "url": "https://britannica.com/facts/Lothar-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Lothaire de France",
+      "de": "Lothar"
+    }
+  },
+  {
+    "id": "death-olga-of-kiev",
+    "qid": "Q193198",
+    "cid": "Q193198-death",
+    "name": "Death of Olga of Kiev",
+    "year": 969,
+    "date": "0969-07-11",
+    "kind": "death",
+    "region": "Kievan Rus'",
+    "country": "Ukraine",
+    "realm": "Kievan Rus'",
+    "place": {
+      "name": "Kyiv",
+      "qid": "Q1899",
+      "lat": 50.45,
+      "lon": 30.5236
+    },
+    "people": [
+      "Q193198"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "She took a terrible revenge on the Drevlians, who had killed her husband Igor.",
+      "She burned one of their embassies alive in a bathhouse.",
+      "She was baptised in Constantinople and took the name Helena.",
+      "Her grandson Vladimir made Christianity the religion of Rus'."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Olga of Kiev (revision 1384780078)",
+        "url": "https://en.wikipedia.org/wiki/Olga_of_Kiev?oldid=1384780078"
+      },
+      {
+        "title": "Britannica: Saint Olga",
+        "url": "https://www.britannica.com/biography/Saint-Olga"
+      }
+    ],
+    "names": {
+      "fr": "Olga de Kiev",
+      "de": "Olga von Kiew"
+    }
+  },
+  {
+    "id": "death-eric-the-victorious",
+    "qid": "Q318912",
+    "cid": "Q318912-death",
+    "name": "Death of Eric the Victorious",
+    "year": 994,
+    "date": "0994",
+    "circa": true,
+    "slack": 2,
+    "kind": "death",
+    "region": "Sweden",
+    "country": "Sweden",
+    "realm": "Sweden",
+    "place": {
+      "name": "Gamla Uppsala",
+      "qid": "Q433032",
+      "lat": 59.8944,
+      "lon": 17.6389
+    },
+    "people": [
+      "Q318912"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He is the first Swedish king attested by sources independent of each other.",
+      "A saga says he promised himself to Odin in return for victory over his nephew Styrbjörn.",
+      "Adam of Bremen says he was baptised but later fell back to the old gods.",
+      "He was succeeded by his son Olof Skötkonung."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Eric the Victorious (revision 1383446169)",
+        "url": "https://en.wikipedia.org/wiki/Eric_the_Victorious?oldid=1383446169"
+      },
+      {
+        "title": "Royal Central: Sweden's first king",
+        "url": "https://royalcentral.co.uk/europe/sweden/swedens-first-king-191054/"
+      }
+    ],
+    "names": {
+      "fr": "Éric VI de Suède",
+      "de": "Erik VIII."
+    },
+    "note": "Adam of Bremen's account puts it between 992 and 995; Wikipedia c. 995. Snorri says he died at Uppsala."
+  },
+  {
+    "id": "death-adelaide-of-italy",
+    "qid": "Q76802",
+    "cid": "Q76802-death",
+    "name": "Death of Adelaide of Italy",
+    "year": 999,
+    "date": "0999-12-16",
+    "kind": "death",
+    "region": "Alsace",
+    "country": "France",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Seltz",
+      "qid": "Q21430",
+      "lat": 48.8942,
+      "lon": 8.1069
+    },
+    "people": [
+      "Q76802"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "She was regent for her grandson Otto III.",
+      "Odilo of Cluny wrote her life.",
+      "She was crowned empress beside Otto the Great by Pope John XII.",
+      "She had once escaped captivity and was rescued by a priest after hiding in marshes."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Adelaide of Italy (revision 1386533233)",
+        "url": "https://en.wikipedia.org/wiki/Adelaide_of_Italy?oldid=1386533233"
+      },
+      {
+        "title": "Britannica: St. Adelaide",
+        "url": "https://www.britannica.com/biography/Saint-Adelaide"
+      }
+    ],
+    "names": {
+      "fr": "Adélaïde de Bourgogne",
+      "de": "Adelheid von Burgund"
+    }
+  },
+  {
+    "id": "birth-adelaide-of-italy",
+    "qid": "Q76802",
+    "cid": "Q76802-birth",
+    "name": "Birth of Adelaide of Italy",
+    "year": 931,
+    "date": "0931",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Burgundy",
+    "country": "Switzerland",
+    "realm": "Kingdom of Upper Burgundy",
+    "place": {
+      "name": "Orbe Castle",
+      "qid": "Q2968312",
+      "lat": 46.7259,
+      "lon": 6.5327
+    },
+    "people": [
+      "Q76802"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Her father was Rudolf II of Burgundy, a Welf.",
+      "She was married at fifteen to Lothair II, the nominal King of Italy.",
+      "After his death she escaped captivity and sent for help to the East Frankish king.",
+      "She married Otto I at Pavia and later shared power with him as empress."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Adelaide of Italy (revision 1386533233)",
+        "url": "https://en.wikipedia.org/wiki/Adelaide_of_Italy?oldid=1386533233"
+      },
+      {
+        "title": "Britannica: St. Adelaide",
+        "url": "https://www.britannica.com/biography/Saint-Adelaide"
+      }
+    ],
+    "names": {
+      "fr": "Adélaïde de Bourgogne",
+      "de": "Adelheid von Burgund"
+    },
+    "note": "Britannica c. 931."
+  },
+  {
+    "id": "death-haakon-the-good",
+    "qid": "Q314477",
+    "cid": "Q314477-death",
+    "name": "Death of Haakon the Good",
+    "year": 961,
+    "date": "0961",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "Norway",
+    "country": "Norway",
+    "realm": "Kingdom of Norway",
+    "place": {
+      "name": "Fitjar",
+      "qid": "Q2630490",
+      "lat": 59.9189,
+      "lon": 5.3714
+    },
+    "people": [
+      "Q314477"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He was fostered at the court of the English king Æthelstan.",
+      "He tried to bring Christianity to Norway, with little success among the chieftains.",
+      "Struck in the arm by an arrow in a final victory over Eric Bloodaxe's sons, he died of the wound.",
+      "His court poet composed a poem on his welcome into Valhalla."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Haakon the Good (revision 1385217053)",
+        "url": "https://en.wikipedia.org/wiki/Haakon_the_Good?oldid=1385217053"
+      },
+      {
+        "title": "Britannica: Haakon I Adalsteinsfostre",
+        "url": "https://www.britannica.com/biography/Haakon-I-Adalsteinsfostre"
+      }
+    ],
+    "names": {
+      "fr": "Håkon Ier de Norvège",
+      "de": "Håkon I."
+    },
+    "note": "Britannica c. 961."
+  },
+  {
+    "id": "birth-brian-boru",
+    "qid": "Q272498",
+    "cid": "Q272498-birth",
+    "name": "Birth of Brian Boru",
+    "year": 941,
+    "date": "0941",
+    "circa": true,
+    "slack": 2,
+    "kind": "birth",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Kingdom of Munster",
+    "place": {
+      "name": "Killaloe",
+      "qid": "Q1522881",
+      "lat": 52.8,
+      "lon": -8.45
+    },
+    "people": [
+      "Q272498"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was one of the twelve sons of Cennétig, king of the Dál gCais.",
+      "He was born at Kincora, his father's fort.",
+      "His nickname may refer to a fort, or to a 'cattle tribute'.",
+      "He became High King of Ireland and fell at the Battle of Clontarf."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Brian Boru (revision 1387426528)",
+        "url": "https://en.wikipedia.org/wiki/Brian_Boru?oldid=1387426528"
+      },
+      {
+        "title": "Britannica: Brian",
+        "url": "https://www.britannica.com/biography/Brian"
+      }
+    ],
+    "names": {
+      "fr": "Brian Boru",
+      "de": "Brian Boru"
+    },
+    "note": "Wikipedia c. 941, Britannica 941; other retrospective dates exist."
+  },
+  {
+    "id": "birth-boleslaw-i-the-brave",
+    "qid": "Q53436",
+    "cid": "Q53436-birth",
+    "name": "Birth of Bolesław the Brave",
+    "year": 967,
+    "date": "0967",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Poland",
+    "country": "Poland",
+    "realm": "Duchy of Poland",
+    "place": {
+      "name": "Poznań",
+      "qid": "Q268",
+      "lat": 52.4083,
+      "lon": 16.9336
+    },
+    "people": [
+      "Q53436"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the son of Mieszko I and Doubravka of Bohemia.",
+      "He ransomed the body of the martyred Adalbert of Prague for its weight in gold.",
+      "Legend says he chipped his sword on the Golden Gate of Kiev.",
+      "He became the first ruler of Poland to be crowned king."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bolesław I the Brave (revision 1386650864)",
+        "url": "https://en.wikipedia.org/wiki/Boles%C5%82aw_I_the_Brave?oldid=1386650864"
+      },
+      {
+        "title": "Britannica: Bolesław I",
+        "url": "https://www.britannica.com/biography/Boleslaw-I"
+      }
+    ],
+    "names": {
+      "fr": "Boleslas Ier",
+      "de": "Bolesław I."
+    },
+    "note": "Britannica 966 or 967. Birthplace unrecorded: Poznań, a seat of the Piasts."
+  },
+  {
+    "id": "death-theophanu",
+    "qid": "Q464081",
+    "cid": "Q464081-death",
+    "name": "Death of Empress Theophanu",
+    "year": 991,
+    "date": "0991-06-15",
+    "kind": "death",
+    "region": "Netherlands",
+    "country": "Netherlands",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Nijmegen",
+      "qid": "Q47887",
+      "lat": 51.8475,
+      "lon": 5.8625
+    },
+    "people": [
+      "Q464081"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She was a niece of the Byzantine emperor John I Tzimiskes.",
+      "Her mother-in-law Adelaide was said to be glad when 'that Greek woman' died.",
+      "She ruled the empire as regent for her young son Otto III.",
+      "She was buried at St. Pantaleon in Cologne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Theophanu (revision 1384962874)",
+        "url": "https://en.wikipedia.org/wiki/Theophanu?oldid=1384962874"
+      },
+      {
+        "title": "Heribert Müller, Die Kölner Erzbischöfe (Goethe University Frankfurt)",
+        "url": "https://publikationen.ub.uni-frankfurt.de/opus4/files/105/Erzbischoefe.pdf"
+      }
+    ],
+    "names": {
+      "fr": "Théophano Skleraina",
+      "de": "Theophanu"
+    }
+  },
+  {
+    "id": "birth-conrad-ii",
+    "qid": "Q152256",
+    "cid": "Q152256-birth",
+    "name": "Birth of Conrad II",
+    "year": 990,
+    "date": "0990",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Speyer",
+      "qid": "Q6829",
+      "lat": 49.3166,
+      "lon": 8.4336
+    },
+    "people": [
+      "Q152256"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His father was Count Henry of Speyer, who died while Conrad was a child.",
+      "He was a great-great-grandson of Otto the Great.",
+      "He was the first of four Salian emperors.",
+      "He added the Kingdom of Burgundy to Germany and Italy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Conrad II, Holy Roman Emperor (revision 1386788080)",
+        "url": "https://en.wikipedia.org/wiki/Conrad_II,_Holy_Roman_Emperor?oldid=1386788080"
+      },
+      {
+        "title": "Britannica: Conrad II",
+        "url": "https://www.britannica.com/biography/Conrad-II"
+      }
+    ],
+    "names": {
+      "fr": "Conrad II le Salique",
+      "de": "Konrad II."
+    },
+    "note": "Wikipedia c. 990, Britannica c. 990."
+  },
+  {
+    "id": "death-alfonso-iii-of-asturias",
+    "qid": "Q311138",
+    "cid": "Q311138-death",
+    "name": "Death of Alfonso the Great",
+    "year": 910,
+    "date": "0910-12-20",
+    "kind": "death",
+    "region": "Asturias",
+    "country": "Spain",
+    "realm": "Kingdom of Asturias",
+    "place": {
+      "name": "Zamora",
+      "qid": "Q15696",
+      "lat": 41.5033,
+      "lon": -5.7556
+    },
+    "people": [
+      "Q311138"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His sons had conspired against him and freed his imprisoned heir García.",
+      "After his death the kingdom was split between León, Galicia and Asturias.",
+      "Later sources call him the first 'Emperor of Spain'.",
+      "He had reigned for over forty years."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alfonso III of Asturias (revision 1379587440)",
+        "url": "https://en.wikipedia.org/wiki/Alfonso_III_of_Asturias?oldid=1379587440"
+      },
+      {
+        "title": "Britannica: Alfonso III",
+        "url": "https://www.britannica.com/EBchecked/topic/14656/Alfonso-III"
+      }
+    ],
+    "names": {
+      "fr": "Alphonse III",
+      "de": "Alfons III."
+    },
+    "note": "Wikipedia: died of natural causes; Britannica: died in exile after deposition by his sons."
+  },
+  {
+    "id": "death-constantine-iii-of-scotland",
+    "qid": "Q320078",
+    "cid": "Q320078-death",
+    "name": "Death of Constantine III of Scotland",
+    "year": 997,
+    "date": "0997",
+    "kind": "death",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Alba",
+    "place": {
+      "name": "Perth",
+      "qid": "Q203000",
+      "lat": 56.3958,
+      "lon": -3.4333
+    },
+    "people": [
+      "Q320078"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "John of Fordun calls him Constantine the Bald.",
+      "He was accused of plotting the death of his predecessor, killed by Lady Finella.",
+      "He fell in a battle between the Scots at Rathinveramon, at the mouth of a river Almond.",
+      "His body was carried to Iona for burial."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Constantine III of Scotland (revision 1340408568)",
+        "url": "https://en.wikipedia.org/wiki/Constantine_III_of_Scotland?oldid=1340408568"
+      },
+      {
+        "title": "Undiscovered Scotland: Constantine III",
+        "url": "https://www.undiscoveredscotland.co.uk/usbiography/monarchs/constantineiii.html"
+      }
+    ],
+    "names": {
+      "fr": "Constantin III",
+      "de": "Konstantin III."
+    },
+    "note": "Which river Almond is disputed (Perthshire or Lothian); placed near Perth as in the worklist."
+  },
+  {
+    "id": "death-igor-of-kiev",
+    "qid": "Q203501",
+    "cid": "Q203501-death",
+    "name": "Death of Igor of Kiev",
+    "year": 945,
+    "date": "0945",
+    "kind": "death",
+    "region": "Kievan Rus'",
+    "country": "Ukraine",
+    "realm": "Kievan Rus'",
+    "place": {
+      "name": "Korosten",
+      "qid": "Q158904",
+      "lat": 50.95,
+      "lon": 28.6333
+    },
+    "people": [
+      "Q203501"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was traditionally the son of Rurik, raised under the regent Oleg.",
+      "He returned with a small escort to demand a second tribute from the Drevlians.",
+      "A Byzantine writer claims he was tied to two bent trees and torn in two.",
+      "His widow Olga avenged him and reformed tribute gathering."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Igor of Kiev (revision 1380422428)",
+        "url": "https://en.wikipedia.org/wiki/Igor_of_Kiev?oldid=1380422428"
+      },
+      {
+        "title": "Britannica: Igor",
+        "url": "https://www.britannica.com/biography/Igor"
+      }
+    ],
+    "names": {
+      "fr": "Igor de Kiev",
+      "de": "Igor"
+    },
+    "note": "Placed at the Drevlian capital Iskorosten (Korosten)."
+  },
+  {
+    "id": "death-louis-the-blind",
+    "qid": "Q310435",
+    "cid": "Q310435-death",
+    "name": "Death of Louis the Blind",
+    "year": 928,
+    "date": "0928",
+    "kind": "death",
+    "region": "Provence",
+    "country": "France",
+    "realm": "Kingdom of Provence",
+    "place": {
+      "name": "Arles",
+      "qid": "Q48292",
+      "lat": 43.6769,
+      "lon": 4.6286
+    },
+    "people": [
+      "Q310435"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was a grandson of Emperor Louis II through his mother.",
+      "He was blinded and lost Italy after only a few years as emperor.",
+      "He handed most royal power to his kinsman Hugh, who moved the capital to Arles.",
+      "He went on calling himself Roman emperor until his death in obscurity."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis the Blind (revision 1377100500)",
+        "url": "https://en.wikipedia.org/wiki/Louis_the_Blind?oldid=1377100500"
+      },
+      {
+        "title": "Britannica: Louis III (Holy Roman emperor)",
+        "url": "https://www.britannica.com/biography/Louis-III-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Louis III l'Aveugle",
+      "de": "Ludwig der Blinde"
+    },
+    "note": "Wikipedia 5 June at Vienne; Britannica September at Arles. Year only."
+  },
+  {
+    "id": "death-constantine-vii",
+    "qid": "Q41608",
+    "cid": "Q41608-death",
+    "name": "Death of Constantine VII",
+    "year": 959,
+    "date": "0959-11-09",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41608"
+    ],
+    "themes": [
+      "monarchy",
+      "learning"
+    ],
+    "facts": [
+      "He was born in the palace's purple chamber, though his parents were not yet married.",
+      "For much of his reign he shared the throne with Romanos Lekapenos.",
+      "He wrote or commissioned the Book of Ceremonies and the Administration of the Empire.",
+      "It was rumoured he had been poisoned by his son or daughter-in-law."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Constantine VII (revision 1382262961)",
+        "url": "https://en.wikipedia.org/wiki/Constantine_VII?oldid=1382262961"
+      },
+      {
+        "title": "Britannica: Constantine VII Porphyrogenitus",
+        "url": "https://www.britannica.com/biography/Constantine-VII-Porphyrogenitus"
+      }
+    ],
+    "names": {
+      "fr": "Constantin VII Porphyrogénète",
+      "de": "Konstantin VII."
+    }
+  },
+  {
+    "id": "death-sviatoslav-i",
+    "qid": "Q1058572",
+    "cid": "Q1058572-death",
+    "name": "Death of Sviatoslav I of Kiev",
+    "year": 972,
+    "date": "0972",
+    "kind": "death",
+    "region": "Kievan Rus'",
+    "country": "Ukraine",
+    "realm": "Kievan Rus'",
+    "place": {
+      "name": "Dnieper Rapids",
+      "qid": "Q4163154",
+      "lat": 48.1833,
+      "lon": 35.1889
+    },
+    "people": [
+      "Q1058572"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He stayed a pagan all his life, unlike his mother Olga.",
+      "He destroyed the power of the Khazars and moved his seat to the Danube.",
+      "The Byzantine emperor urged the Pecheneg khan Kurya to kill him on his way home.",
+      "He was ambushed while crossing the cataracts of a great river."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sviatoslav I (revision 1363256714)",
+        "url": "https://en.wikipedia.org/wiki/Sviatoslav_I?oldid=1363256714"
+      },
+      {
+        "title": "Britannica: Svyatoslav I",
+        "url": "https://www.britannica.com/biography/Svyatoslav-I"
+      }
+    ],
+    "names": {
+      "fr": "Sviatoslav Ier",
+      "de": "Swjatoslaw I."
+    }
+  },
+  {
+    "id": "death-nikephoros-ii-phokas",
+    "qid": "Q41625",
+    "cid": "Q41625-death",
+    "name": "Death of Nikephoros II Phokas",
+    "year": 969,
+    "date": "0969-12-11",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41625"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His conquests earned him the name 'pale death of the Saracens'.",
+      "He retook Crete and Cyprus for the empire.",
+      "He kept an ascetic life, while his wife Theophano had an affair with his general.",
+      "He was murdered in a plot led by John Tzimiskes, who took the throne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Nikephoros II Phokas (revision 1372036014)",
+        "url": "https://en.wikipedia.org/wiki/Nikephoros_II_Phokas?oldid=1372036014"
+      },
+      {
+        "title": "Britannica: Nicephorus II Phocas",
+        "url": "https://www.britannica.com/biography/Nicephorus-II-Phocas"
+      }
+    ],
+    "names": {
+      "fr": "Nicéphore II Phocas",
+      "de": "Nikephoros II."
+    }
+  },
+  {
+    "id": "birth-aethelred-the-unready",
+    "qid": "Q183499",
+    "cid": "Q183499-birth",
+    "name": "Birth of Æthelred the Unready",
+    "year": 967,
+    "date": "0967",
+    "circa": true,
+    "slack": 2,
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0632,
+      "lon": -1.308
+    },
+    "people": [
+      "Q183499"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the son of King Edgar and Queen Ælfthryth.",
+      "His nickname is a pun on his name: 'noble counsel' against 'no counsel'.",
+      "He came to the throne as a boy after his half-brother was murdered.",
+      "He ordered the St Brice's Day massacre of Danes."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Æthelred the Unready (revision 1386030854)",
+        "url": "https://en.wikipedia.org/wiki/%C3%86thelred_the_Unready?oldid=1386030854"
+      },
+      {
+        "title": "Britannica: Ethelred the Unready",
+        "url": "https://www.britannica.com/biography/Ethelred-the-Unready"
+      }
+    ],
+    "names": {
+      "fr": "Æthelred le Malavisé",
+      "de": "Æthelred"
+    },
+    "note": "Wikipedia c. 968 (born between 966 and 969), Britannica 968?, Wikidata 967. Birthplace unrecorded: Winchester, the royal seat."
+  },
+  {
+    "id": "birth-ibn-hazm",
+    "qid": "Q317787",
+    "cid": "Q317787-birth",
+    "name": "Birth of Ibn Hazm",
+    "year": 994,
+    "date": "0994-11-07",
+    "kind": "birth",
+    "region": "Al-Andalus",
+    "country": "Spain",
+    "realm": "Caliphate of Córdoba",
+    "place": {
+      "name": "Córdoba",
+      "qid": "Q5818",
+      "lat": 37.89,
+      "lon": -4.78
+    },
+    "people": [
+      "Q317787"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "He recorded his own birth to the hour, before sunrise at the end of Ramadan.",
+      "His father was a vizier of the ruler al-Mansur.",
+      "He wrote The Ring of the Dove, a treatise on love.",
+      "He is called one of the fathers of comparative religion."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ibn Hazm (revision 1387481803)",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Hazm?oldid=1387481803"
+      },
+      {
+        "title": "Britannica: Ibn Ḥazm",
+        "url": "https://www.britannica.com/biography/Ibn-Hazm"
+      }
+    ],
+    "names": {
+      "fr": "Ibn Hazm",
+      "de": "Ibn Hazm"
+    }
+  },
+  {
+    "id": "death-simeon-i-of-bulgaria",
+    "qid": "Q192264",
+    "cid": "Q192264-death",
+    "name": "Death of Simeon the Great",
+    "year": 927,
+    "date": "0927-05-27",
+    "kind": "death",
+    "region": "Bulgaria",
+    "country": "Bulgaria",
+    "realm": "First Bulgarian Empire",
+    "place": {
+      "name": "Preslav",
+      "qid": "Q243616",
+      "lat": 43.1605,
+      "lon": 26.812
+    },
+    "people": [
+      "Q192264"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had been educated in Constantinople, meant for a career in the Church.",
+      "He crushed a Byzantine army at Achelous and took the title of tsar.",
+      "Legend says he died the hour a statue that was his double was beheaded in Constantinople.",
+      "His reign is called the golden age of Bulgarian culture."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Simeon I of Bulgaria (revision 1386184755)",
+        "url": "https://en.wikipedia.org/wiki/Simeon_I_of_Bulgaria?oldid=1386184755"
+      },
+      {
+        "title": "Britannica: Simeon I",
+        "url": "https://www.britannica.com/biography/Simeon-I"
+      }
+    ],
+    "names": {
+      "fr": "Siméon Ier de Bulgarie",
+      "de": "Simeon I."
+    }
+  },
+  {
+    "id": "accession-vladimir-the-great",
+    "qid": "Q14974",
+    "cid": "Q14974-accession-Q26943762",
+    "name": "Vladimir the Great becomes Grand Prince of Kiev",
+    "year": 980,
+    "date": "0980",
+    "circa": true,
+    "slack": 2,
+    "kind": "accession",
+    "region": "Kievan Rus'",
+    "country": "Ukraine",
+    "realm": "Kievan Rus'",
+    "end": "1015-07-15",
+    "place": {
+      "name": "Kyiv",
+      "qid": "Q1899",
+      "lat": 50.45,
+      "lon": 30.5236
+    },
+    "people": [
+      "Q14974"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was a son of Sviatoslav I by a housekeeper, Malusha.",
+      "He had fled abroad from Novgorod when his brother Yaropolk killed their brother Oleg.",
+      "He came back with a Varangian army and deposed Yaropolk.",
+      "He later converted to Christianity and Christianised Rus'."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Vladimir the Great (revision 1387217459)",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_the_Great?oldid=1387217459"
+      },
+      {
+        "title": "Encyclopedia.com: Yaropolk I",
+        "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/yaropolk-i"
+      }
+    ],
+    "names": {
+      "fr": "Vladimir Ier",
+      "de": "Wladimir I."
+    },
+    "note": "Wikipedia dates the overthrow of Yaropolk to 978; Encyclopedia.com and Wikidata to 980 (Yaropolk killed 11 June 980). Slack 2 covers both."
+  }
+]

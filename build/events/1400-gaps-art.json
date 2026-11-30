@@ -1,0 +1,555 @@
+[
+ {
+  "id": "tres-riches-heures",
+  "qid": "Q211062",
+  "name": "The Limbourg brothers paint the Très Riches Heures",
+  "year": 1412,
+  "date": "1412",
+  "end": "1416",
+  "span": true,
+  "kind": "artwork",
+  "region": "Berry",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Bourges",
+   "qid": "Q132404",
+   "lat": 47.0844,
+   "lon": 2.3964
+  },
+  "people": [
+   "Q346761"
+  ],
+  "themes": [
+   "art",
+   "society"
+  ],
+  "facts": [
+   "The painters and their patron all died in the same year, possibly of plague, leaving it unfinished.",
+   "Another painter completed it decades later for the Duke of Savoy.",
+   "Its calendar pages, with peasants at work and lords in finery before castles, shaped the modern picture of the Middle Ages.",
+   "This lavish book of hours for John, Duke of Berry, the king's brother, is now in the Musée Condé at Chantilly."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Très Riches Heures du Duc de Berry (revision 1380933789)",
+    "url": "https://en.wikipedia.org/wiki/Très_Riches_Heures_du_Duc_de_Berry?oldid=1380933789"
+   },
+   {
+    "title": "Britannica: Très Riches Heures du duc de Berry",
+    "url": "https://www.britannica.com/topic/Tres-Riches-Heures-du-duc-de-Berry"
+   },
+   {
+    "title": "CODART Canon: Très Riches Heures",
+    "url": "https://canon.codart.nl/?p=112"
+   }
+  ],
+  "names": {
+   "fr": "Les Très Riches Heures du duc de Berry",
+   "de": "Très Riches Heures"
+  },
+  "note": "Wikipedia c. 1412-1416; CODART c. 1411-1416. Span 1412-1416. Place: Bourges, the duke's capital; the workshop is not located in the article.",
+  "check": {
+   "skip": "Wikidata P571 mixes the campaigns (1410/1440/1480); the Limbourg phase is 1411/1412-1416"
+  }
+ },
+ {
+  "id": "masaccio-holy-trinity",
+  "qid": "Q977200",
+  "name": "Masaccio paints the Holy Trinity fresco",
+  "year": 1427,
+  "date": "1427",
+  "circa": true,
+  "slack": 2,
+  "kind": "artwork",
+  "region": "Florence",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Santa Maria Novella, Florence",
+   "qid": "Q51175",
+   "lat": 43.7731,
+   "lon": 11.2494
+  },
+  "people": [
+   "Q5811"
+  ],
+  "themes": [
+   "art",
+   "science"
+  ],
+  "facts": [
+   "Vasari built a new altar in front of it, hiding it until that altar was dismantled long afterwards.",
+   "Below the painted chapel lies a skeleton on a tomb, seen from above as if in a crypt.",
+   "Brunelleschi's experiments probably inspired its painted barrel vault, which seems to recede into the wall.",
+   "One of the first monumental paintings in linear perspective, it was among the young painter's last works before his early death."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Holy Trinity (Masaccio) (revision 1386717137)",
+    "url": "https://en.wikipedia.org/wiki/Holy_Trinity_(Masaccio)?oldid=1386717137"
+   },
+   {
+    "title": "Smarthistory: Masaccio, Holy Trinity",
+    "url": "https://smarthistory.org/?p=1532"
+   },
+   {
+    "title": "Britannica: The Trinity (painting by Masaccio)",
+    "url": "https://www.britannica.com/topic/The-Trinity-painting-by-Masaccio"
+   }
+  ],
+  "note": "Wikipedia text 1425-1426, infobox c. 1426-1428; Britannica and Smarthistory c. 1427. Year 1427, slack 2.",
+  "names": {
+   "fr": "Trinité",
+   "de": "Dreifaltigkeit"
+  },
+  "check": {
+   "skip": "Wikidata P571 gives 1420, earlier than any date in the sources (c. 1425-1428)"
+  }
+ },
+ {
+  "id": "ghent-altarpiece",
+  "qid": "Q734834",
+  "cid": "Q734834-artwork",
+  "name": "The Ghent Altarpiece is installed",
+  "year": 1432,
+  "date": "1432-05-06",
+  "kind": "artwork",
+  "region": "Flanders",
+  "country": "Belgium",
+  "realm": "Burgundian Netherlands",
+  "place": {
+   "name": "St Bavo's Cathedral, Ghent",
+   "qid": "Q938154",
+   "lat": 51.0532,
+   "lon": 3.7265
+  },
+  "people": [
+   "Q102272",
+   "Q364350"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "facts": [
+   "A lost inscription on the frame called the elder brother greater than anyone, and the younger second best in the art.",
+   "Its carved outer frame, which may have held clockwork to move the shutters, was destroyed in the Reformation.",
+   "It was paid for by the merchant Joos Vijd and his wife, who kneel in donor portraits on the closed wings.",
+   "Hubert and Jan van Eyck's great polyptych centres on saints and sinners adoring the Mystic Lamb."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ghent Altarpiece (revision 1382673428)",
+    "url": "https://en.wikipedia.org/wiki/Ghent_Altarpiece?oldid=1382673428"
+   },
+   {
+    "title": "The Met, Heilbrunn Timeline of Art History: The Ghent Altarpiece",
+    "url": "https://www.metmuseum.org/essays/the-ghent-altarpiece"
+   },
+   {
+    "title": "Britannica: Ghent Altarpiece",
+    "url": "https://www.britannica.com/topic/Ghent-Altarpiece"
+   }
+  ],
+  "names": {
+   "fr": "L'Agneau mystique",
+   "de": "Genter Altar"
+  },
+  "note": "Installation celebrated on 6 May 1432 (Wikipedia; the Met); begun in the mid-1420s."
+ },
+ {
+  "id": "arnolfini-portrait",
+  "qid": "Q220859",
+  "cid": "Q220859-artwork",
+  "name": "Jan van Eyck paints the Arnolfini Portrait",
+  "year": 1434,
+  "date": "1434",
+  "kind": "artwork",
+  "region": "Flanders",
+  "country": "Belgium",
+  "realm": "Burgundian Netherlands",
+  "place": {
+   "name": "Bruges",
+   "qid": "Q12994",
+   "lat": 51.2093,
+   "lon": 3.2247
+  },
+  "people": [
+   "Q102272"
+  ],
+  "themes": [
+   "art",
+   "society"
+  ],
+  "facts": [
+   "The painter may have used a magnifying glass to pick out single highlights on the beads by the mirror.",
+   "Above the convex mirror he signed it in Latin: Jan van Eyck was here.",
+   "Panofsky read it as a kind of painted marriage contract for an Italian merchant and his wife.",
+   "A full-length double portrait in oils of a couple in their room in Bruges, now in London's National Gallery."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Arnolfini Portrait (revision 1384681502)",
+    "url": "https://en.wikipedia.org/wiki/Arnolfini_Portrait?oldid=1384681502"
+   },
+   {
+    "title": "National Gallery: Jan van Eyck, The Arnolfini Portrait, 1434",
+    "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait"
+   }
+  ],
+  "names": {
+   "fr": "Les Époux Arnolfini",
+   "de": "Arnolfini-Porträt"
+  },
+  "note": "Signed and dated 1434. Placed in Bruges, where the couple lived and van Eyck worked."
+ },
+ {
+  "id": "alberti-de-pictura",
+  "qid": "Q3020472",
+  "name": "Alberti writes On Painting",
+  "year": 1435,
+  "date": "1435",
+  "kind": "treatise",
+  "region": "Florence",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "people": [
+   "Q182046",
+   "Q174330"
+  ],
+  "themes": [
+   "art",
+   "learning",
+   "science"
+  ],
+  "facts": [
+   "Its author had only lately been able to return to Florence, his family's city, with the papal court.",
+   "It argued that history painting with many figures was the noblest art, because it needed mastery of all the others.",
+   "It gave the first written description of linear perspective, credited to Brunelleschi, to whom a version was dedicated.",
+   "Leon Battista Alberti's Latin treatise taught painters to build pictures from geometry."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: De pictura (revision 1352291326)",
+    "url": "https://en.wikipedia.org/wiki/De_pictura?oldid=1352291326"
+   },
+   {
+    "title": "Britannica: On Painting (work by Alberti)",
+    "url": "https://www.britannica.com/topic/On-Painting"
+   },
+   {
+    "title": "Smarthistory: Linear perspective",
+    "url": "https://smarthistory.org/?p=48266"
+   }
+  ],
+  "names": {
+   "fr": "De pictura",
+   "de": "De pictura"
+  },
+  "slack": 1,
+  "note": "Wikidata gives 1436, the Italian version, hence slack 1. Latin version 1435, Italian Della pittura 1436 (dated 17 July 1436), published 1450. Chosen over Brunelleschi's perspective experiment."
+ },
+ {
+  "id": "donatello-bronze-david",
+  "qid": "Q735085",
+  "cid": "Q735085-artwork",
+  "name": "Donatello casts his bronze David",
+  "year": 1440,
+  "date": "1440",
+  "circa": true,
+  "slack": 10,
+  "kind": "artwork",
+  "region": "Florence",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "people": [
+   "Q37562"
+  ],
+  "themes": [
+   "art"
+  ],
+  "facts": [
+   "Its making is undocumented; it is first recorded in the courtyard of the Medici palace.",
+   "When the Medici were driven out of Florence it was moved to the courtyard of the city's government palace.",
+   "Wearing only a laurel-topped hat and boots, the youth rests his foot on Goliath's severed head.",
+   "It was the first freestanding nude male statue made since antiquity."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: David (Donatello, bronze) (revision 1387520348)",
+    "url": "https://en.wikipedia.org/wiki/David_(Donatello,_bronze)?oldid=1387520348"
+   },
+   {
+    "title": "Smarthistory: Donatello, David",
+    "url": "https://smarthistory.org/?p=1524"
+   },
+   {
+    "title": "Victoria and Albert Museum: Donatello's David",
+    "url": "https://www.vam.ac.uk/articles/donatellos-david"
+   }
+  ],
+  "names": {
+   "fr": "David",
+   "de": "David"
+  },
+  "note": "Undocumented: proposed dates run from the 1420s to the 1460s, majority opinion the 1440s. Year 1440 (Wikidata) with slack 10."
+ },
+ {
+  "id": "botticelli-primavera",
+  "qid": "Q549847",
+  "name": "Botticelli paints the Primavera",
+  "year": 1480,
+  "date": "1480",
+  "circa": true,
+  "slack": 3,
+  "kind": "artwork",
+  "region": "Florence",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "people": [
+   "Q5669"
+  ],
+  "themes": [
+   "art"
+  ],
+  "facts": [
+   "Botanists have identified some five hundred plant species in its meadow, around two hundred of them flowers.",
+   "Vasari, who gave it its name, saw it at the Medici villa of Castello outside Florence.",
+   "On the right the wind Zephyrus seizes the nymph Chloris, who turns into Flora; on the left Mercury pokes at the clouds.",
+   "Sandro Botticelli's allegory of spring sets Venus and the Three Graces in an orange grove."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Primavera (Botticelli) (revision 1375680048)",
+    "url": "https://en.wikipedia.org/wiki/Primavera_(Botticelli)?oldid=1375680048"
+   },
+   {
+    "title": "Uffizi Galleries: Spring (Primavera), Botticelli",
+    "url": "https://www.uffizi.it/en/artworks/botticelli-spring"
+   }
+  ],
+  "names": {
+   "fr": "Le Printemps",
+   "de": "Primavera"
+  },
+  "note": "Uffizi: c. 1480; Wikipedia late 1470s or early 1480s; Google Arts & Culture 1481-1482; Bridgeman 1478. Slack 3."
+ },
+ {
+  "id": "birth-of-venus",
+  "qid": "Q151047",
+  "cid": "Q151047-artwork",
+  "name": "Botticelli paints The Birth of Venus",
+  "year": 1485,
+  "date": "1485",
+  "circa": true,
+  "slack": 3,
+  "kind": "artwork",
+  "region": "Florence",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "people": [
+   "Q5669"
+  ],
+  "themes": [
+   "art"
+  ],
+  "facts": [
+   "It is on two pieces of canvas sewn together, a cheaper support then used for country villas.",
+   "Vasari saw it at the Medici villa of Castello, outside Florence.",
+   "The goddess is blown ashore on a giant scallop shell by the wind god Zephyrus.",
+   "Sandro Botticelli's goddess of love stands nude on the sea, now one of the Uffizi's most famous works."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: The Birth of Venus (revision 1388215452)",
+    "url": "https://en.wikipedia.org/wiki/The_Birth_of_Venus?oldid=1388215452"
+   },
+   {
+    "title": "Uffizi Galleries: Birth of Venus",
+    "url": "https://www.uffizi.it/en/artworks/birth-of-venus"
+   },
+   {
+    "title": "Britannica: Birth of Venus",
+    "url": "https://www.britannica.com/topic/Birth-of-Venus"
+   }
+  ],
+  "names": {
+   "fr": "La Naissance de Vénus",
+   "de": "Die Geburt der Venus"
+  },
+  "note": "Uffizi: c. 1485; Google Arts & Culture 1483-1485. Slack 3."
+ },
+ {
+  "id": "vitruvian-man",
+  "qid": "Q215486",
+  "cid": "Q215486-artwork",
+  "name": "Leonardo draws the Vitruvian Man",
+  "year": 1490,
+  "date": "1490",
+  "circa": true,
+  "slack": 3,
+  "kind": "artwork",
+  "region": "Milan",
+  "country": "Italy",
+  "realm": "Duchy of Milan",
+  "place": {
+   "name": "Milan",
+   "qid": "Q490",
+   "lat": 45.4642,
+   "lon": 9.19
+  },
+  "people": [
+   "Q762"
+  ],
+  "themes": [
+   "art",
+   "science"
+  ],
+  "facts": [
+   "The text above the figure is in the artist's mirror writing, explaining that the navel is the centre of the body.",
+   "Because it is so fragile, the drawing in Venice is rarely put on show.",
+   "One man in two poses at once touches both a circle and a square.",
+   "Leonardo da Vinci's study of ideal human proportions follows an ancient Roman architect."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Vitruvian Man (revision 1387914419)",
+    "url": "https://en.wikipedia.org/wiki/Vitruvian_Man?oldid=1387914419"
+   },
+   {
+    "title": "Britannica: Vitruvian man",
+    "url": "https://www.britannica.com/topic/Vitruvian-man"
+   },
+   {
+    "title": "Gallerie dell'Accademia: Display and conservation of the Vitruvian Man",
+    "url": "https://gallerieaccademia.it/en/node/1582"
+   }
+  ],
+  "names": {
+   "fr": "Homme de Vitruve",
+   "de": "Vitruvianischer Mensch"
+  },
+  "note": "Dated c. 1490 (Wikipedia, Arte.it); some give 1487 or 1492, hence slack 3. Drawn in Milan."
+ },
+ {
+  "id": "lady-with-an-ermine",
+  "qid": "Q474338",
+  "cid": "Q474338-artwork",
+  "name": "Leonardo paints the Lady with an Ermine",
+  "year": 1490,
+  "date": "1490",
+  "circa": true,
+  "slack": 2,
+  "kind": "artwork",
+  "region": "Milan",
+  "country": "Italy",
+  "realm": "Duchy of Milan",
+  "place": {
+   "name": "Milan",
+   "qid": "Q490",
+   "lat": 45.4642,
+   "lon": 9.19
+  },
+  "people": [
+   "Q762",
+   "Q254451",
+   "Q236853"
+  ],
+  "themes": [
+   "art"
+  ],
+  "facts": [
+   "The animal is too big for an ermine and looks more like an albino ferret.",
+   "The Nazis seized it, and it hung in Hans Frank's offices in Wawel Castle.",
+   "The ermine was an emblem of the sitter's lover, Ludovico Sforza, Duke of Milan.",
+   "Leonardo's portrait of Cecilia Gallerani is now a national treasure of Poland, in Kraków."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lady with an Ermine (revision 1388231582)",
+    "url": "https://en.wikipedia.org/wiki/Lady_with_an_Ermine?oldid=1388231582"
+   },
+   {
+    "title": "National Museum in Kraków: Lady with an Ermine",
+    "url": "https://mnk.pl/en/collections/lady-with-an-ermine/"
+   }
+  ],
+  "names": {
+   "fr": "La Dame à l'hermine",
+   "de": "Dame mit dem Hermelin"
+  },
+  "note": "Wikipedia c. 1489-1491; Google Arts & Culture c. 1489. Year 1490, slack 2."
+ },
+ {
+  "id": "garden-of-earthly-delights",
+  "qid": "Q321303",
+  "name": "Bosch paints The Garden of Earthly Delights",
+  "year": 1490,
+  "date": "1490",
+  "end": "1510",
+  "span": true,
+  "kind": "artwork",
+  "region": "Brabant",
+  "country": "Netherlands",
+  "realm": "Burgundian Netherlands",
+  "place": {
+   "name": "'s-Hertogenbosch",
+   "qid": "Q2766547",
+   "lat": 51.6978,
+   "lon": 5.3037
+  },
+  "people": [
+   "Q130531"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "facts": [
+   "A description of it a century later called it the 'strawberry painting', after the fruit in its central panel.",
+   "It was first recorded hanging in the Nassau family's palace in Brussels, the year after the painter died.",
+   "Closed, its grey outer wings show the world on the third day of Creation.",
+   "Hieronymus Bosch's bizarre triptych runs from Eden through a garden of naked revellers to a musical hell; it is now in the Prado."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: The Garden of Earthly Delights (revision 1387998259)",
+    "url": "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights?oldid=1387998259"
+   },
+   {
+    "title": "Museo del Prado: The Garden of Earthly Delights Triptych",
+    "url": "https://www.museodelprado.es/en/the-collection/art-work/the-garden-of-earthly-delights-triptych/02388242-6d6a-4e9e-a992-e1311eab3609"
+   }
+  ],
+  "names": {
+   "fr": "Le Jardin des délices",
+   "de": "Der Garten der Lüste"
+  },
+  "note": "Prado dates it 1490-1500 and calls the date much debated; Wikipedia 1490-1510; dendrochronology gives a terminus post quem in the 1460s. Written as a span 1490-1510."
+ }
+]

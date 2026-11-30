@@ -1,0 +1,3008 @@
+[
+ {
+  "id": "death-joan-of-arc",
+  "qid": "Q7226",
+  "cid": "Q7226-death",
+  "name": "Execution of Joan of Arc",
+  "year": 1431,
+  "date": "1431-05-30",
+  "kind": "death",
+  "region": "Normandy",
+  "country": "France",
+  "realm": "Kingdom of France (English-held Normandy)",
+  "place": {
+   "name": "Vieux-Marché, Rouen",
+   "qid": "Q30974",
+   "lat": 49.4431,
+   "lon": 1.1025
+  },
+  "people": [
+   "Q7226"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "She was handed over to the English after Burgundian troops captured her outside Compiègne.",
+   "Bishop Pierre Cauchon tried her for heresy, partly for wearing men's clothes.",
+   "Her ashes were thrown into the Seine; a later court annulled the verdict and she was eventually made a saint.",
+   "The Maid of Orléans was burned at the stake in the Old Marketplace of Rouen, aged about nineteen."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Joan of Arc (revision 1387951543)",
+    "url": "https://en.wikipedia.org/wiki/Joan_of_Arc?oldid=1387951543"
+   },
+   {
+    "title": "Britannica: St. Joan of Arc",
+    "url": "https://www.britannica.com/biography/Saint-Joan-of-Arc"
+   }
+  ],
+  "names": {
+   "fr": "Jeanne d'Arc",
+   "de": "Johanna von Orléans"
+  },
+  "group": "Q7226"
+ },
+ {
+  "id": "birth-joan-of-arc",
+  "qid": "Q7226",
+  "cid": "Q7226-birth",
+  "name": "Birth of Joan of Arc",
+  "year": 1412,
+  "date": "1412",
+  "circa": true,
+  "slack": 2,
+  "kind": "birth",
+  "region": "Lorraine",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Domrémy",
+   "qid": "Q209069",
+   "lat": 48.4425,
+   "lon": 5.675
+  },
+  "people": [
+   "Q7226"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "Her father Jacques was a peasant farmer who also collected taxes and led the village watch.",
+   "Her village in the Meuse valley stayed loyal to the Armagnacs although Burgundian lands surrounded it.",
+   "She later said Saint Michael first appeared to her in her father's garden when she was about thirteen.",
+   "The girl who would relieve the siege of Orléans was born into a farming family in north-east France."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Joan of Arc (revision 1387951543)",
+    "url": "https://en.wikipedia.org/wiki/Joan_of_Arc?oldid=1387951543"
+   },
+   {
+    "title": "Britannica: St. Joan of Arc",
+    "url": "https://www.britannica.com/biography/Saint-Joan-of-Arc"
+   }
+  ],
+  "names": {
+   "fr": "Jeanne d'Arc",
+   "de": "Johanna von Orléans"
+  },
+  "note": "Her date of birth is unknown; c. 1412 from her vague statements about her age. A 6 January tradition is not corroborated.",
+  "group": "Q7226"
+ },
+ {
+  "id": "death-richard-iii",
+  "qid": "Q133028",
+  "cid": "Q133028-death",
+  "name": "Death of Richard III at Bosworth",
+  "year": 1485,
+  "date": "1485-08-22",
+  "kind": "death",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Bosworth Field, Leicestershire",
+   "qid": "Q55876564",
+   "lat": 52.5768,
+   "lon": -1.4402
+  },
+  "people": [
+   "Q133028"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "facts": [
+   "Riding a white courser, he came within a sword's length of his rival before being surrounded by Sir William Stanley's men.",
+   "His naked body was carried to Leicester tied to a horse and buried in the Greyfriars church.",
+   "His skeleton, found under a car park, showed eleven wounds, eight of them to the skull.",
+   "The last Plantagenet was the last English king to die in battle, defeated by Henry Tudor."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Richard III of England (revision 1387385493)",
+    "url": "https://en.wikipedia.org/wiki/Richard_III_of_England?oldid=1387385493"
+   },
+   {
+    "title": "Britannica: Richard III - Reign and fall",
+    "url": "https://www.britannica.com/biography/Richard-III-king-of-England/Reign-and-fall"
+   }
+  ],
+  "names": {
+   "fr": "Richard III",
+   "de": "Richard III."
+  },
+  "group": "Q133028"
+ },
+ {
+  "id": "death-edward-iv",
+  "qid": "Q160341",
+  "cid": "Q160341-death",
+  "name": "Death of Edward IV of England",
+  "year": 1483,
+  "date": "1483-04-09",
+  "kind": "death",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Palace of Westminster",
+   "qid": "Q62408",
+   "lat": 51.4994,
+   "lon": -0.1242
+  },
+  "people": [
+   "Q160341"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "His physicians blamed his failing health partly on emetics he took so he could gorge himself at meals.",
+   "Suggested causes of his sudden death range from pneumonia caught on a fishing trip to apoplexy brought on by excess.",
+   "He added codicils to his will naming his brother Richard as Protector, and was buried in St George's Chapel, Windsor.",
+   "The Yorkist king who had won the throne twice died at forty, leaving a twelve-year-old heir who was never crowned."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edward IV (revision 1387297460)",
+    "url": "https://en.wikipedia.org/wiki/Edward_IV?oldid=1387297460"
+   },
+   {
+    "title": "Britannica: Edward IV",
+    "url": "https://www.britannica.com/biography/Edward-IV-king-of-England"
+   },
+   {
+    "title": "Westminster Abbey: Edward IV",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iv"
+   }
+  ],
+  "names": {
+   "fr": "Édouard IV",
+   "de": "Eduard IV."
+  },
+  "note": "Wikipedia does not name the place; Westminster Abbey's page and Britannica give Westminster.",
+  "group": "Q160341"
+ },
+ {
+  "id": "birth-edward-iv",
+  "qid": "Q160341",
+  "cid": "Q160341-birth",
+  "name": "Birth of Edward IV of England",
+  "year": 1442,
+  "date": "1442-04-28",
+  "kind": "birth",
+  "region": "Normandy",
+  "country": "France",
+  "realm": "Kingdom of England (English-held Normandy)",
+  "place": {
+   "name": "Rouen",
+   "qid": "Q30974",
+   "lat": 49.4431,
+   "lon": 1.1025
+  },
+  "people": [
+   "Q160341"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "His father, Richard, Duke of York, was then governing England's lands in France.",
+   "He was probably brought up at Ludlow Castle with his brother Edmund, and was known as the Earl of March.",
+   "He grew to be unusually tall, at six feet four inches, and liked to dress splendidly.",
+   "The future Yorkist king of England was born in the Norman capital, then held by the English."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edward IV (revision 1387297460)",
+    "url": "https://en.wikipedia.org/wiki/Edward_IV?oldid=1387297460"
+   },
+   {
+    "title": "Britannica: Edward IV",
+    "url": "https://www.britannica.com/biography/Edward-IV-king-of-England"
+   }
+  ],
+  "names": {
+   "fr": "Édouard IV",
+   "de": "Eduard IV."
+  },
+  "group": "Q160341"
+ },
+ {
+  "id": "death-henry-vi",
+  "qid": "Q160337",
+  "cid": "Q160337-death",
+  "name": "Death of Henry VI of England",
+  "year": 1471,
+  "date": "1471-05-21",
+  "kind": "death",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Tower of London",
+   "qid": "Q62378",
+   "lat": 51.5082,
+   "lon": -0.0762
+  },
+  "people": [
+   "Q160337"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "An official Yorkist chronicle said he died of melancholy, but his rival is widely suspected of ordering his murder.",
+   "He was first buried at Chertsey Abbey; Richard III later moved his body to St George's Chapel, Windsor.",
+   "He was later venerated as a saint and martyr, and miracles were collected at his tomb.",
+   "The founder of Eton and King's College died a prisoner in the Tower, weeks after his only son fell at Tewkesbury."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry VI of England (revision 1388345621)",
+    "url": "https://en.wikipedia.org/wiki/Henry_VI_of_England?oldid=1388345621"
+   },
+   {
+    "title": "Britannica: Henry VI",
+    "url": "https://www.britannica.com/biography/Henry-VI-king-of-England"
+   }
+  ],
+  "names": {
+   "fr": "Henri VI (roi d'Angleterre)",
+   "de": "Heinrich VI."
+  },
+  "note": "Britannica gives 21/22 May; official chronicles say the night of 21 May. Exact place in the Tower unknown.",
+  "group": "Q160337"
+ },
+ {
+  "id": "death-edward-of-westminster",
+  "qid": "Q313262",
+  "cid": "Q313262-death",
+  "name": "Death of Edward of Westminster, Prince of Wales",
+  "year": 1471,
+  "date": "1471-05-04",
+  "kind": "death",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Tewkesbury",
+   "qid": "Q1337059",
+   "lat": 51.9864,
+   "lon": -2.1614
+  },
+  "people": [
+   "Q313262"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Louis XI of France made him godfather to his own son to flatter his new allies.",
+   "He had married Anne Neville, the Kingmaker's daughter, who later became queen to Richard III.",
+   "Tudor chroniclers told that he was captured and struck down in front of the victorious king and his brothers.",
+   "The only son of Henry VI and Margaret of Anjou was killed aged seventeen in the last great Lancastrian defeat."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edward of Westminster, Prince of Wales (revision 1386283810)",
+    "url": "https://en.wikipedia.org/wiki/Edward_of_Westminster,_Prince_of_Wales?oldid=1386283810"
+   },
+   {
+    "title": "Britannica: Wars of the Roses - The triumph of Edward IV",
+    "url": "https://www.britannica.com/event/Wars-of-the-Roses/The-triumph-of-Edward-IV"
+   }
+  ],
+  "names": {
+   "fr": "Édouard de Westminster",
+   "de": "Edward of Westminster"
+  },
+  "note": "Buried at Tewkesbury Abbey; whether he died in the fighting or after it is disputed.",
+  "group": "Q313262"
+ },
+ {
+  "id": "death-lorenzo-de-medici",
+  "qid": "Q177854",
+  "cid": "Q177854-death",
+  "name": "Death of Lorenzo de' Medici",
+  "year": 1492,
+  "date": "1492-04-08",
+  "kind": "death",
+  "region": "Florence",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Villa Medici at Careggi",
+   "qid": "Q913109",
+   "lat": 43.8062,
+   "lon": 11.2466
+  },
+  "people": [
+   "Q177854"
+  ],
+  "themes": [
+   "art",
+   "monarchy"
+  ],
+  "facts": [
+   "The friar Savonarola visited him on his deathbed; witnesses said he died peacefully after hearing the day's Gospel.",
+   "He was buried beside his brother Giuliano, murdered years earlier in the Pazzi conspiracy, in the church of San Lorenzo.",
+   "Botticelli, Leonardo and the young Michelangelo had all been in his circle; Michelangelo even lived in his household.",
+   "Florence's Magnificent ruler and greatest patron of the Renaissance died at the family villa outside the city."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lorenzo de' Medici (revision 1386667538)",
+    "url": "https://en.wikipedia.org/wiki/Lorenzo_de%27_Medici?oldid=1386667538"
+   },
+   {
+    "title": "Britannica: Lorenzo de' Medici",
+    "url": "https://www.britannica.com/biography/Lorenzo-de-Medici"
+   }
+  ],
+  "names": {
+   "fr": "Laurent le Magnifique de Médicis",
+   "de": "Lorenzo de’ Medici"
+  },
+  "note": "He died in the night of 8/9 April; Britannica gives 9 April (Florentine days began at sunset). Wikipedia's 8 April kept.",
+  "group": "Q177854"
+ },
+ {
+  "id": "death-savonarola",
+  "qid": "Q164823",
+  "cid": "Q164823-death",
+  "name": "Execution of Girolamo Savonarola",
+  "year": 1498,
+  "date": "1498-05-23",
+  "kind": "death",
+  "region": "Florence",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Piazza della Signoria, Florence",
+   "qid": "Q849846",
+   "lat": 43.7697,
+   "lon": 11.2556
+  },
+  "people": [
+   "Q164823"
+  ],
+  "themes": [
+   "church",
+   "law"
+  ],
+  "facts": [
+   "A rival preacher's challenge to a trial by fire was rained off, and the angry crowd blamed him for the fiasco.",
+   "Under torture he confessed to inventing his prophecies, recanted, and confessed again.",
+   "Stripped of their habits, he and two fellow friars were hanged while fires burned beneath them; their ashes went into the Arno.",
+   "The Dominican who had led the bonfires of the vanities was put to death in Florence's main square after the Borgia pope excommunicated him."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Girolamo Savonarola (revision 1386666847)",
+    "url": "https://en.wikipedia.org/wiki/Girolamo_Savonarola?oldid=1386666847"
+   },
+   {
+    "title": "Britannica: Girolamo Savonarola",
+    "url": "https://www.britannica.com/biography/Girolamo-Savonarola"
+   },
+   {
+    "title": "EBSCO Research Starters: Girolamo Savonarola Is Executed",
+    "url": "https://ebsco.com/research-starters/history/girolamo-savonarola-executed"
+   }
+  ],
+  "names": {
+   "fr": "Jérôme Savonarole",
+   "de": "Girolamo Savonarola"
+  },
+  "group": "Q164823"
+ },
+ {
+  "id": "birth-savonarola",
+  "qid": "Q164823",
+  "cid": "Q164823-birth",
+  "name": "Birth of Girolamo Savonarola",
+  "year": 1452,
+  "date": "1452-09-21",
+  "kind": "birth",
+  "region": "Ferrara",
+  "country": "Italy",
+  "realm": "Marquisate of Ferrara",
+  "place": {
+   "name": "Ferrara",
+   "qid": "Q13362",
+   "lat": 44.8392,
+   "lon": 11.6175
+  },
+  "people": [
+   "Q164823"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "His grandfather Michele, a noted physician, oversaw his education.",
+   "As a young man he wrote apocalyptic poems on the ruin of the world and of the Church.",
+   "He later walked out of home to knock on the door of the Dominican friary in Bologna, wanting to be a knight of Christ.",
+   "The fiery friar who would rule Florence's conscience was born in the city of the Este."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Girolamo Savonarola (revision 1386666847)",
+    "url": "https://en.wikipedia.org/wiki/Girolamo_Savonarola?oldid=1386666847"
+   },
+   {
+    "title": "Britannica: Girolamo Savonarola",
+    "url": "https://www.britannica.com/biography/Girolamo-Savonarola"
+   }
+  ],
+  "names": {
+   "fr": "Jérôme Savonarole",
+   "de": "Girolamo Savonarola"
+  },
+  "group": "Q164823"
+ },
+ {
+  "id": "death-sigismund",
+  "qid": "Q57124",
+  "cid": "Q57124-death",
+  "name": "Death of Emperor Sigismund",
+  "year": 1437,
+  "date": "1437-12-09",
+  "kind": "death",
+  "region": "Moravia",
+  "country": "Czech Republic",
+  "realm": "Lands of the Bohemian Crown (Margraviate of Moravia)",
+  "place": {
+   "name": "Znojmo (Znaim)",
+   "qid": "Q214956",
+   "lat": 48.8555,
+   "lon": 16.0488
+  },
+  "people": [
+   "Q57124"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "Sick and dying, he summoned his daughter Elizabeth and her husband Albert of Habsburg, his chosen heir, to meet him.",
+   "He asked to be buried in Nagyvárad, beside the knightly saint-king Ladislaus whose tomb he had often visited.",
+   "He had founded the Order of the Dragon to fight the Ottomans after losing the crusade at Nicopolis.",
+   "The last Luxembourg emperor, king of Hungary, Bohemia and Germany, died in a Moravian town on his way south."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sigismund, Holy Roman Emperor (revision 1388398296)",
+    "url": "https://en.wikipedia.org/wiki/Sigismund,_Holy_Roman_Emperor?oldid=1388398296"
+   },
+   {
+    "title": "Britannica: Sigismund",
+    "url": "https://www.britannica.com/biography/Sigismund-Holy-Roman-emperor"
+   }
+  ],
+  "names": {
+   "fr": "Sigismond de Luxembourg",
+   "de": "Sigismund"
+  },
+  "group": "Q57124"
+ },
+ {
+  "id": "death-edward-v",
+  "qid": "Q170470",
+  "cid": "Q170470-death",
+  "name": "Disappearance of the Princes in the Tower",
+  "year": 1483,
+  "date": "1483",
+  "circa": true,
+  "slack": 1,
+  "kind": "death",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Tower of London",
+   "qid": "Q62378",
+   "lat": 51.5082,
+   "lon": -0.0762
+  },
+  "people": [
+   "Q170470"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "A visiting doctor reported that the boy king, 'like a victim prepared for sacrifice', expected death.",
+   "Thomas More later wrote that the two brothers were smothered with their pillows.",
+   "Children's bones found under a Tower stairway were placed in Westminster Abbey on Charles II's orders.",
+   "The uncrowned boy king and his younger brother vanished from view after their uncle took the throne as Richard III."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edward V (revision 1387307314)",
+    "url": "https://en.wikipedia.org/wiki/Edward_V?oldid=1387307314"
+   },
+   {
+    "title": "Britannica: Edward V",
+    "url": "https://www.britannica.com/biography/Edward-V"
+   },
+   {
+    "title": "Historic Royal Palaces: The Princes in the Tower",
+    "url": "https://hrp.org.uk/tower-of-london/history-and-stories/the-princes-in-the-tower/"
+   }
+  ],
+  "names": {
+   "fr": "Édouard V",
+   "de": "Eduard V."
+  },
+  "note": "Death unproven; presumed summer 1483 (Wikipedia: presumably July). Survival theories exist, hence circa.",
+  "group": "Q170470"
+ },
+ {
+  "id": "birth-edward-v",
+  "qid": "Q170470",
+  "cid": "Q170470-birth",
+  "name": "Birth of Edward V of England",
+  "year": 1470,
+  "date": "1470-11-02",
+  "kind": "birth",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Cheyneygates, Westminster Abbey",
+   "qid": "Q189960",
+   "lat": 51.4995,
+   "lon": -0.1333
+  },
+  "people": [
+   "Q170470"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "His father was in exile at the time, driven out by the Lancastrians.",
+   "He was brought up at Ludlow, where he heard of his father's sudden death.",
+   "His bones are believed to lie in the abbey where he was born, in an urn designed by Christopher Wren.",
+   "The elder of the Princes in the Tower was born in sanctuary at Westminster, where his mother Elizabeth Woodville had fled."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edward V (revision 1387307314)",
+    "url": "https://en.wikipedia.org/wiki/Edward_V?oldid=1387307314"
+   },
+   {
+    "title": "Britannica: Edward V",
+    "url": "https://www.britannica.com/biography/Edward-V"
+   }
+  ],
+  "names": {
+   "fr": "Édouard V",
+   "de": "Eduard V."
+  },
+  "note": "Britannica gives London(?) for the birthplace; Wikipedia Cheyneygates, the abbot's house at Westminster Abbey.",
+  "group": "Q170470"
+ },
+ {
+  "id": "death-louis-xi",
+  "qid": "Q8058",
+  "cid": "Q8058-death",
+  "name": "Death of Louis XI of France",
+  "year": 1483,
+  "date": "1483-08-30",
+  "kind": "death",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Château de Plessis-lez-Tours",
+   "qid": "Q638089",
+   "lat": 47.3828,
+   "lon": 0.6606
+  },
+  "people": [
+   "Q8058"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "His enemies called him the Universal Spider for the webs of plots they accused him of spinning.",
+   "He spent his last years reclusive and suspicious at his favourite château near Tours, and few mourned him.",
+   "He was buried not at Saint-Denis but in the basilica of Notre-Dame de Cléry, near Orléans.",
+   "The king who outlasted Charles the Bold and ended the Hundred Years' War with Edward IV died after years of illness and strokes."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Louis XI (revision 1388369676)",
+    "url": "https://en.wikipedia.org/wiki/Louis_XI?oldid=1388369676"
+   },
+   {
+    "title": "Britannica: Louis XI",
+    "url": "https://www.britannica.com/biography/Louis-XI"
+   }
+  ],
+  "names": {
+   "fr": "Louis XI de France",
+   "de": "Ludwig XI."
+  },
+  "note": "The Historical Dictionary of Switzerland gives 31 August; most sources 30 August.",
+  "group": "Q8058"
+ },
+ {
+  "id": "death-matthias-corvinus",
+  "qid": "Q188634",
+  "cid": "Q188634-death",
+  "name": "Death of Matthias Corvinus",
+  "year": 1490,
+  "date": "1490-04-06",
+  "kind": "death",
+  "region": "Austria",
+  "country": "Austria",
+  "realm": "Kingdom of Hungary (Hungarian-held Austria)",
+  "place": {
+   "name": "Vienna",
+   "qid": "Q1741",
+   "lat": 48.2083,
+   "lon": 16.3725
+  },
+  "people": [
+   "Q188634"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "Crippled by gout, he had to be carried in a litter in his last year.",
+   "After a long Palm Sunday ceremony he tasted a rotten fig, felt faint and could no longer speak the next day.",
+   "Doctors have blamed a stroke, though poison has not been ruled out; his death set off a war over the succession.",
+   "The Hungarian king of the Black Army and the great Corvina library died in the Austrian capital he had conquered."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Matthias Corvinus (revision 1386413327)",
+    "url": "https://en.wikipedia.org/wiki/Matthias_Corvinus?oldid=1386413327"
+   },
+   {
+    "title": "Britannica: Matthias I",
+    "url": "https://www.britannica.com/biography/Matthias-I"
+   }
+  ],
+  "names": {
+   "fr": "Matthias Corvin",
+   "de": "Matthias Corvinus"
+  },
+  "group": "Q188634"
+ },
+ {
+  "id": "death-james-ii-scotland",
+  "qid": "Q272864",
+  "cid": "Q272864-death",
+  "name": "Death of James II of Scotland",
+  "year": 1460,
+  "date": "1460-08-03",
+  "kind": "death",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Roxburgh Castle",
+   "qid": "Q1714424",
+   "lat": 55.5667,
+   "lon": -2.4667
+  },
+  "people": [
+   "Q272864"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "facts": [
+   "He was more interested in improving his fortresses than his palaces.",
+   "He was standing beside one of his great guns, perhaps firing a salute for the queen's arrival, when it burst.",
+   "A piece of shrapnel severed his thigh; the castle fell to his army a few days later.",
+   "The Scottish king with the fiery birthmark was killed by his own exploding cannon while besieging an English-held castle."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: James II of Scotland (revision 1386283393)",
+    "url": "https://en.wikipedia.org/wiki/James_II_of_Scotland?oldid=1386283393"
+   },
+   {
+    "title": "National Library of Scotland: James II killed by exploding cannon",
+    "url": "https://digital.nls.uk/scotlandspages/timeline/1460.html"
+   },
+   {
+    "title": "The Royal Family: James II",
+    "url": "https://www.royal.uk/james-ii-r-1437-1460"
+   }
+  ],
+  "names": {
+   "fr": "Jacques II d'Écosse",
+   "de": "Jakob II."
+  },
+  "group": "Q272864"
+ },
+ {
+  "id": "birth-james-ii-scotland",
+  "qid": "Q272864",
+  "cid": "Q272864-birth",
+  "name": "Birth of James II of Scotland",
+  "year": 1430,
+  "date": "1430-10-16",
+  "kind": "birth",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Holyrood, Edinburgh",
+   "qid": "Q966862",
+   "lat": 55.9532,
+   "lon": -3.1716
+  },
+  "people": [
+   "Q272864"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "He was the younger of twin boys; his elder twin Alexander died within months.",
+   "His father knighted both newborn sons, and Edinburgh celebrated the birth in public.",
+   "A chronicle described the large red birthmark on one side of his face as 'the fyre mark'.",
+   "The future Scottish king nicknamed 'Fiery Face' was born to James I and Joan Beaufort."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: James II of Scotland (revision 1386283393)",
+    "url": "https://en.wikipedia.org/wiki/James_II_of_Scotland?oldid=1386283393"
+   },
+   {
+    "title": "The Royal Family: James II",
+    "url": "https://www.royal.uk/james-ii-r-1437-1460"
+   }
+  ],
+  "names": {
+   "fr": "Jacques II d'Écosse",
+   "de": "Jakob II."
+  },
+  "note": "Wikipedia says Holyrood Palace, other sources Holyrood Abbey or just Edinburgh.",
+  "group": "Q272864"
+ },
+ {
+  "id": "death-cosimo-de-medici",
+  "qid": "Q48544",
+  "cid": "Q48544-death",
+  "name": "Death of Cosimo de' Medici",
+  "year": 1464,
+  "date": "1464-08-01",
+  "kind": "death",
+  "region": "Florence",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Villa Medici at Careggi",
+   "qid": "Q368346",
+   "lat": 43.8079,
+   "lon": 11.2503
+  },
+  "people": [
+   "Q48544"
+  ],
+  "themes": [
+   "art",
+   "trade"
+  ],
+  "facts": [
+   "Florence's councils had once imprisoned him in the Palazzo Vecchio and sent him into exile for a year.",
+   "He paid Marsilio Ficino to make the first complete Latin translation of Plato.",
+   "After his death the Signoria had the title 'Father of the Fatherland', once given to Cicero, carved on his tomb in San Lorenzo.",
+   "The banker who made the Medici masters of Florence died at his country villa and was succeeded by his son Piero."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cosimo de' Medici (revision 1388391709)",
+    "url": "https://en.wikipedia.org/wiki/Cosimo_de%27_Medici?oldid=1388391709"
+   },
+   {
+    "title": "Britannica: Cosimo de' Medici",
+    "url": "https://www.britannica.com/biography/Cosimo-de-Medici"
+   },
+   {
+    "title": "History Today: The Death of Cosimo de' Medici",
+    "url": "https://www.historytoday.com/archive/months-past/death-cosimo-de-medici"
+   }
+  ],
+  "names": {
+   "fr": "Cosme de Médicis",
+   "de": "Cosimo de’ Medici"
+  },
+  "group": "Q48544"
+ },
+ {
+  "id": "death-jan-zizka",
+  "qid": "Q215968",
+  "cid": "Q215968-death",
+  "name": "Death of Jan Žižka",
+  "year": 1424,
+  "date": "1424-10-11",
+  "kind": "death",
+  "region": "Bohemia",
+  "country": "Czech Republic",
+  "realm": "Kingdom of Bohemia",
+  "place": {
+   "name": "Žižkovo Pole, near Přibyslav",
+   "qid": "Q394227",
+   "lat": 49.6107,
+   "lon": 15.7352
+  },
+  "people": [
+   "Q215968"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "He had lost his remaining eye at the siege of Rabí Castle, and went on commanding while totally blind.",
+   "He fought from armoured wagon forts fitted with small cannons, and was never defeated.",
+   "Legend says he asked for his skin to be made into a drum; his grieving soldiers called themselves the Orphans.",
+   "The undefeated Hussite general died of disease while besieging a castle on the Moravian frontier."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Jan Žižka (revision 1388044903)",
+    "url": "https://en.wikipedia.org/wiki/Jan_%C5%BDi%C5%BEka?oldid=1388044903"
+   },
+   {
+    "title": "World History Encyclopedia: Jan Žižka",
+    "url": "https://www.worldhistory.org/Jan_Zizka/"
+   }
+  ],
+  "names": {
+   "fr": "Jan Žižka",
+   "de": "Jan Žižka"
+  },
+  "note": "Plague was traditional; historians now favour a carbuncle.",
+  "group": "Q215968"
+ },
+ {
+  "id": "death-henry-the-navigator",
+  "qid": "Q182897",
+  "cid": "Q182897-death",
+  "name": "Death of Prince Henry the Navigator",
+  "year": 1460,
+  "date": "1460-11-13",
+  "kind": "death",
+  "region": "Portugal",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Vila do Infante, Sagres",
+   "qid": "Q926672",
+   "lat": 37.0064,
+   "lon": -8.9392
+  },
+  "people": [
+   "Q182897"
+  ],
+  "themes": [
+   "exploration"
+  ],
+  "facts": [
+   "He governed the Order of Christ, heir of the Templars, and spent its funds on his voyages.",
+   "Historians now doubt the famous 'school of navigators' he is said to have gathered on the Sagres peninsula.",
+   "He was buried first at Lagos and then moved to the monastery of Batalha, his tomb inscribed 'Talant de bien faire'.",
+   "The Portuguese prince who sent caravels down the coast of Africa died at his Algarve estate."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Prince Henry the Navigator (revision 1387262179)",
+    "url": "https://en.wikipedia.org/wiki/Prince_Henry_the_Navigator?oldid=1387262179"
+   },
+   {
+    "title": "Britannica: Henry the Navigator",
+    "url": "https://www.britannica.com/biography/Henry-the-Navigator"
+   }
+  ],
+  "names": {
+   "fr": "Henri le Navigateur",
+   "de": "Heinrich der Seefahrer"
+  },
+  "note": "Wikipedia's text gives no place; Britannica gives Vila do Infante, near Sagres.",
+  "group": "Q182897"
+ },
+ {
+  "id": "death-margaret-i-denmark",
+  "qid": "Q202266",
+  "cid": "Q202266-death",
+  "name": "Death of Margaret I of Denmark",
+  "year": 1412,
+  "date": "1412-10-28",
+  "kind": "death",
+  "region": "Schleswig",
+  "country": "Germany",
+  "realm": "Kalmar Union (Duchy of Schleswig)",
+  "place": {
+   "name": "Flensburg harbour",
+   "qid": "Q3798",
+   "lat": 54.7819,
+   "lon": 9.4367
+  },
+  "people": [
+   "Q202266"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "She had been born in a castle prison where her father had confined her mother.",
+   "She was fighting Holstein to win back Schleswig when she was seized by a sudden, violent illness.",
+   "Her tomb stands behind the high altar of Roskilde Cathedral, where a bell still rings for her twice a day.",
+   "The 'Lady King' who joined Denmark, Norway and Sweden in one union died on board her ship."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Margaret I of Denmark (revision 1388163129)",
+    "url": "https://en.wikipedia.org/wiki/Margaret_I_of_Denmark?oldid=1388163129"
+   },
+   {
+    "title": "Britannica: Margaret I",
+    "url": "https://www.britannica.com/biography/Margaret-I"
+   },
+   {
+    "title": "Svenskt kvinnobiografiskt lexikon: Margareta Valdemarsdotter",
+    "url": "https://skbl.se/en/article/MargaretaValdemarsdotter"
+   }
+  ],
+  "names": {
+   "fr": "Marguerite Ire de Danemark",
+   "de": "Margarethe I."
+  },
+  "group": "Q202266"
+ },
+ {
+  "id": "death-elizabeth-woodville",
+  "qid": "Q229214",
+  "cid": "Q229214-death",
+  "name": "Death of Elizabeth Woodville",
+  "year": 1492,
+  "date": "1492-06-08",
+  "kind": "death",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Bermondsey Abbey",
+   "qid": "Q822040",
+   "lat": 51.4986,
+   "lon": -0.0757
+  },
+  "people": [
+   "Q229214"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "Henry VII once thought of marrying her off to James III of Scotland.",
+   "She spent her last years on a pension at a south London abbey; historians still argue whether she was banished there or chose it.",
+   "Her will asked for a simple funeral, and she was buried at Windsor beside her husband.",
+   "The commoner widow whose secret marriage to Edward IV scandalised the court was the mother of the Princes in the Tower."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Elizabeth Woodville (revision 1382423374)",
+    "url": "https://en.wikipedia.org/wiki/Elizabeth_Woodville?oldid=1382423374"
+   },
+   {
+    "title": "Westminster Abbey: Elizabeth Woodville",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/elizabeth-woodville"
+   }
+  ],
+  "names": {
+   "fr": "Élisabeth Woodville",
+   "de": "Elizabeth Woodville"
+  },
+  "group": "Q229214"
+ },
+ {
+  "id": "death-catherine-of-valois",
+  "qid": "Q229192",
+  "cid": "Q229192-death",
+  "name": "Death of Catherine of Valois",
+  "year": 1437,
+  "date": "1437-01-03",
+  "kind": "death",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Bermondsey Abbey",
+   "qid": "Q822030",
+   "lat": 51.4975,
+   "lon": -0.0808
+  },
+  "people": [
+   "Q229192"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "Her wooden funeral effigy still survives at Westminster Abbey.",
+   "She drew up her will three days before she died, perhaps having gone to Bermondsey seeking a cure.",
+   "Her grandson Henry VII had her alabaster tomb memorial destroyed when he extended the abbey.",
+   "The French princess who married Henry V went on to wed Owen Tudor, founding the Tudor line."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Catherine of Valois (revision 1386220068)",
+    "url": "https://en.wikipedia.org/wiki/Catherine_of_Valois?oldid=1386220068"
+   },
+   {
+    "title": "Encyclopedia.com (Women in World History): Catherine of Valois (1401–1437)",
+    "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/catherine-valois-1401-1437"
+   },
+   {
+    "title": "Historic UK: The Unexpected Afterlife of Catherine of Valois",
+    "url": "https://www.historic-uk.com/HistoryUK/HistoryofEngland/Catherine-Of-Valois-After-Death/"
+   }
+  ],
+  "names": {
+   "fr": "Catherine de Valois",
+   "de": "Catherine de Valois"
+  },
+  "note": "Wikipedia says London, shortly after childbirth, and mentions Bermondsey Abbey; Encyclopedia.com gives Bermondsey.",
+  "group": "Q229192"
+ },
+ {
+  "id": "death-sixtus-iv",
+  "qid": "Q163514",
+  "cid": "Q163514-death",
+  "name": "Death of Pope Sixtus IV",
+  "year": 1484,
+  "date": "1484-08-12",
+  "kind": "death",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q163514"
+  ],
+  "themes": [
+   "church",
+   "art"
+  ],
+  "facts": [
+   "He had urged Venice to attack Ferrara, which he wanted for one of his many nephews.",
+   "His bronze tomb by Antonio del Pollaiuolo shows the arts, from Grammar to Music, around his lifelike effigy.",
+   "His remains now lie in St Peter's beside those of his nephew, Pope Julius II.",
+   "The della Rovere pope who built the Sistine Chapel and the Ponte Sisto died after a short illness."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Sixtus IV (revision 1387156664)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Sixtus_IV?oldid=1387156664"
+   },
+   {
+    "title": "Britannica: Sixtus IV",
+    "url": "https://www.britannica.com/biography/Sixtus-IV"
+   }
+  ],
+  "names": {
+   "fr": "Sixte IV",
+   "de": "Sixtus IV."
+  },
+  "group": "Q163514"
+ },
+ {
+  "id": "birth-sixtus-iv",
+  "qid": "Q163514",
+  "cid": "Q163514-birth",
+  "name": "Birth of Pope Sixtus IV",
+  "year": 1414,
+  "date": "1414-07-21",
+  "kind": "birth",
+  "region": "Liguria",
+  "country": "Italy",
+  "realm": "Republic of Genoa",
+  "place": {
+   "name": "Celle Ligure, near Savona",
+   "qid": "Q270613",
+   "lat": 44.3421,
+   "lon": 8.5456
+  },
+  "people": [
+   "Q163514"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "Some historians say his family was so humble it had no surname, and he borrowed one from a noble family he tutored in Turin.",
+   "He joined the Franciscans as a boy of nine and later lectured in theology at Padua.",
+   "As cardinal he was known for unworldliness and learned treatises such as On the Blood of Christ.",
+   "Francesco della Rovere, the future pope of the Sistine Chapel, was born in a small town on the Ligurian coast."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Sixtus IV (revision 1387156664)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Sixtus_IV?oldid=1387156664"
+   },
+   {
+    "title": "Britannica: Sixtus IV",
+    "url": "https://www.britannica.com/biography/Sixtus-IV"
+   }
+  ],
+  "names": {
+   "fr": "Sixte IV",
+   "de": "Sixtus IV."
+  },
+  "note": "Britannica spells the birthplace Cella Ligure.",
+  "group": "Q163514"
+ },
+ {
+  "id": "death-nicolas-flamel",
+  "qid": "Q213330",
+  "cid": "Q213330-death",
+  "name": "Death of Nicolas Flamel",
+  "year": 1418,
+  "date": "1418-03-22",
+  "kind": "death",
+  "region": "Paris",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3522
+  },
+  "people": [
+   "Q213330"
+  ],
+  "themes": [
+   "society",
+   "science"
+  ],
+  "facts": [
+   "He and his wife ran a school teaching the trade of drafting letters and contracts for those who could not write.",
+   "He designed his own tombstone, now in the Musée de Cluny; it was later found serving as a grocer's chopping board.",
+   "One of his houses, on the rue de Montmorency, is the oldest stone house in Paris.",
+   "The Parisian scribe later famed as the alchemist who found the philosopher's stone died in his eighties."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nicolas Flamel (revision 1386793521)",
+    "url": "https://en.wikipedia.org/wiki/Nicolas_Flamel?oldid=1386793521"
+   },
+   {
+    "title": "Science Museum Group collection: Nicolas Flamel",
+    "url": "https://collection.sciencemuseumgroup.org.uk/people/ap24980/flamel-nicolas"
+   }
+  ],
+  "names": {
+   "fr": "Nicolas Flamel",
+   "de": "Nicolas Flamel"
+  },
+  "note": "Wikipedia: records show he died in 1418; the 22 March day is from its lead. The chopping-board story is from Sortiraparis and Ancient Origins, not Wikipedia.",
+  "group": "Q213330"
+ },
+ {
+  "id": "death-torquemada",
+  "qid": "Q210735",
+  "cid": "Q210735-death",
+  "name": "Death of Tomás de Torquemada",
+  "year": 1498,
+  "date": "1498-09-16",
+  "kind": "death",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Ávila",
+   "qid": "Q15688",
+   "lat": 40.6543,
+   "lon": -4.6962
+  },
+  "people": [
+   "Q210735"
+  ],
+  "themes": [
+   "church",
+   "law"
+  ],
+  "facts": [
+   "A contemporary chronicler recorded that his own uncle, a celebrated cardinal, came from a family of converted Jews.",
+   "As prior in Segovia he became close to the young Princess Isabella and served as her confessor.",
+   "Pope Alexander VI gave him four assistant inquisitors, officially because of his failing health.",
+   "Spain's first Grand Inquisitor, who pressed for the expulsion of the Jews, died in a Dominican monastery."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Tomás de Torquemada (revision 1381243315)",
+    "url": "https://en.wikipedia.org/wiki/Tom%C3%A1s_de_Torquemada?oldid=1381243315"
+   },
+   {
+    "title": "Britannica: Tomás de Torquemada",
+    "url": "https://www.britannica.com/biography/Tomas-de-Torquemada"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Tomás de Torquemada",
+    "url": "https://www.newadvent.org/cathen/14783a.htm"
+   }
+  ],
+  "names": {
+   "fr": "Tomás de Torquemada",
+   "de": "Tomás de Torquemada"
+  },
+  "note": "Wikipedia's text does not name the place; Britannica and the Catholic Encyclopedia give Ávila (monastery of Santo Tomás).",
+  "group": "Q210735"
+ },
+ {
+  "id": "death-john-i-portugal",
+  "qid": "Q201575",
+  "cid": "Q201575-death",
+  "name": "Death of John I of Portugal",
+  "year": 1433,
+  "date": "1433-08-14",
+  "kind": "death",
+  "region": "Portugal",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Lisbon",
+   "qid": "Q597",
+   "lat": 38.708,
+   "lon": -9.139
+  },
+  "people": [
+   "Q201575"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "He was the illegitimate son of King Peter I and a woman the chronicles call a Galician noble named Teresa.",
+   "His marriage to Philippa of Lancaster, John of Gaunt's daughter, sealed an alliance with England that still endures.",
+   "Their children, among them Henry the Navigator, became known as the 'illustrious generation'.",
+   "The Master of Aviz, who saved Portugal from Castile and took Ceuta, died after a reign of nearly half a century."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John I of Portugal (revision 1369430278)",
+    "url": "https://en.wikipedia.org/wiki/John_I_of_Portugal?oldid=1369430278"
+   },
+   {
+    "title": "Britannica: John I (king of Portugal)",
+    "url": "https://www.britannica.com/biography/John-I-king-of-Portugal"
+   }
+  ],
+  "names": {
+   "fr": "Jean Ier de Portugal",
+   "de": "Johann I."
+  },
+  "group": "Q201575"
+ },
+ {
+  "id": "death-thomas-a-kempis",
+  "qid": "Q220976",
+  "cid": "Q220976-death",
+  "name": "Death of Thomas à Kempis",
+  "year": 1471,
+  "date": "1471",
+  "kind": "death",
+  "region": "Low Countries",
+  "country": "Netherlands",
+  "realm": "Prince-Bishopric of Utrecht",
+  "place": {
+   "name": "Mount St Agnes (Agnietenberg), near Zwolle",
+   "qid": "Q793",
+   "lat": 52.5167,
+   "lon": 6.1
+  },
+  "people": [
+   "Q220976"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "facts": [
+   "His father was a blacksmith and his mother a schoolmistress in a Rhineland town that gave him his name.",
+   "He copied the whole Bible by hand four times; one copy survives at Darmstadt.",
+   "Thomas More said his best-known book was one of the three everybody ought to own.",
+   "The author of The Imitation of Christ died at the monastery near Zwolle where he had lived for some seventy years."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Thomas à Kempis (revision 1385564028)",
+    "url": "https://en.wikipedia.org/wiki/Thomas_%C3%A0_Kempis?oldid=1385564028"
+   },
+   {
+    "title": "Britannica: Thomas à Kempis",
+    "url": "https://www.britannica.com/biography/Thomas-a-Kempis"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Thomas à Kempis",
+    "url": "https://www.newadvent.org/cathen/14661a.htm"
+   }
+  ],
+  "names": {
+   "fr": "Thomas a Kempis",
+   "de": "Thomas von Kempen"
+  },
+  "note": "Day disputed: Wikipedia lead 1 May, Catholic Encyclopedia 25 July, Britannica 8 August 1471; year only given.",
+  "group": "Q220976"
+ },
+ {
+  "id": "death-christine-de-pizan",
+  "qid": "Q234816",
+  "cid": "Q234816-death",
+  "name": "Death of Christine de Pizan",
+  "year": 1430,
+  "date": "1430",
+  "circa": true,
+  "slack": 2,
+  "kind": "death",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Poissy",
+   "qid": "Q457",
+   "lat": 48.9289,
+   "lon": 2.0447
+  },
+  "people": [
+   "Q234816"
+  ],
+  "themes": [
+   "art",
+   "learning"
+  ],
+  "facts": [
+   "Widowed young when her husband died of plague, she began writing love ballads to support her mother and children.",
+   "She had attacked the Romance of the Rose for depicting women as nothing more than seducers.",
+   "Her last poem celebrated Joan of Arc, written just days after Charles VII's coronation.",
+   "The Venetian-born author of The Book of the City of Ladies died in the Dominican convent where she had withdrawn from civil war."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Christine de Pizan (revision 1388326374)",
+    "url": "https://en.wikipedia.org/wiki/Christine_de_Pizan?oldid=1388326374"
+   },
+   {
+    "title": "Britannica: Christine de Pisan",
+    "url": "https://www.britannica.com/biography/Christine-de-Pisan"
+   },
+   {
+    "title": "Orlando (Cambridge): Christine de Pisan",
+    "url": "https://orlando.cambridge.org/index.php/profiles/chripi"
+   }
+  ],
+  "names": {
+   "fr": "Christine de Pizan",
+   "de": "Christine de Pizan"
+  },
+  "note": "Exact date unknown; Wikipedia c. 1430, before Joan's trial; Encyclopedia.com allows 1431 or 1434. Place assumed from her retreat to the convent at Poissy.",
+  "group": "Q234816"
+ },
+ {
+  "id": "death-gilles-de-rais",
+  "qid": "Q311634",
+  "cid": "Q311634-death",
+  "name": "Execution of Gilles de Rais",
+  "year": 1440,
+  "date": "1440-10-26",
+  "kind": "death",
+  "region": "Brittany",
+  "country": "France",
+  "realm": "Duchy of Brittany",
+  "place": {
+   "name": "Nantes",
+   "qid": "Q12191",
+   "lat": 47.2172,
+   "lon": -1.5539
+  },
+  "people": [
+   "Q311634"
+  ],
+  "themes": [
+   "law",
+   "war"
+  ],
+  "facts": [
+   "His family complained that he was squandering his inheritance, and the king put his lands under interdiction.",
+   "A Tuscan cleric he hired to find the philosopher's stone claimed to have summoned a demon named Barron for him.",
+   "Since the nineteenth century he has been linked, speculatively, with the fairy-tale murderer Bluebeard.",
+   "The Marshal of France who had fought beside Joan of Arc was hanged and burned for the murder of children."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Gilles de Rais (revision 1387061850)",
+    "url": "https://en.wikipedia.org/wiki/Gilles_de_Rais?oldid=1387061850"
+   },
+   {
+    "title": "Britannica: Gilles de Rais - History's First Serial Killer?",
+    "url": "https://www.britannica.com/story/gilles-de-rais-historys-first-serial-killer"
+   },
+   {
+    "title": "EBSCO Research Starters: Gilles de Rais",
+    "url": "https://ebsco.com/research-starters/biography/gilles-de-rais"
+   }
+  ],
+  "names": {
+   "fr": "Gilles de Rais",
+   "de": "Gilles de Rais"
+  },
+  "group": "Q311634"
+ },
+ {
+  "id": "death-richard-duke-of-york",
+  "qid": "Q312137",
+  "cid": "Q312137-death",
+  "name": "Death of Richard, Duke of York, at Wakefield",
+  "year": 1460,
+  "date": "1460-12-30",
+  "kind": "death",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Sandal Magna, near Wakefield",
+   "qid": "Q906912",
+   "lat": 53.6801,
+   "lon": -1.4922
+  },
+  "people": [
+   "Q312137"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Weeks earlier he had laid his hand on the empty throne in Parliament, and won only the right to succeed Henry VI.",
+   "Why he rode out of Sandal Castle against a larger army is unclear: deception, treachery or plain rashness.",
+   "His severed head was set over Micklegate Bar in York wearing a paper crown.",
+   "The Yorkist claimant, father of two future kings, was killed with his son Edmund in battle against the Lancastrians."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Richard of York, 3rd Duke of York (revision 1383781520)",
+    "url": "https://en.wikipedia.org/wiki/Richard_of_York,_3rd_Duke_of_York?oldid=1383781520"
+   },
+   {
+    "title": "World History Encyclopedia: Richard, Duke of York",
+    "url": "https://www.worldhistory.org/Richard_Duke_of_York/"
+   },
+   {
+    "title": "History Today: Richard of York killed in battle",
+    "url": "https://www.historytoday.com/node/49612"
+   }
+  ],
+  "names": {
+   "fr": "Richard Plantagenêt",
+   "de": "Richard Plantagenet, 3. Duke of York"
+  },
+  "group": "Q312137"
+ },
+ {
+  "id": "birth-richard-duke-of-york",
+  "qid": "Q312137",
+  "cid": "Q312137-birth",
+  "name": "Birth of Richard, Duke of York",
+  "year": 1411,
+  "date": "1411-09-21",
+  "kind": "birth",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Kings Langley, Hertfordshire",
+   "qid": "Q19807",
+   "lat": 51.7156,
+   "lon": -0.4569
+  },
+  "people": [
+   "Q312137"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "His mother, Anne Mortimer, died during or soon after his birth.",
+   "His father was beheaded for plotting against Henry V, and his uncle fell at Agincourt within months, leaving him a duke as a small boy.",
+   "Descended from Edward III on both sides, he would claim the throne through his mother's line.",
+   "The father of Edward IV and Richard III was born to the Earl of Cambridge and Anne Mortimer."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Richard of York, 3rd Duke of York (revision 1383781520)",
+    "url": "https://en.wikipedia.org/wiki/Richard_of_York,_3rd_Duke_of_York?oldid=1383781520"
+   },
+   {
+    "title": "World History Encyclopedia: Richard, Duke of York",
+    "url": "https://www.worldhistory.org/Richard_Duke_of_York/"
+   }
+  ],
+  "names": {
+   "fr": "Richard Plantagenêt",
+   "de": "Richard Plantagenet, 3. Duke of York"
+  },
+  "note": "Wikipedia gives 21 September in the lead and 22 September in the body. Birthplace is not in Wikipedia; Kings Langley (the York family's manor) taken from Wikidata.",
+  "group": "Q312137"
+ },
+ {
+  "id": "death-john-the-fearless",
+  "qid": "Q298901",
+  "cid": "Q298901-death",
+  "name": "Assassination of John the Fearless",
+  "year": 1419,
+  "date": "1419-09-10",
+  "kind": "death",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Bridge at Montereau-Fault-Yonne",
+   "qid": "Q242191",
+   "lat": 48.3831,
+   "lon": 2.9481
+  },
+  "people": [
+   "Q298901",
+   "Q133372"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "facts": [
+   "He had won his nickname for his reckless bravery on crusade against the Ottomans at Nicopolis.",
+   "He had already sworn peace with the Dauphin on another bridge, near Melun, weeks before.",
+   "Tanneguy du Châtel and other bodyguards of the Dauphin cut him down at what he took to be a diplomatic meeting.",
+   "The murder of the Duke of Burgundy drove his son Philip the Good into alliance with England."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John the Fearless (revision 1388284310)",
+    "url": "https://en.wikipedia.org/wiki/John_the_Fearless?oldid=1388284310"
+   },
+   {
+    "title": "Britannica: John (duke of Burgundy)",
+    "url": "https://www.britannica.com/print/article/304526"
+   }
+  ],
+  "names": {
+   "fr": "Jean Ier de Bourgogne",
+   "de": "Johann Ohnefurcht"
+  },
+  "group": "Q298901"
+ },
+ {
+  "id": "death-paul-ii",
+  "qid": "Q102605",
+  "cid": "Q102605-death",
+  "name": "Death of Pope Paul II",
+  "year": 1471,
+  "date": "1471-07-26",
+  "kind": "death",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q102605"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "He loved sumptuous robes, wore rouge in public and had a jewel-studded tiara made for himself.",
+   "He jailed and tortured the humanist Platina, who took revenge in a hostile history of the popes.",
+   "He let the Carnival horse race run down the Via Lata, which became known as the Via del Corso.",
+   "The Venetian pope died suddenly of a heart attack, by some reports after eating too much melon."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Paul II (revision 1362662343)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Paul_II?oldid=1362662343"
+   },
+   {
+    "title": "Britannica: Paul II",
+    "url": "https://www.britannica.com/biography/Paul-II"
+   }
+  ],
+  "names": {
+   "fr": "Paul II",
+   "de": "Paul II."
+  },
+  "group": "Q102605"
+ },
+ {
+  "id": "birth-paul-ii",
+  "qid": "Q102605",
+  "cid": "Q102605-birth",
+  "name": "Birth of Pope Paul II",
+  "year": 1417,
+  "date": "1417-02-23",
+  "kind": "birth",
+  "region": "Venice",
+  "country": "Italy",
+  "realm": "Republic of Venice",
+  "place": {
+   "name": "Venice",
+   "qid": "Q641",
+   "lat": 45.4397,
+   "lon": 12.3319
+  },
+  "people": [
+   "Q102605"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "He was training to be a merchant until his mother's brother was elected pope.",
+   "Pius II mocked his tearful pleading by suggesting he be called 'Maria Pietissima'.",
+   "As pope he reportedly wanted to take the name Formosus, meaning 'handsome'.",
+   "Pietro Barbo, a future pope, was born into a noble Venetian family, nephew of Eugene IV."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Paul II (revision 1362662343)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Paul_II?oldid=1362662343"
+   },
+   {
+    "title": "Britannica: Paul II",
+    "url": "https://www.britannica.com/biography/Paul-II"
+   }
+  ],
+  "names": {
+   "fr": "Paul II",
+   "de": "Paul II."
+  },
+  "group": "Q102605"
+ },
+ {
+  "id": "death-pius-ii",
+  "qid": "Q101437",
+  "cid": "Q101437-death",
+  "name": "Death of Pope Pius II",
+  "year": 1464,
+  "date": "1464-08-14",
+  "kind": "death",
+  "region": "Marche",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Ancona",
+   "qid": "Q3415",
+   "lat": 43.6167,
+   "lon": 13.5167
+  },
+  "people": [
+   "Q101437"
+  ],
+  "themes": [
+   "church",
+   "war"
+  ],
+  "facts": [
+   "Years before, a stormy crossing to Scotland had made him vow to walk barefoot to a shrine.",
+   "His autobiography, the Commentaries, was the first by a pope ever published.",
+   "Fevered, he left Rome to lead a crusade, but the army melted away for want of ships and through pestilence.",
+   "The humanist pope Aeneas Silvius Piccolomini died at a port on the Adriatic two days after the Venetian fleet arrived."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Pius II (revision 1385563953)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Pius_II?oldid=1385563953"
+   },
+   {
+    "title": "Britannica: Pius II",
+    "url": "https://www.britannica.com/biography/Pius-II"
+   },
+   {
+    "title": "Sede Vacante 1464 (California State University, Northridge)",
+    "url": "https://www.csun.edu/~hcfll004/SV1464.html"
+   }
+  ],
+  "names": {
+   "fr": "Pie II",
+   "de": "Pius II."
+  },
+  "note": "Britannica places the death in the night of 14-15 August.",
+  "group": "Q101437"
+ },
+ {
+  "id": "birth-christopher-columbus",
+  "qid": "Q7322",
+  "cid": "Q7322-birth",
+  "name": "Birth of Christopher Columbus",
+  "year": 1451,
+  "date": "1451",
+  "kind": "birth",
+  "region": "Liguria",
+  "country": "Italy",
+  "realm": "Republic of Genoa",
+  "place": {
+   "name": "Genoa",
+   "qid": "Q1449",
+   "lat": 44.4072,
+   "lon": 8.9339
+  },
+  "people": [
+   "Q7322"
+  ],
+  "themes": [
+   "exploration"
+  ],
+  "facts": [
+   "His father Domenico was a wool weaver who also kept a cheese stand where the boy worked.",
+   "In his own dialect his name was Cristoffa Corombo; the Spanish called him Cristóbal Colón.",
+   "He later said he first went to sea at fourteen.",
+   "Despite many rival claims, scholars agree the navigator who would cross the Atlantic was born in a Ligurian sea republic."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Christopher Columbus (revision 1388356973)",
+    "url": "https://en.wikipedia.org/wiki/Christopher_Columbus?oldid=1388356973"
+   },
+   {
+    "title": "Britannica: Christopher Columbus",
+    "url": "https://www.britannica.com/biography/Christopher-Columbus"
+   }
+  ],
+  "names": {
+   "fr": "Christophe Colomb",
+   "de": "Christoph Kolumbus"
+  },
+  "note": "Born between 25 August and 31 October 1451 (Britannica: 26 August to 31 October?).",
+  "group": "Q7322"
+ },
+ {
+  "id": "birth-martin-luther",
+  "qid": "Q9554",
+  "cid": "Q9554-birth",
+  "name": "Birth of Martin Luther",
+  "year": 1483,
+  "date": "1483-11-10",
+  "kind": "birth",
+  "region": "Saxony",
+  "country": "Germany",
+  "realm": "Holy Roman Empire (County of Mansfeld)",
+  "place": {
+   "name": "Eisleben",
+   "qid": "Q484870",
+   "lat": 51.5167,
+   "lon": 11.55
+  },
+  "people": [
+   "Q9554"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "He was baptised the next morning and named after the saint whose feast day it was, Martin of Tours.",
+   "His father Hans leased copper mines and smelters and wanted his eldest son to become a lawyer.",
+   "He later compared his schooling to purgatory and hell.",
+   "The monk who would post the Ninety-five Theses was born in a small mining town of the Holy Roman Empire."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Martin Luther (revision 1387787720)",
+    "url": "https://en.wikipedia.org/wiki/Martin_Luther?oldid=1387787720"
+   },
+   {
+    "title": "Britannica: Martin Luther",
+    "url": "https://www.britannica.com/biography/Martin-Luther"
+   }
+  ],
+  "names": {
+   "fr": "Martin Luther",
+   "de": "Martin Luther"
+  },
+  "group": "Q9554"
+ },
+ {
+  "id": "birth-michelangelo",
+  "qid": "Q5592",
+  "cid": "Q5592-birth",
+  "name": "Birth of Michelangelo",
+  "year": 1475,
+  "date": "1475-03-06",
+  "kind": "birth",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Caprese (now Caprese Michelangelo)",
+   "qid": "Q52069",
+   "lat": 43.6408,
+   "lon": 11.9858
+  },
+  "people": [
+   "Q5592"
+  ],
+  "themes": [
+   "art"
+  ],
+  "facts": [
+   "His family had been small bankers in Florence until the bank failed, and his father briefly took a government post in a small upland town.",
+   "After his mother died he lived with a stonecutter's family at Settignano, where his father owned a marble quarry.",
+   "He joked that with his nurse's milk he took in the knack of handling chisel and hammer.",
+   "The sculptor of David and painter of the Sistine Chapel ceiling was born in a village in the upper Tiber valley near Arezzo."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Michelangelo (revision 1386047915)",
+    "url": "https://en.wikipedia.org/wiki/Michelangelo?oldid=1386047915"
+   },
+   {
+    "title": "Britannica: Michelangelo",
+    "url": "https://www.britannica.com/biography/Michelangelo"
+   }
+  ],
+  "names": {
+   "fr": "Michel-Ange Buronarroti",
+   "de": "Michelangelo"
+  },
+  "group": "Q5592"
+ },
+ {
+  "id": "death-leon-battista-alberti",
+  "qid": "Q182046",
+  "cid": "Q182046-death",
+  "name": "Death of Leon Battista Alberti",
+  "year": 1472,
+  "date": "1472-04-25",
+  "kind": "death",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q182046"
+  ],
+  "themes": [
+   "architecture",
+   "learning"
+  ],
+  "facts": [
+   "He wrote a pioneering essay on ciphers and is counted a founder of European cryptography.",
+   "He loved animals and wrote a mock-solemn praise of his mongrel dog.",
+   "His design for Sant'Andrea in Mantua was finished a year before his death and built after it.",
+   "The polymath architect of the Rucellai Palace and the Tempio Malatestiano died in the city where he served the papal curia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Leon Battista Alberti (revision 1385563460)",
+    "url": "https://en.wikipedia.org/wiki/Leon_Battista_Alberti?oldid=1385563460"
+   },
+   {
+    "title": "Britannica: Leon Battista Alberti",
+    "url": "https://www.britannica.com/biography/Leon-Battista-Alberti"
+   },
+   {
+    "title": "World History Encyclopedia: Leon Battista Alberti",
+    "url": "https://www.worldhistory.org/Leon_Battista_Alberti/"
+   }
+  ],
+  "names": {
+   "fr": "Leon Battista Alberti",
+   "de": "Leon Battista Alberti"
+  },
+  "note": "Italian Art Society gives 20 April; most sources 25 April. Names are Wikidata's multilingual (mul) label; fr/de labels are empty.",
+  "group": "Q182046"
+ },
+ {
+  "id": "birth-thomas-more",
+  "qid": "Q42544",
+  "cid": "Q42544-birth",
+  "name": "Birth of Thomas More",
+  "year": 1478,
+  "date": "1478-02-07",
+  "kind": "birth",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "City of London",
+   "qid": "Q84",
+   "lat": 51.5072,
+   "lon": -0.1275
+  },
+  "people": [
+   "Q42544"
+  ],
+  "themes": [
+   "learning",
+   "law"
+  ],
+  "facts": [
+   "His father John was a successful lawyer who lived most of his life in Milk Street, often claimed, without proof, as the birthplace.",
+   "Archbishop John Morton thought so highly of the boy that he found him a place at Oxford.",
+   "Erasmus later wrote that he was 'born and designed for friendship'.",
+   "The future author of Utopia and Lord Chancellor to Henry VIII was born in the City of London."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Thomas More (revision 1387492139)",
+    "url": "https://en.wikipedia.org/wiki/Thomas_More?oldid=1387492139"
+   },
+   {
+    "title": "Britannica: Sir Thomas More",
+    "url": "https://www.britannica.com/biography/Thomas-More-English-humanist-and-statesman"
+   }
+  ],
+  "names": {
+   "fr": "Thomas More",
+   "de": "Thomas Morus"
+  },
+  "note": "Some scholars give 6 February; Wikipedia and Britannica 7 February.",
+  "group": "Q42544"
+ },
+ {
+  "id": "birth-hernan-cortes",
+  "qid": "Q7326",
+  "cid": "Q7326-birth",
+  "name": "Birth of Hernán Cortés",
+  "year": 1485,
+  "date": "1485",
+  "circa": true,
+  "slack": 1,
+  "kind": "birth",
+  "region": "Extremadura",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Medellín",
+   "qid": "Q668384",
+   "lat": 38.963,
+   "lon": -5.9581
+  },
+  "people": [
+   "Q7326"
+  ],
+  "themes": [
+   "exploration",
+   "war"
+  ],
+  "facts": [
+   "Bartolomé de las Casas, who knew his father, called him 'a very poor and humble squire'.",
+   "His chaplain wrote that he was pale and sickly as a child; at fourteen he was sent to learn Latin from an uncle in Salamanca.",
+   "Through his mother he was distantly related to Francisco Pizarro, conqueror of the Incas.",
+   "The conquistador who would overthrow the Aztec Empire was born into poor minor nobility in Extremadura."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Hernán Cortés (revision 1388401256)",
+    "url": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s?oldid=1388401256"
+   },
+   {
+    "title": "Britannica: Hernán Cortés",
+    "url": "https://www.britannica.com/biography/Hernan-Cortes"
+   }
+  ],
+  "names": {
+   "fr": "Hernán Cortés",
+   "de": "Hernán Cortés"
+  },
+  "note": "Wikipedia: around 1485; Britannica 1485.",
+  "group": "Q7326"
+ },
+ {
+  "id": "death-john-ii-portugal",
+  "qid": "Q217637",
+  "cid": "Q217637-death",
+  "name": "Death of John II of Portugal",
+  "year": 1495,
+  "date": "1495-10-25",
+  "kind": "death",
+  "region": "Portugal",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Alvor, Algarve",
+   "qid": "Q449552",
+   "lat": 37.1287,
+   "lon": -8.5939
+  },
+  "people": [
+   "Q217637"
+  ],
+  "themes": [
+   "monarchy",
+   "exploration"
+  ],
+  "facts": [
+   "He had the Duke of Braganza beheaded for treason and stabbed his own cousin the Duke of Viseu to death in his chambers.",
+   "His only legitimate son died in a riding accident, and he failed to get Rome to legitimise his bastard son Jorge.",
+   "He was first buried in Silves Cathedral and later moved to the monastery of Batalha.",
+   "The 'Perfect Prince', who sent Portuguese ships towards Asia, died of dropsy in a small Algarve castle and was succeeded by Manuel I."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John II of Portugal (revision 1387311297)",
+    "url": "https://en.wikipedia.org/wiki/John_II_of_Portugal?oldid=1387311297"
+   },
+   {
+    "title": "Britannica: John II (king of Portugal)",
+    "url": "https://www.britannica.com/biography/John-II-king-of-Portugal"
+   }
+  ],
+  "names": {
+   "fr": "Jean II de Portugal",
+   "de": "Johann II."
+  },
+  "group": "Q217637"
+ },
+ {
+  "id": "birth-raphael",
+  "qid": "Q5597",
+  "cid": "Q5597-birth",
+  "name": "Birth of Raphael",
+  "year": 1483,
+  "date": "1483",
+  "kind": "birth",
+  "region": "Marche",
+  "country": "Italy",
+  "realm": "Duchy of Urbino",
+  "place": {
+   "name": "Urbino",
+   "qid": "Q2759",
+   "lat": 43.7252,
+   "lon": 12.6372
+  },
+  "people": [
+   "Q5597"
+  ],
+  "themes": [
+   "art"
+  ],
+  "facts": [
+   "His father Giovanni Santi was court painter to the Montefeltro dukes.",
+   "Orphaned at eleven, he seems to have helped run the family workshop.",
+   "Vasari says he was placed with Perugino 'despite the tears of his mother'.",
+   "The High Renaissance painter of The School of Athens was born in a small but highly cultured court city of central Italy."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Raphael (revision 1370412674)",
+    "url": "https://en.wikipedia.org/wiki/Raphael?oldid=1370412674"
+   },
+   {
+    "title": "Britannica: Raphael",
+    "url": "https://www.britannica.com/biography/Raphael-Italian-painter-and-architect"
+   }
+  ],
+  "names": {
+   "fr": "Raphaël",
+   "de": "Raffael"
+  },
+  "note": "Born 28 March or 6 April 1483 (Wikipedia); Britannica gives 6 April. Year only given.",
+  "group": "Q5597"
+ },
+ {
+  "id": "death-antipope-john-xxiii",
+  "qid": "Q294599",
+  "cid": "Q294599-death",
+  "name": "Death of Antipope John XXIII",
+  "year": 1419,
+  "date": "1419-12-22",
+  "kind": "death",
+  "region": "Florence",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "people": [
+   "Q294599"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "Born on the island of Procida, he began as a soldier; his two brothers were condemned to death for piracy.",
+   "He fled the council he had called at Constance disguised as a postman.",
+   "The Medici paid his ransom, and he ended his days as a cardinal after submitting to the new pope, Martin V.",
+   "The deposed Pisan pope Baldassarre Cossa died in Florence, where Donatello and Michelozzo built his tomb in the Baptistery."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Antipope John XXIII (revision 1379725738)",
+    "url": "https://en.wikipedia.org/wiki/Antipope_John_XXIII?oldid=1379725738"
+   },
+   {
+    "title": "Florence As It Was (Washington and Lee University): Baldassare Cossa",
+    "url": "https://florenceasitwas.wlu.edu/people/baldassare-cossa"
+   }
+  ],
+  "names": {
+   "fr": "Jean XXIII",
+   "de": "Johannes XXIII."
+  },
+  "note": "Wikipedia says only November 1419; Florence As It Was and the Wikipedia tomb article give 22 December 1419, used here.",
+  "group": "Q294599"
+ },
+ {
+  "id": "death-geoffrey-chaucer",
+  "qid": "Q5683",
+  "cid": "Q5683-death",
+  "name": "Death of Geoffrey Chaucer",
+  "year": 1400,
+  "date": "1400-10-25",
+  "circa": true,
+  "slack": 1,
+  "kind": "death",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Westminster",
+   "qid": "Q189960",
+   "lat": 51.4995,
+   "lon": -0.1333
+  },
+  "people": [
+   "Q5683"
+  ],
+  "themes": [
+   "art"
+  ],
+  "facts": [
+   "The last records of his life show a new king renewing his pension and his lease of a house in the abbey close.",
+   "His death date rests only on a tomb engraving made more than a century later; some have speculated, without proof, that he was murdered.",
+   "He was buried in the abbey probably because he lived next door, not because he was a poet.",
+   "The author of The Canterbury Tales became the first writer laid in what later became Poets' Corner."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Geoffrey Chaucer (revision 1387229913)",
+    "url": "https://en.wikipedia.org/wiki/Geoffrey_Chaucer?oldid=1387229913"
+   },
+   {
+    "title": "Westminster Abbey: Geoffrey Chaucer",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/geoffrey-chaucer"
+   }
+  ],
+  "names": {
+   "fr": "Geoffrey Chaucer",
+   "de": "Geoffrey Chaucer"
+  },
+  "note": "Worklist placed him in London generally; he held a lease within Westminster Abbey's close. Date known only from his later tomb, hence circa.",
+  "group": "Q5683"
+ },
+ {
+  "id": "birth-alexander-vi",
+  "qid": "Q108316",
+  "cid": "Q108316-birth",
+  "name": "Birth of Rodrigo Borgia (Pope Alexander VI)",
+  "year": 1431,
+  "date": "1431",
+  "circa": true,
+  "slack": 1,
+  "kind": "birth",
+  "region": "Valencia",
+  "country": "Spain",
+  "realm": "Crown of Aragon (Kingdom of Valencia)",
+  "place": {
+   "name": "Xàtiva (Játiva)",
+   "qid": "Q738013",
+   "lat": 38.9887,
+   "lon": -0.5192
+  },
+  "people": [
+   "Q108316"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "He was named Roderic after his paternal grandfather; Italians later called him Rodrigo.",
+   "His uncle, a cardinal and later pope, made him sacristan of Valencia Cathedral at fourteen.",
+   "He openly acknowledged fathering several children, among them Cesare and Lucrezia.",
+   "The future Borgia pope, whose family name became a byword for nepotism, was born near Valencia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Alexander VI (revision 1385886954)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Alexander_VI?oldid=1385886954"
+   },
+   {
+    "title": "Britannica: Alexander VI",
+    "url": "https://www.britannica.com/biography/Alexander-VI"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Pope Alexander VI",
+    "url": "https://www.newadvent.org/cathen/01289a.htm"
+   }
+  ],
+  "names": {
+   "fr": "Alexandre VI",
+   "de": "Alexander VI."
+  },
+  "note": "Wikipedia: around 1431 (infobox 1 January); Britannica 1431; gCatholic 1432.",
+  "group": "Q108316"
+ },
+ {
+  "id": "death-ladislaus-the-posthumous",
+  "qid": "Q116382",
+  "cid": "Q116382-death",
+  "name": "Death of Ladislaus the Posthumous",
+  "year": 1457,
+  "date": "1457-11-23",
+  "kind": "death",
+  "region": "Bohemia",
+  "country": "Czech Republic",
+  "realm": "Kingdom of Bohemia",
+  "place": {
+   "name": "Prague",
+   "qid": "Q1085",
+   "lat": 50.0875,
+   "lon": 14.4214
+  },
+  "people": [
+   "Q116382"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "That spring he had lured John Hunyadi's sons to Buda and had the elder, Ladislaus, beheaded.",
+   "Contemporaries suspected poison, but his skeleton points to plague or leukaemia.",
+   "His death opened the way for Matthias Corvinus in Hungary and George of Poděbrady in Bohemia.",
+   "The teenage king of Hungary and Bohemia, born after his father's death, died suddenly in Prague aged seventeen."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ladislaus the Posthumous (revision 1384694970)",
+    "url": "https://en.wikipedia.org/wiki/Ladislaus_the_Posthumous?oldid=1384694970"
+   },
+   {
+    "title": "Britannica: Ladislas V",
+    "url": "https://www.britannica.com/biography/Ladislas-V"
+   }
+  ],
+  "names": {
+   "fr": "Ladislas Ier de Bohême",
+   "de": "Ladislaus Postumus"
+  },
+  "group": "Q116382"
+ },
+ {
+  "id": "birth-ladislaus-the-posthumous",
+  "qid": "Q116382",
+  "cid": "Q116382-birth",
+  "name": "Birth of Ladislaus the Posthumous",
+  "year": 1440,
+  "date": "1440-02-22",
+  "kind": "birth",
+  "region": "Hungary",
+  "country": "Slovakia",
+  "realm": "Kingdom of Hungary",
+  "place": {
+   "name": "Komárom (now Komárno)",
+   "qid": "Q210796",
+   "lat": 47.7633,
+   "lon": 18.1283
+  },
+  "people": [
+   "Q116382"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "His dying father had willed Austria, Bohemia and Hungary to the unborn child if it was a boy.",
+   "His mother had her chambermaid Helene Kottanner steal the Holy Crown of Hungary from Visegrád.",
+   "He was crowned as a baby within months, but the Hungarian Diet rejected it and chose Władysław of Poland.",
+   "The heir of Albert II of Habsburg and Emperor Sigismund's daughter was born months after his father's death."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ladislaus the Posthumous (revision 1384694970)",
+    "url": "https://en.wikipedia.org/wiki/Ladislaus_the_Posthumous?oldid=1384694970"
+   },
+   {
+    "title": "Britannica: Ladislas V",
+    "url": "https://www.britannica.com/biography/Ladislas-V"
+   },
+   {
+    "title": "Die Welt der Habsburger: Ladislaus Postumus",
+    "url": "https://habsburger.net/en/persons/habsburg/ladislaus-postumus"
+   }
+  ],
+  "names": {
+   "fr": "Ladislas Ier de Bohême",
+   "de": "Ladislaus Postumus"
+  },
+  "group": "Q116382"
+ },
+ {
+  "id": "birth-erasmus",
+  "qid": "Q43499",
+  "cid": "Q43499-birth",
+  "name": "Birth of Erasmus",
+  "year": 1467,
+  "date": "1467",
+  "circa": true,
+  "slack": 2,
+  "kind": "birth",
+  "region": "Holland",
+  "country": "Netherlands",
+  "realm": "Burgundian Netherlands (County of Holland)",
+  "place": {
+   "name": "Rotterdam",
+   "qid": "Q34370",
+   "lat": 51.92,
+   "lon": 4.48
+  },
+  "people": [
+   "Q43499"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "facts": [
+   "His parents could not marry: his father Gerard was a priest who had worked as a scribe in Italy.",
+   "Both parents died of bubonic plague while he was a boy.",
+   "Though forever tied to the town of his birth, he lived there only four years and never returned.",
+   "The humanist who edited the Greek New Testament was born, by his own account, on the eve of Saints Simon and Jude."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Erasmus (revision 1387332032)",
+    "url": "https://en.wikipedia.org/wiki/Erasmus?oldid=1387332032"
+   },
+   {
+    "title": "Britannica: Desiderius Erasmus",
+    "url": "https://www.britannica.com/biography/Desiderius-Erasmus"
+   },
+   {
+    "title": "World History Encyclopedia: Desiderius Erasmus",
+    "url": "https://www.worldhistory.org/Desiderius_Erasmus/"
+   }
+  ],
+  "names": {
+   "fr": "Érasme",
+   "de": "Erasmus von Rotterdam"
+  },
+  "note": "Year disputed: Wikipedia 1466 (his own reckoning), Britannica and WHE 1469, Springer 1467. 1467 with slack 2 covers the range.",
+  "group": "Q43499"
+ },
+ {
+  "id": "death-piero-della-francesca",
+  "qid": "Q5822",
+  "cid": "Q5822-death",
+  "name": "Death of Piero della Francesca",
+  "year": 1492,
+  "date": "1492-10-12",
+  "kind": "death",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Sansepolcro",
+   "qid": "Q52098",
+   "lat": 43.5756,
+   "lon": 12.1439
+  },
+  "people": [
+   "Q5822"
+  ],
+  "themes": [
+   "art",
+   "science"
+  ],
+  "facts": [
+   "His eyesight was failing, but he kept writing treatises such as one on the five regular solids.",
+   "Perugino and Luca Signorelli often visited his workshop in his later years.",
+   "He left his possessions to his family and the Church, and died in his own house in his home town.",
+   "The painter of the Baptism of Christ and master of perspective died in the Tuscan town of his birth, after working for the courts of Ferrara, Rimini and Urbino."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Piero della Francesca (revision 1381366437)",
+    "url": "https://en.wikipedia.org/wiki/Piero_della_Francesca?oldid=1381366437"
+   },
+   {
+    "title": "Italian Art Society: On 12 October 1492 Piero della Francesca died in his hometown of Borgo San Sepolcro",
+    "url": "https://www.italianartsociety.org/2014/10/on-12-october-1492-piero-della-francesca-died-in-his-hometown-of-borgo-san-sepolcro/"
+   },
+   {
+    "title": "Britannica: Piero della Francesca",
+    "url": "https://www.britannica.com/biography/Piero-della-Francesca"
+   }
+  ],
+  "names": {
+   "fr": "Piero della Francesca",
+   "de": "Piero della Francesca"
+  },
+  "group": "Q5822"
+ },
+ {
+  "id": "birth-piero-della-francesca",
+  "qid": "Q5822",
+  "cid": "Q5822-birth",
+  "name": "Birth of Piero della Francesca",
+  "year": 1415,
+  "date": "1415",
+  "circa": true,
+  "slack": 3,
+  "kind": "birth",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Lordship of the Malatesta (Borgo San Sepolcro)",
+  "place": {
+   "name": "Borgo San Sepolcro (Sansepolcro)",
+   "qid": "Q52098",
+   "lat": 43.5756,
+   "lon": 12.1439
+  },
+  "people": [
+   "Q5822"
+  ],
+  "themes": [
+   "art",
+   "science"
+  ],
+  "facts": [
+   "His father, a tradesman, died before he was born, and he was named after his mother, 'la Francesca'.",
+   "He was probably apprenticed to a local painter, Antonio d'Anghiari.",
+   "He would later sit on his home town's council and paint its Resurrection fresco.",
+   "The painter-mathematician of the Flagellation of Christ was born in a small upper Tiber town."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Piero della Francesca (revision 1381366437)",
+    "url": "https://en.wikipedia.org/wiki/Piero_della_Francesca?oldid=1381366437"
+   },
+   {
+    "title": "Art UK: Piero della Francesca (c.1415–1492)",
+    "url": "https://batch.artuk.org/discover/artists/piero-della-francesca-c-14151492"
+   }
+  ],
+  "names": {
+   "fr": "Piero della Francesca",
+   "de": "Piero della Francesca"
+  },
+  "note": "Wikipedia c. 1415; Britannica c. 1416/17; National Gallery 1415/20. Sansepolcro passed from the Malatesta to the Papacy and then to Florence before his death.",
+  "group": "Q5822"
+ },
+ {
+  "id": "birth-ferdinand-ii-aragon",
+  "qid": "Q12860",
+  "cid": "Q12860-birth",
+  "name": "Birth of Ferdinand II of Aragon",
+  "year": 1452,
+  "date": "1452-03-10",
+  "kind": "birth",
+  "region": "Aragon",
+  "country": "Spain",
+  "realm": "Crown of Aragon",
+  "place": {
+   "name": "Palacio de los Sada, Sos (now Sos del Rey Católico)",
+   "qid": "Q29345592",
+   "lat": 42.4947,
+   "lon": -1.2156
+  },
+  "people": [
+   "Q12860"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "He was the son of John II of Aragon by his second wife, Juana Enríquez, of a cadet branch of the Trastámara.",
+   "His border town of birth later took its name from his title as the 'Catholic King'.",
+   "He later boasted that the King of France was a fool to say he had been deceived twice: 'I have deceived him ten times and more.'",
+   "The future husband of Isabella of Castile, who would unite the crowns of Spain, was born in a manor house in Aragon."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ferdinand II of Aragon (revision 1387857035)",
+    "url": "https://en.wikipedia.org/wiki/Ferdinand_II_of_Aragon?oldid=1387857035"
+   },
+   {
+    "title": "Britannica: Ferdinand II (king of Spain)",
+    "url": "https://www.britannica.com/biography/Ferdinand-II-king-of-Spain"
+   }
+  ],
+  "names": {
+   "fr": "Ferdinand II d'Aragon",
+   "de": "Ferdinand II."
+  },
+  "group": "Q12860"
+ },
+ {
+  "id": "death-marsilio-ficino",
+  "qid": "Q192374",
+  "cid": "Q192374-death",
+  "name": "Death of Marsilio Ficino",
+  "year": 1499,
+  "date": "1499-10-01",
+  "kind": "death",
+  "region": "Florence",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Careggi, near Florence",
+   "qid": "Q368346",
+   "lat": 43.8079,
+   "lon": 11.2503
+  },
+  "people": [
+   "Q192374"
+  ],
+  "themes": [
+   "learning"
+  ],
+  "facts": [
+   "He coined the phrase 'Platonic love' in a letter to a friend.",
+   "His Book of Life gave medical and astrological advice for staying healthy and vigorous.",
+   "A bust of him was later placed in the nave of Florence Cathedral.",
+   "The first translator of all of Plato into Latin, head of the Medici's Platonic Academy, died at Careggi."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Marsilio Ficino (revision 1386822898)",
+    "url": "https://en.wikipedia.org/wiki/Marsilio_Ficino?oldid=1386822898"
+   },
+   {
+    "title": "Stanford Encyclopedia of Philosophy: Marsilio Ficino",
+    "url": "https://plato.stanford.edu/entries/ficino/"
+   },
+   {
+    "title": "Britannica: Marsilio Ficino",
+    "url": "https://www.britannica.com/biography/Marsilio-Ficino"
+   }
+  ],
+  "names": {
+   "fr": "Marsile Ficin",
+   "de": "Marsilio Ficino"
+  },
+  "group": "Q192374"
+ },
+ {
+  "id": "birth-marsilio-ficino",
+  "qid": "Q192374",
+  "cid": "Q192374-birth",
+  "name": "Birth of Marsilio Ficino",
+  "year": 1433,
+  "date": "1433-10-19",
+  "kind": "birth",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Figline Valdarno",
+   "qid": "Q82676",
+   "lat": 43.6167,
+   "lon": 11.4667
+  },
+  "people": [
+   "Q192374"
+  ],
+  "themes": [
+   "learning"
+  ],
+  "facts": [
+   "His father Diotifeci was a physician patronised by Cosimo de' Medici.",
+   "Cosimo took him into his household, and he later tutored the young Lorenzo de' Medici.",
+   "Trained as a physician, he became a priest in middle age.",
+   "The Renaissance philosopher who revived Neoplatonism was born in a small town south-east of Florence."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Marsilio Ficino (revision 1386822898)",
+    "url": "https://en.wikipedia.org/wiki/Marsilio_Ficino?oldid=1386822898"
+   },
+   {
+    "title": "Stanford Encyclopedia of Philosophy: Marsilio Ficino",
+    "url": "https://plato.stanford.edu/entries/ficino/"
+   }
+  ],
+  "names": {
+   "fr": "Marsile Ficin",
+   "de": "Marsilio Ficino"
+  },
+  "group": "Q192374"
+ },
+ {
+  "id": "birth-paracelsus",
+  "qid": "Q83428",
+  "cid": "Q83428-birth",
+  "name": "Birth of Paracelsus",
+  "year": 1493,
+  "date": "1493",
+  "kind": "birth",
+  "region": "Switzerland",
+  "country": "Switzerland",
+  "realm": "Old Swiss Confederacy (Canton of Schwyz)",
+  "place": {
+   "name": "Egg, near Einsiedeln",
+   "qid": "Q64877",
+   "lat": 47.3019,
+   "lon": 8.6906
+  },
+  "people": [
+   "Q83428"
+  ],
+  "themes": [
+   "science"
+  ],
+  "facts": [
+   "He was born in a house beside a bridge over the Sihl, near the Etzel Pass.",
+   "His mother was probably a bondswoman of the great abbey nearby, and he sometimes called himself 'Eremita' after its name.",
+   "His father, a physician, taught him botany, medicine, mineralogy and mining.",
+   "Theophrastus von Hohenheim, the physician-alchemist who brought chemistry into medicine, was born in a Swiss pilgrimage village."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Paracelsus (revision 1385565212)",
+    "url": "https://en.wikipedia.org/wiki/Paracelsus?oldid=1385565212"
+   },
+   {
+    "title": "Britannica: Paracelsus",
+    "url": "https://www.britannica.com/biography/Paracelsus"
+   },
+   {
+    "title": "Science Museum Group collection: Paracelsus 1493-1541",
+    "url": "https://collection.sciencemuseumgroup.org.uk/people/cp72721/paracelsus"
+   }
+  ],
+  "names": {
+   "fr": "Paracelse",
+   "de": "Paracelsus"
+  },
+  "note": "Wikipedia gives 10 November; Britannica 11 November or 17 December 1493. Year only given. The de name is Wikidata's multilingual label (no de label).",
+  "group": "Q83428"
+ },
+ {
+  "id": "death-richard-ii",
+  "qid": "Q81000",
+  "cid": "Q81000-death",
+  "name": "Death of Richard II of England",
+  "year": 1400,
+  "date": "1400-02-14",
+  "circa": true,
+  "slack": 1,
+  "kind": "death",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Pontefract Castle",
+   "qid": "Q1949590",
+   "lat": 53.6955,
+   "lon": -1.3039
+  },
+  "people": [
+   "Q81000"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "He had himself painted in panels of majesty, among them the portable Wilton Diptych.",
+   "A plot by demoted earls to murder the new king and restore him showed how dangerous it was to let him live.",
+   "For years a man in Scotland was paraded as the surviving king, though he was dismissed as an impostor.",
+   "The deposed king, son of the Black Prince, is thought to have died of starvation in a Yorkshire castle."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Richard II of England (revision 1384581735)",
+    "url": "https://en.wikipedia.org/wiki/Richard_II_of_England?oldid=1384581735"
+   },
+   {
+    "title": "The Royal Family: Richard II",
+    "url": "https://www.royal.uk/richard-ii"
+   },
+   {
+    "title": "Wakefield Museums and Castles: Pontefract Castle and Richard II",
+    "url": "https://museumsandcastles.wakefield.gov.uk/visit/pontefract-castle/history/richard-ii/"
+   }
+  ],
+  "names": {
+   "fr": "Richard II",
+   "de": "Richard II."
+  },
+  "note": "Wikipedia c. 14 February; one chronicle says the last day of February.",
+  "group": "Q81000"
+ },
+ {
+  "id": "birth-lucrezia-borgia",
+  "qid": "Q191103",
+  "cid": "Q191103-birth",
+  "name": "Birth of Lucrezia Borgia",
+  "year": 1480,
+  "date": "1480-04-18",
+  "kind": "birth",
+  "region": "Lazio",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Subiaco",
+   "qid": "Q243467",
+   "lat": 41.9333,
+   "lon": 13.1
+  },
+  "people": [
+   "Q191103",
+   "Q108316"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "facts": [
+   "Her father acknowledged her and had an astrologer cast her horoscope, which foretold a remarkable future.",
+   "Her mother Vannozza dei Cattanei was the mistress of a powerful Spanish cardinal.",
+   "She would later govern Spoleto and become Duchess of Ferrara.",
+   "The illegitimate daughter of the future Pope Alexander VI and sister of Cesare was born in a town near Rome."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lucrezia Borgia (revision 1388036296)",
+    "url": "https://en.wikipedia.org/wiki/Lucrezia_Borgia?oldid=1388036296"
+   },
+   {
+    "title": "Britannica: Lucrezia Borgia",
+    "url": "https://www.britannica.com/biography/Lucrezia-Borgia"
+   },
+   {
+    "title": "Encyclopedia.com: Borgia, Lucrezia (1480–1519)",
+    "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/lucrezia-borgia"
+   }
+  ],
+  "names": {
+   "fr": "Lucrèce Borgia",
+   "de": "Lucrezia Borgia"
+  },
+  "note": "Britannica gives Rome as the birthplace; Wikipedia Subiaco.",
+  "group": "Q191103"
+ },
+ {
+  "id": "birth-charles-vii",
+  "qid": "Q133372",
+  "cid": "Q133372-birth",
+  "name": "Birth of Charles VII of France",
+  "year": 1403,
+  "date": "1403-02-22",
+  "kind": "birth",
+  "region": "Paris",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Hôtel Saint-Pol, Paris",
+   "qid": "Q1476690",
+   "lat": 48.8567,
+   "lon": 2.3522
+  },
+  "people": [
+   "Q133372"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "He was the eleventh child and fifth son of Charles VI and Isabeau of Bavaria, far from the throne at birth.",
+   "His mother's rumoured affair with the Duke of Orléans led him, allegedly, to doubt his own parentage.",
+   "All four of his elder brothers died young, and Joan of Arc would later lead him to his coronation at Reims.",
+   "The king who would win the Hundred Years' War was born in the royal residence of Paris."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles VII of France (revision 1386876203)",
+    "url": "https://en.wikipedia.org/wiki/Charles_VII_of_France?oldid=1386876203"
+   },
+   {
+    "title": "Britannica: Charles VII (king of France)",
+    "url": "https://www.britannica.com/biography/Charles-VII-king-of-France"
+   }
+  ],
+  "names": {
+   "fr": "Charles VII de France",
+   "de": "Karl VII."
+  },
+  "note": "Coordinates are central Paris; the Hôtel Saint-Pol no longer stands.",
+  "group": "Q133372"
+ },
+ {
+  "id": "birth-leo-x",
+  "qid": "Q49237",
+  "cid": "Q49237-birth",
+  "name": "Birth of Giovanni de' Medici (Pope Leo X)",
+  "year": 1475,
+  "date": "1475-12-11",
+  "kind": "birth",
+  "region": "Florence",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "people": [
+   "Q49237"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "He received the tonsure at seven and held dozens of church benefices by the age of ten.",
+   "His father had a relative, Pope Innocent VIII, make him a cardinal at thirteen.",
+   "He was taught by Poliziano, Pico della Mirandola and Marsilio Ficino.",
+   "The second son of Lorenzo the Magnificent, a future Medici pope, was born in Florence."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Leo X (revision 1387156673)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Leo_X?oldid=1387156673"
+   },
+   {
+    "title": "Britannica: Leo X",
+    "url": "https://www.britannica.com/biography/Leo-X"
+   }
+  ],
+  "names": {
+   "fr": "Léon X",
+   "de": "Leo X."
+  },
+  "group": "Q49237"
+ },
+ {
+  "id": "death-isabella-of-aragon-portugal",
+  "qid": "Q466305",
+  "cid": "Q466305-death",
+  "name": "Death of Isabella of Aragon, Queen of Portugal",
+  "year": 1498,
+  "date": "1498-08-23",
+  "kind": "death",
+  "region": "Aragon",
+  "country": "Spain",
+  "realm": "Crown of Aragon",
+  "place": {
+   "name": "Zaragoza",
+   "qid": "Q10305",
+   "lat": 41.65,
+   "lon": -0.8833
+  },
+  "people": [
+   "Q466305"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "Widowed young when her first husband died in a riding accident, she starved and scourged herself in mourning.",
+   "She had become heir to Castile only months before, after the sudden death of her only brother John.",
+   "She asked to be buried dressed as a nun in a convent in Toledo.",
+   "The eldest daughter of the Catholic Monarchs died within an hour of giving birth to a son who might have united all of Iberia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Isabella of Aragon, Queen of Portugal (revision 1376332037)",
+    "url": "https://en.wikipedia.org/wiki/Isabella_of_Aragon,_Queen_of_Portugal?oldid=1376332037"
+   },
+   {
+    "title": "Encyclopedia.com (Women in World History): Isabella of Asturias (1471–1498)",
+    "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabella-asturias-1471-1498"
+   }
+  ],
+  "names": {
+   "fr": "Isabelle d'Aragon",
+   "de": "Isabella von Spanien"
+  },
+  "note": "Encyclopedia.com gives 23 or 25 August.",
+  "group": "Q466305"
+ },
+ {
+  "id": "birth-isabella-of-aragon-portugal",
+  "qid": "Q466305",
+  "cid": "Q466305-birth",
+  "name": "Birth of Isabella of Aragon, Queen of Portugal",
+  "year": 1470,
+  "date": "1470-10-02",
+  "circa": true,
+  "slack": 1,
+  "kind": "birth",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Dueñas",
+   "qid": "Q1657014",
+   "lat": 41.8769,
+   "lon": -4.5469
+  },
+  "people": [
+   "Q466305"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "Her uncle, Henry IV of Castile, never forgave her mother for marrying without his permission.",
+   "A peace treaty later promised her as bride to a Portuguese prince five years her junior and sent her to live in Portugal as a guarantee.",
+   "She would marry two Portuguese princes, the second of whom became King Manuel I.",
+   "The first child of Ferdinand of Aragon and Isabella of Castile, later heir to the Castilian throne, was born in a small Castilian town."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Isabella of Aragon, Queen of Portugal (revision 1376332037)",
+    "url": "https://en.wikipedia.org/wiki/Isabella_of_Aragon,_Queen_of_Portugal?oldid=1376332037"
+   },
+   {
+    "title": "Encyclopedia.com (Women in World History): Isabella of Asturias (1471–1498)",
+    "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabella-asturias-1471-1498"
+   }
+  ],
+  "names": {
+   "fr": "Isabelle d'Aragon",
+   "de": "Isabella von Spanien"
+  },
+  "note": "Wikipedia 2 October 1470; Encyclopedia.com 31 May 1471 (some sources 1470). Birthplace Dueñas from the Wikipedia infobox/Wikidata.",
+  "group": "Q466305"
+ }
+]

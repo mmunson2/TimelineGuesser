@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-t="title"></title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="app">
+
+  <header class="bar">
+    <!-- The title, as pixel art (#ico-logo, made by tools/icons.py). -->
+    <h1 class="logo" data-t-aria-label="title"><svg width="282" height="34" aria-hidden="true"><use href="#ico-logo"/></svg></h1>
+
+    <div class="readout">
+      <div class="score"><b id="score">0</b></div>
+      <div class="actions">
+        <button type="button" id="reset" class="tile-btn" data-t-title="header.reset" data-t-aria-label="header.reset"><svg class="icon" aria-hidden="true"><use href="#ico-reset"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="stage" id="stage">
+      <!-- The landscape the timeline stands on (js/scenery.js, drawn by app.js). -->
+      <canvas id="scenery" aria-hidden="true"></canvas>
+      <!-- Results: "Actual order" in pixel letters (#ico-actual), in the sky. -->
+      <div class="actual" id="actual" role="img" data-t-aria-label="line.actual" hidden><svg aria-hidden="true"><use href="#ico-actual"/></svg></div>
+      <!-- The timeline: drawn by js/app.js. Flags above the axis are the
+           player's guesses; once locked in, the true years show below it. -->
+      <svg id="line" xmlns="http://www.w3.org/2000/svg" role="img"
+           data-t-aria-label="line.label">
+        <g id="ticks" aria-hidden="true"></g>
+        <!-- The axis is cut where a boat sits on it (#axis-cut, js/app.js). -->
+        <mask id="axis-cut" maskUnits="userSpaceOnUse"><rect id="axis-cut-all" fill="#fff"></rect><g id="axis-cut-boats"></g></mask>
+        <g mask="url(#axis-cut)">
+          <line id="axis" class="axis"></line>
+          <g id="axis-water" aria-hidden="true"></g>
+        </g>
+        <g id="answers" aria-hidden="true"></g>
+        <g id="flags"></g>
+        <g id="explore"></g>
+      </svg>
+
+      <div class="zoom">
+        <button type="button" id="zoom-in" data-t-title="line.zoomIn" data-t-aria-label="line.zoomIn"><svg class="icon" aria-hidden="true"><use href="#ico-zoomin"/></svg></button>
+        <button type="button" id="zoom-out" data-t-title="line.zoomOut" data-t-aria-label="line.zoomOut"><svg class="icon" aria-hidden="true"><use href="#ico-zoomout"/></svg></button>
+      </div>
+
+      <!-- The selected event, and a fact about it as the hint. -->
+      <div class="target" id="target" aria-live="polite" hidden>
+        <span class="target-count"><svg class="icon" aria-hidden="true"><use id="target-icon"/></svg><span id="target-count"></span></span>
+        <b class="target-name" id="target-name"></b>
+        <p class="hint" id="hint" hidden></p>
+        <a class="target-read" id="target-read" target="_blank" rel="noopener" data-t="explore.read" hidden></a>
+      </div>
+
+      <div class="round" id="round" hidden>
+        <span class="round-line" id="round-line"></span>
+        <button type="button" id="round-go" class="primary"></button>
+      </div>
+
+      <div class="legend" id="span-readout"></div>
+    </div>
+
+    <aside class="panel">
+      <h2 id="panel-title" data-t="panel.events"></h2>
+      <p class="placed" id="placed"></p>
+      <ul class="tray" id="tray"></ul>
+      <p class="note" data-t="panel.note"></p>
+    </aside>
+  </main>
+
+  <div class="sheet" id="results" hidden>
+    <div class="card" role="dialog" aria-modal="true" aria-labelledby="results-title">
+      <!-- "Final score" in pixel letters (#ico-final), and the level's icon. -->
+      <div class="results-head">
+        <h2 id="results-title" class="results-title" data-t-aria-label="results.title"><svg aria-hidden="true"><use href="#ico-final"/></svg></h2>
+        <svg class="icon results-level" id="results-level" role="img"><use id="results-level-icon"/></svg>
+      </div>
+      <div class="final">
+        <b id="results-total"></b>
+        <span id="results-max"></span>
+        <span class="percent" id="results-order"></span>
+      </div>
+      <ol class="tally" id="results-list"></ol>
+      <div class="sheet-actions">
+        <button type="button" id="results-look" class="tile-btn" data-t-title="results.look" data-t-aria-label="results.look"><svg class="icon" aria-hidden="true"><use href="#ico-timeline"/></svg></button>
+        <button type="button" id="results-again" class="tile-btn" data-t-title="results.again" data-t-aria-label="results.again"><svg class="icon" aria-hidden="true"><use href="#ico-reset"/></svg></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="splash" id="splash" hidden>
+    <!-- The dev art page, tucked in the screen's bottom-left corner. -->
+    <button type="button" class="splash-dev tile-btn" id="splash-dev" data-t-title="dev.link" data-t-aria-label="dev.link"><svg class="icon" aria-hidden="true"><use href="#ico-devart"/></svg></button>
+    <div class="card splash-card" role="dialog" aria-modal="true" aria-labelledby="splash-title">
+      <!-- The same pixel-art title as the header (#ico-logo). -->
+      <h2 id="splash-title" class="splash-logo" data-t-aria-label="splash.pick"><svg viewBox="0 0 141 17" aria-hidden="true"><use href="#ico-logo"/></svg></h2>
+      <div class="splash-go splash-levels">
+        <button type="button" id="splash-easy">
+          <svg class="icon" aria-hidden="true"><use href="#ico-easy"/></svg><b data-t="level.easy"></b><span id="splash-easy-n"></span>
+        </button>
+        <button type="button" id="splash-medium" class="primary">
+          <svg class="icon" aria-hidden="true"><use href="#ico-battle"/></svg><b data-t="level.medium"></b><span id="splash-medium-n"></span>
+        </button>
+        <button type="button" id="splash-hard">
+          <svg class="icon" aria-hidden="true"><use href="#ico-death"/></svg><b data-t="level.hard"></b><span id="splash-hard-n"></span>
+        </button>
+      </div>
+      <div class="splash-go">
+        <button type="button" id="splash-explore">
+          <svg class="icon" aria-hidden="true"><use href="#ico-explore"/></svg><b data-t="splash.explore"></b>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dev art: every sprite in the game, its size and the file name a
+       replacement should use. Filled by js/app.js from js/icons.js and
+       js/scenery.js, so it never goes stale. -->
+  <div class="sheet dev" id="dev" hidden>
+    <div class="card dev-card" role="dialog" aria-modal="true" aria-labelledby="dev-title">
+      <div id="dev-index">
+        <h2 id="dev-title" data-t="dev.title"></h2>
+        <p class="sheet-line" data-t="dev.line"></p>
+        <div id="dev-list"></div>
+        <div class="sheet-actions">
+          <button type="button" id="dev-close" class="primary" data-t="dev.close"></button>
+        </div>
+      </div>
+      <!-- The pixel editor: one sprite at a time, in the 32-colour palette. -->
+      <div class="pe" id="pe" hidden>
+        <div class="pe-head">
+          <button type="button" id="pe-back" class="pe-btn" data-t-title="pe.key.back" data-t-aria-label="pe.key.back"><svg class="icon" aria-hidden="true"><use href="#ico-back"/></svg></button>
+          <code id="pe-name"></code>
+          <span class="pe-edited" id="pe-edited" data-t="pe.edited" hidden></span>
+        </div>
+        <div class="pe-bar">
+          <div class="pe-tools" id="pe-tools" role="toolbar" data-t-aria-label="pe.tools">
+            <button type="button" data-tool="pencil" class="pe-btn" data-t-title="pe.key.pencil" data-t-aria-label="pe.key.pencil"><svg class="icon" aria-hidden="true"><use href="#ico-pencil"/></svg></button>
+            <button type="button" data-tool="line" class="pe-btn" data-t-title="pe.key.line" data-t-aria-label="pe.key.line"><svg class="icon" aria-hidden="true"><use href="#ico-line"/></svg></button>
+            <button type="button" data-tool="rect" class="pe-btn" data-t-title="pe.key.rect" data-t-aria-label="pe.key.rect"><svg class="icon" aria-hidden="true"><use href="#ico-rect"/></svg></button>
+            <button type="button" data-tool="rectfill" class="pe-btn" data-t-title="pe.key.rectfill" data-t-aria-label="pe.key.rectfill"><svg class="icon" aria-hidden="true"><use href="#ico-rectfill"/></svg></button>
+            <button type="button" data-tool="circle" class="pe-btn" data-t-title="pe.key.circle" data-t-aria-label="pe.key.circle"><svg class="icon" aria-hidden="true"><use href="#ico-circle"/></svg></button>
+            <button type="button" data-tool="circlefill" class="pe-btn" data-t-title="pe.key.circlefill" data-t-aria-label="pe.key.circlefill"><svg class="icon" aria-hidden="true"><use href="#ico-circlefill"/></svg></button>
+            <button type="button" data-tool="fill" class="pe-btn" data-t-title="pe.key.fill" data-t-aria-label="pe.key.fill"><svg class="icon" aria-hidden="true"><use href="#ico-bucket"/></svg></button>
+          </div>
+          <div class="pe-opts">
+            <button type="button" id="pe-grid" aria-pressed="true" class="pe-btn" data-t-title="pe.key.grid" data-t-aria-label="pe.key.grid"><svg class="icon" aria-hidden="true"><use href="#ico-grid"/></svg></button>
+            <button type="button" id="pe-undo" class="pe-btn" data-t-title="pe.key.undo" data-t-aria-label="pe.key.undo"><svg class="icon" aria-hidden="true"><use href="#ico-undo"/></svg></button>
+            <button type="button" id="pe-redo" class="pe-btn" data-t-title="pe.key.redo" data-t-aria-label="pe.key.redo"><svg class="icon" aria-hidden="true"><use href="#ico-redo"/></svg></button>
+            <span class="pe-sep"></span>
+            <button type="button" id="pe-zoom-out" class="pe-btn" data-t-title="pe.key.zoomOut" data-t-aria-label="pe.key.zoomOut"><svg class="icon" aria-hidden="true"><use href="#ico-zoomout"/></svg></button>
+            <output class="pe-zoom" id="pe-zoom"></output>
+            <button type="button" id="pe-zoom-in" class="pe-btn" data-t-title="pe.key.zoomIn" data-t-aria-label="pe.key.zoomIn"><svg class="icon" aria-hidden="true"><use href="#ico-zoomin"/></svg></button>
+            <span class="pe-sep"></span>
+            <label class="pe-dim"><span data-t="pe.w"></span> <input type="number" id="pe-w" min="1" max="256"></label>
+            <label class="pe-dim"><span data-t="pe.h"></span> <input type="number" id="pe-h" min="1" max="256"></label>
+          </div>
+        </div>
+        <div class="pe-main">
+          <div class="pe-stage" id="pe-stage"><canvas id="pe-canvas"></canvas></div>
+          <div class="pe-side">
+            <div class="pe-palette" id="pe-palette" role="radiogroup" data-t-aria-label="pe.palette"></div>
+            <p class="pe-hint" data-t="pe.hint"></p>
+            <h4 data-t="pe.preview"></h4>
+            <div class="pe-preview" id="pe-preview"></div>
+          </div>
+        </div>
+        <div class="sheet-actions pe-actions">
+          <button type="button" id="pe-revert" class="pe-btn" data-t-title="pe.key.revert" data-t-aria-label="pe.key.revert"><svg class="icon" aria-hidden="true"><use href="#ico-revert"/></svg></button>
+          <button type="button" id="pe-download" class="pe-btn" data-t-title="pe.key.download" data-t-aria-label="pe.key.download"><svg class="icon" aria-hidden="true"><use href="#ico-download"/></svg></button>
+          <button type="button" id="pe-play" class="pe-btn" data-t-title="pe.key.play" data-t-aria-label="pe.key.play"><svg class="icon" aria-hidden="true"><use href="#ico-look"/></svg></button>
+          <button type="button" id="pe-save" class="pe-btn" data-t-title="pe.key.save" data-t-aria-label="pe.key.save"><svg class="icon" aria-hidden="true"><use href="#ico-use"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="i18n/en.js"></script>
+<script src="data/events.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/scenery.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

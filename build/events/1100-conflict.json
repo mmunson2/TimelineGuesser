@@ -1,0 +1,2711 @@
+[
+  {
+    "id": "second-crusade",
+    "qid": "Q51654",
+    "cid": "Q51654-war",
+    "name": "Second Crusade",
+    "year": 1147,
+    "date": "1147",
+    "kind": "war",
+    "region": "Holy Land",
+    "country": "Syria",
+    "realm": "Kingdom of Jerusalem",
+    "end": "1149",
+    "place": {
+      "name": "Damascus",
+      "qid": "Q3766",
+      "lat": 33.5122,
+      "lon": 36.2983
+    },
+    "people": [
+      "Q134259",
+      "Q157133",
+      "Q188411"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "Bernard of Clairvaux preached it across France, and his eloquence won over a reluctant German king.",
+      "The French and German armies marched separately and were each mauled by the Turks in Anatolia.",
+      "Its one clear success was in the far west, where crusaders helped take Lisbon; the attack on Damascus ended in retreat.",
+      "It was called in response to the fall of Edessa, the first crusader state to be lost."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Second Crusade (revision 1386249995)",
+        "url": "https://en.wikipedia.org/wiki/Second_Crusade?oldid=1386249995"
+      },
+      {
+        "title": "Britannica: Second Crusade",
+        "url": "https://www.britannica.com/event/Second-Crusade"
+      }
+    ],
+    "names": {
+      "fr": "deuxième croisade",
+      "de": "Zweiter Kreuzzug"
+    },
+    "note": "Place set to Damascus, the crusade's main objective in the east; the worklist had the Iberian Peninsula."
+  },
+  {
+    "id": "anarchy",
+    "qid": "Q743768",
+    "cid": "Q743768-war",
+    "name": "The Anarchy",
+    "year": 1135,
+    "date": "1135",
+    "kind": "war",
+    "slack": 3,
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "end": "1153",
+    "place": {
+      "name": "England",
+      "qid": "Q21",
+      "lat": 52.0,
+      "lon": -1.5
+    },
+    "people": [
+      "Q60849",
+      "Q150872"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "One chronicler wrote that Christ and his saints were asleep while it lasted.",
+      "Castles were so easy to defend that most of the fighting was sieges, raids and skirmishes rather than battles.",
+      "It began when the dead king's nephew seized the throne his daughter had been promised.",
+      "Stephen of Blois and Empress Matilda fought over the English crown until a treaty made her son Henry the heir."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: The Anarchy (revision 1378301383)",
+        "url": "https://en.wikipedia.org/wiki/The_Anarchy?oldid=1378301383"
+      },
+      {
+        "title": "The Past: The Anarchy, the first English civil war",
+        "url": "https://the-past.com/military-history/147/feature/the-anarchy-the-first-english-civil-war-1135-1153/"
+      }
+    ],
+    "names": {
+      "fr": "guerre civile anglaise",
+      "de": "The Anarchy"
+    },
+    "note": "Wikipedia dates the civil war 1138-1153; Wikidata and many sources start it at Stephen's seizure of the throne in 1135. Year 1135 with slack 3."
+  },
+  {
+    "id": "battle-legnano",
+    "qid": "Q283364",
+    "cid": "Q283364-battle",
+    "name": "Battle of Legnano",
+    "year": 1176,
+    "date": "1176-05-29",
+    "kind": "battle",
+    "region": "Lombardy",
+    "country": "Italy",
+    "realm": "Kingdom of Italy",
+    "place": {
+      "name": "Legnano",
+      "qid": "Q42782",
+      "lat": 45.6033,
+      "lon": 8.9086
+    },
+    "people": [
+      "Q79789"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The Milanese infantry held a tight formation around their carroccio, a cart carrying the city's standard.",
+      "The emperor was unhorsed and vanished from view, and his army broke when it thought him dead.",
+      "The Lombard League beat Frederick Barbarossa's knights, and the place is named in the Italian national anthem."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Legnano (revision 1384621271)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Legnano?oldid=1384621271"
+      },
+      {
+        "title": "Britannica: Battle of Legnano",
+        "url": "https://www.britannica.com/topic/Battle-of-Legnano"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Legnano",
+      "de": "Schlacht von Legnano"
+    }
+  },
+  {
+    "id": "siege-lisbon",
+    "qid": "Q815177",
+    "cid": "Q815177-siege",
+    "name": "Siege of Lisbon",
+    "year": 1147,
+    "date": "1147-07-01",
+    "kind": "siege",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "Almoravid dynasty",
+    "end": "1147-10-25",
+    "place": {
+      "name": "Lisbon",
+      "qid": "Q597",
+      "lat": 38.7139,
+      "lon": -9.1333
+    },
+    "people": [
+      "Q587697"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "Crusaders sailing from Dartmouth to the Holy Land were blown onto the Portuguese coast and talked into staying.",
+      "They were promised the city's goods and the ransom of its prisoners in return for their help.",
+      "Hunger forced the defenders out after seventeen weeks, and many of the crusaders settled in the captured city.",
+      "Afonso Henriques took the city that would become the capital of his new kingdom of Portugal."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Lisbon (revision 1382151399)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Lisbon?oldid=1382151399"
+      },
+      {
+        "title": "Britannica: Siege of Lisbon",
+        "url": "https://www.britannica.com/topic/Siege-of-Lisbon"
+      }
+    ],
+    "names": {
+      "fr": "siège de Lisbonne",
+      "de": "Belagerung von Lissabon"
+    },
+    "note": "Worklist date was the surrender (25 October); the siege began on 1 July."
+  },
+  {
+    "id": "crusade-faint-hearted",
+    "qid": "Q51653",
+    "cid": "Q51653-war",
+    "name": "Crusade of the Faint-Hearted",
+    "year": 1101,
+    "date": "1101",
+    "kind": "war",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Sultanate of Rum",
+    "place": {
+      "name": "Merzifon",
+      "qid": "Q958135",
+      "lat": 40.8733,
+      "lon": 35.4633
+    },
+    "people": [
+      "Q345544",
+      "Q5351"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "Many of its men had taken the cross before but had never set out, or had turned back on the road.",
+      "One aim was to rescue Bohemond of Taranto, who was being held captive by the Turks.",
+      "Called by Pope Paschal II as a follow-up to the capture of Jerusalem, it was destroyed by the Seljuk Turks in Anatolia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Crusade of 1101 (revision 1378442332)",
+        "url": "https://en.wikipedia.org/wiki/Crusade_of_1101?oldid=1378442332"
+      },
+      {
+        "title": "University of Wisconsin, A History of the Crusades: The Crusade of 1101",
+        "url": "https://search.library.wisc.edu/digital/AVOOV2XGSB6CIH8A/text/AOOEX3BKJFJPDI8S"
+      }
+    ],
+    "names": {
+      "fr": "croisades de secours",
+      "de": "Kreuzzug von 1101"
+    },
+    "note": "Place set to Merzifon (Mersivan), where the main army was destroyed."
+  },
+  {
+    "id": "wendish-crusade",
+    "qid": "Q683635",
+    "cid": "Q683635-war",
+    "name": "Wendish Crusade",
+    "year": 1147,
+    "date": "1147",
+    "kind": "war",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Dobin am See",
+      "qid": "Q558982",
+      "lat": 53.75,
+      "lon": 11.5
+    },
+    "people": [
+      "Q149674",
+      "Q105378"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "The pagan Slav leader Niklot struck first, invading Wagria before the crusaders could march.",
+      "Saxons and Danes besieged Dobin, then settled for a forced baptism of its defenders.",
+      "Part of a wider papal call to arms, it was aimed at the pagan Slavs living east of the Elbe."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Wendish Crusade (revision 1379840200)",
+        "url": "https://en.wikipedia.org/wiki/Wendish_Crusade?oldid=1379840200"
+      },
+      {
+        "title": "Medievalists.net: The Wendish Crusade of 1147",
+        "url": "https://www.medievalists.net/2013/02/the-wendish-crusade-of-1147/"
+      }
+    ],
+    "names": {
+      "fr": "croisade des Wendes",
+      "de": "Wendenkreuzzug"
+    },
+    "note": "Place set to Dobin, the crusade's main siege (approximate coordinates); the worklist had 'Central Europe'."
+  },
+  {
+    "id": "battle-didgori",
+    "qid": "Q1192616",
+    "cid": "Q1192616-battle",
+    "name": "Battle of Didgori",
+    "year": 1121,
+    "date": "1121-08-12",
+    "kind": "battle",
+    "region": "Georgia",
+    "country": "Georgia",
+    "realm": "Kingdom of Georgia",
+    "place": {
+      "name": "Didgori",
+      "qid": "Q1192616",
+      "lat": 41.6833,
+      "lon": 44.5167
+    },
+    "people": [
+      "Q36760",
+      "Q165936"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Georgians still mark the day each summer with a festival.",
+      "The Georgian Chronicles called it a miraculous victory, and it opened the kingdom's golden age.",
+      "King David the Builder trapped a huge Seljuk army in a narrow place west of Tbilisi, which he took soon after."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Didgori (revision 1382649565)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Didgori?oldid=1382649565"
+      },
+      {
+        "title": "TheCollector: How did the small kingdom of Georgia beat the mighty Seljuks in 1121?",
+        "url": "https://www.thecollector.com/battle-didgori-kingdom-georgia-seljuks/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Didgori",
+      "de": "Schlacht am Didgori"
+    },
+    "note": "No place item for Didgori; place qid is the battle's own item."
+  },
+  {
+    "id": "battle-ourique",
+    "qid": "Q1328537",
+    "cid": "Q1328537-battle",
+    "name": "Battle of Ourique",
+    "year": 1139,
+    "date": "1139-07-25",
+    "kind": "battle",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "County of Portugal",
+    "place": {
+      "name": "Ourique",
+      "qid": "Q519052",
+      "lat": 39.17,
+      "lon": -8.76
+    },
+    "people": [
+      "Q587697"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Nobody is sure where it was fought.",
+      "Legend says Christ appeared the night before and revealed the design of the Portuguese coat of arms.",
+      "Afonso Henriques's victory over an Almoravid army became tied to his claim to be king of Portugal."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Ourique (revision 1385669754)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Ourique?oldid=1385669754"
+      },
+      {
+        "title": "Britannica: Battle of Ourique",
+        "url": "https://britannica.com/topic/Battle-of-Ourique"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Ourique",
+      "de": "Schlacht von Ourique"
+    }
+  },
+  {
+    "id": "battle-alarcos",
+    "qid": "Q1481920",
+    "cid": "Q1481920-battle",
+    "name": "Battle of Alarcos",
+    "year": 1195,
+    "date": "1195-07-18",
+    "kind": "battle",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of Castile",
+    "place": {
+      "name": "Alarcos",
+      "qid": "Q2830654",
+      "lat": 38.9528,
+      "lon": -4.0
+    },
+    "people": [
+      "Q295268",
+      "Q455739"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The Castilian king did not wait for reinforcements from León and Navarre before giving battle.",
+      "It was fought by a fortress still being built on the southern edge of the king's lands.",
+      "The Almohad caliph al-Mansur defeated Alfonso VIII of Castile, who fell back on Toledo."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Alarcos (revision 1379240366)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Alarcos?oldid=1379240366"
+      },
+      {
+        "title": "Britannica: Battle of Alarcos",
+        "url": "https://www.britannica.com/event/Battle-of-Alarcos"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Alarcos",
+      "de": "Schlacht bei Alarcos"
+    },
+    "note": "Britannica and Wikipedia give 18 July; the worklist (Wikidata) has 19 July."
+  },
+  {
+    "id": "battle-myriokephalon",
+    "qid": "Q730553",
+    "cid": "Q730553-battle",
+    "name": "Battle of Myriokephalon",
+    "year": 1176,
+    "date": "1176-09-17",
+    "kind": "battle",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Sultanate of Rum",
+    "place": {
+      "name": "Lake Beyşehir",
+      "qid": "Q369923",
+      "lat": 37.9107,
+      "lon": 31.9466
+    },
+    "people": [
+      "Q41610",
+      "Q58982"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Its name comes from the ruins of a fortress near the mountain pass.",
+      "The Turks ambushed the emperor's army as it moved through the Tzivritze Pass.",
+      "Manuel I Komnenos's defeat by the Seljuks ended Byzantine hopes of retaking inner Anatolia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Myriokephalon (revision 1384624920)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Myriokephalon?oldid=1384624920"
+      },
+      {
+        "title": "Britannica: Battle of Myriocephalon",
+        "url": "https://www.britannica.com/event/Battle-of-Myriocephalon"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Myriokephalon",
+      "de": "Schlacht bei Myriokephalon"
+    }
+  },
+  {
+    "id": "siege-weinsberg",
+    "qid": "Q2390461",
+    "cid": "Q2390461-siege",
+    "name": "Siege of Weinsberg",
+    "year": 1140,
+    "date": "1140-12-21",
+    "kind": "siege",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Weinsberg",
+      "qid": "Q1584",
+      "lat": 49.155,
+      "lon": 9.283
+    },
+    "people": [
+      "Q157133",
+      "Q68012"
+    ],
+    "themes": [
+      "war",
+      "society"
+    ],
+    "facts": [
+      "The castle ruins are still called Weibertreu, 'wifely loyalty'.",
+      "The king let the women leave with whatever they could carry, so they carried out their husbands.",
+      "Conrad III besieged a castle of the Welfs, his rivals for the German crown."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Weinsberg (revision 1378723229)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Weinsberg?oldid=1378723229"
+      },
+      {
+        "title": "Grimm, German Legends no. 493: The Women of Weinsberg (University of Pittsburgh)",
+        "url": "https://sites.pitt.edu/~dash/legend493.html"
+      }
+    ],
+    "names": {
+      "fr": "siège de Weinsberg",
+      "de": "Burgruine Weibertreu"
+    },
+    "note": "Wikipedia gives 21 December 1140 for the surrender."
+  },
+  {
+    "id": "battle-tinchebray",
+    "qid": "Q1587893",
+    "cid": "Q1587893-battle",
+    "name": "Battle of Tinchebray",
+    "year": 1106,
+    "date": "1106-09-28",
+    "kind": "battle",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Tinchebray",
+      "qid": "Q1115228",
+      "lat": 48.7653,
+      "lon": -0.7278
+    },
+    "people": [
+      "Q101384",
+      "Q220994"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "It lasted about an hour, and the victor had most of his knights fight on foot.",
+      "Edgar Ætheling, the last male of the old English royal line, was among the prisoners.",
+      "Henry I of England defeated his elder brother Robert Curthose and kept him prisoner for the rest of his life."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Tinchebray (revision 1370275484)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Tinchebray?oldid=1370275484"
+      },
+      {
+        "title": "History of War: Battle of Tinchebrai, 28 September 1106",
+        "url": "https://www.historyofwar.org/articles/battles_tinchebrai.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Tinchebray",
+      "de": "Schlacht bei Tinchebray"
+    }
+  },
+  {
+    "id": "battle-lincoln-1141",
+    "qid": "Q288345",
+    "cid": "Q288345-battle",
+    "name": "Battle of Lincoln",
+    "year": 1141,
+    "date": "1141-02-02",
+    "kind": "battle",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Lincoln",
+      "qid": "Q180057",
+      "lat": 53.235,
+      "lon": -0.555
+    },
+    "people": [
+      "Q60849",
+      "Q462997"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Welsh troops fought for the attackers and were routed on one flank.",
+      "Most of the king's earls fled at the first charge, leaving him surrounded.",
+      "King Stephen was captured by forces loyal to Empress Matilda, who briefly ruled in his place."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Lincoln (1141) (revision 1386003552)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Lincoln_(1141)?oldid=1386003552"
+      },
+      {
+        "title": "History of War: Battle of Lincoln, 2 February 1141",
+        "url": "https://www.historyofwar.org/articles/battles_lincoln1141.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Lincoln",
+      "de": "Schlacht von Lincoln"
+    }
+  },
+  {
+    "id": "battle-sao-mamede",
+    "qid": "Q2733432",
+    "cid": "Q2733432-battle",
+    "name": "Battle of São Mamede",
+    "year": 1128,
+    "date": "1128-06-24",
+    "kind": "battle",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "County of Portugal",
+    "place": {
+      "name": "Guimarães",
+      "qid": "Q170903",
+      "lat": 41.445,
+      "lon": -8.2908
+    },
+    "people": [
+      "Q587697",
+      "Q237987",
+      "Q3327207"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The young victor's opponent was his own mother.",
+      "It was fought near Guimarães, often called the cradle of Portugal.",
+      "Afonso Henriques defeated Theresa and her Galician ally Fernão Peres de Trava and took control of the County of Portugal."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of São Mamede (revision 1383733645)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_S%C3%A3o_Mamede?oldid=1383733645"
+      },
+      {
+        "title": "Paço dos Duques de Bragança: Teresa of León",
+        "url": "https://pacodosduques.gov.pt/monumentos/castelo-de-guimaraes/historia/teresa-de-leao/?lang=en"
+      }
+    ],
+    "names": {
+      "fr": "bataille de São Mamede",
+      "de": "Schlacht von São Mamede"
+    }
+  },
+  {
+    "id": "battle-standard",
+    "qid": "Q1852373",
+    "cid": "Q1852373-battle",
+    "name": "Battle of the Standard",
+    "year": 1138,
+    "date": "1138-08-22",
+    "kind": "battle",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Northallerton",
+      "qid": "Q920381",
+      "lat": 54.3667,
+      "lon": -1.45
+    },
+    "people": [
+      "Q216787"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "The English rallied round a ship's mast on a cart, hung with the banners of York, Beverley and Ripon.",
+      "The Archbishop of York raised the army, preaching that resisting the invaders was God's work.",
+      "Yorkshire levies beat King David I of Scotland near Northallerton, though David still won most of the land he wanted."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the Standard (revision 1375997614)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Standard?oldid=1375997614"
+      },
+      {
+        "title": "Historic England: Battle of Northallerton (the Standard)",
+        "url": "https://historicengland.org.uk/content/docs/listing/battlefields/northallerton"
+      }
+    ],
+    "names": {
+      "fr": "bataille de l'Étendard",
+      "de": "Standartenschlacht"
+    }
+  },
+  {
+    "id": "great-revolt-against-henry-ii",
+    "qid": "Q2345927",
+    "cid": "Q2345927-war",
+    "name": "Great Revolt against Henry II",
+    "year": 1173,
+    "date": "1173-04",
+    "kind": "revolt",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Angevin Empire",
+    "end": "1174-09-30",
+    "place": {
+      "name": "Chinon",
+      "qid": "Q194138",
+      "lat": 47.1667,
+      "lon": 0.2422
+    },
+    "people": [
+      "Q102140",
+      "Q178525",
+      "Q235238"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The French king, the queen's former husband, encouraged it.",
+      "The eldest son, crowned in his father's lifetime but given no lands, asked for England or Normandy and was refused.",
+      "Three of Henry II's sons and his wife Eleanor of Aquitaine rose against him and failed."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Revolt of 1173–1174 (revision 1387026780)",
+        "url": "https://en.wikipedia.org/wiki/Revolt_of_1173%E2%80%931174?oldid=1387026780"
+      },
+      {
+        "title": "Oak National Academy: Eleanor and the Great Revolt",
+        "url": "https://www.thenational.academy/teachers/programmes/history-secondary-ks3-l/units/what-can-the-life-of-eleanor-of-aquitaine-tell-us-about-who-held-power-in-the-mi/lessons/eleanor-and-the-great-revolt-6cv3gc"
+      }
+    ],
+    "names": {
+      "fr": "révolte de 1173-1174",
+      "de": "Revolte von 1173–1174"
+    },
+    "note": "Place set to Chinon, Henry II's stronghold, as the revolt had no single site. Name avoids the years in the article title."
+  },
+  {
+    "id": "battle-gisors",
+    "qid": "Q2236918",
+    "cid": "Q2236918-battle",
+    "name": "Battle of Gisors",
+    "year": 1198,
+    "date": "1198-09-27",
+    "kind": "battle",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Courcelles-lès-Gisors",
+      "qid": "Q1095275",
+      "lat": 49.2617,
+      "lon": 1.7436
+    },
+    "people": [
+      "Q42305",
+      "Q34428"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The losing king fell into the river when a bridge broke under his fleeing knights, and had to be pulled out.",
+      "The winner is said to have used 'Dieu et mon droit' as his password that day.",
+      "Richard the Lionheart routed Philip Augustus's army on the Norman border."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Gisors (revision 1382574485)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Gisors?oldid=1382574485"
+      },
+      {
+        "title": "De Re Militari: The Battle of Gisors, according to Roger of Hoveden",
+        "url": "https://deremilitari.org/?p=1729"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Courcelles-lès-Gisors",
+      "de": "Schlacht bei Gisors"
+    }
+  },
+  {
+    "id": "fall-edessa",
+    "qid": "Q2083368",
+    "cid": "Q2083368-siege",
+    "name": "Fall of Edessa",
+    "year": 1144,
+    "date": "1144-11-28",
+    "kind": "siege",
+    "region": "Mesopotamia",
+    "country": "Turkey",
+    "realm": "County of Edessa",
+    "end": "1144-12-24",
+    "place": {
+      "name": "Edessa",
+      "qid": "Q1190403",
+      "lat": 37.15,
+      "lon": 38.8
+    },
+    "people": [
+      "Q189550",
+      "Q55503"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The count had marched out with almost his whole army, leaving the city weakly held.",
+      "It was the capital of the first crusader state, and the first to fall.",
+      "Its capture by Zengi of Mosul and Aleppo set off the Second Crusade."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Edessa (1144) (revision 1371517961)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Edessa_(1144)?oldid=1371517961"
+      },
+      {
+        "title": "Britannica: Siege of Edessa",
+        "url": "https://www.britannica.com/event/Siege-of-Edessa"
+      }
+    ],
+    "names": {
+      "fr": "siège d'Édesse"
+    }
+  },
+  {
+    "id": "battle-dorylaeum-1147",
+    "qid": "Q1678637",
+    "cid": "Q1678637-battle",
+    "name": "Battle of Dorylaeum",
+    "year": 1147,
+    "date": "1147-10-25",
+    "kind": "battle",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Sultanate of Rum",
+    "place": {
+      "name": "Dorylaeum",
+      "qid": "Q1250866",
+      "lat": 39.7833,
+      "lon": 30.5167
+    },
+    "people": [
+      "Q157133",
+      "Q58810"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Short of food and water on a barren plateau, the army decided to turn back, and the retreat became a rout.",
+      "A Syriac chronicle said the Turks took gold and silver like pebbles.",
+      "Conrad III's German crusaders were cut to pieces by the Seljuks, and the king himself was wounded by arrows."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Dorylaeum (1147) (revision 1385219793)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Dorylaeum_(1147)?oldid=1385219793"
+      },
+      {
+        "title": "Lumen Learning, World History: The Second Crusade",
+        "url": "https://courses.lumenlearning.com/suny-hccc-worldhistory/chapter/the-second-crusade/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Dorylée",
+      "de": "Schlacht von Doryläum"
+    }
+  },
+  {
+    "id": "battle-bremule",
+    "qid": "Q1516439",
+    "cid": "Q1516439-battle",
+    "name": "Battle of Brémule",
+    "year": 1119,
+    "date": "1119-08-20",
+    "kind": "battle",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Gaillardbois-Cressenville",
+      "qid": "Q624439",
+      "lat": 49.3433,
+      "lon": 1.4058
+    },
+    "people": [
+      "Q101384",
+      "Q165883"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Only a handful of knights were killed; the winners grew rich on ransoms instead.",
+      "A knight grabbed the French king's reins and cried that the king was taken; he answered that a king is never taken, even at chess.",
+      "Henry I of England beat Louis VI of France in the Vexin."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Brémule (revision 1381806449)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Br%C3%A9mule?oldid=1381806449"
+      },
+      {
+        "title": "De Re Militari: Orderic Vitalis, Battle of Bremule (1119)",
+        "url": "https://deremilitari.org/2013/02/orderic-vitalis-battle-of-bremule-1119/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Brémule",
+      "de": "Schlacht von Brémule"
+    },
+    "note": "Orderic Vitalis says three knights died."
+  },
+  {
+    "id": "battle-harran",
+    "qid": "Q1500314",
+    "cid": "Q1500314-battle",
+    "name": "Battle of Harran",
+    "year": 1104,
+    "date": "1104-05-07",
+    "kind": "battle",
+    "region": "Mesopotamia",
+    "country": "Turkey",
+    "realm": "County of Edessa",
+    "place": {
+      "name": "Harran",
+      "qid": "Q199547",
+      "lat": 36.8667,
+      "lon": 39.0333
+    },
+    "people": [
+      "Q51718",
+      "Q220806",
+      "Q51720"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The Turks drew the crusaders on with a feigned retreat lasting days.",
+      "The Count of Edessa and his cousin Joscelin were captured and held for years.",
+      "It was the first major defeat of the new crusader states, and Antioch lost lands it had won."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Harran (revision 1379175483)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Harran?oldid=1379175483"
+      },
+      {
+        "title": "Britannica: Battle of Harran",
+        "url": "https://www.britannica.com/event/Battle-of-Harran-1104"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Harran",
+      "de": "Schlacht von Harran"
+    }
+  },
+  {
+    "id": "venetian-crusade",
+    "qid": "Q16830128",
+    "cid": "Q16830128-war",
+    "name": "Venetian Crusade",
+    "year": 1122,
+    "date": "1122-08",
+    "kind": "war",
+    "region": "Holy Land",
+    "country": "Lebanon",
+    "realm": "Kingdom of Jerusalem",
+    "end": "1124",
+    "place": {
+      "name": "Tyre",
+      "qid": "Q82070",
+      "lat": 33.2705,
+      "lon": 35.2038
+    },
+    "people": [
+      "Q51718"
+    ],
+    "themes": [
+      "war",
+      "trade"
+    ],
+    "facts": [
+      "On the way out, the fleet raided Byzantine islands to force the empire to restore Venice's trading rights.",
+      "It destroyed an Egyptian fleet that had been blockading Jaffa.",
+      "Venice's ships helped the Kingdom of Jerusalem take Tyre, and won a third of the city."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Venetian Crusade (revision 1384821086)",
+        "url": "https://en.wikipedia.org/wiki/Venetian_Crusade?oldid=1384821086"
+      },
+      {
+        "title": "Medievalists.net: The Venetian Crusade of 1122-1124",
+        "url": "https://www.medievalists.net/2011/07/the-venetian-crusade-of-1122-1124/"
+      }
+    ],
+    "names": {
+      "fr": "croisade des Vénitiens",
+      "de": "Venezianischer Kreuzzug"
+    },
+    "note": "Place set to Tyre, the crusade's prize. Baldwin II was a captive for much of it."
+  },
+  {
+    "id": "battle-crug-mawr",
+    "qid": "Q3636411",
+    "cid": "Q3636411-battle",
+    "name": "Battle of Crug Mawr",
+    "year": 1136,
+    "date": "1136-10",
+    "kind": "battle",
+    "region": "Wales",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Gwynedd",
+    "place": {
+      "name": "Cardigan",
+      "qid": "Q779813",
+      "lat": 52.096,
+      "lon": -4.621
+    },
+    "people": [
+      "Q2618807"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "It followed the ambush and killing of the Norman lord of Ceredigion earlier that year.",
+      "It was probably fought on a hill now called Banc-y-Warren.",
+      "Owain Gwynedd and his brother routed the Normans near Cardigan, setting back their advance in west Wales."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Crug Mawr (revision 1384158232)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Crug_Mawr?oldid=1384158232"
+      },
+      {
+        "title": "Historic UK: The Battle of Crug Mawr",
+        "url": "https://www.historic-uk.com/HistoryUK/HistoryofWales/The-Battle-of-Crug-Mawr"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Crug Mawr",
+      "de": "Schlacht von Crug Mawr"
+    },
+    "note": "Sources give September or October; Wikipedia's infobox has 10 October."
+  },
+  {
+    "id": "battle-field-blood",
+    "qid": "Q622184",
+    "cid": "Q622184-battle",
+    "name": "Battle of the Field of Blood",
+    "year": 1119,
+    "date": "1119-06-28",
+    "kind": "battle",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "Principality of Antioch",
+    "place": {
+      "name": "Sarmada",
+      "qid": "Q7424272",
+      "lat": 36.1789,
+      "lon": 36.7194
+    },
+    "people": [
+      "Q550310",
+      "Q165936"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The Patriarch of Antioch urged the regent to wait for help from Jerusalem and Tripoli; he did not.",
+      "The regent was killed and his army annihilated, giving the battle its Latin name, Ager Sanguinis.",
+      "Ilghazi of Mardin destroyed the army of Roger of Salerno, regent of Antioch."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the Field of Blood (revision 1383000602)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Field_of_Blood?oldid=1383000602"
+      },
+      {
+        "title": "Weapons and Warfare: The Battle of Ager Sanguinis, 1119",
+        "url": "https://weaponsandwarfare.com/?p=23548"
+      }
+    ],
+    "names": {
+      "fr": "Bataille du Champ du Sang",
+      "de": "Schlacht von Ager Sanguinis"
+    }
+  },
+  {
+    "id": "german-crusade-henry-vi",
+    "qid": "Q646409",
+    "cid": "Q646409-war",
+    "name": "German Crusade of Henry VI",
+    "year": 1197,
+    "date": "1197-09-22",
+    "kind": "war",
+    "region": "Holy Land",
+    "country": "Lebanon",
+    "realm": "Kingdom of Jerusalem",
+    "end": "1198",
+    "place": {
+      "name": "Beirut",
+      "qid": "Q3820",
+      "lat": 33.8869,
+      "lon": 35.5131
+    },
+    "people": [
+      "Q150953"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "It was meant to finish what the emperor's father had begun before he drowned on the way.",
+      "The emperor died at Messina before he could sail, and many princes hurried home to fight over the throne.",
+      "Those who stayed took Sidon and Beirut back from the Muslims."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Crusade of 1197 (revision 1383830754)",
+        "url": "https://en.wikipedia.org/wiki/Crusade_of_1197?oldid=1383830754"
+      },
+      {
+        "title": "World History Encyclopedia: German Crusade 1197-8 CE",
+        "url": "https://www.worldhistory.org/German_Crusade_1197-8_CE/"
+      }
+    ],
+    "names": {
+      "fr": "croisade de 1197",
+      "de": "Kreuzzug Heinrichs VI."
+    },
+    "note": "Place set to Beirut, its main gain."
+  },
+  {
+    "id": "battle-inab",
+    "qid": "Q1328380",
+    "cid": "Q1328380-battle",
+    "name": "Battle of Inab",
+    "year": 1149,
+    "date": "1149-06-29",
+    "kind": "battle",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "Principality of Antioch",
+    "place": {
+      "name": "Inab",
+      "qid": "Q15228607",
+      "lat": 36.5181,
+      "lon": 36.9536
+    },
+    "people": [
+      "Q437271",
+      "Q312973"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The prince had refused to help relieve Edessa, so his neighbours left him to fight alone.",
+      "He fought alongside a leader of the Assassins, who died with him.",
+      "Nur ad-Din destroyed the army of Raymond of Antioch, who was killed, and his head was sent to the caliph in Baghdad."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Inab (revision 1370266011)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Inab?oldid=1370266011"
+      },
+      {
+        "title": "University of Wisconsin, A History of the Crusades: The Career of Nur-ad-Din",
+        "url": "https://search.library.wisc.edu/digital/AVOOV2XGSB6CIH8A/text/AXSOWTYSG2SUFW84"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Inab",
+      "de": "Schlacht von Inab"
+    }
+  },
+  {
+    "id": "battle-iconium",
+    "qid": "Q657913",
+    "cid": "Q657913-battle",
+    "name": "Battle of Iconium",
+    "year": 1190,
+    "date": "1190-05-18",
+    "kind": "battle",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Sultanate of Rum",
+    "place": {
+      "name": "Iconium",
+      "qid": "Q132559332",
+      "lat": 37.8667,
+      "lon": 32.4833
+    },
+    "people": [
+      "Q79789",
+      "Q504733",
+      "Q58982"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The old emperor split his army: his son stormed the city while he held off the Turkish field army.",
+      "Within weeks of this victory the emperor drowned crossing a river.",
+      "Frederick Barbarossa's crusaders took the Seljuk capital, now Konya, on their way to the Holy Land."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Iconium (1190) (revision 1382574785)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Iconium_(1190)?oldid=1382574785"
+      },
+      {
+        "title": "Ars Bellica: Battle of Iconium",
+        "url": "https://www.arsbellica.it/pagine/battaglie_in_sintesi/Iconium_eng.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Iconium",
+      "de": "Schlacht bei Iconium"
+    }
+  },
+  {
+    "id": "norman-sack-thessalonica",
+    "qid": "Q2154485",
+    "cid": "Q2154485-siege",
+    "name": "Norman sack of Thessalonica",
+    "year": 1185,
+    "date": "1185-08-24",
+    "kind": "siege",
+    "region": "Greece",
+    "country": "Greece",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Thessaloniki",
+      "qid": "Q17151",
+      "lat": 40.65,
+      "lon": 22.9
+    },
+    "people": [
+      "Q367387",
+      "Q453465"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The city's own archbishop, Eustathios, wrote the eyewitness account.",
+      "The governor had banned his men from disrupting the enemy's siege works.",
+      "Normans from the Kingdom of Sicily broke through the eastern wall and massacred the people of the empire's second city."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sack of Thessalonica (1185) (revision 1382211868)",
+        "url": "https://en.wikipedia.org/wiki/Sack_of_Thessalonica_(1185)?oldid=1382211868"
+      },
+      {
+        "title": "Britannica: Eustathius of Thessalonica",
+        "url": "https://www.britannica.com/biography/Eustathius-of-Thessalonica"
+      }
+    ],
+    "names": {
+      "fr": "siège de Thessalonique"
+    },
+    "note": "Siege 9-24 August 1185."
+  },
+  {
+    "id": "rout-winchester",
+    "qid": "Q1473857",
+    "cid": "Q1473857-battle",
+    "name": "Rout of Winchester",
+    "year": 1141,
+    "date": "1141-09-14",
+    "kind": "battle",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0605,
+      "lon": -1.3125
+    },
+    "people": [
+      "Q229592",
+      "Q462997",
+      "Q150872"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The besiegers were themselves blockaded inside the city and cut off from supplies.",
+      "The army of the imprisoned king was led by his wife, also named Matilda.",
+      "Robert of Gloucester was captured and later swapped for King Stephen."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Rout of Winchester (revision 1370728970)",
+        "url": "https://en.wikipedia.org/wiki/Rout_of_Winchester?oldid=1370728970"
+      },
+      {
+        "title": "History of War: Rout of Winchester, 14 September 1141",
+        "url": "https://www.historyofwar.org/articles/battles_winchester.html"
+      }
+    ],
+    "names": {
+      "fr": "déroute de Winchester",
+      "de": "Schlacht von Winchester"
+    }
+  },
+  {
+    "id": "uprising-asen-and-peter",
+    "qid": "Q196176",
+    "cid": "Q196176-revolt",
+    "name": "Uprising of Asen and Peter",
+    "year": 1185,
+    "date": "1185-10-26",
+    "kind": "revolt",
+    "region": "Bulgaria",
+    "country": "Bulgaria",
+    "realm": "Byzantine Empire",
+    "end": "1187",
+    "place": {
+      "name": "Veliko Tarnovo",
+      "qid": "Q173474",
+      "lat": 43.0812,
+      "lon": 25.6292
+    },
+    "people": [
+      "Q748091",
+      "Q905368",
+      "Q37135"
+    ],
+    "themes": [
+      "war",
+      "society"
+    ],
+    "facts": [
+      "It was sparked by a tax the emperor raised to pay for his wedding.",
+      "The brothers said Saint Demetrius had abandoned the Byzantines, and began on his feast day.",
+      "Bulgarians and Vlachs rose against Byzantium and created the Second Bulgarian Empire."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Uprising of Asen and Peter (revision 1370941695)",
+        "url": "https://en.wikipedia.org/wiki/Uprising_of_Asen_and_Peter?oldid=1370941695"
+      },
+      {
+        "title": "Britannica: Bulgaria, the second Bulgarian empire",
+        "url": "https://www.britannica.com/place/Bulgaria/The-second-Bulgarian-empire"
+      }
+    ],
+    "note": "Place set to Tarnovo, where the brothers began the revolt."
+  },
+  {
+    "id": "battle-sirmium",
+    "qid": "Q172368",
+    "cid": "Q172368-battle",
+    "name": "Battle of Sirmium",
+    "year": 1167,
+    "date": "1167-07-08",
+    "kind": "battle",
+    "region": "Serbia",
+    "country": "Serbia",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Sirmium",
+      "qid": "Q833060",
+      "lat": 44.9661,
+      "lon": 19.6106
+    },
+    "people": [
+      "Q61586",
+      "Q41610"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The emperor was too ill to lead, so he sent his nephew with orders to force a battle.",
+      "Varangians, Turks, Cumans, Lombard lancers and Serbian infantry fought on the winning side.",
+      "The Byzantines crushed the Hungarians, who sued for peace and gave up the western Balkans."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Sirmium (revision 1381453995)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sirmium?oldid=1381453995"
+      },
+      {
+        "title": "War History: The Battle of Sirmium, July 8, 1167",
+        "url": "https://warhistory.org/2018/07/04/the-battle-of-sirmium-july-81167/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Sirmium",
+      "de": "Schlacht bei Sirmium"
+    }
+  },
+  {
+    "id": "battle-beroia",
+    "qid": "Q153702",
+    "cid": "Q153702-battle",
+    "name": "Battle of Beroia",
+    "year": 1122,
+    "date": "1122",
+    "kind": "battle",
+    "circa": true,
+    "slack": 1,
+    "region": "Bulgaria",
+    "country": "Bulgaria",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Stara Zagora",
+      "qid": "Q170415",
+      "lat": 42.4333,
+      "lon": 25.65
+    },
+    "people": [
+      "Q41628"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The emperor first offered the enemy chiefs gifts and a generous treaty, then attacked while they relaxed.",
+      "The defenders fought from behind a ring of wagons.",
+      "John II Komnenos's victory meant the end of the Pechenegs as an independent people."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Beroia (revision 1370434128)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Beroia?oldid=1370434128"
+      },
+      {
+        "title": "Medievalists.net: The Battle of Beroia, a Byzantine 'Face of Battle'",
+        "url": "https://www.medievalists.net/2013/01/the-battle-of-beroia-a-byzantine-face-of-battle/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Beroia"
+    },
+    "note": "Some scholars argue for 1123; commonly dated 1122."
+  },
+  {
+    "id": "battle-azaz",
+    "qid": "Q55504",
+    "cid": "Q55504-battle",
+    "name": "Battle of Azaz",
+    "year": 1125,
+    "date": "1125-06-11",
+    "kind": "battle",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "County of Edessa",
+    "place": {
+      "name": "Azaz",
+      "qid": "Q277674",
+      "lat": 36.1789,
+      "lon": 36.7195
+    },
+    "people": [
+      "Q51718"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "It came soon after the crusaders had failed to take Aleppo.",
+      "One chronicler says the beaten army was chased all the way to Aleppo.",
+      "Baldwin II of Jerusalem broke the Seljuk siege of a town north of Aleppo."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Azaz (1125) (revision 1370432799)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Azaz_(1125)?oldid=1370432799"
+      },
+      {
+        "title": "Military History Now: The Battle of Azaz, how an 1125 clash reveals tactics East and West",
+        "url": "https://militaryhistorynow.com/2025/04/07/the-battle-of-azaz-how-an-1125-clash-reveals-the-difference-in-tactics-between-east-and-west/"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Azâz",
+      "de": "Schlacht von Azaz"
+    },
+    "note": "One authority gives 13 June."
+  },
+  {
+    "id": "siege-tripoli",
+    "qid": "Q1723525",
+    "cid": "Q1723525-siege",
+    "name": "Siege of Tripoli",
+    "year": 1102,
+    "date": "1102",
+    "kind": "siege",
+    "region": "Lebanon",
+    "country": "Lebanon",
+    "realm": "County of Tripoli",
+    "end": "1109-07-12",
+    "place": {
+      "name": "Tripoli",
+      "qid": "Q168954",
+      "lat": 34.4333,
+      "lon": 35.8444
+    },
+    "people": [
+      "Q299612"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The besiegers built a castle, Mount Pilgrim, to cut the city off from the land.",
+      "The man who started it died years before the end.",
+      "Its fall created the County of Tripoli, the fourth crusader state."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Tripoli (revision 1379174937)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Tripoli?oldid=1379174937"
+      },
+      {
+        "title": "History Files: County of Tripoli",
+        "url": "https://www.historyfiles.co.uk/KingListsMiddEast/CanaanTripoli.htm"
+      }
+    ],
+    "names": {
+      "fr": "siège de Tripoli",
+      "de": "Schlacht von Tripolis"
+    },
+    "note": "Siege dated from its start (1102), like the other sieges; the city fell on 12 July 1109."
+  },
+  {
+    "id": "battle-harim",
+    "qid": "Q2034912",
+    "cid": "Q2034912-battle",
+    "name": "Battle of Harim",
+    "year": 1164,
+    "date": "1164-08-12",
+    "kind": "battle",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "Principality of Antioch",
+    "place": {
+      "name": "Harem",
+      "qid": "Q771907",
+      "lat": 36.2,
+      "lon": 36.5167
+    },
+    "people": [
+      "Q312973",
+      "Q349062",
+      "Q354389"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The relieving army chased a retreating enemy and ran into a trap.",
+      "The prince of Antioch, the count of Tripoli and a Byzantine governor were all taken prisoner.",
+      "Nur ad-Din crushed the northern crusader states, then took the castle he had been besieging."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Harim (revision 1375986803)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Harim?oldid=1375986803"
+      },
+      {
+        "title": "De Re Militari: Letter from Aymeric, Patriarch of Antioch, to Louis VII (1164)",
+        "url": "https://deremilitari.org/?p=640"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Harim",
+      "de": "Schlacht von Artah"
+    }
+  },
+  {
+    "id": "battle-horns-hama",
+    "qid": "Q22935722",
+    "cid": "Q22935722-battle",
+    "name": "Battle of the Horns of Hama",
+    "year": 1175,
+    "date": "1175-04-13",
+    "kind": "battle",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "Ayyubid Sultanate",
+    "place": {
+      "name": "Hama",
+      "qid": "Q173545",
+      "lat": 35.135,
+      "lon": 36.75
+    },
+    "people": [
+      "Q8581"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "It was nearly bloodless: the enemy broke at the sight of reinforcements arriving from Egypt.",
+      "The winner held a defensive position on two hills.",
+      "Saladin beat the Zengid armies of Aleppo and Mosul and became master of Damascus and most of Syria."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the Horns of Hama (revision 1370600238)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Horns_of_Hama?oldid=1370600238"
+      },
+      {
+        "title": "History of War: Battle of the Horns of Hamah, 13 April 1175",
+        "url": "https://www.historyofwar.org/articles/battles_horns_hamah.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Qurûn Hamâ"
+    }
+  },
+  {
+    "id": "battle-mount-cadmus",
+    "qid": "Q4871798",
+    "cid": "Q4871798-battle",
+    "name": "Battle of Mount Cadmus",
+    "year": 1148,
+    "date": "1148-01-06",
+    "kind": "battle",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Sultanate of Rum",
+    "place": {
+      "name": "Honaz",
+      "qid": "Q1023136",
+      "lat": 37.7583,
+      "lon": 29.2694
+    },
+    "people": [
+      "Q134259"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The vanguard pushed on past the planned camp, leaving the rest of the army exposed in a mountain pass.",
+      "The French king is said to have escaped by standing alone against his attackers.",
+      "Louis VII's crusading army was mauled by the Seljuks near Laodicea."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Mount Cadmus (revision 1386260094)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Mount_Cadmus?oldid=1386260094"
+      },
+      {
+        "title": "University of Wisconsin, A History of the Crusades: The Second Crusade",
+        "url": "https://search.library.wisc.edu/digital/AVOOV2XGSB6CIH8A/text/APLQLWJTABU7LM8G"
+      }
+    ],
+    "names": {
+      "fr": "bataille du mont Cadmos"
+    },
+    "note": "Place set to Honaz (ancient Chonae), approximate."
+  },
+  {
+    "id": "battle-ucles",
+    "qid": "Q2459925",
+    "cid": "Q2459925-battle",
+    "name": "Battle of Uclés",
+    "year": 1108,
+    "date": "1108-05-29",
+    "kind": "battle",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of León",
+    "place": {
+      "name": "Uclés",
+      "qid": "Q959012",
+      "lat": 39.9833,
+      "lon": -2.85
+    },
+    "people": [
+      "Q235080",
+      "Q4705507"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Seven counts died in the fighting or were beheaded afterwards.",
+      "The king's only son and heir was murdered by villagers as he fled.",
+      "The Almoravids beat the army of Alfonso VI of León and Castile south of the Tagus, but could not take Toledo."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Uclés (1108) (revision 1370591911)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Ucl%C3%A9s_(1108)?oldid=1370591911"
+      },
+      {
+        "title": "Britannica: Alfonso VI",
+        "url": "https://www.britannica.com/biography/Alfonso-VI"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Uclès"
+    }
+  },
+  {
+    "id": "siege-oxford",
+    "qid": "Q60543909",
+    "cid": "Q60543909-siege",
+    "name": "Siege of Oxford",
+    "year": 1142,
+    "date": "1142-09",
+    "kind": "siege",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "end": "1142-12",
+    "place": {
+      "name": "Oxford",
+      "qid": "Q34217",
+      "lat": 51.7519,
+      "lon": -1.2578
+    },
+    "people": [
+      "Q60849",
+      "Q150872"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "After nearly three months the garrison was cold and starving.",
+      "She escaped at night across the frozen Thames, dressed in white against the snow.",
+      "King Stephen came close to capturing Empress Matilda in her castle."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Oxford (1142) (revision 1366176817)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Oxford_(1142)?oldid=1366176817"
+      },
+      {
+        "title": "Museum of Oxford: Empress Matilda, Lady of the English",
+        "url": "https://museumofoxford.org/empress-matilda-lady-of-the-english/"
+      }
+    ],
+    "names": {
+      "fr": "siège d'Oxford"
+    }
+  },
+  {
+    "id": "siege-silves",
+    "qid": "Q65166689",
+    "cid": "Q65166689-siege",
+    "name": "Siege of Silves",
+    "year": 1189,
+    "date": "1189-07-21",
+    "kind": "siege",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "Almohad Caliphate",
+    "end": "1189-09-03",
+    "place": {
+      "name": "Silves",
+      "qid": "Q749180",
+      "lat": 37.1833,
+      "lon": -8.4333
+    },
+    "people": [
+      "Q1058544"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "Miners and counter-miners fought underground, possibly with Greek fire.",
+      "A fleet of northern crusaders on their way to Acre stopped to help.",
+      "Sancho I of Portugal took the Almohad city in the Algarve, but lost it again two years later."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Silves (1189) (revision 1384380661)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Silves_(1189)?oldid=1384380661"
+      },
+      {
+        "title": "Medievalists.net: The Conquest of Silves, a contemporary narrative",
+        "url": "https://www.medievalists.net/2009/03/the-conquest-of-silves-a-contemporary-narrative/"
+      }
+    ],
+    "names": {
+      "fr": "siège de Silves"
+    }
+  },
+  {
+    "id": "siege-tortosa",
+    "qid": "Q18008727",
+    "cid": "Q18008727-siege",
+    "name": "Siege of Tortosa",
+    "year": 1148,
+    "date": "1148-07-01",
+    "kind": "siege",
+    "region": "Catalonia",
+    "country": "Spain",
+    "realm": "Almoravid dynasty",
+    "end": "1148-12-30",
+    "place": {
+      "name": "Tortosa",
+      "qid": "Q12812",
+      "lat": 40.8125,
+      "lon": 0.5216
+    },
+    "people": [
+      "Q319439"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "Its besiegers were called pilgrims, like crusaders heading to the Holy Land.",
+      "Genoa joined in under an agreement made after a raid on the Almoravids.",
+      "The Count of Barcelona took the city on the Ebro after a long siege, and let its people stay."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Tortosa (1148) (revision 1370745889)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Tortosa_(1148)?oldid=1370745889"
+      },
+      {
+        "title": "Recerques: the conquest of Tortosa (RACO)",
+        "url": "https://raco.cat/index.php/Recerques/article/download/326117/416656/466239"
+      }
+    ],
+    "names": {
+      "fr": "siège de Tortose"
+    }
+  },
+  {
+    "id": "battle-fraga",
+    "qid": "Q1369629",
+    "cid": "Q1369629-siege",
+    "name": "Battle of Fraga",
+    "year": 1134,
+    "date": "1134-07-17",
+    "kind": "battle",
+    "region": "Aragon",
+    "country": "Spain",
+    "realm": "Kingdom of Aragon",
+    "place": {
+      "name": "Fraga",
+      "qid": "Q904212",
+      "lat": 41.5207,
+      "lon": 0.3516
+    },
+    "people": [
+      "Q81833"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "An Almoravid army came to relieve the besieged town.",
+      "The Viscount of Béarn died on the losing side.",
+      "The defeated king, Alfonso the Battler, died weeks later."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Fraga (revision 1375243579)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Fraga?oldid=1375243579"
+      },
+      {
+        "title": "Britannica: Alfonso I",
+        "url": "https://www.britannica.com/EBchecked/topic/14641/Alfonso-I"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Fraga",
+      "de": "Schlacht von Fraga"
+    }
+  },
+  {
+    "id": "battle-alnwick-1174",
+    "qid": "Q4870275",
+    "cid": "Q4870275-battle",
+    "name": "Battle of Alnwick",
+    "year": 1174,
+    "date": "1174-07-13",
+    "kind": "battle",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Alnwick",
+      "qid": "Q1002826",
+      "lat": 55.4167,
+      "lon": -1.7172
+    },
+    "people": [
+      "Q312594",
+      "Q2053636"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The English riders got lost in thick fog and stumbled on the Scottish camp at dawn.",
+      "The captive was taken to Falaise in Normandy and forced to accept the English king as his overlord.",
+      "William the Lion of Scotland was captured by a small English force."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Alnwick (1174) (revision 1370106433)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Alnwick_(1174)?oldid=1370106433"
+      },
+      {
+        "title": "Co-Curate (Newcastle University): Battle of Alnwick, 1174",
+        "url": "https://co-curate.ncl.ac.uk/battle-of-alnwick-1174"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Alnwick"
+    }
+  },
+  {
+    "id": "battle-monte-porzio",
+    "qid": "Q1138687",
+    "cid": "Q1138687-battle",
+    "name": "Battle of Monte Porzio",
+    "year": 1167,
+    "date": "1167-05-29",
+    "kind": "battle",
+    "region": "Lazio",
+    "country": "Italy",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Monte Porzio Catone",
+      "qid": "Q242965",
+      "lat": 41.818,
+      "lon": 12.7165
+    },
+    "people": [
+      "Q55619",
+      "Q79789"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "One historian called it the Cannae of the Middle Ages.",
+      "Two archbishops led the imperial troops, which were heavily outnumbered.",
+      "Frederick Barbarossa's forces destroyed the army of the Commune of Rome near Tusculum."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Monte Porzio (revision 1383968741)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Monte_Porzio?oldid=1383968741"
+      },
+      {
+        "title": "De Re Militari: The Battle of Tusculum, 1167",
+        "url": "https://www.deremilitari.org/RESOURCES/SOURCES/tusculum.htm"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Tusculum",
+      "de": "Schlacht von Tusculum"
+    }
+  },
+  {
+    "id": "sack-kyiv",
+    "qid": "Q4110452",
+    "cid": "Q4110452-siege",
+    "name": "Sack of Kyiv",
+    "year": 1169,
+    "date": "1169-03-08",
+    "kind": "siege",
+    "region": "Kyiv",
+    "country": "Ukraine",
+    "realm": "Kievan Rus'",
+    "end": "1169-03-12",
+    "place": {
+      "name": "Kyiv",
+      "qid": "Q1899",
+      "lat": 50.45,
+      "lon": 30.5236
+    },
+    "people": [
+      "Q315191",
+      "Q497573"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Eleven princes joined the coalition.",
+      "It was part of a feud between rival branches of the same princely clan.",
+      "Andrey Bogolyubsky of Vladimir-Suzdal had the capital of Rus' sacked, and its prince Mstislav was driven out."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sack of Kiev (1169) (revision 1370729582)",
+        "url": "https://en.wikipedia.org/wiki/Sack_of_Kiev_(1169)?oldid=1370729582"
+      },
+      {
+        "title": "Britannica: Andrew I (Andrey Bogolyubsky)",
+        "url": "https://www.britannica.com/EBchecked/topic/23966/Andrew-I"
+      }
+    ],
+    "names": {
+      "fr": "pillage de Kiev"
+    }
+  },
+  {
+    "id": "battle-freteval",
+    "qid": "Q30742731",
+    "cid": "Q30742731-battle",
+    "name": "Battle of Fréteval",
+    "year": 1194,
+    "date": "1194-07-03",
+    "kind": "battle",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Fréteval",
+      "qid": "Q681308",
+      "lat": 47.8908,
+      "lon": 1.2056
+    },
+    "people": [
+      "Q42305",
+      "Q34428"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The loser fled but left his archives behind.",
+      "Afterwards the French kings kept their records in Paris instead of carrying them on campaign.",
+      "Richard the Lionheart ambushed Philip Augustus's army in the Loire valley."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Fréteval (revision 1382574454)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Fr%C3%A9teval?oldid=1382574454"
+      },
+      {
+        "title": "Britannica: Battle of Fréteval",
+        "url": "https://www.britannica.com/topic/battle-of-Freteval"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Fréteval"
+    }
+  },
+  {
+    "id": "battle-fimreite",
+    "qid": "Q653707",
+    "cid": "Q653707-battle",
+    "name": "Battle of Fimreite",
+    "year": 1184,
+    "date": "1184-06-15",
+    "kind": "battle",
+    "region": "Norway",
+    "country": "Norway",
+    "realm": "Kingdom of Norway",
+    "place": {
+      "name": "Fimreite, Sogndal",
+      "qid": "Q4354553",
+      "lat": 61.1556,
+      "lon": 6.9806
+    },
+    "people": [
+      "Q331755",
+      "Q350213"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "It was fought at sea, in the Sognefjord.",
+      "The Church backed the king who lost.",
+      "Sverre and his Birkebeiner killed King Magnus Erlingsson and took the Norwegian throne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Fimreite (revision 1384414994)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Fimreite?oldid=1384414994"
+      },
+      {
+        "title": "Store norske leksikon: slaget ved Fimreite",
+        "url": "https://snl.no/slaget_ved_Fimreite"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Fimreite",
+      "de": "Schlacht bei Fimreite"
+    }
+  },
+  {
+    "id": "conquest-santarem",
+    "qid": "Q5162445",
+    "cid": "Q5162445-siege",
+    "name": "Conquest of Santarém",
+    "year": 1147,
+    "date": "1147-03-15",
+    "kind": "siege",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "Almoravid dynasty",
+    "place": {
+      "name": "Santarém",
+      "qid": "Q273877",
+      "lat": 39.2369,
+      "lon": -8.685
+    },
+    "people": [
+      "Q587697"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "A knight had spied on the city beforehand disguised as a merchant.",
+      "Before dawn a few knights climbed the walls with ladders and opened a gate.",
+      "Afonso Henriques took the Moorish city by surprise, months before his siege of Lisbon."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Conquest of Santarém (revision 1373059740)",
+        "url": "https://en.wikipedia.org/wiki/Conquest_of_Santar%C3%A9m?oldid=1373059740"
+      },
+      {
+        "title": "Castelo de São Jorge: King Afonso Henriques",
+        "url": "https://castelodesaojorge.pt/en/castle/national-monument/history/important-figures/king-afonso-henriques/"
+      }
+    ],
+    "names": {
+      "fr": "siège de Santarém"
+    }
+  },
+  {
+    "id": "conquest-zaragoza",
+    "qid": "Q28501135",
+    "cid": "Q28501135-siege",
+    "name": "Conquest of Zaragoza",
+    "year": 1118,
+    "date": "1118-05",
+    "kind": "siege",
+    "region": "Aragon",
+    "country": "Spain",
+    "realm": "Almoravid dynasty",
+    "end": "1118-12-18",
+    "place": {
+      "name": "Zaragoza",
+      "qid": "Q10305",
+      "lat": 41.65,
+      "lon": -0.8833
+    },
+    "people": [
+      "Q81833"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "The city had been besieged three times before by Christian kings.",
+      "French knights joined in after a church council at Toulouse proclaimed a crusade.",
+      "Alfonso the Battler of Aragon took the city from the Almoravids and made it his capital."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Conquest of Zaragoza (1118) (revision 1376138122)",
+        "url": "https://en.wikipedia.org/wiki/Conquest_of_Zaragoza_(1118)?oldid=1376138122"
+      },
+      {
+        "title": "University of Wisconsin, A History of the Crusades: The Spanish crusade",
+        "url": "https://search.library.wisc.edu/digital/ALYOXG7V45YSNF9D/text/APVEBYG6AJLAFI8R"
+      }
+    ],
+    "names": {
+      "fr": "siège de Saragosse",
+      "de": "Belagerung von Saragossa"
+    }
+  },
+  {
+    "id": "siege-crema",
+    "qid": "Q3625469",
+    "cid": "Q3625469-siege",
+    "name": "Siege of Crema",
+    "year": 1159,
+    "date": "1159-07-02",
+    "kind": "siege",
+    "region": "Lombardy",
+    "country": "Italy",
+    "realm": "Kingdom of Italy",
+    "end": "1160-01-25",
+    "place": {
+      "name": "Crema",
+      "qid": "Q42793",
+      "lat": 45.3667,
+      "lon": 9.6833
+    },
+    "people": [
+      "Q79789"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The besiegers filled the moat with earth to bring up a siege tower and rams, and both sides dug tunnels.",
+      "When it fell, the people were let go and the town was razed.",
+      "Frederick Barbarossa's capture of a Milanese ally helped lead to the Lombard League."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Crema (revision 1370740457)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Crema?oldid=1370740457"
+      },
+      {
+        "title": "War History Online: The military campaigns of Frederick Barbarossa",
+        "url": "https://www.warhistoryonline.com/medieval/frederick-barbarossa.html"
+      }
+    ],
+    "names": {
+      "fr": "siège de Crema"
+    },
+    "note": "The siege began in July and ended on 25 January of the next year."
+  },
+  {
+    "id": "third-crusade",
+    "qid": "Q51655",
+    "cid": "Q51655-war",
+    "name": "Third Crusade",
+    "year": 1189,
+    "date": "1189",
+    "kind": "war",
+    "region": "Holy Land",
+    "country": "Israel",
+    "realm": "Ayyubid Sultanate",
+    "end": "1192",
+    "place": {
+      "name": "Acre",
+      "qid": "Q126084",
+      "lat": 32.9275,
+      "lon": 35.0817
+    },
+    "people": [
+      "Q42305",
+      "Q34428",
+      "Q79789",
+      "Q8581"
+    ],
+    "themes": [
+      "war",
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "It is also called the Kings' Crusade.",
+      "The German emperor drowned crossing a river before he reached the Holy Land.",
+      "It won back Acre and Jaffa, but not Jerusalem; a truce let unarmed pilgrims visit the city.",
+      "Richard the Lionheart and Philip Augustus led it against Saladin."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Third Crusade (revision 1387897493)",
+        "url": "https://en.wikipedia.org/wiki/Third_Crusade?oldid=1387897493"
+      },
+      {
+        "title": "Britannica: Third Crusade",
+        "url": "https://www.britannica.com/event/Third-Crusade"
+      }
+    ],
+    "names": {
+      "fr": "troisième croisade",
+      "de": "Dritter Kreuzzug"
+    },
+    "note": "Place set to Acre, its main siege; the candidate had 'Near East'."
+  },
+  {
+    "id": "battle-hattin",
+    "qid": "Q233568",
+    "cid": "Q233568-battle",
+    "name": "Battle of Hattin",
+    "year": 1187,
+    "date": "1187-07-04",
+    "kind": "battle",
+    "region": "Holy Land",
+    "country": "Israel",
+    "realm": "Kingdom of Jerusalem",
+    "place": {
+      "name": "Horns of Hattin",
+      "qid": "Q1411801",
+      "lat": 32.7983,
+      "lon": 35.4596
+    },
+    "people": [
+      "Q8581",
+      "Q294192",
+      "Q316831"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "The defeated army had left a well-watered camp and was caught on a dry plain.",
+      "A relic of the True Cross was carried into battle and lost.",
+      "Saladin destroyed the army of King Guy of Jerusalem near Tiberias, and most crusader cities fell soon after."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Hattin (revision 1387107677)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Hattin?oldid=1387107677"
+      },
+      {
+        "title": "Britannica: Battle of Hattin",
+        "url": "https://www.britannica.com/event/Battle-of-Hattin"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Hattin",
+      "de": "Schlacht bei Hattin"
+    },
+    "note": "Britannica and Wikipedia give 4 July; Wikidata has 3 July, when the fighting began."
+  },
+  {
+    "id": "siege-jerusalem-1187",
+    "qid": "Q815161",
+    "cid": "Q815161-siege",
+    "name": "Saladin takes Jerusalem",
+    "year": 1187,
+    "date": "1187-09-20",
+    "kind": "siege",
+    "region": "Holy Land",
+    "country": "Israel",
+    "realm": "Kingdom of Jerusalem",
+    "end": "1187-10-02",
+    "place": {
+      "name": "Jerusalem",
+      "qid": "Q1218",
+      "lat": 31.7833,
+      "lon": 35.2167
+    },
+    "people": [
+      "Q8581",
+      "Q374385"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "Its defender had come only to fetch his family, and had sworn to stay just one day.",
+      "The city was full of refugees but had few soldiers; many inhabitants bought their freedom.",
+      "Balian of Ibelin surrendered the holy city to Saladin, prompting the Third Crusade."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Jerusalem (1187) (revision 1384264893)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1187)?oldid=1384264893"
+      },
+      {
+        "title": "World History Encyclopedia: Saladin's Conquest of Jerusalem (1187 CE)",
+        "url": "https://www.worldhistory.org/article/1553/saladins-conquest-of-jerusalem-1187-ce/"
+      }
+    ],
+    "names": {
+      "fr": "siège de Jérusalem",
+      "de": "Belagerung von Jerusalem (1187)"
+    }
+  },
+  {
+    "id": "siege-acre",
+    "qid": "Q815116",
+    "cid": "Q815116-siege",
+    "name": "Siege of Acre",
+    "year": 1189,
+    "date": "1189-08-28",
+    "kind": "siege",
+    "region": "Holy Land",
+    "country": "Israel",
+    "realm": "Ayyubid Sultanate",
+    "end": "1191-07-12",
+    "place": {
+      "name": "Acre",
+      "qid": "Q126084",
+      "lat": 32.9275,
+      "lon": 35.0817
+    },
+    "people": [
+      "Q294192",
+      "Q42305",
+      "Q34428",
+      "Q8581"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "Refused entry to Tyre by a rival, the king turned south to attack this port instead.",
+      "The besiegers were themselves surrounded by Saladin's army for most of it, and both sides were supplied by sea.",
+      "It began under Guy of Lusignan and ended in victory after the kings of England and France arrived."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Acre (1189–1191) (revision 1386292468)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Acre_(1189%E2%80%931191)?oldid=1386292468"
+      },
+      {
+        "title": "World History Encyclopedia: The Siege of Acre, 1189-91 CE",
+        "url": "https://www.worldhistory.org/article/1263/the-siege-of-acre-1189-91-ce/"
+      }
+    ],
+    "names": {
+      "fr": "siège de Saint-Jean-d'Acre",
+      "de": "Belagerung von Akkon"
+    }
+  },
+  {
+    "id": "battle-arsuf",
+    "qid": "Q940026",
+    "cid": "Q940026-battle",
+    "name": "Battle of Arsuf",
+    "year": 1191,
+    "date": "1191-09-07",
+    "kind": "battle",
+    "region": "Holy Land",
+    "country": "Israel",
+    "realm": "Ayyubid Sultanate",
+    "place": {
+      "name": "Arsuf",
+      "qid": "Q1024886",
+      "lat": 32.1944,
+      "lon": 34.8069
+    },
+    "people": [
+      "Q42305",
+      "Q8581"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The crusaders marched down the coast in tight formation under constant harassing attacks.",
+      "The Hospitallers charged before the signal, and the commander had to commit everything behind them.",
+      "Richard the Lionheart beat Saladin's larger army and secured the road to Jaffa."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Arsuf (revision 1384318320)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Arsuf?oldid=1384318320"
+      },
+      {
+        "title": "Britannica: Battle of Arsuf",
+        "url": "https://www.britannica.com/event/Battle-of-Arsuf"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Arsouf",
+      "de": "Schlacht von Arsuf"
+    }
+  },
+  {
+    "id": "battle-montgisard",
+    "qid": "Q847287",
+    "cid": "Q847287-battle",
+    "name": "Battle of Montgisard",
+    "year": 1177,
+    "date": "1177-11-25",
+    "kind": "battle",
+    "region": "Holy Land",
+    "country": "Israel",
+    "realm": "Kingdom of Jerusalem",
+    "place": {
+      "name": "Ramla",
+      "qid": "Q221447",
+      "lat": 31.86,
+      "lon": 34.92
+    },
+    "people": [
+      "Q296850",
+      "Q8581",
+      "Q316831"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The victorious king was a teenager suffering from leprosy.",
+      "The defeated commander reached Cairo with only a tenth of his army.",
+      "Baldwin IV of Jerusalem routed Saladin's Egyptian army near Ramla."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Montgisard (revision 1384698977)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Montgisard?oldid=1384698977"
+      },
+      {
+        "title": "TheCollector: How Baldwin IV stunned Saladin at the Battle of Montgisard",
+        "url": "https://www.thecollector.com/battle-montgisard-baldwin-iv-victory-saladin/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Montgisard",
+      "de": "Schlacht von Montgisard"
+    }
+  },
+  {
+    "id": "siege-damascus",
+    "qid": "Q382967",
+    "cid": "Q382967-siege",
+    "name": "Siege of Damascus",
+    "year": 1148,
+    "date": "1148-07-24",
+    "kind": "siege",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "Burid emirate of Damascus",
+    "end": "1148-07-28",
+    "place": {
+      "name": "Damascus",
+      "qid": "Q3766",
+      "lat": 33.5122,
+      "lon": 36.2983
+    },
+    "people": [
+      "Q134259",
+      "Q157133",
+      "Q146465"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The attackers struggled through dense orchards outside the walls.",
+      "Damascus had been an ally of the Kingdom of Jerusalem until shortly before.",
+      "Louis VII, Conrad III and Baldwin III gave up after a few days, and the Second Crusade fell apart."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Damascus (1148) (revision 1385665698)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Damascus_(1148)?oldid=1385665698"
+      },
+      {
+        "title": "Britannica: Siege of Damascus",
+        "url": "https://www.britannica.com/event/Battle-of-Damascus-1148"
+      }
+    ],
+    "names": {
+      "fr": "siège de Damas",
+      "de": "Belagerung von Damaskus"
+    }
+  },
+  {
+    "id": "battle-jaffa",
+    "qid": "Q2008448",
+    "cid": "Q2008448-battle",
+    "name": "Battle of Jaffa",
+    "year": 1192,
+    "date": "1192-08-05",
+    "kind": "battle",
+    "region": "Holy Land",
+    "country": "Israel",
+    "realm": "Kingdom of Jerusalem",
+    "place": {
+      "name": "Jaffa",
+      "qid": "Q180294",
+      "lat": 32.0544,
+      "lon": 34.7516
+    },
+    "people": [
+      "Q42305",
+      "Q8581"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "It was the last armed meeting of the two great commanders of the war.",
+      "It forced the sultan to negotiate, and a truce followed within weeks.",
+      "Richard the Lionheart drove Saladin's army out of the port it had nearly retaken."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Jaffa (1192) (revision 1382574507)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Jaffa_(1192)?oldid=1382574507"
+      },
+      {
+        "title": "Britannica: Battle of Jaffa",
+        "url": "https://www.britannica.com/event/Battle-of-Jaffa"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Jaffa",
+      "de": "Schlacht von Jaffa"
+    },
+    "note": "Britannica gives 5 August; Wikidata has 8 August."
+  },
+  {
+    "id": "siege-ascalon",
+    "qid": "Q677982",
+    "cid": "Q677982-siege",
+    "name": "Siege of Ascalon",
+    "year": 1153,
+    "date": "1153-01-25",
+    "kind": "siege",
+    "region": "Holy Land",
+    "country": "Israel",
+    "realm": "Fatimid Caliphate",
+    "end": "1153-08-22",
+    "place": {
+      "name": "Ashkelon",
+      "qid": "Q60956",
+      "lat": 31.6671,
+      "lon": 34.5481
+    },
+    "people": [
+      "Q146465"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Burning their siege tower, the defenders' fire blew back and brought down part of their own wall.",
+      "Forty Templars rushed the breach alone and were all killed.",
+      "Baldwin III of Jerusalem took the last coastal city in Palestine still held by Fatimid Egypt."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Ascalon (revision 1385969665)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Ascalon?oldid=1385969665"
+      },
+      {
+        "title": "De Re Militari: The Siege of Ascalon (1153) according to Western European sources",
+        "url": "https://deremilitari.org/2013/03/the-siege-of-ascalon-1153-according-to-contemporary-or-near-contemporary-western-european-sources/"
+      }
+    ],
+    "names": {
+      "fr": "siège d'Ascalon",
+      "de": "Belagerung von Askalon"
+    }
+  },
+  {
+    "id": "battle-fotevik",
+    "qid": "Q3353382",
+    "cid": "Q3353382-battle",
+    "name": "Battle of Fotevik",
+    "year": 1134,
+    "date": "1134-06-04",
+    "kind": "battle",
+    "region": "Denmark",
+    "country": "Sweden",
+    "realm": "Kingdom of Denmark",
+    "place": {
+      "name": "Fotevik, Scania",
+      "qid": "Q180756",
+      "lat": 55.45,
+      "lon": 12.9667
+    },
+    "people": [
+      "Q364751",
+      "Q347954",
+      "Q365085"
+    ],
+    "themes": [
+      "war",
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "German horsemen won it, at a time when big cavalry charges were rare in Scandinavia.",
+      "Several bishops and many priests died on the losing side.",
+      "Erik Emune defeated King Niels and killed his son Magnus, and Niels was murdered in Schleswig weeks later."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Fotevik (revision 1366176514)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Fotevik?oldid=1366176514"
+      },
+      {
+        "title": "Lex.dk (Danish encyclopedia): Magnus Nielssøn",
+        "url": "https://lex.dk/Magnus_Nielss%C3%B8n"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Fotevik",
+      "de": "Schlacht bei Fodevig"
+    }
+  }
+]

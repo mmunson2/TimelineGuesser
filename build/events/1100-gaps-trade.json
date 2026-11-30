@@ -1,0 +1,58 @@
+[
+ {
+  "id": "venetian-arsenal-founded",
+  "qid": "Q1262248",
+  "name": "Venice founds its Arsenal",
+  "year": 1104,
+  "date": "1104",
+  "circa": true,
+  "slack": 10,
+  "kind": "founding",
+  "region": "Venice",
+  "country": "Italy",
+  "realm": "Republic of Venice",
+  "place": {"name": "Arsenale, Venice", "qid": "Q1262248", "lat": 45.4347, "lon": 12.3528},
+  "people": ["Q954541"],
+  "themes": ["trade", "war", "architecture"],
+  "facts": [
+   "At first the state dockyard only maintained privately built ships; a far larger 'New' yard came two centuries later.",
+   "At its peak, thousands of workers moved galleys along a canal from stage to stage, fitting standardized parts on something close to an assembly line.",
+   "Dante mentioned it in his Inferno, and Galileo later advised its shipwrights on oars and ballistics.",
+   "Walled and guarded, the doge's shipyard became the largest industrial complex in Europe before the Industrial Revolution."
+  ],
+  "sources": [
+   {"title": "Wikipedia: Venetian Arsenal (revision 1378181946)", "url": "https://en.wikipedia.org/wiki/Venetian_Arsenal?oldid=1378181946"},
+   {"title": "World History Encyclopedia: Arsenale", "url": "https://www.worldhistory.org/article/2776/arsenale/"}
+  ],
+  "note": "1104, under Doge Ordelafo Faliero, is the traditional date; Wikipedia says 'around 1104' and that there is no evidence for so precise a date, and some writers trace it to a forged nineteenth-century medal. It certainly existed by the early 1200s. Circa, slack 10.",
+  "check": {"skip": "traditional founding date; Wikidata inception unreliable"}
+ },
+ {
+  "id": "henry-lion-refounds-lubeck",
+  "qid": "Q2843",
+  "name": "Henry the Lion refounds Lübeck",
+  "year": 1159,
+  "date": "1159",
+  "kind": "founding",
+  "region": "Holstein",
+  "country": "Germany",
+  "realm": "Duchy of Saxony",
+  "place": {"name": "Lübeck", "qid": "Q2843", "lat": 53.8697, "lon": 10.6864},
+  "people": ["Q105378", "Q362626"],
+  "themes": ["trade", "monarchy"],
+  "facts": [
+   "The first town on the river island of Bucu had been founded by Adolf II, Count of Holstein, and then burned down.",
+   "The next year the duke moved the local bishopric there from Oldenburg; the same prince had founded Munich two years before.",
+   "The rebuilt town's law was later copied by more than a hundred towns round the Baltic, and it became the cradle of the Hanseatic League.",
+   "The Duke of Saxony and Bavaria took the burnt site from Adolf II and rebuilt the Baltic port on the Trave."
+  ],
+  "sources": [
+   {"title": "Wikipedia: Lübeck (revision 1386069336)", "url": "https://en.wikipedia.org/wiki/L%C3%BCbeck?oldid=1386069336"},
+   {"title": "Wikipedia: Henry the Lion (revision 1386107087)", "url": "https://en.wikipedia.org/wiki/Henry_the_Lion?oldid=1386107087"},
+   {"title": "Britannica: Henry III, duke of Bavaria and Saxony", "url": "https://www.britannica.com/biography/Henry-III-duke-of-Bavaria-and-Saxony"}
+  ],
+  "names": {"fr": "Lübeck", "de": "Lübeck"},
+  "note": "Adolf II founded the town in 1143; fire 1157; Henry acquired and rebuilt it in 1159 (Britannica: 'refounded'). Some sources give 1158 for the cession.",
+  "check": {"skip": "Wikidata dates the city, not its refounding"}
+ }
+]

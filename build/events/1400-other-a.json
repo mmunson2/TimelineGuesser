@@ -1,0 +1,1958 @@
+[
+  {
+    "id": "treaty-tordesillas",
+    "qid": "Q180897",
+    "cid": "Q180897-treaty",
+    "name": "Treaty of Tordesillas",
+    "year": 1494,
+    "date": "1494-06-07",
+    "kind": "treaty",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Tordesillas",
+      "qid": "Q286004",
+      "lat": 41.5009,
+      "lon": -5.0005
+    },
+    "people": [
+      "Q12860",
+      "Q45859",
+      "Q217637"
+    ],
+    "themes": [
+      "exploration",
+      "monarchy"
+    ],
+    "facts": [
+      "The quarrel began when a returning navigator stopped at Lisbon and told the Portuguese king what he had found to the west.",
+      "It modified an earlier line drawn by the Borgia pope Alexander VI, pushing it further west into the Atlantic.",
+      "A line running west of the Cape Verde islands split the newly found lands: east to Portugal, west to Castile."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Tordesillas (revision 1385163437)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas?oldid=1385163437"
+      },
+      {
+        "title": "Britannica: Treaty of Tordesillas",
+        "url": "https://www.britannica.com/event/Treaty-of-Tordesillas"
+      }
+    ],
+    "names": {
+      "fr": "traité de Tordesillas",
+      "de": "Vertrag von Tordesillas"
+    }
+  },
+  {
+    "id": "university-glasgow",
+    "qid": "Q192775",
+    "cid": "Q192775-founding",
+    "name": "Founding of the University of Glasgow",
+    "year": 1451,
+    "date": "1451-01-07",
+    "kind": "founding",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Glasgow Cathedral",
+      "qid": "Q1473348",
+      "lat": 55.8631,
+      "lon": -4.2346
+    },
+    "people": [
+      "Q134588",
+      "Q272864",
+      "Q8019570"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "Its founding bull was carried off to France during the Reformation and later lost, yet it is still the authority by which degrees are awarded.",
+      "Teaching began in the chapter house of the city's cathedral, at the request of King James II and Bishop William Turnbull.",
+      "Pope Nicholas V's bull made it Scotland's second university, after St Andrews."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of Glasgow (revision 1383476346)",
+        "url": "https://en.wikipedia.org/wiki/University_of_Glasgow?oldid=1383476346"
+      },
+      {
+        "title": "University of Glasgow: Founded by papal bull",
+        "url": "https://www.gla.ac.uk/explore/575/papalbull"
+      }
+    ],
+    "names": {
+      "fr": "Université de Glasgow",
+      "de": "Universität Glasgow"
+    },
+    "note": "The bull is dated 7 January 1450 in the old-style year that began in March, i.e. 1451; the worklist place (Glasgow City council area) is replaced by the cathedral where teaching began."
+  },
+  {
+    "id": "university-aberdeen",
+    "qid": "Q270532",
+    "cid": "Q270532-founding",
+    "name": "Founding of King's College, Aberdeen",
+    "year": 1495,
+    "date": "1495-02-10",
+    "kind": "founding",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Old Aberdeen",
+      "qid": "Q3350171",
+      "lat": 57.1648,
+      "lon": -2.1024
+    },
+    "people": [
+      "Q8008579",
+      "Q137906",
+      "Q108316"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "The king's letter to Rome gave as its motive the deep ignorance of the people of the north and the shortage of educated clergy.",
+      "Bishop William Elphinstone, Chancellor of Scotland, travelled to Rome himself and wrote most of the founding bull.",
+      "Pope Alexander VI issued the bull at the request of James IV, creating the third of Scotland's ancient universities."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of Aberdeen (revision 1381268963)",
+        "url": "https://en.wikipedia.org/wiki/University_of_Aberdeen?oldid=1381268963"
+      },
+      {
+        "title": "UNESCO UK: The Foundation Papal Bull of the University of King's College Aberdeen, 1495",
+        "url": "https://unesco.org.uk/our-network/memory-of-the-world/the-foundation-papal-bull-of-the-university-of-kings-college-aberdeen-1495"
+      }
+    ],
+    "names": {
+      "fr": "Université d'Aberdeen",
+      "de": "University of Aberdeen"
+    },
+    "note": "Wikipedia's history section says 10 February 1494, an old-style year; the bull and the university give 10 February 1495."
+  },
+  {
+    "id": "council-constance",
+    "qid": "Q154001",
+    "cid": "Q154001-council",
+    "name": "Council of Constance",
+    "year": 1414,
+    "date": "1414-11-05",
+    "end": "1418",
+    "kind": "council",
+    "region": "Holy Roman Empire",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Constance",
+      "qid": "Q3834",
+      "lat": 47.6633,
+      "lon": 9.1753
+    },
+    "people": [
+      "Q57124",
+      "Q318580",
+      "Q310371",
+      "Q169612"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "It was the first ecumenical council ever held in the Holy Roman Empire, and the last to elect a pope outside Italy.",
+      "Its decree Haec sancta claimed that a general council stood above the pope in some matters.",
+      "It ended the Western Schism by removing the rival popes and electing Martin V, and it sent Jan Hus to the stake."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Council of Constance (revision 1388199817)",
+        "url": "https://en.wikipedia.org/wiki/Council_of_Constance?oldid=1388199817"
+      },
+      {
+        "title": "Britannica: Council of Constance",
+        "url": "https://www.britannica.com/event/Council-of-Constance"
+      }
+    ],
+    "names": {
+      "fr": "concile de Constance",
+      "de": "Konzil von Konstanz"
+    },
+    "note": "Worklist place was the Konzilgebäude (where the conclave sat); the council met across the city, so Constance is used.",
+    "span": true
+  },
+  {
+    "id": "university-leipzig",
+    "qid": "Q154804",
+    "cid": "Q154804-founding",
+    "name": "Founding of Leipzig University",
+    "year": 1409,
+    "date": "1409-12-02",
+    "kind": "founding",
+    "region": "Saxony",
+    "country": "Germany",
+    "realm": "Margraviate of Meissen",
+    "place": {
+      "name": "Leipzig",
+      "qid": "Q2079",
+      "lat": 51.3406,
+      "lon": 12.3747
+    },
+    "people": [
+      "Q704939"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "The pope who confirmed it was one of three rival claimants then reigning at once, elected at Pisa.",
+      "It was modelled on Prague, and the Paulinerkirche served as its church from the start.",
+      "German-speaking masters walked out of Prague after the Decree of Kutná Hora handed control of that university to the Czechs, and moved here."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Leipzig University (revision 1382811172)",
+        "url": "https://en.wikipedia.org/wiki/Leipzig_University?oldid=1382811172"
+      },
+      {
+        "title": "Britannica: University of Leipzig",
+        "url": "https://www.britannica.com/topic/University-of-Leipzig"
+      }
+    ],
+    "names": {
+      "fr": "Université de Leipzig",
+      "de": "Universität Leipzig"
+    },
+    "note": "Pope Alexander V's bull is dated 9 September; the founding ceremony was 2 December. Founded by Frederick (later Elector of Saxony) and his brother William, then margraves of Meissen."
+  },
+  {
+    "id": "university-basel",
+    "qid": "Q372608",
+    "cid": "Q372608-founding",
+    "name": "Founding of the University of Basel",
+    "year": 1460,
+    "date": "1460-04-04",
+    "kind": "founding",
+    "region": "Switzerland",
+    "country": "Switzerland",
+    "realm": "Prince-Bishopric of Basel",
+    "place": {
+      "name": "Basel Minster",
+      "qid": "Q666479",
+      "lat": 47.5564,
+      "lon": 7.5925
+    },
+    "people": [
+      "Q101437"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "A temporary university had already taught in the city while a great church council sat there, until the clergy left for Lausanne.",
+      "The founding pope had attended that council himself as the humanist Enea Silvio Piccolomini.",
+      "Pius II's bull, issued at Mantua, created what is now Switzerland's oldest university, opened with a mass in the minster."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of Basel (revision 1385618340)",
+        "url": "https://en.wikipedia.org/wiki/University_of_Basel?oldid=1385618340"
+      },
+      {
+        "title": "University of Basel: A successful start in 1460",
+        "url": "https://unigeschichte.unibas.ch/en/550-jahre-im-ueberblick/die-gruendungszeit/erfolgreicher-start-1460"
+      }
+    ],
+    "names": {
+      "fr": "Université de Bâle",
+      "de": "Universität Basel"
+    },
+    "note": "Bull dated 12 November 1459; opening ceremony 4 April 1460. Basel was a free city under its bishop's nominal lordship."
+  },
+  {
+    "id": "pazzi-conspiracy",
+    "qid": "Q772874",
+    "cid": "Q772874-other",
+    "name": "Pazzi conspiracy",
+    "year": 1478,
+    "date": "1478-04-26",
+    "kind": "other",
+    "region": "Florence",
+    "country": "Italy",
+    "realm": "Republic of Florence",
+    "place": {
+      "name": "Florence Cathedral",
+      "qid": "Q191739",
+      "lat": 43.7731,
+      "lon": 11.2569
+    },
+    "people": [
+      "Q177854",
+      "Q1441292",
+      "Q60127",
+      "Q163514"
+    ],
+    "themes": [
+      "society",
+      "church"
+    ],
+    "facts": [
+      "A quarrel over the purchase of Imola and over who should be archbishop of Pisa set the pope against the city's leading banking family.",
+      "The attack came during High Mass in the cathedral; one brother escaped to the sacristy, the other was stabbed to death.",
+      "Archbishop Salviati and Francesco de' Pazzi were hanged from the windows of the Palazzo della Signoria after the plot against Lorenzo de' Medici failed."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pazzi conspiracy (revision 1382386087)",
+        "url": "https://en.wikipedia.org/wiki/Pazzi_conspiracy?oldid=1382386087"
+      },
+      {
+        "title": "Britannica: Pazzi conspiracy",
+        "url": "https://www.britannica.com/event/Pazzi-conspiracy"
+      }
+    ],
+    "names": {
+      "fr": "conjuration des Pazzi",
+      "de": "Pazzi-Verschwörung"
+    }
+  },
+  {
+    "id": "sweating-sickness",
+    "qid": "Q920766",
+    "cid": "Q920766-other",
+    "name": "Sweating sickness first strikes England",
+    "year": 1485,
+    "date": "1485-08",
+    "kind": "disaster",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "London",
+      "qid": "Q84",
+      "lat": 51.5072,
+      "lon": -0.1275
+    },
+    "people": [
+      "Q675493",
+      "Q335295"
+    ],
+    "themes": [
+      "disaster",
+      "society"
+    ],
+    "facts": [
+      "Victims could die or recover within hours, and unlike most epidemics it hit the countryside hard and then vanished quickly.",
+      "A chronicle says Lord Stanley used it as his excuse for not joining Richard III's army.",
+      "Crowds in London for Henry VII's coronation may have spread the new disease, perhaps carried by French mercenaries."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sweating sickness (revision 1387833049)",
+        "url": "https://en.wikipedia.org/wiki/Sweating_sickness?oldid=1387833049"
+      },
+      {
+        "title": "AIP Inside Science: Medical historians still struggle to identify origin of disease that swept across England",
+        "url": "https://ww2.aip.org/inside-science/medical-historians-still-struggle-to-identify-origin-of-disease-that-swept-across-england-500-years-ago"
+      }
+    ],
+    "names": {
+      "fr": "suette",
+      "de": "Englischer Schweiß"
+    },
+    "note": "First confirmed outbreak August 1485; London from September. A possible earlier outbreak at York in June 1485 is uncertain."
+  },
+  {
+    "id": "order-golden-fleece",
+    "qid": "Q465774",
+    "cid": "Q465774-founding",
+    "name": "Founding of the Order of the Golden Fleece",
+    "year": 1430,
+    "date": "1430-01-10",
+    "kind": "founding",
+    "region": "Flanders",
+    "country": "Belgium",
+    "realm": "Burgundian Netherlands",
+    "place": {
+      "name": "Bruges",
+      "qid": "Q12994",
+      "lat": 51.2089,
+      "lon": 3.2242
+    },
+    "people": [
+      "Q239337",
+      "Q466268"
+    ],
+    "themes": [
+      "monarchy",
+      "society"
+    ],
+    "facts": [
+      "The jester and dwarf Madame d'Or performed at its creation, and its sovereign promised to consult the knights before going to war.",
+      "It later split into Spanish and Austrian branches after a war over the Spanish throne.",
+      "Philip the Good created it to celebrate his wedding to Isabella of Portugal, with a fixed number of knights."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Order of the Golden Fleece (revision 1387100251)",
+        "url": "https://en.wikipedia.org/wiki/Order_of_the_Golden_Fleece?oldid=1387100251"
+      },
+      {
+        "title": "Britannica: The Order of the Golden Fleece",
+        "url": "https://www.britannica.com/topic/The-Order-of-the-Golden-Fleece"
+      }
+    ],
+    "names": {
+      "fr": "ordre de la Toison d'or",
+      "de": "Orden vom Goldenen Vlies"
+    }
+  },
+  {
+    "id": "spanish-inquisition",
+    "qid": "Q184725",
+    "cid": "Q184725-other",
+    "name": "The pope authorises the Spanish Inquisition",
+    "year": 1478,
+    "date": "1478-11-01",
+    "kind": "religion",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Seville",
+      "qid": "Q8717",
+      "lat": 37.3886,
+      "lon": -5.995
+    },
+    "people": [
+      "Q163514",
+      "Q45859",
+      "Q12860",
+      "Q210735"
+    ],
+    "themes": [
+      "church",
+      "law",
+      "monarchy"
+    ],
+    "facts": [
+      "The queen was convinced, during a stay in Seville, that converted Jews in Andalusia were secretly keeping their old faith.",
+      "Unlike the medieval inquisition, it answered to the crown rather than to Rome, and became a tool of state power.",
+      "Sixtus IV's bull let Ferdinand and Isabella pick their own inquisitors; Torquemada was soon among them."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Spanish Inquisition (revision 1382041626)",
+        "url": "https://en.wikipedia.org/wiki/Spanish_Inquisition?oldid=1382041626"
+      },
+      {
+        "title": "Britannica: Inquisition - Early modern Europe",
+        "url": "https://www.britannica.com/topic/inquisition/Early-modern-Europe"
+      }
+    ],
+    "names": {
+      "fr": "inquisition espagnole",
+      "de": "Spanische Inquisition"
+    },
+    "note": "Bull Exigit sincerae devotionis affectus, 1 November 1478 (Britannica); first inquisitors appointed 1480, first tribunal at Seville."
+  },
+  {
+    "id": "imitation-of-christ",
+    "qid": "Q670350",
+    "cid": "Q670350-culture",
+    "name": "Thomas à Kempis writes The Imitation of Christ",
+    "year": 1422,
+    "circa": true,
+    "slack": 5,
+    "kind": "culture",
+    "region": "Low Countries",
+    "country": "Netherlands",
+    "realm": "Prince-Bishopric of Utrecht",
+    "place": {
+      "name": "Zwolle",
+      "qid": "Q793",
+      "lat": 52.5167,
+      "lon": 6.1
+    },
+    "people": [
+      "Q220976"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "Italian Benedictines and French scholars both tried to claim it for authors of their own nations, since it first circulated anonymously.",
+      "It grew out of the Devotio Moderna, urging an inner life and withdrawal from the world.",
+      "Apart from the Bible, it is perhaps the most widely read Christian devotional book."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: The Imitation of Christ (revision 1388172036)",
+        "url": "https://en.wikipedia.org/wiki/The_Imitation_of_Christ?oldid=1388172036"
+      },
+      {
+        "title": "HistoryofInformation.com: Thomas à Kempis writes The Imitation of Christ",
+        "url": "https://historyofinformation.com/detail.php?entryid=3686"
+      }
+    ],
+    "names": {
+      "fr": "L'Imitation de Jésus-Christ",
+      "de": "Nachfolge Christi"
+    },
+    "note": "Composed c. 1418-1427 (Wikipedia); Britannica gives only 1390-1440. Year set mid-range with slack 5. Place: Thomas's monastery of Mount St Agnes, near Zwolle."
+  },
+  {
+    "id": "university-ingolstadt",
+    "qid": "Q55044",
+    "cid": "Q55044-founding",
+    "name": "Founding of the University of Ingolstadt",
+    "year": 1472,
+    "date": "1472-06-26",
+    "kind": "founding",
+    "region": "Bavaria",
+    "country": "Germany",
+    "realm": "Bavaria-Landshut",
+    "place": {
+      "name": "Ingolstadt",
+      "qid": "Q3004",
+      "lat": 48.7631,
+      "lon": 11.425
+    },
+    "people": [
+      "Q61974"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "Its first rector, Christopher Mendel of Steinfels, later became bishop of Chiemsee.",
+      "It fled French armies to Landshut and later settled in the Bavarian capital, where it became one of Germany's great universities.",
+      "Duke Louis the Rich of Bavaria-Landshut founded it with papal approval, with faculties of philosophy, medicine, law and theology."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: LMU Munich (revision 1388100993)",
+        "url": "https://en.wikipedia.org/wiki/LMU_Munich?oldid=1388100993"
+      },
+      {
+        "title": "LMU Munich: 1472, Foundation of the Hohe Schule zu Ingolstadt",
+        "url": "https://www.lmu.de/en/about-lmu/lmu-at-a-glance/history/contexts/1472-foundation-of-the-hohe-schule-zu-ingolstadt/index.html"
+      }
+    ],
+    "names": {
+      "fr": "Université Louis-et-Maximilien de Munich",
+      "de": "Ludwig-Maximilians-Universität München"
+    },
+    "note": "Worklist placed it in Munich, where it is now; it was founded at Ingolstadt. Official opening 26 June 1472 (LMU); first students in March."
+  },
+  {
+    "id": "university-turin",
+    "qid": "Q499911",
+    "cid": "Q499911-founding",
+    "name": "Founding of the University of Turin",
+    "year": 1404,
+    "date": "1404-10-27",
+    "kind": "founding",
+    "region": "Piedmont",
+    "country": "Italy",
+    "realm": "Savoy-Achaea",
+    "place": {
+      "name": "Turin",
+      "qid": "Q495",
+      "lat": 45.0792,
+      "lon": 7.6761
+    },
+    "people": [
+      "Q1137558",
+      "Q310371"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "Teachers from Pavia and Piacenza, unsettled by turmoil in Lombardy after Gian Galeazzo Visconti's death, proposed it.",
+      "It was confirmed in turn by an emperor and by popes of rival obediences, and later moved for a time to Chieri and Savigliano.",
+      "Its founding bull came from Benedict XIII, the Avignon pope, at the request of Prince Ludovico of Savoy-Achaea."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of Turin (revision 1384211730)",
+        "url": "https://en.wikipedia.org/wiki/University_of_Turin?oldid=1384211730"
+      },
+      {
+        "title": "University of Turin: History",
+        "url": "https://en.unito.it/node/1728"
+      }
+    ],
+    "names": {
+      "fr": "Université de Turin",
+      "de": "Universität Turin"
+    },
+    "note": "Bull of 27 October 1404 per the university; the Catholic Encyclopedia gives 1405."
+  },
+  {
+    "id": "university-rostock",
+    "qid": "Q159895",
+    "cid": "Q159895-founding",
+    "name": "Founding of the University of Rostock",
+    "year": 1419,
+    "date": "1419-02-13",
+    "kind": "founding",
+    "region": "Mecklenburg",
+    "country": "Germany",
+    "realm": "Duchy of Mecklenburg",
+    "place": {
+      "name": "Rostock",
+      "qid": "Q2861",
+      "lat": 54.0833,
+      "lon": 12.1333
+    },
+    "people": [
+      "Q169612"
+    ],
+    "themes": [
+      "learning",
+      "trade"
+    ],
+    "facts": [
+      "The city could afford it thanks to the wealth it had won in the Hanseatic League.",
+      "Political struggles drove it to Greifswald for some years, and teaching later moved briefly to Lübeck.",
+      "Pope Martin V confirmed it as the first university in the Baltic region and continental northern Europe."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of Rostock (revision 1377070134)",
+        "url": "https://en.wikipedia.org/wiki/University_of_Rostock?oldid=1377070134"
+      },
+      {
+        "title": "University of Rostock: Chronicle 1418-1563",
+        "url": "https://www.uni-rostock.de/en/university/history/history/chronicle/epochs/1418-1563/"
+      }
+    ],
+    "names": {
+      "fr": "Université de Rostock",
+      "de": "Universität Rostock"
+    },
+    "note": "Papal approval 13 February 1419; opening ceremony in November 1419."
+  },
+  {
+    "id": "council-pisa",
+    "qid": "Q1349804",
+    "cid": "Q1349804-council",
+    "name": "Council of Pisa",
+    "year": 1409,
+    "date": "1409-03-25",
+    "end": "1409-08-07",
+    "kind": "council",
+    "region": "Tuscany",
+    "country": "Italy",
+    "realm": "Republic of Florence",
+    "place": {
+      "name": "Pisa",
+      "qid": "Q13375",
+      "lat": 43.7167,
+      "lon": 10.4
+    },
+    "people": [
+      "Q262884",
+      "Q227694",
+      "Q310371",
+      "Q281179"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "It was called by cardinals who had deserted the Roman pope after he broke his promise not to create new cardinals and named two of his own nephews.",
+      "Critics nicknamed it the conciliabolo, a secret meeting, and the universities of Paris, Oxford and Cologne backed it.",
+      "It deposed both rival popes and elected Alexander V, leaving the Church with three claimants instead of two."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Council of Pisa (revision 1356695161)",
+        "url": "https://en.wikipedia.org/wiki/Council_of_Pisa?oldid=1356695161"
+      },
+      {
+        "title": "Encyclopaedia Britannica (1911), via StudyLight: Pisa",
+        "url": "https://studylight.org/encyclopedias/eng/bri/p/pisa.html?print=yes"
+      }
+    ],
+    "names": {
+      "fr": "concile de Pise",
+      "de": "Konzil von Pisa"
+    },
+    "note": "Opened 25 March 1409; deposition sentence 5 June; dissolved 7 August. Florence had taken Pisa in 1406."
+  },
+  {
+    "id": "city-of-ladies",
+    "qid": "Q1479512",
+    "cid": "Q1479512-culture",
+    "name": "Christine de Pizan finishes The Book of the City of Ladies",
+    "year": 1405,
+    "circa": true,
+    "slack": 1,
+    "kind": "culture",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Paris",
+      "qid": "Q90",
+      "lat": 48.8567,
+      "lon": 2.3522
+    },
+    "people": [
+      "Q234816"
+    ],
+    "themes": [
+      "learning",
+      "society",
+      "art"
+    ],
+    "facts": [
+      "It opens with the author upset after reading Matheolus's Lamentations, a work arguing that women make men's lives miserable.",
+      "Lady Reason, Rectitude and Justice help her build an allegorical city, each famous woman a building block.",
+      "Written in French as a reply to the Roman de la Rose, it argues for women's worth and their education."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: The Book of the City of Ladies (revision 1384221134)",
+        "url": "https://en.wikipedia.org/wiki/The_Book_of_the_City_of_Ladies?oldid=1384221134"
+      },
+      {
+        "title": "Britannica: The Book of the City of Ladies",
+        "url": "https://www.britannica.com/topic/The-Book-of-the-City-of-Ladies"
+      }
+    ],
+    "names": {
+      "fr": "La Cité des dames",
+      "de": "Le Livre de la Cité des Dames"
+    },
+    "note": "'Believed to have been finished by 1405' (Wikipedia). Place: Christine worked in Paris at the French court."
+  },
+  {
+    "id": "nuremberg-chronicle",
+    "qid": "Q907934",
+    "cid": "Q907934-culture",
+    "name": "Publication of the Nuremberg Chronicle",
+    "year": 1493,
+    "date": "1493-07-12",
+    "kind": "culture",
+    "region": "Franconia",
+    "country": "Germany",
+    "realm": "Free Imperial City of Nuremberg",
+    "place": {
+      "name": "Nuremberg",
+      "qid": "Q2090",
+      "lat": 49.4539,
+      "lon": 11.0775
+    },
+    "people": [
+      "Q58768",
+      "Q64233",
+      "Q262771"
+    ],
+    "themes": [
+      "learning",
+      "art"
+    ],
+    "facts": [
+      "Its printer was the godfather of Albrecht Dürer, and became the most successful publisher in Germany.",
+      "Contracts bound the painters Wolgemut and Pleydenwurff to oversee its woodcuts and guard the designs against piracy.",
+      "Hartmann Schedel's illustrated history of the world, from the Bible onwards, was one of the first books to blend pictures and text successfully."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Nuremberg Chronicle (revision 1385983316)",
+        "url": "https://en.wikipedia.org/wiki/Nuremberg_Chronicle?oldid=1385983316"
+      },
+      {
+        "title": "HistoryofInformation.com: Hartmann Schedel publishes the Nuremberg Chronicle",
+        "url": "https://historyofinformation.com/detail.php?entryid=396"
+      }
+    ],
+    "names": {
+      "fr": "La Chronique de Nuremberg",
+      "de": "Nürnberger Chronik"
+    },
+    "note": "Latin edition finished 12 July 1493, German edition 23 December 1493."
+  },
+  {
+    "id": "inter-caetera",
+    "qid": "Q1134342",
+    "cid": "Q1134342-culture",
+    "name": "Pope Alexander VI issues the bull Inter caetera",
+    "year": 1493,
+    "date": "1493-05-04",
+    "kind": "religion",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q108316",
+      "Q12860",
+      "Q45859",
+      "Q7322"
+    ],
+    "themes": [
+      "exploration",
+      "church",
+      "law"
+    ],
+    "facts": [
+      "Portugal's king, hearing of a navigator's discoveries after a storm drove his ship into Lisbon, claimed the new lands under an earlier treaty.",
+      "It is still unclear whether the pope meant to give sovereignty or only a feudal grant; the conquistadors read it in the widest sense.",
+      "It granted the Catholic Monarchs all lands west and south of a pole-to-pole line beyond the Azores and Cape Verde."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Inter caetera (revision 1367216393)",
+        "url": "https://en.wikipedia.org/wiki/Inter_caetera?oldid=1367216393"
+      },
+      {
+        "title": "Encyclopedia Virginia: Inter Caetera by Pope Alexander VI (May 4, 1493)",
+        "url": "https://encyclopediavirginia.org/primary-documents/inter-caetera-by-pope-alexander-vi-may-4-1493/"
+      }
+    ],
+    "names": {
+      "fr": "Inter caetera",
+      "de": "Inter caetera"
+    },
+    "note": "Drafted mid-April, dated 4 May (some say 3 May) 1493.",
+    "check": {
+      "prop": "P577"
+    }
+  },
+  {
+    "id": "dum-diversas",
+    "qid": "Q950731",
+    "cid": "Q950731-culture",
+    "name": "Pope Nicholas V issues the bull Dum Diversas",
+    "year": 1452,
+    "date": "1452-06-18",
+    "kind": "religion",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q134588",
+      "Q299119"
+    ],
+    "themes": [
+      "church",
+      "exploration",
+      "law"
+    ],
+    "facts": [
+      "Later popes renewed it, and it was extended to the Americas by another bull four decades on.",
+      "It is seen as helping to open the Atlantic slave trade from West Africa.",
+      "It authorised Afonso V of Portugal to conquer Saracens and pagans in Africa and reduce them to perpetual servitude."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Dum Diversas (revision 1387796919)",
+        "url": "https://en.wikipedia.org/wiki/Dum_Diversas?oldid=1387796919"
+      },
+      {
+        "title": "Smith College, It's Just History: Papal Bulls Dum Diversas and Romanus Pontifex",
+        "url": "https://sites.smith.edu/itsjusthistory/papal-bulls-dum-diversas-romanus-pontifex/"
+      }
+    ],
+    "names": {
+      "fr": "Dum Diversas",
+      "de": "Dum diversas"
+    },
+    "check": {
+      "prop": "P577"
+    }
+  },
+  {
+    "id": "sant-andrea-mantua",
+    "qid": "Q1581882",
+    "cid": "Q1581882-building",
+    "name": "Building of Sant'Andrea in Mantua begins",
+    "year": 1472,
+    "date": "1472-06",
+    "kind": "building",
+    "region": "Lombardy",
+    "country": "Italy",
+    "realm": "Marquisate of Mantua",
+    "place": {
+      "name": "Mantua",
+      "qid": "Q6247",
+      "lat": 45.1564,
+      "lon": 10.7911
+    },
+    "people": [
+      "Q182046",
+      "Q969770",
+      "Q2255983"
+    ],
+    "themes": [
+      "architecture",
+      "church",
+      "art"
+    ],
+    "facts": [
+      "It was built for pilgrims who came to see a vial said to hold Christ's blood, brought to the city by the centurion Longinus.",
+      "Its facade and nave both play on the Roman triumphal arch, and it took more than three centuries to finish.",
+      "Ludovico Gonzaga commissioned it from Leon Battista Alberti, who died soon after work began."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Basilica of Sant'Andrea, Mantua (revision 1367240307)",
+        "url": "https://en.wikipedia.org/wiki/Basilica_of_Sant%27Andrea,_Mantua?oldid=1367240307"
+      },
+      {
+        "title": "Smarthistory: Leon Battista Alberti, Sant'Andrea in Mantua",
+        "url": "https://smarthistory.org/alberti-santandrea-in-mantua"
+      }
+    ],
+    "names": {
+      "fr": "basilique Saint-André",
+      "de": "Sant’Andrea"
+    }
+  },
+  {
+    "id": "nantes-cathedral-begun",
+    "qid": "Q1423005",
+    "cid": "Q1423005-building",
+    "name": "Building of Nantes Cathedral begins",
+    "year": 1434,
+    "date": "1434-04-14",
+    "kind": "building",
+    "region": "Brittany",
+    "country": "France",
+    "realm": "Duchy of Brittany",
+    "place": {
+      "name": "Nantes",
+      "qid": "Q12191",
+      "lat": 47.2172,
+      "lon": -1.5539
+    },
+    "people": [
+      "Q454013",
+      "Q3175560"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "It now holds the tomb of the parents of Anne of Brittany, and it has survived wartime bombing and two great fires.",
+      "Its first architect was Guillaume de Dammartin, and work started with the west front.",
+      "The duke of Brittany and Bishop Jean de Malestroit laid the first stone of a Gothic church that took more than four centuries to finish."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Nantes Cathedral (revision 1370402473)",
+        "url": "https://en.wikipedia.org/wiki/Nantes_Cathedral?oldid=1370402473"
+      },
+      {
+        "title": "Nantes Métropole: L'éternel chantier de la cathédrale de Nantes",
+        "url": "https://metropole.nantes.fr/actualites/notre-histoire-l-eternel-chantier-de-la-cathedrale-de-nantes"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale Saint-Pierre-et-Saint-Paul",
+      "de": "Kathedrale von Nantes"
+    },
+    "note": "The Brittany heritage inventory gives 15 April 1434; most sources 14 April."
+  },
+  {
+    "id": "treaty-picquigny",
+    "qid": "Q2165331",
+    "cid": "Q2165331-treaty",
+    "name": "Treaty of Picquigny",
+    "year": 1475,
+    "date": "1475-08-29",
+    "kind": "treaty",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Picquigny, near Amiens",
+      "qid": "Q587061",
+      "lat": 49.9442,
+      "lon": 2.1436
+    },
+    "people": [
+      "Q160341",
+      "Q8058"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The two kings talked on a specially built bridge, separated by a wooden grille.",
+      "The English king had invaded expecting Burgundian help, but Charles the Bold failed to provide it.",
+      "Louis XI paid Edward IV a lump sum and a yearly pension to take his army home, formally ending the Hundred Years' War."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Picquigny (revision 1371242270)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Picquigny?oldid=1371242270"
+      },
+      {
+        "title": "Britannica: How did the Hundred Years' War end?",
+        "url": "https://www.britannica.com/question/How-did-the-Hundred-Years-War-end"
+      }
+    ],
+    "names": {
+      "fr": "traité de Picquigny",
+      "de": "Vertrag von Picquigny"
+    },
+    "note": "Worklist date 7 September; Wikipedia and Britannica give 29 August 1475."
+  },
+  {
+    "id": "congress-arras",
+    "qid": "Q2092225",
+    "cid": "Q2092225-treaty",
+    "name": "Congress of Arras",
+    "year": 1435,
+    "date": "1435-09-21",
+    "kind": "treaty",
+    "region": "France",
+    "country": "France",
+    "realm": "Burgundian State",
+    "place": {
+      "name": "Arras",
+      "qid": "Q131329",
+      "lat": 50.2892,
+      "lon": 2.78
+    },
+    "people": [
+      "Q239337",
+      "Q133372",
+      "Q348441"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "A historian has called it Europe's first real peace congress.",
+      "The English delegation walked out, and the regent Bedford died a week before it ended.",
+      "Philip the Good of Burgundy abandoned his English allies and made peace with Charles VII, who disowned the murder of Philip's father."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Congress of Arras (revision 1387658719)",
+        "url": "https://en.wikipedia.org/wiki/Congress_of_Arras?oldid=1387658719"
+      },
+      {
+        "title": "Britannica: Treaties of Arras",
+        "url": "https://www.britannica.com/topic/treaties-of-Arras"
+      }
+    ],
+    "names": {
+      "fr": "traité d'Arras",
+      "de": "Vertrag von Arras"
+    },
+    "note": "Congress sat 5 August to 21 September 1435; date is the Franco-Burgundian treaty."
+  },
+  {
+    "id": "peace-etaples",
+    "qid": "Q2508091",
+    "cid": "Q2508091-treaty",
+    "name": "Peace of Étaples",
+    "year": 1492,
+    "date": "1492-11",
+    "kind": "treaty",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Étaples",
+      "qid": "Q273522",
+      "lat": 50.5178,
+      "lon": 1.6406
+    },
+    "people": [
+      "Q134452",
+      "Q675493",
+      "Q549757"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "An English army had landed at Calais and laid siege to Boulogne shortly before.",
+      "The English king presented it as proof of his strength, though he abandoned his Breton allies.",
+      "Charles VIII agreed to stop backing the pretender Perkin Warbeck and to pay Henry VII an indemnity."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Peace of Étaples (revision 1336774695)",
+        "url": "https://en.wikipedia.org/wiki/Peace_of_%C3%89taples?oldid=1336774695"
+      },
+      {
+        "title": "Britannica: Treaty of Étaples",
+        "url": "https://www.britannica.com/topic/Treaty-of-Etaples"
+      }
+    ],
+    "names": {
+      "fr": "traité d'Étaples",
+      "de": "Frieden von Étaples"
+    },
+    "note": "Wikipedia gives both 2 and 3 November 1492; month precision used."
+  },
+  {
+    "id": "southampton-plot",
+    "qid": "Q119939",
+    "cid": "Q119939-other",
+    "name": "Southampton Plot",
+    "year": 1415,
+    "date": "1415-07-31",
+    "kind": "other",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Bargate, Southampton",
+      "qid": "Q4860547",
+      "lat": 50.9027,
+      "lon": -1.4041
+    },
+    "people": [
+      "Q131581",
+      "Q1286673",
+      "Q469002",
+      "Q1607250"
+    ],
+    "themes": [
+      "monarchy",
+      "society"
+    ],
+    "facts": [
+      "The man the plotters meant to crown revealed the scheme to the king himself.",
+      "One ringleader was a royal favourite, and historians still argue whether he was a traitor or a double agent.",
+      "The Earl of Cambridge, Lord Scrope and Sir Thomas Grey were beheaded at the town gate just before Henry V sailed for France."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Southampton Plot (revision 1378647627)",
+        "url": "https://en.wikipedia.org/wiki/Southampton_Plot?oldid=1378647627"
+      },
+      {
+        "title": "History of Parliament: Henry, Lord Scrope of Masham, and the Southampton Plot of 1415",
+        "url": "https://historyofparliament.com/2026/05/07/henry-lord-scrope-of-masham-and-the-southampton-plot-of-1415/"
+      }
+    ],
+    "names": {
+      "fr": "Complot de Southampton",
+      "de": "Southampton Plot"
+    },
+    "note": "Revealed 31 July 1415; executions 2 and 5 August at the Northgate (now Bargate)."
+  },
+  {
+    "id": "order-saint-michael",
+    "qid": "Q1347889",
+    "cid": "Q1347889-founding",
+    "name": "Louis XI founds the Order of Saint Michael",
+    "year": 1469,
+    "date": "1469-08-01",
+    "kind": "founding",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Amboise",
+      "qid": "Q205116",
+      "lat": 47.4114,
+      "lon": 0.9825
+    },
+    "people": [
+      "Q8058"
+    ],
+    "themes": [
+      "monarchy",
+      "society"
+    ],
+    "facts": [
+      "Its badge showed the archangel fighting a serpent on a rock, hung from a collar of pilgrims' scallop shells.",
+      "Its motto spoke of the tremor of the immense ocean, after the saint looking out from his island abbey in Normandy.",
+      "The French king created it to rival Burgundy's Golden Fleece and bind the great nobles to him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Order of Saint Michael (revision 1383717553)",
+        "url": "https://en.wikipedia.org/wiki/Order_of_Saint_Michael?oldid=1383717553"
+      },
+      {
+        "title": "Encyclopædia Universalis: Saint-Michel, ordre de",
+        "url": "https://www.universalis.fr/encyclopedie/ordre-de-saint-michel/"
+      }
+    ],
+    "names": {
+      "fr": "ordre de Saint-Michel",
+      "de": "Michaelsorden (Frankreich)"
+    },
+    "note": "Wikipedia gives the date; Amboise (founding place) from Universalis and the Château d'Amboise."
+  },
+  {
+    "id": "order-minims",
+    "qid": "Q1367736",
+    "cid": "Q1367736-founding",
+    "name": "Francis of Paola founds the hermits who became the Minims",
+    "year": 1435,
+    "circa": true,
+    "slack": 1,
+    "kind": "religion",
+    "region": "Calabria",
+    "country": "Italy",
+    "realm": "Kingdom of Naples",
+    "place": {
+      "name": "Paola",
+      "qid": "Q53928",
+      "lat": 39.3667,
+      "lon": 16.0333
+    },
+    "people": [
+      "Q315640"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Its members keep a perpetual abstinence from meat, eggs and dairy.",
+      "They were first called the Poor Hermits of St Francis of Assisi.",
+      "Their founder chose a name meaning 'the least', to rank even below the Friars Minor."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Order of Minims (revision 1383419293)",
+        "url": "https://en.wikipedia.org/wiki/Order_of_Minims?oldid=1383419293"
+      },
+      {
+        "title": "Britannica: Saint Francis of Paola",
+        "url": "https://www.britannica.com/biography/Saint-Francis-of-Paola"
+      }
+    ],
+    "names": {
+      "fr": "ordre des Minimes",
+      "de": "Paulaner"
+    },
+    "note": "Britannica and the Catholic Encyclopedia say c. 1435, some sources 1436. Approved by the archbishop of Cosenza 1470 and by Sixtus IV 1474."
+  },
+  {
+    "id": "summis-desiderantes",
+    "qid": "Q1064618",
+    "cid": "Q1064618-culture",
+    "name": "Pope Innocent VIII's bull against witchcraft",
+    "year": 1484,
+    "date": "1484-12-05",
+    "kind": "religion",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q161351",
+      "Q61019"
+    ],
+    "themes": [
+      "church",
+      "law",
+      "society"
+    ],
+    "facts": [
+      "It was written for an inquisitor whom local German clergy had refused to help, naming the dioceses where he could act.",
+      "One scholar has called it the most overrated document in the history of European witch persecution.",
+      "Heinrich Kramer printed it at the front of his Malleus Maleficarum, implying the pope approved the book."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Summis desiderantes affectibus (revision 1386163092)",
+        "url": "https://en.wikipedia.org/wiki/Summis_desiderantes_affectibus?oldid=1386163092"
+      },
+      {
+        "title": "JURIST: Pope Innocent VIII authorizes Germany witchcraft prosecutions",
+        "url": "https://www.jurist.org/thisday/2010/12/05/pope-innocent-viii-authorizes-germany-witchcraft-prosecutions"
+      }
+    ],
+    "names": {
+      "fr": "Summis desiderantes affectibus",
+      "de": "Summis desiderantes affectibus"
+    },
+    "check": {
+      "prop": "P577"
+    }
+  },
+  {
+    "id": "second-peace-thorn",
+    "qid": "Q233532",
+    "cid": "Q233532-treaty",
+    "name": "Second Peace of Thorn",
+    "year": 1466,
+    "date": "1466-10-19",
+    "kind": "treaty",
+    "region": "Prussia",
+    "country": "Poland",
+    "realm": "Kingdom of Poland",
+    "place": {
+      "name": "Toruń",
+      "qid": "Q47554",
+      "lat": 53.0167,
+      "lon": 18.6167
+    },
+    "people": [
+      "Q53459",
+      "Q684194"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "It was signed in the city's Artus Court and celebrated with a mass in the Franciscan church.",
+      "Every new Grand Master had to swear allegiance to the Polish king within months of taking office.",
+      "The Teutonic Knights gave up Danzig and western Prussia to Casimir IV and held the rest as a Polish fief."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Second Peace of Thorn (1466) (revision 1379810749)",
+        "url": "https://en.wikipedia.org/wiki/Second_Peace_of_Thorn_(1466)?oldid=1379810749"
+      },
+      {
+        "title": "Britannica: Treaty of Toruń",
+        "url": "https://www.britannica.com/topic/Treaty-of-Torun"
+      }
+    ],
+    "names": {
+      "fr": "traité de Thorn",
+      "de": "Zweiter Frieden von Thorn"
+    }
+  },
+  {
+    "id": "nebrija-grammar",
+    "qid": "Q3500395",
+    "cid": "Q3500395-culture",
+    "name": "Nebrija publishes the first grammar of the Castilian language",
+    "year": 1492,
+    "date": "1492-08-18",
+    "kind": "culture",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Salamanca",
+      "qid": "Q15695",
+      "lat": 40.965,
+      "lon": -5.6642
+    },
+    "people": [
+      "Q380804",
+      "Q45859",
+      "Q559368"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "When the queen asked what use such a book could be, a bishop replied that conquered peoples would need to learn the conqueror's language.",
+      "It split speech into ten parts, and a final book taught Spanish as a foreign language.",
+      "Antonio de Nebrija's work was the first published grammar of any modern European language."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Gramática de la lengua castellana (revision 1377280883)",
+        "url": "https://en.wikipedia.org/wiki/Gram%C3%A1tica_de_la_lengua_castellana?oldid=1377280883"
+      },
+      {
+        "title": "Library of Congress: Gramática de la lengua castellana (Salamanca, 1492)",
+        "url": "https://www.loc.gov/item/2021667003"
+      }
+    ],
+    "names": {
+      "fr": "Gramática castellana",
+      "de": "Gramática de la lengua castellana"
+    },
+    "check": {
+      "prop": "P577"
+    }
+  },
+  {
+    "id": "union-horodlo",
+    "qid": "Q1055227",
+    "cid": "Q1055227-treaty",
+    "name": "Union of Horodło",
+    "year": 1413,
+    "date": "1413-10-02",
+    "kind": "treaty",
+    "region": "Poland",
+    "country": "Poland",
+    "realm": "Kingdom of Poland",
+    "place": {
+      "name": "Horodło",
+      "qid": "Q934815",
+      "lat": 50.8833,
+      "lon": 24.0333
+    },
+    "people": [
+      "Q54049",
+      "Q218186"
+    ],
+    "themes": [
+      "monarchy",
+      "society"
+    ],
+    "facts": [
+      "Lithuania took over Polish offices such as castellans and voivodes.",
+      "Dozens of Catholic Lithuanian nobles were adopted by Polish families and given their coats of arms.",
+      "Jagiełło and Vytautas agreed that Lithuania would keep its own grand duke while drawing closer to Poland."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Union of Horodło (revision 1328709894)",
+        "url": "https://en.wikipedia.org/wiki/Union_of_Horod%C5%82o?oldid=1328709894"
+      },
+      {
+        "title": "Britannica: Union of Horodło",
+        "url": "https://britannica.com/topic/Union-of-Horodlo"
+      }
+    ],
+    "names": {
+      "fr": "Union d'Horodło",
+      "de": "Union von Horodło"
+    }
+  },
+  {
+    "id": "treaty-medina-del-campo",
+    "qid": "Q7837148",
+    "cid": "Q7837148-treaty",
+    "name": "Treaty of Medina del Campo",
+    "year": 1489,
+    "date": "1489-03-26",
+    "kind": "treaty",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Medina del Campo",
+      "qid": "Q693913",
+      "lat": 41.3085,
+      "lon": -4.9151
+    },
+    "people": [
+      "Q675493",
+      "Q12860",
+      "Q45859",
+      "Q711801",
+      "Q162819"
+    ],
+    "themes": [
+      "monarchy",
+      "trade"
+    ],
+    "facts": [
+      "The new English king, whose claim rested on conquest, gained recognition from a major foreign power.",
+      "It promised joint policy against France and lower tariffs between the two kingdoms.",
+      "It arranged the marriage of Henry VII's son Arthur to Catherine, daughter of Ferdinand and Isabella."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Medina del Campo (1489) (revision 1343148812)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Medina_del_Campo_(1489)?oldid=1343148812"
+      },
+      {
+        "title": "Britannica: Treaty of Medina del Campo",
+        "url": "https://www.britannica.com/event/Treaty-of-Medina-del-Campo"
+      }
+    ],
+    "names": {
+      "fr": "traité de Medina del Campo"
+    },
+    "note": "Agreed 26 March, signed by the Spanish monarchs 27 March 1489; Henry ratified in 1490."
+  },
+  {
+    "id": "peace-szeged",
+    "qid": "Q12809335",
+    "cid": "Q12809335-treaty",
+    "name": "Peace of Szeged",
+    "year": 1444,
+    "date": "1444-08",
+    "kind": "treaty",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Kingdom of Hungary",
+    "place": {
+      "name": "Szeged",
+      "qid": "Q81581",
+      "lat": 46.25,
+      "lon": 20.1667
+    },
+    "people": [
+      "Q131394",
+      "Q54053",
+      "Q5537215"
+    ],
+    "themes": [
+      "war",
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "It was negotiated in two halves: one at the sultan's court in Edirne, the other ratified in Hungary.",
+      "The sultan's Serbian wife Mara helped start the talks, and the deal handed Serbian towns back to her father, the despot George Branković.",
+      "Within weeks King Vladislaus broke his oath at the papacy's urging, and his renewed crusade ended in disaster at Varna."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Peace of Szeged (revision 1383907186)",
+        "url": "https://en.wikipedia.org/wiki/Peace_of_Szeged?oldid=1383907186"
+      },
+      {
+        "title": "Britannica: Peace of Szeged",
+        "url": "https://www.britannica.com/topic/Peace-of-Szeged"
+      }
+    ],
+    "names": {
+      "de": "Friede von Szeged"
+    },
+    "note": "Dates vary: Britannica says 1 July (conclusion), others June (Edirne) or 1-15 August (oaths and ratification at Várad)."
+  },
+  {
+    "id": "treaty-constantinople-1479",
+    "qid": "Q1980621",
+    "cid": "Q1980621-treaty",
+    "name": "Venice makes peace with the Ottomans",
+    "year": 1479,
+    "date": "1479-01-25",
+    "kind": "treaty",
+    "region": "Ottoman Empire",
+    "country": "Turkey",
+    "realm": "Ottoman Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q34503",
+      "Q125763060"
+    ],
+    "themes": [
+      "war",
+      "trade"
+    ],
+    "facts": [
+      "Ottoman raiders had reached Friuli, threatening the lagoon city itself, and its allies had fallen away.",
+      "It restored the republic's trading privileges in return for a yearly flat payment.",
+      "Venice gave up Scutari, besieged for months, and Lemnos, and accepted the loss of Negroponte, ending a war of some sixteen years."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Constantinople (1479) (revision 1385092703)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Constantinople_(1479)?oldid=1385092703"
+      },
+      {
+        "title": "Setton (ed.), A History of the Crusades, vol. VI, ch. IX (University of Wisconsin)",
+        "url": "https://search.library.wisc.edu/digital/AXM6SCNSNSQBQB85/text/ASTRSBH3SIWSYS8R"
+      }
+    ],
+    "names": {
+      "fr": "traité de Constantinople",
+      "de": "Vertrag von Konstantinopel (1479)"
+    },
+    "note": "Wisconsin chapter page did not show the year in the search result: weak second source."
+  },
+  {
+    "id": "treaty-ribe",
+    "qid": "Q478059",
+    "cid": "Q478059-treaty",
+    "name": "Treaty of Ribe",
+    "year": 1460,
+    "date": "1460-03-05",
+    "kind": "treaty",
+    "region": "Denmark",
+    "country": "Denmark",
+    "realm": "Kingdom of Denmark",
+    "place": {
+      "name": "Ribe",
+      "qid": "Q322361",
+      "lat": 55.3272,
+      "lon": 8.7631
+    },
+    "people": [
+      "Q153940"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "A clause gave the nobles the right to revolt if the king broke the agreement.",
+      "Its most famous line, in Low German, promised the two lands would stay 'forever undivided', later a nationalist slogan.",
+      "Christian I of Denmark became Duke of Schleswig and Count of Holstein, in effect his own vassal for Schleswig."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Ribe (revision 1367689613)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Ribe?oldid=1367689613"
+      },
+      {
+        "title": "Landesportal Schleswig-Holstein: Geschichte",
+        "url": "https://www.schleswig-holstein.de/DE/landesportal/land-und-leute/geschichte"
+      }
+    ],
+    "names": {
+      "fr": "traité de Ribe",
+      "de": "Vertrag von Ripen"
+    }
+  },
+  {
+    "id": "congress-mantua",
+    "qid": "Q3686242",
+    "cid": "Q3686242-council",
+    "name": "Pius II opens the Congress of Mantua",
+    "year": 1459,
+    "date": "1459-06-01",
+    "end": "1460-01-14",
+    "kind": "council",
+    "region": "Lombardy",
+    "country": "Italy",
+    "realm": "Marquisate of Mantua",
+    "place": {
+      "name": "Mantua",
+      "qid": "Q6247",
+      "lat": 45.1564,
+      "lon": 10.7911
+    },
+    "people": [
+      "Q101437",
+      "Q969770",
+      "Q299446",
+      "Q275044"
+    ],
+    "themes": [
+      "church",
+      "war"
+    ],
+    "facts": [
+      "The pope arrived to find almost no one there, and waited months for the envoys to come.",
+      "The humanist Isotta Nogarola sent him a speech in favour of the cause, and Cardinal Bessarion attended.",
+      "Pius II called the rulers of Europe to unite in a crusade against the Ottomans, who had lately taken Constantinople."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Council of Mantua (1459) (revision 1350162131)",
+        "url": "https://en.wikipedia.org/wiki/Council_of_Mantua_(1459)?oldid=1350162131"
+      },
+      {
+        "title": "Britannica: Pius II",
+        "url": "https://www.britannica.com/biography/Pius-II"
+      }
+    ],
+    "names": {
+      "fr": "concile de Mantoue",
+      "de": "Konzil von Mantua (1459)"
+    }
+  },
+  {
+    "id": "oration-dignity-man",
+    "qid": "Q2085760",
+    "cid": "Q2085760-culture",
+    "name": "Pico della Mirandola writes the Oration on the Dignity of Man",
+    "year": 1486,
+    "kind": "culture",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q182128",
+      "Q161351"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "Its author hinted that the debate it introduced might bring on the Second Coming and the end of the world.",
+      "The pope suspended the public disputation it was meant to open, and a commission condemned some of the theses.",
+      "It argued that a human being can become anything he chooses, and has been called the manifesto of the Renaissance."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Oration on the Dignity of Man (revision 1384339557)",
+        "url": "https://en.wikipedia.org/wiki/Oration_on_the_Dignity_of_Man?oldid=1384339557"
+      },
+      {
+        "title": "Britannica: De hominis dignitate oratio",
+        "url": "https://britannica.com/topic/De-hominis-dignitate-oratio"
+      }
+    ],
+    "names": {
+      "fr": "De hominis dignitate",
+      "de": "Oratio de hominis dignitate"
+    },
+    "check": {
+      "skip": "Wikidata gives 1496, the posthumous publication; composed 1486"
+    },
+    "note": "Composed 1486 as the opening speech for a disputation of Pico's 900 theses planned at Rome for early 1487; published only in 1496. Stanford Encyclopedia notes Pico never gave it a title."
+  },
+  {
+    "id": "dormition-cathedral-moscow",
+    "qid": "Q748910",
+    "cid": "Q748910-building",
+    "name": "Fioravanti begins the Dormition Cathedral in the Kremlin",
+    "year": 1475,
+    "kind": "building",
+    "region": "Muscovy",
+    "country": "Russia",
+    "realm": "Grand Duchy of Moscow",
+    "place": {
+      "name": "Moscow Kremlin",
+      "qid": "Q133274",
+      "lat": 55.7517,
+      "lon": 37.6178
+    },
+    "people": [
+      "Q171185",
+      "Q548256"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "An earlier attempt by Moscow builders had collapsed in an earthquake when it was nearly finished.",
+      "The Italian architect travelled to Vladimir to study the cathedral there, which was taken as the model.",
+      "Ivan III called in Aristotele Fioravanti of Bologna to build what became the mother church of Muscovite Russia, later the coronation church of the tsars."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Dormition Cathedral, Moscow (revision 1379078430)",
+        "url": "https://en.wikipedia.org/wiki/Dormition_Cathedral,_Moscow?oldid=1379078430"
+      },
+      {
+        "title": "Moscow Kremlin Museums: Assumption Cathedral",
+        "url": "https://kremlin-architectural-ensemble.kreml.ru/en-Us/architecture/view/uspenskiy-sobor-moskovskogo-kremlya"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale de la Dormition de Moscou",
+      "de": "Mariä-Entschlafens-Kathedrale"
+    },
+    "note": "Foundation laid 1475, consecrated 1479. Worklist place (Tverskoy District) replaced by the Kremlin."
+  },
+  {
+    "id": "sibenik-cathedral-begun",
+    "qid": "Q391973",
+    "cid": "Q391973-building",
+    "name": "Building of Šibenik Cathedral begins",
+    "year": 1431,
+    "date": "1431-04-09",
+    "kind": "building",
+    "region": "Dalmatia",
+    "country": "Croatia",
+    "realm": "Republic of Venice",
+    "place": {
+      "name": "Šibenik",
+      "qid": "Q3549",
+      "lat": 43.7339,
+      "lon": 15.8956
+    },
+    "people": [
+      "Q510203",
+      "Q735988"
+    ],
+    "themes": [
+      "architecture",
+      "church",
+      "art"
+    ],
+    "facts": [
+      "Stone gathered for it was first diverted to the town walls during a war with Venice.",
+      "A frieze of carved heads around its apses is thought to portray real people of the town.",
+      "Built entirely of stone, it was later shaped by Juraj Dalmatinac and Nikola Firentinac, and marks the passage from Gothic to Renaissance."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Šibenik Cathedral (revision 1387140939)",
+        "url": "https://en.wikipedia.org/wiki/%C5%A0ibenik_Cathedral?oldid=1387140939"
+      },
+      {
+        "title": "UNESCO World Heritage: The Cathedral of St James in Šibenik",
+        "url": "https://whc.unesco.org/en/list/963"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale Saint-Jacques de Šibenik",
+      "de": "Kathedrale des Heiligen Jakob"
+    }
+  },
+  {
+    "id": "pragmatic-sanction-bourges",
+    "qid": "Q1611703",
+    "name": "Pragmatic Sanction of Bourges",
+    "year": 1438,
+    "date": "1438-07-07",
+    "kind": "law",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Bourges",
+      "qid": "Q132404",
+      "lat": 47.0794,
+      "lon": 2.3958
+    },
+    "people": [
+      "Q133372",
+      "Q167561"
+    ],
+    "themes": [
+      "church",
+      "law",
+      "monarchy"
+    ],
+    "facts": [
+      "Later popes lobbied French clergy for its repeal, and kings dangled that repeal to win papal backing for their Italian wars.",
+      "It stopped payments of annates to Rome and barred appeals to the Curia from far away.",
+      "Charles VII adopted decrees of the Council of Basel, insisting on regular general councils and elections to church offices in France."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pragmatic Sanction of Bourges (revision 1377820067)",
+        "url": "https://en.wikipedia.org/wiki/Pragmatic_Sanction_of_Bourges?oldid=1377820067"
+      },
+      {
+        "title": "Britannica: Pragmatic Sanction of Bourges",
+        "url": "https://www.britannica.com/topic/Pragmatic-Sanction-of-Bourges"
+      }
+    ],
+    "names": {
+      "fr": "Pragmatique Sanction de Bourges",
+      "de": "Pragmatische Sanktion von Bourges"
+    },
+    "note": "Hand-added (church/France)."
+  },
+  {
+    "id": "university-mainz",
+    "qid": "Q161982",
+    "cid": "Q161982-founding",
+    "name": "Opening of the University of Mainz",
+    "year": 1477,
+    "date": "1477-10-01",
+    "kind": "founding",
+    "region": "Rhineland",
+    "country": "Germany",
+    "realm": "Electorate of Mainz",
+    "place": {
+      "name": "Mainz",
+      "qid": "Q1720",
+      "lat": 49.9994,
+      "lon": 8.2736
+    },
+    "people": [
+      "Q76264"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "Founding a university then needed the pope's approval, which an earlier archbishop had begun to seek.",
+      "It later opened to Protestants and Jews, and became one of Europe's largest Catholic universities before closing in the revolutionary era.",
+      "Archbishop Diether von Isenburg opened it; its modern successor is named after the city's famous printer."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of Mainz (revision 1386070669)",
+        "url": "https://en.wikipedia.org/wiki/University_of_Mainz?oldid=1386070669"
+      },
+      {
+        "title": "Johannes Gutenberg University Mainz: History of the university",
+        "url": "https://en.wiwi.uni-mainz.de/studies/new-students/jgu-history/"
+      }
+    ],
+    "names": {
+      "fr": "université Johannes-Gutenberg de Mayence",
+      "de": "Johannes Gutenberg-Universität Mainz"
+    },
+    "note": "Opening on 1 October 1477 per the university; the modern university dates from 1946."
+  },
+  {
+    "id": "university-valencia",
+    "qid": "Q383568",
+    "cid": "Q383568-founding",
+    "name": "Founding of the University of Valencia",
+    "year": 1499,
+    "date": "1499-04-30",
+    "kind": "founding",
+    "region": "Valencia",
+    "country": "Spain",
+    "realm": "Crown of Aragon",
+    "place": {
+      "name": "Valencia",
+      "qid": "Q8818",
+      "lat": 39.47,
+      "lon": -0.3764
+    },
+    "people": [
+      "Q317131",
+      "Q108316",
+      "Q12860"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "A pope had already authorised general studies in the city at the request of James I the Conqueror, long before.",
+      "The preacher Vincent Ferrer, later a saint, had worked for its creation.",
+      "The city magistrates passed its statutes, and Pope Alexander VI and Ferdinand the Catholic soon confirmed it."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of Valencia (revision 1382908824)",
+        "url": "https://en.wikipedia.org/wiki/University_of_Valencia?oldid=1382908824"
+      },
+      {
+        "title": "Universitat de València: La Nau chronology",
+        "url": "https://www.uv.es/cultura/e/edificilanau01cronologiaing.htm"
+      }
+    ],
+    "names": {
+      "fr": "Université de Valence",
+      "de": "Universität Valencia"
+    },
+    "note": "Statutes 30 April 1499 (some say 30 October); papal bull 1501, royal grant 1502."
+  }
+]

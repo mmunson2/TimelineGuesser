@@ -1,0 +1,1358 @@
+[
+ {
+  "id": "death-william-of-ockham",
+  "qid": "Q43936",
+  "cid": "Q43936-death",
+  "name": "Death of William of Ockham",
+  "year": 1347,
+  "date": "1347-04-10",
+  "kind": "death",
+  "region": "Bavaria",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Munich",
+   "qid": "Q1726",
+   "lat": 48.1375,
+   "lon": 11.575
+  },
+  "people": [
+   "Q43936"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "group": "Q43936",
+  "facts": [
+   "He had fled Avignon with dissident Franciscans and spent his last years under the protection of Emperor Louis IV of Bavaria.",
+   "He and his fellow 'Michaelists' campaigned for years to have the popes deposed over the question of apostolic poverty.",
+   "He died just before the Black Death reached his city of refuge.",
+   "The English friar is best known for the principle of parsimony called his 'razor'."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: William of Ockham (revision 1385563384)",
+    "url": "https://en.wikipedia.org/wiki/William_of_Ockham?oldid=1385563384"
+   },
+   {
+    "title": "Stanford Encyclopedia of Philosophy: William of Ockham",
+    "url": "https://plato.stanford.edu/entries/ockham/"
+   }
+  ],
+  "names": {
+   "fr": "Guillaume d'Ockham",
+   "de": "Wilhelm von Ockham"
+  },
+  "check": {
+   "skip": "Wikidata P570 has the older 1349 tradition; Wikipedia and the SEP give 1347"
+  },
+  "note": "Wikipedia and the SEP give 9/10 April 1347; the older tradition (Wikidata, Britannica as an alternative) says 1349 in the Black Death. Chose 1347."
+ },
+ {
+  "id": "death-osman-i",
+  "qid": "Q83100",
+  "cid": "Q83100-death",
+  "name": "Death of Osman I",
+  "year": 1324,
+  "date": "1324",
+  "circa": true,
+  "slack": 2,
+  "kind": "death",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Ottoman Beylik",
+  "place": {
+   "name": "Söğüt",
+   "qid": "Q768506",
+   "lat": 40.0186,
+   "lon": 30.1814
+  },
+  "people": [
+   "Q83100"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "group": "Q83100",
+  "facts": [
+   "Gout kept him from his last campaign, so his son Orhan led the long siege of Bursa.",
+   "On his deathbed he named Orhan his successor, though Orhan was not his eldest son.",
+   "He had asked to be buried under a silver dome in Bursa, and his body was moved there.",
+   "The dynasty and empire that grew from his small frontier emirate took his name."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Osman I (revision 1384191914)",
+    "url": "https://en.wikipedia.org/wiki/Osman_I?oldid=1384191914"
+   },
+   {
+    "title": "Britannica: Osman I",
+    "url": "https://www.britannica.com/biography/Osman-I"
+   }
+  ],
+  "names": {
+   "fr": "Osman Ier",
+   "de": "Osman I."
+  },
+  "note": "Date debated: Wikipedia 1323/4; Britannica 1324 or 1326 (tradition puts it just after the fall of Bursa in 1326, Wikidata 1326). Chose 1324 (Orhan's accession) with slack 2."
+ },
+ {
+  "id": "death-orhan",
+  "qid": "Q133168",
+  "cid": "Q133168-death",
+  "name": "Death of Orhan",
+  "year": 1362,
+  "date": "1362-03",
+  "circa": true,
+  "slack": 2,
+  "kind": "death",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Ottoman Beylik",
+  "place": {
+   "name": "Bursa",
+   "qid": "Q40738",
+   "lat": 40.1913,
+   "lon": 29.0805
+  },
+  "people": [
+   "Q133168"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "group": "Q133168",
+  "facts": [
+   "He was the son of Osman, the founder of his dynasty, and ruled for more than three decades.",
+   "His favourite son and likely heir, Suleyman Pasha, had died a few years earlier after a fall from his horse.",
+   "He died in his capital at about eighty and lies in the Gümüşlü Kumbet tomb there.",
+   "He had won that capital, Bursa, by persuading its Byzantine commander to give it up."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Orhan (revision 1387182649)",
+    "url": "https://en.wikipedia.org/wiki/Orhan?oldid=1387182649"
+   },
+   {
+    "title": "Britannica: Orhan",
+    "url": "https://www.britannica.com/biography/Orhan"
+   }
+  ],
+  "names": {
+   "fr": "Orhan",
+   "de": "Orhan I."
+  },
+  "note": "Wikipedia and Wikidata give March 1362; Britannica gives 1360. Chose 1362 with slack 2."
+ },
+ {
+  "id": "death-cimabue",
+  "qid": "Q15790",
+  "cid": "Q15790-death",
+  "name": "Death of Cimabue",
+  "year": 1302,
+  "date": "1302",
+  "circa": true,
+  "slack": 2,
+  "kind": "death",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Pisa",
+  "place": {
+   "name": "Pisa",
+   "qid": "Q13375",
+   "lat": 43.7167,
+   "lon": 10.4
+  },
+  "people": [
+   "Q15790"
+  ],
+  "themes": [
+   "art"
+  ],
+  "group": "Q15790",
+  "facts": [
+   "He spent his last years in Pisa, finishing an apse mosaic of Christ Enthroned in the cathedral.",
+   "His figure of Saint John the Evangelist in that mosaic is the only surviving work documented as his.",
+   "His great Crucifix in Santa Croce, Florence, was badly damaged by the Arno flood and later restored.",
+   "The Florentine painter broke from the Byzantine style, and his work is said to have deeply influenced Giotto."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cimabue (revision 1381302397)",
+    "url": "https://en.wikipedia.org/wiki/Cimabue?oldid=1381302397"
+   },
+   {
+    "title": "Britannica: Cimabue",
+    "url": "https://www.britannica.com/biography/Cimabue"
+   }
+  ],
+  "names": {
+   "fr": "Cimabue",
+   "de": "Cimabue"
+  },
+  "note": "Died around 1302: Britannica notes he is documented alive in Pisa in 1302 (Vasari's 1300 is wrong). Slack 2."
+ },
+ {
+  "id": "birth-margaret-i-of-denmark",
+  "qid": "Q202266",
+  "cid": "Q202266-birth",
+  "name": "Birth of Margaret I of Denmark",
+  "year": 1353,
+  "date": "1353-03",
+  "kind": "birth",
+  "region": "Denmark",
+  "country": "Denmark",
+  "realm": "Kingdom of Denmark",
+  "place": {
+   "name": "Søborg Castle",
+   "qid": "Q4994552",
+   "lat": 56.0908,
+   "lon": 12.3102
+  },
+  "people": [
+   "Q202266"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "group": "Q202266",
+  "facts": [
+   "She was born in the castle where her father, Valdemar IV, kept her mother confined.",
+   "She was married at ten to Haakon VI of Norway, son of the Swedish-Norwegian king Magnus.",
+   "Admirers called her the 'Semiramis of the North'; a rival mocked her as 'King Breechless'.",
+   "She came to rule Denmark, Norway and Sweden and founded the Kalmar Union."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Margaret I of Denmark (revision 1388163129)",
+    "url": "https://en.wikipedia.org/wiki/Margaret_I_of_Denmark?oldid=1388163129"
+   },
+   {
+    "title": "Britannica: Margaret I",
+    "url": "https://www.britannica.com/biography/Margaret-I"
+   }
+  ],
+  "names": {
+   "fr": "Marguerite Ire de Danemark",
+   "de": "Margarethe I."
+  },
+  "note": "Britannica: born 1353, Søborg. Some sources give Vordingborg; the Swedish SKBL says the birthplace is unknown."
+ },
+ {
+  "id": "birth-filippo-brunelleschi",
+  "qid": "Q174330",
+  "cid": "Q174330-birth",
+  "name": "Birth of Filippo Brunelleschi",
+  "year": 1377,
+  "date": "1377",
+  "kind": "birth",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "people": [
+   "Q174330"
+  ],
+  "themes": [
+   "architecture",
+   "art"
+  ],
+  "group": "Q174330",
+  "facts": [
+   "His father was a notary who expected him to follow the same career.",
+   "He trained as a goldsmith and bronze sculptor before turning to architecture.",
+   "He later became the first person in the Western world to receive a patent.",
+   "He designed the great dome of Florence Cathedral and worked out the rules of linear perspective."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Filippo Brunelleschi (revision 1386432396)",
+    "url": "https://en.wikipedia.org/wiki/Filippo_Brunelleschi?oldid=1386432396"
+   },
+   {
+    "title": "Britannica: Filippo Brunelleschi",
+    "url": "https://www.britannica.com/biography/Filippo-Brunelleschi"
+   }
+  ],
+  "names": {
+   "fr": "Filippo Brunelleschi",
+   "de": "Filippo Brunelleschi"
+  }
+ },
+ {
+  "id": "death-gertrude-the-great",
+  "qid": "Q61934",
+  "cid": "Q61934-death",
+  "name": "Death of Gertrude the Great",
+  "year": 1302,
+  "date": "1302-11-17",
+  "circa": true,
+  "slack": 1,
+  "kind": "death",
+  "region": "Saxony",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Helfta Monastery, Eisleben",
+   "qid": "Q484870",
+   "lat": 51.5167,
+   "lon": 11.55
+  },
+  "people": [
+   "Q61934"
+  ],
+  "themes": [
+   "church"
+  ],
+  "group": "Q61934",
+  "facts": [
+   "She had entered the convent school at five, possibly as an orphan, and never left the community.",
+   "From her mid-twenties she had visions that turned her from secular learning to scripture and theology.",
+   "Her Herald of Divine Love, partly written by fellow nuns, became an early landmark of devotion to the Sacred Heart.",
+   "The Saxon Benedictine mystic is one of the few women saints called 'the Great'."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Gertrude the Great (revision 1386539194)",
+    "url": "https://en.wikipedia.org/wiki/Gertrude_the_Great?oldid=1386539194"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): St. Gertrude the Great",
+    "url": "https://www.newadvent.org/cathen/06534a.htm"
+   }
+  ],
+  "names": {
+   "fr": "Gertrude de Helfta",
+   "de": "Gertrud von Helfta"
+  },
+  "note": "Wikipedia gives 17 November 1302 but says 'around 1302'; the Catholic Encyclopedia gives 1301 or 1302. Slack 1."
+ },
+ {
+  "id": "birth-ferdinand-i-of-portugal",
+  "qid": "Q108442",
+  "cid": "Q108442-birth",
+  "name": "Birth of Ferdinand I of Portugal",
+  "year": 1345,
+  "date": "1345-10-31",
+  "kind": "birth",
+  "region": "Portugal",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Coimbra",
+   "qid": "Q45412",
+   "lat": 40.2111,
+   "lon": -8.4292
+  },
+  "people": [
+   "Q108442"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "group": "Q108442",
+  "facts": [
+   "He was the eldest surviving son of Peter I and Constanza Manuel.",
+   "He was nicknamed 'the Handsome', and sometimes 'the Inconstant'.",
+   "As a great-grandson of Sancho IV he later claimed the throne of Castile, and was briefly King of Galicia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ferdinand I of Portugal (revision 1363472140)",
+    "url": "https://en.wikipedia.org/wiki/Ferdinand_I_of_Portugal?oldid=1363472140"
+   },
+   {
+    "title": "Britannica: Ferdinand I (king of Portugal)",
+    "url": "https://www.britannica.com/biography/Ferdinand-I-king-of-Portugal"
+   }
+  ],
+  "names": {
+   "fr": "Ferdinand Ier de Portugal",
+   "de": "Ferdinand I."
+  },
+  "note": "Wikipedia says born in Coimbra; Britannica says Lisbon; the worklist had Santarém (his burial place). Chose Coimbra."
+ },
+ {
+  "id": "death-ferdinand-i-of-portugal",
+  "qid": "Q108442",
+  "cid": "Q108442-death",
+  "name": "Death of Ferdinand I of Portugal",
+  "year": 1383,
+  "date": "1383-10-22",
+  "kind": "death",
+  "region": "Portugal",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Lisbon",
+   "qid": "Q597",
+   "lat": 38.708,
+   "lon": -9.139
+  },
+  "people": [
+   "Q108442"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "group": "Q108442",
+  "facts": [
+   "He died, probably of poison, leaving no legitimate son.",
+   "A treaty had promised his heiress Beatrice to John I of Castile, threatening to unite the two crowns.",
+   "His half-brother John, Master of Aviz, claimed the throne, setting off a crisis and war with Castile.",
+   "His death ended the Burgundian line that had ruled since Portugal's beginnings; his carved tomb is now in Lisbon's Carmo museum."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ferdinand I of Portugal (revision 1363472140)",
+    "url": "https://en.wikipedia.org/wiki/Ferdinand_I_of_Portugal?oldid=1363472140"
+   },
+   {
+    "title": "Britannica: Ferdinand I (king of Portugal)",
+    "url": "https://www.britannica.com/biography/Ferdinand-I-king-of-Portugal"
+   }
+  ],
+  "names": {
+   "fr": "Ferdinand Ier de Portugal",
+   "de": "Ferdinand I."
+  }
+ },
+ {
+  "id": "birth-john-i-of-castile",
+  "qid": "Q310421",
+  "cid": "Q310421-birth",
+  "name": "Birth of John I of Castile",
+  "year": 1358,
+  "date": "1358-08-24",
+  "kind": "birth",
+  "region": "Aragon",
+  "country": "Spain",
+  "realm": "Crown of Aragon",
+  "place": {
+   "name": "Épila",
+   "qid": "Q1553092",
+   "lat": 41.5985,
+   "lon": -1.2796
+  },
+  "people": [
+   "Q310421"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "group": "Q310421",
+  "facts": [
+   "His father, the future Henry II, was then an exile fighting his half-brother Peter of Castile.",
+   "His mother was Juana Manuel, of a powerful branch of the Castilian royal house.",
+   "As king he married Beatrice, heiress of Portugal, and tried to take her kingdom.",
+   "His hopes of the Portuguese crown ended in defeat at Aljubarrota."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John I of Castile (revision 1386285865)",
+    "url": "https://en.wikipedia.org/wiki/John_I_of_Castile?oldid=1386285865"
+   },
+   {
+    "title": "Britannica: John I (king of Castile)",
+    "url": "https://www.britannica.com/biography/John-I-king-of-Castile"
+   }
+  ],
+  "names": {
+   "fr": "Jean Ier de Castille",
+   "de": "Johann I."
+  },
+  "note": "Wikipedia and Wikidata: 24 August 1358 at Épila; Britannica gives 20 August 1358."
+ },
+ {
+  "id": "death-john-i-of-castile",
+  "qid": "Q310421",
+  "cid": "Q310421-death",
+  "name": "Death of John I of Castile",
+  "year": 1390,
+  "date": "1390-10-09",
+  "kind": "death",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Alcalá de Henares",
+   "qid": "Q46940",
+   "lat": 40.4818,
+   "lon": -3.3643
+  },
+  "people": [
+   "Q310421"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "group": "Q310421",
+  "facts": [
+   "He was thrown from his horse while riding in a 'fantasia', a display of horsemanship with light cavalry.",
+   "He had married his son Henry to a daughter of John of Gaunt, joining the Trastámara and Plantagenet lines.",
+   "His son Henry III inherited the throne as a boy, so Castile fell under a regency.",
+   "A few years before, his army had been crushed by the Portuguese at Aljubarrota."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John I of Castile (revision 1386285865)",
+    "url": "https://en.wikipedia.org/wiki/John_I_of_Castile?oldid=1386285865"
+   },
+   {
+    "title": "Britannica: John I (king of Castile)",
+    "url": "https://www.britannica.com/biography/John-I-king-of-Castile"
+   }
+  ],
+  "names": {
+   "fr": "Jean Ier de Castille",
+   "de": "Johann I."
+  }
+ },
+ {
+  "id": "birth-philip-the-good",
+  "qid": "Q239337",
+  "cid": "Q239337-birth",
+  "name": "Birth of Philip the Good",
+  "year": 1396,
+  "date": "1396-07-31",
+  "kind": "birth",
+  "region": "Burgundy",
+  "country": "France",
+  "realm": "Duchy of Burgundy",
+  "place": {
+   "name": "Dijon",
+   "qid": "Q7003",
+   "lat": 47.3231,
+   "lon": 5.0419
+  },
+  "people": [
+   "Q239337"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "group": "Q239337",
+  "facts": [
+   "He was the first son of John, Count of Nevers, later known as John the Fearless.",
+   "His mother was Margaret of Bavaria; the French king Charles VI was his father's first cousin.",
+   "As a boy he was made Count of Charolais and married a daughter of the French king.",
+   "Under him the Burgundian state reached the height of its wealth and became a great centre of the arts."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Philip the Good (revision 1384171015)",
+    "url": "https://en.wikipedia.org/wiki/Philip_the_Good?oldid=1384171015"
+   },
+   {
+    "title": "Britannica: Philip III (duke of Burgundy)",
+    "url": "https://www.britannica.com/summary/Philip-III-duke-of-Burgundy"
+   }
+  ],
+  "names": {
+   "fr": "Philippe III de Bourgogne",
+   "de": "Philipp III."
+  }
+ },
+ {
+  "id": "death-roger-mortimer",
+  "qid": "Q312990",
+  "cid": "Q312990-death",
+  "name": "Execution of Roger Mortimer",
+  "year": 1330,
+  "date": "1330-11-29",
+  "kind": "death",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Tyburn, London",
+   "qid": "Q141607809",
+   "lat": 51.5132,
+   "lon": -0.1606
+  },
+  "people": [
+   "Q312990"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "group": "Q312990",
+  "facts": [
+   "He had ruled England in all but name for three years with his lover, Queen Isabella.",
+   "The young Edward III's companions seized him inside Nottingham Castle, entering by an underground passage.",
+   "Isabella begged, 'Fair son, have pity on the gentle Mortimer', but he was condemned without trial.",
+   "The marcher lord, accused of arranging Edward II's murder, was hanged as a traitor."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Roger Mortimer, 1st Earl of March (revision 1372495292)",
+    "url": "https://en.wikipedia.org/wiki/Roger_Mortimer%2C_1st_Earl_of_March?oldid=1372495292"
+   },
+   {
+    "title": "Britannica: Roger Mortimer, 1st earl of March",
+    "url": "https://www.britannica.com/print/article/364165"
+   }
+  ],
+  "names": {
+   "fr": "Roger Mortimer",
+   "de": "Roger Mortimer, 1. Earl of March"
+  }
+ },
+ {
+  "id": "birth-john-i-of-portugal",
+  "qid": "Q201575",
+  "cid": "Q201575-birth",
+  "name": "Birth of John I of Portugal",
+  "year": 1357,
+  "date": "1357-04-11",
+  "kind": "birth",
+  "region": "Portugal",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Lisbon",
+   "qid": "Q597",
+   "lat": 38.708,
+   "lon": -9.139
+  },
+  "people": [
+   "Q201575"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "group": "Q201575",
+  "facts": [
+   "He was an illegitimate son of King Peter I by a Galician woman named Teresa.",
+   "As a small child he was made Grand Master of the Order of Aviz, which gave him his later name.",
+   "He won Portugal's independence from Castile and founded a new dynasty.",
+   "His reign, the longest of any Portuguese king, saw the start of overseas expansion."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John I of Portugal (revision 1369430278)",
+    "url": "https://en.wikipedia.org/wiki/John_I_of_Portugal?oldid=1369430278"
+   },
+   {
+    "title": "Britannica: John I (king of Portugal)",
+    "url": "https://www.britannica.com/biography/John-I-king-of-Portugal"
+   }
+  ],
+  "names": {
+   "fr": "Jean Ier de Portugal",
+   "de": "Johann I."
+  },
+  "note": "Britannica: 11 April 1357; the 1911 Britannica gave 22 April."
+ },
+ {
+  "id": "birth-julian-of-norwich",
+  "qid": "Q236699",
+  "cid": "Q236699-birth",
+  "name": "Birth of Julian of Norwich",
+  "year": 1342,
+  "date": "1342",
+  "circa": true,
+  "slack": 1,
+  "kind": "birth",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Norwich",
+   "qid": "Q130191",
+   "lat": 52.6286,
+   "lon": 1.2928
+  },
+  "people": [
+   "Q236699"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "group": "Q236699",
+  "facts": [
+   "Nothing is known of her family, and even her real name is uncertain.",
+   "Gravely ill and thinking herself dying, she saw a series of visions of Christ's Passion.",
+   "She lived sealed in a cell attached to a city church, where Margery Kempe came to her for counsel.",
+   "Her Revelations of Divine Love, with its 'All shall be well', is the earliest surviving English writing known to be by a woman."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Julian of Norwich (revision 1387260162)",
+    "url": "https://en.wikipedia.org/wiki/Julian_of_Norwich?oldid=1387260162"
+   },
+   {
+    "title": "Britannica: Julian of Norwich",
+    "url": "https://www.britannica.com/biography/Julian-of-Norwich"
+   }
+  ],
+  "names": {
+   "fr": "Julienne de Norwich",
+   "de": "Juliana von Norwich"
+  },
+  "note": "Britannica: born 1342; Wikipedia c. 1343 (she was thirty and a half in May 1373). Birthplace probably Norwich (Britannica); Wikidata has a day, 8 November, that no source here supports, so year only."
+ },
+ {
+  "id": "birth-guillaume-de-machaut",
+  "qid": "Q200580",
+  "cid": "Q200580-birth",
+  "name": "Birth of Guillaume de Machaut",
+  "year": 1300,
+  "date": "1300",
+  "circa": true,
+  "slack": 3,
+  "kind": "birth",
+  "region": "Champagne",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "near Reims, Champagne",
+   "qid": "Q41876",
+   "lat": 49.2653,
+   "lon": 4.0286
+  },
+  "people": [
+   "Q200580"
+  ],
+  "themes": [
+   "art",
+   "learning"
+  ],
+  "group": "Q200580",
+  "facts": [
+   "He was one of seven children, and his surname probably comes from the village of Machault in the Ardennes.",
+   "He became secretary to John of Luxembourg, King of Bohemia, and followed him on campaigns across Europe.",
+   "His long poem Le voir dit claims to tell of a late love affair with a nineteen-year-old girl.",
+   "The poet-composer was the leading figure of the musical style called ars nova."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Guillaume de Machaut (revision 1370802593)",
+    "url": "https://en.wikipedia.org/wiki/Guillaume_de_Machaut?oldid=1370802593"
+   },
+   {
+    "title": "1911 Encyclopædia Britannica: Machaut, Guillaume de (Wikisource)",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Machaut,_Guillaume_de"
+   }
+  ],
+  "names": {
+   "fr": "Guillaume de Machaut",
+   "de": "Guillaume de Machaut"
+  },
+  "note": "Born c. 1300 in all sources; the 1911 Britannica says at Machault near Rethel, Wikipedia says educated around Reims. Placed near Reims; slack 3."
+ },
+ {
+  "id": "death-guillaume-de-machaut",
+  "qid": "Q200580",
+  "cid": "Q200580-death",
+  "name": "Death of Guillaume de Machaut",
+  "year": 1377,
+  "date": "1377",
+  "kind": "death",
+  "region": "Champagne",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Reims",
+   "qid": "Q41876",
+   "lat": 49.2653,
+   "lon": 4.0286
+  },
+  "people": [
+   "Q200580"
+  ],
+  "themes": [
+   "art"
+  ],
+  "group": "Q200580",
+  "facts": [
+   "He had survived the Black Death and spent his last years as a canon in Reims, overseeing manuscripts of his complete works.",
+   "His Messe de Nostre Dame is the earliest complete setting of the Mass known to be by a single composer.",
+   "Geoffrey Chaucer and Eustache Deschamps admired and imitated his poetry.",
+   "Musicologists use his death to mark the end of the ars nova."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Guillaume de Machaut (revision 1370802593)",
+    "url": "https://en.wikipedia.org/wiki/Guillaume_de_Machaut?oldid=1370802593"
+   },
+   {
+    "title": "1911 Encyclopædia Britannica: Machaut, Guillaume de (Wikisource)",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Machaut,_Guillaume_de"
+   }
+  ],
+  "names": {
+   "fr": "Guillaume de Machaut",
+   "de": "Guillaume de Machaut"
+  },
+  "note": "Wikipedia: died sometime in 1377, perhaps in April (a music retailer gives 13 April)."
+ },
+ {
+  "id": "death-joan-ii-of-navarre",
+  "qid": "Q230031",
+  "cid": "Q230031-death",
+  "name": "Death of Joan II of Navarre",
+  "year": 1349,
+  "date": "1349-10-06",
+  "kind": "death",
+  "region": "Île-de-France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Château de Conflans, Charenton",
+   "qid": "Q212793",
+   "lat": 48.8214,
+   "lon": 2.4119
+  },
+  "people": [
+   "Q230031"
+  ],
+  "themes": [
+   "monarchy",
+   "disaster"
+  ],
+  "group": "Q230031",
+  "facts": [
+   "Her mother, Margaret of Burgundy, had died in prison after a scandal that cast doubt on Joan's paternity.",
+   "She was shut out of the French throne because women were barred from it, but the Navarrese chose her as their queen.",
+   "She was carried off by the Black Death, and her son Charles 'the Bad' succeeded her.",
+   "She was buried at Saint-Denis; her heart went to the Jacobins church in Paris beside her husband's."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Joan II of Navarre (revision 1359659483)",
+    "url": "https://en.wikipedia.org/wiki/Joan_II_of_Navarre?oldid=1359659483"
+   },
+   {
+    "title": "Encyclopedia.com (Women in World History): Joan II of Navarre",
+    "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/joan-ii-navarre-1309-1349"
+   }
+  ],
+  "names": {
+   "fr": "Jeanne II de Navarre",
+   "de": "Johanna II."
+  },
+  "note": "Place from Wikidata and a history blog (Château de Conflans); Wikipedia gives no place."
+ },
+ {
+  "id": "birth-olaf-ii-of-denmark",
+  "qid": "Q313879",
+  "cid": "Q313879-birth",
+  "name": "Birth of Olaf II of Denmark",
+  "year": 1370,
+  "date": "1370-12",
+  "kind": "birth",
+  "region": "Norway",
+  "country": "Norway",
+  "realm": "Kingdom of Norway",
+  "place": {
+   "name": "Akershus Fortress, Oslo",
+   "qid": "Q644464",
+   "lat": 59.9066,
+   "lon": 10.7362
+  },
+  "people": [
+   "Q313879"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "group": "Q313879",
+  "facts": [
+   "He was the only child of Haakon VI of Norway and Margaret, daughter of Valdemar IV of Denmark.",
+   "His mother had him proclaimed 'true heir of Sweden' as well, since his father and grandfather had both been Swedish kings.",
+   "He became king of Denmark through his mother as a small boy and inherited Norway from his father."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Olaf II of Denmark (revision 1388261149)",
+    "url": "https://en.wikipedia.org/wiki/Olaf_II_of_Denmark?oldid=1388261149"
+   },
+   {
+    "title": "Store norske leksikon: Olav 4. Håkonsson",
+    "url": "https://snl.no/Olav_4._H%C3%A5konsson"
+   }
+  ],
+  "names": {
+   "fr": "Oluf III de Danemark",
+   "de": "Olav II."
+  },
+  "note": "Birthplace Akershus per Wikidata; SNL marks it 'Akershus/Oslo?'."
+ },
+ {
+  "id": "death-olaf-ii-of-denmark",
+  "qid": "Q313879",
+  "cid": "Q313879-death",
+  "name": "Death of Olaf II of Denmark",
+  "year": 1387,
+  "date": "1387-08-03",
+  "kind": "death",
+  "region": "Scania",
+  "country": "Sweden",
+  "realm": "Kingdom of Denmark",
+  "place": {
+   "name": "Falsterbohus, Falsterbo",
+   "qid": "Q972113",
+   "lat": 55.3939,
+   "lon": 12.835
+  },
+  "people": [
+   "Q313879"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "group": "Q313879",
+  "facts": [
+   "The teenage king of Denmark and Norway died suddenly at a castle in Scania, and rumours of poison spread at once.",
+   "He was buried at Sorø Abbey; a pretender later claimed to be him, the 'False Olaf'.",
+   "His death ended the male line of the House of Bjälbo.",
+   "His mother Margaret, who had ruled through him, went on to unite all three Scandinavian kingdoms."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Olaf II of Denmark (revision 1388261149)",
+    "url": "https://en.wikipedia.org/wiki/Olaf_II_of_Denmark?oldid=1388261149"
+   },
+   {
+    "title": "Store norske leksikon: Olav 4. Håkonsson",
+    "url": "https://snl.no/Olav_4._H%C3%A5konsson"
+   },
+   {
+    "title": "Britannica: Olaf IV Haakonsson",
+    "url": "https://www.britannica.com/biography/Olaf-IV-Haakonsson"
+   }
+  ],
+  "names": {
+   "fr": "Oluf III de Danemark",
+   "de": "Olav II."
+  }
+ },
+ {
+  "id": "death-joanna-i-of-naples",
+  "qid": "Q235381",
+  "cid": "Q235381-death",
+  "name": "Murder of Joanna I of Naples",
+  "year": 1382,
+  "date": "1382",
+  "kind": "death",
+  "region": "Southern Italy",
+  "country": "Italy",
+  "realm": "Kingdom of Naples",
+  "place": {
+   "name": "Castle of Muro Lucano",
+   "qid": "Q52613",
+   "lat": 40.75,
+   "lon": 15.4833
+  },
+  "people": [
+   "Q235381"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "group": "Q235381",
+  "facts": [
+   "Her cousin and heir Charles of Durazzo captured her and moved her to a remote castle in Basilicata.",
+   "Accounts differ: strangled with a silk cord while praying, or smothered between feather mattresses.",
+   "Excommunicated by Pope Urban VI, she could not be buried in consecrated ground; her body was thrown into a well at Santa Chiara.",
+   "Decades before, her first husband Andrew of Hungary had himself been strangled at Aversa."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Joanna I of Naples (revision 1385892600)",
+    "url": "https://en.wikipedia.org/wiki/Joanna_I_of_Naples?oldid=1385892600"
+   },
+   {
+    "title": "Britannica: Joan I (queen of Naples)",
+    "url": "https://www.britannica.com/biography/Joan-I-queen-of-Naples"
+   }
+  ],
+  "names": {
+   "fr": "Jeanne Ire de Naples",
+   "de": "Johanna I."
+  },
+  "note": "Wikipedia: 27 July 1382; Britannica and Vitolo: 22 May 1382. Year only."
+ },
+ {
+  "id": "death-duccio",
+  "qid": "Q15792",
+  "cid": "Q15792-death",
+  "name": "Death of Duccio",
+  "year": 1319,
+  "date": "1319",
+  "circa": true,
+  "slack": 1,
+  "kind": "death",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Siena",
+  "place": {
+   "name": "Siena",
+   "qid": "Q2751",
+   "lat": 43.3183,
+   "lon": 11.3314
+  },
+  "people": [
+   "Q15792"
+  ],
+  "themes": [
+   "art"
+  ],
+  "group": "Q15792",
+  "facts": [
+   "Archives record his many debts and fines, and his family distanced itself from him after his death.",
+   "Some records say he was married with seven children.",
+   "His great Maestà for the high altar of his city's cathedral is one of only two of his works that can be firmly dated.",
+   "The painter is credited with founding the Sienese school."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Duccio (revision 1387608264)",
+    "url": "https://en.wikipedia.org/wiki/Duccio?oldid=1387608264"
+   },
+   {
+    "title": "Britannica: Duccio",
+    "url": "https://www.britannica.com/biography/Duccio"
+   },
+   {
+    "title": "National Gallery of Art: Duccio di Buoninsegna",
+    "url": "https://www.nga.gov/collection/artist-info.1249.html"
+   }
+  ],
+  "names": {
+   "fr": "Duccio di Buoninsegna",
+   "de": "Duccio di Buoninsegna"
+  },
+  "note": "Wikipedia c. 1318/1319; Britannica c. 1319; NGA 1318/1319. Chose 1319, slack 1."
+ },
+ {
+  "id": "death-denis-of-portugal",
+  "qid": "Q212890",
+  "cid": "Q212890-death",
+  "name": "Death of Denis of Portugal",
+  "year": 1325,
+  "date": "1325-01-07",
+  "kind": "death",
+  "region": "Portugal",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Santarém",
+   "qid": "Q273877",
+   "lat": 39.2392,
+   "lon": -8.6869
+  },
+  "people": [
+   "Q212890"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "group": "Q212890",
+  "facts": [
+   "His last years were troubled by the quarrels of his heir Afonso and his illegitimate son Afonso Sanches.",
+   "He had founded the country's first university and saved the surviving Templars by creating the Order of Christ.",
+   "He planted a great pine forest near Leiria that still stands, earning the name 'Farmer King'.",
+   "The 'Poet King' wrote troubadour love songs, the cantigas de amigo."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Denis of Portugal (revision 1381290812)",
+    "url": "https://en.wikipedia.org/wiki/Denis_of_Portugal?oldid=1381290812"
+   },
+   {
+    "title": "Britannica: Dinis",
+    "url": "https://www.britannica.com/biography/Dinis"
+   }
+  ],
+  "names": {
+   "fr": "Denis Ier de Portugal",
+   "de": "Dionysius"
+  }
+ },
+ {
+  "id": "death-wenceslaus-ii-of-bohemia",
+  "qid": "Q155581",
+  "cid": "Q155581-death",
+  "name": "Death of Wenceslaus II of Bohemia",
+  "year": 1305,
+  "date": "1305-06-21",
+  "kind": "death",
+  "region": "Bohemia",
+  "country": "Czech Republic",
+  "realm": "Kingdom of Bohemia",
+  "place": {
+   "name": "Prague",
+   "qid": "Q1085",
+   "lat": 50.0875,
+   "lon": 14.4214
+  },
+  "people": [
+   "Q155581"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "group": "Q155581",
+  "facts": [
+   "He died at about thirty-three, probably of tuberculosis.",
+   "Silver found at Kutná Hora let him issue the Prague groschen, a leading European coin for centuries.",
+   "He had won crowns for his family in Bohemia, Poland and Hungary.",
+   "His son Wenceslaus III, who succeeded him, was the last of the Přemyslid kings."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Wenceslaus II of Bohemia (revision 1387586424)",
+    "url": "https://en.wikipedia.org/wiki/Wenceslaus_II_of_Bohemia?oldid=1387586424"
+   },
+   {
+    "title": "Britannica: Wenceslas II",
+    "url": "https://www.britannica.com/biography/Wenceslas-II"
+   }
+  ],
+  "names": {
+   "fr": "Venceslas II de Bohême",
+   "de": "Wenzel II."
+  }
+ },
+ {
+  "id": "death-benedict-xii",
+  "qid": "Q170389",
+  "cid": "Q170389-death",
+  "name": "Death of Pope Benedict XII",
+  "year": 1342,
+  "date": "1342-04-25",
+  "kind": "death",
+  "region": "Provence",
+  "country": "France",
+  "realm": "Papal States",
+  "place": {
+   "name": "Avignon",
+   "qid": "Q6397",
+   "lat": 43.9486,
+   "lon": 4.8083
+  },
+  "people": [
+   "Q170389"
+  ],
+  "themes": [
+   "church"
+  ],
+  "group": "Q170389",
+  "facts": [
+   "As Bishop Jacques Fournier he hunted Cathars, and his records of Montaillou became the basis of a famous village history.",
+   "On his surprise election he told the cardinals they had chosen an ignoramus.",
+   "Unable to move the papacy back to Rome, he began the great Palace of the Popes.",
+   "The Cistercian pope reformed the monastic orders and opposed nepotism."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Benedict XII (revision 1357281674)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Benedict_XII?oldid=1357281674"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Pope Benedict XII",
+    "url": "https://www.newadvent.org/cathen/02430a.htm"
+   }
+  ],
+  "names": {
+   "fr": "Benoît XII",
+   "de": "Benedikt XII."
+  },
+  "note": "Wikipedia: 25 April 1342; the Catholic Encyclopedia gives 24 April."
+ },
+ {
+  "id": "birth-christine-de-pizan",
+  "qid": "Q234816",
+  "cid": "Q234816-birth",
+  "name": "Birth of Christine de Pizan",
+  "year": 1364,
+  "date": "1364-09",
+  "kind": "birth",
+  "region": "Venice",
+  "country": "Italy",
+  "realm": "Republic of Venice",
+  "place": {
+   "name": "Venice",
+   "qid": "Q641",
+   "lat": 45.4397,
+   "lon": 12.3319
+  },
+  "people": [
+   "Q234816"
+  ],
+  "themes": [
+   "learning"
+  ],
+  "group": "Q234816",
+  "facts": [
+   "Her family took its name from the village of Pizzano, south-east of Bologna.",
+   "Her father, a physician and astrologer, was called to the French court when she was four.",
+   "He insisted she learn philosophy, Latin, history and science, unusual for a girl of her time.",
+   "She became a court writer in France and wrote The Book of the City of Ladies."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Christine de Pizan (revision 1388326374)",
+    "url": "https://en.wikipedia.org/wiki/Christine_de_Pizan?oldid=1388326374"
+   },
+   {
+    "title": "Britannica: Christine de Pisan",
+    "url": "https://www.britannica.com/biography/Christine-de-Pisan"
+   }
+  ],
+  "names": {
+   "fr": "Christine de Pizan",
+   "de": "Christine de Pizan"
+  }
+ },
+ {
+  "id": "birth-louis-i-of-hungary",
+  "qid": "Q53998",
+  "cid": "Q53998-birth",
+  "name": "Birth of Louis I of Hungary",
+  "year": 1326,
+  "date": "1326-03-05",
+  "kind": "birth",
+  "region": "Hungary",
+  "country": "Hungary",
+  "realm": "Kingdom of Hungary",
+  "place": {
+   "name": "Visegrád",
+   "qid": "Q548097",
+   "lat": 47.7858,
+   "lon": 18.9702
+  },
+  "people": [
+   "Q53998"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "group": "Q53998",
+  "facts": [
+   "He was named after his father's uncle, the canonised Bishop Louis of Toulouse.",
+   "He was the third son of Charles I and Elizabeth of Poland, and became heir when his elder brothers died young.",
+   "As a boy he learned French, German and Latin and loved history and astrology.",
+   "He later inherited Poland from his uncle Casimir III, ruling both kingdoms."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Louis I of Hungary (revision 1387184110)",
+    "url": "https://en.wikipedia.org/wiki/Louis_I_of_Hungary?oldid=1387184110"
+   },
+   {
+    "title": "Britannica: Louis I (king of Hungary)",
+    "url": "https://www.britannica.com/biography/Louis-I-king-of-Hungary"
+   }
+  ],
+  "names": {
+   "fr": "Louis Ier de Hongrie",
+   "de": "Ludwig I."
+  },
+  "note": "Birthplace Visegrád per Wikidata and the New World Encyclopedia; Britannica's snippet gives no place."
+ },
+ {
+  "id": "birth-gregory-xi",
+  "qid": "Q169594",
+  "cid": "Q169594-birth",
+  "name": "Birth of Pope Gregory XI",
+  "year": 1329,
+  "date": "1329",
+  "circa": true,
+  "slack": 2,
+  "kind": "birth",
+  "region": "Limousin",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Maumont, Rosiers-d'Égletons",
+   "qid": "Q831022",
+   "lat": 45.3775,
+   "lon": 2.0081
+  },
+  "people": [
+   "Q169594"
+  ],
+  "themes": [
+   "church"
+  ],
+  "group": "Q169594",
+  "facts": [
+   "He was born Pierre Roger de Beaufort, at a castle in the Limousin.",
+   "His uncle became Pope Clement VI and made him a cardinal at eighteen.",
+   "He studied canon law and theology at the University of Perugia.",
+   "As the last of the Avignon popes he took the papal court back to Rome."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Gregory XI (revision 1357282636)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Gregory_XI?oldid=1357282636"
+   },
+   {
+    "title": "Britannica: Gregory XI",
+    "url": "https://www.britannica.com/biography/Gregory-XI"
+   }
+  ],
+  "names": {
+   "fr": "Grégoire XI",
+   "de": "Gregor XI."
+  },
+  "note": "Britannica and Wikipedia's infobox: c. 1329; Wikipedia's text says around 1330; the Catholic Encyclopedia 1331. Slack 2."
+ },
+ {
+  "id": "death-gregory-xi",
+  "qid": "Q169594",
+  "cid": "Q169594-death",
+  "name": "Death of Pope Gregory XI",
+  "year": 1378,
+  "date": "1378-03-27",
+  "kind": "death",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q169594"
+  ],
+  "themes": [
+   "church"
+  ],
+  "group": "Q169594",
+  "facts": [
+   "He died not long after leaving Avignon, the papacy's home for nearly seventy years.",
+   "Catherine of Siena had written to him again and again urging the return to Rome.",
+   "He was the last French pope.",
+   "The election of the Italian Urban VI after his death led straight to the Western Schism."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Gregory XI (revision 1357282636)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Gregory_XI?oldid=1357282636"
+   },
+   {
+    "title": "Britannica: Gregory XI",
+    "url": "https://www.britannica.com/biography/Gregory-XI"
+   }
+  ],
+  "names": {
+   "fr": "Grégoire XI",
+   "de": "Gregor XI."
+  },
+  "note": "Most sources 27 March 1378; the Vatican site and Britannica's facts page also give 26 March."
+ }
+]

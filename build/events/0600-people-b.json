@@ -1,0 +1,1236 @@
+[
+  {
+    "id": "death-constans-ii",
+    "qid": "Q41613",
+    "cid": "Q41613-death",
+    "name": "Death of Constans II",
+    "year": 668,
+    "date": "0668",
+    "kind": "death",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Syracuse",
+      "qid": "Q13670",
+      "lat": 37.0692,
+      "lon": 15.2875
+    },
+    "people": [
+      "Q41613"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was nicknamed 'the Bearded', and was the last emperor known to have served as consul.",
+      "Hated in his capital, he had moved his court to Sicily, after earlier becoming the first emperor to visit Rome in nearly two centuries.",
+      "His own chamberlain killed him in his bath, either with a bucket or with a knife.",
+      "His son succeeded him as Constantine IV, quickly crushing a usurper named Mezezius on the island."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Constans II (revision 1387164930)",
+        "url": "https://en.wikipedia.org/wiki/Constans_II?oldid=1387164930"
+      },
+      {
+        "title": "World History Encyclopedia: Constans II",
+        "url": "https://www.worldhistory.org/Constans_II/"
+      }
+    ],
+    "names": {
+      "fr": "Constant II",
+      "de": "Konstans II."
+    },
+    "note": "Wikipedia gives 15 July 668; Britannica and others give 15 September 668. Date left at the year."
+  },
+  {
+    "id": "death-brunhilda-austrasia",
+    "qid": "Q230639",
+    "cid": "Q230639-death",
+    "name": "Execution of Brunhilda of Austrasia",
+    "year": 613,
+    "date": "0613",
+    "kind": "death",
+    "region": "Burgundy",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Renève",
+      "qid": "Q55663",
+      "lat": 47.4042,
+      "lon": 5.4064
+    },
+    "people": [
+      "Q230639"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "A Visigothic princess, she had been regent for her son, her grandsons and finally her great-grandson.",
+      "Her lifelong feud with Queen Fredegund outlived Fredegund herself, carried on by Fredegund's son Chlothar II.",
+      "Betrayed by her own nobles, she was accused of the deaths of ten Frankish kings.",
+      "She was paraded through the army on a camel, then tied to wild horses and torn apart."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Brunhilda of Austrasia (revision 1387435672)",
+        "url": "https://en.wikipedia.org/wiki/Brunhilda_of_Austrasia?oldid=1387435672"
+      },
+      {
+        "title": "Britannica: Brunhild",
+        "url": "https://www.britannica.com/biography/Brunhild-queen-of-Austrasia"
+      }
+    ],
+    "names": {
+      "fr": "Brunehaut",
+      "de": "Brunichild"
+    },
+    "note": "Place (Renève, on the Vingeanne) is Wikidata's; the article does not name it. Britannica says autumn 613."
+  },
+  {
+    "id": "death-dagobert-i",
+    "qid": "Q109860",
+    "cid": "Q109860-death",
+    "name": "Death of Dagobert I",
+    "year": 639,
+    "date": "0639-01-19",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Épinay-sur-Seine",
+      "qid": "Q206961",
+      "lat": 48.9553,
+      "lon": 2.3092
+    },
+    "people": [
+      "Q109860"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He is remembered as the last Merovingian king to wield real power before the mayors of the palace took over.",
+      "A French nursery rhyme, 'Le bon roi Dagobert', mocks him being rescued from silly scrapes by his adviser Saint Eligius.",
+      "He had made his young son Sigebert king of Austrasia to placate its nobles.",
+      "He was the first Frankish king laid to rest in the royal tombs at Saint-Denis."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Dagobert I (revision 1385627653)",
+        "url": "https://en.wikipedia.org/wiki/Dagobert_I?oldid=1385627653"
+      },
+      {
+        "title": "Britannica: Dagobert I",
+        "url": "https://www.britannica.com/biography/Dagobert-I"
+      }
+    ],
+    "names": {
+      "fr": "Dagobert Ier",
+      "de": "Dagobert I."
+    },
+    "note": "Worklist place Saint-Denis is his burial place (Britannica also gives it); Wikipedia gives Épinay-sur-Seine, nearby."
+  },
+  {
+    "id": "death-khalid-ibn-al-walid",
+    "qid": "Q26918",
+    "cid": "Q26918-death",
+    "name": "Death of Khalid ibn al-Walid",
+    "year": 642,
+    "date": "0642",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "Rashidun Caliphate",
+    "place": {
+      "name": "Homs",
+      "qid": "Q131301",
+      "lat": 34.7308,
+      "lon": 36.7094
+    },
+    "people": [
+      "Q26918"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Before converting, he had led the cavalry charge that defeated the Muslims at Uhud.",
+      "Muhammad gave him the title 'the Sword of God'.",
+      "After his victories over the Byzantines in Syria, Caliph Umar demoted and then dismissed him.",
+      "Islamic tradition says Umar later regretted the dismissal, and the women of Medina mourned the general en masse."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Khalid ibn al-Walid (revision 1388162596)",
+        "url": "https://en.wikipedia.org/wiki/Khalid_ibn_al-Walid?oldid=1388162596"
+      },
+      {
+        "title": "Britannica: Khālid ibn al-Walīd",
+        "url": "https://www.britannica.com/biography/Khalid-ibn-al-Walid"
+      }
+    ],
+    "names": {
+      "fr": "Khalid ibn al-Walid",
+      "de": "Chālid ibn al-Walīd"
+    },
+    "note": "Died in Medina or Homs in AH 21 (c. 642); Homs chosen, where his traditional tomb stands."
+  },
+  {
+    "id": "death-pope-agatho",
+    "qid": "Q104467",
+    "cid": "Q104467-death",
+    "name": "Death of Pope Agatho",
+    "year": 681,
+    "date": "0681-01-10",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Duchy of Rome",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8933,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q104467"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Church records claim he served as a centenarian, making him the longest-lived pope, though modern research doubts it.",
+      "A Sicilian of Greek origin, he had been a monk in Palermo.",
+      "He heard the appeal of Wilfrid of York against Archbishop Theodore's carving up of his diocese.",
+      "He died while a council in Constantinople was still sitting; it went on to adopt his letter on Christ's two wills and condemn Monothelitism."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Agatho (revision 1366127810)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Agatho?oldid=1366127810"
+      },
+      {
+        "title": "Britannica: Saint Agatho",
+        "url": "https://www.britannica.com/biography/Saint-Agatho"
+      }
+    ],
+    "names": {
+      "fr": "Agathon",
+      "de": "Agatho"
+    },
+    "note": "Worklist realm Byzantine Empire; Rome is given as the imperial Duchy of Rome, as in 0700."
+  },
+  {
+    "id": "death-cuthbert-lindisfarne",
+    "qid": "Q504518",
+    "cid": "Q504518-death",
+    "name": "Death of Saint Cuthbert",
+    "year": 687,
+    "date": "0687-03-20",
+    "kind": "death",
+    "region": "Northumbria",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Northumbria",
+    "place": {
+      "name": "Inner Farne",
+      "qid": "Q666887",
+      "lat": 55.622,
+      "lon": -1.628
+    },
+    "people": [
+      "Q504518"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "His gifts of healing earned him the name 'Wonder Worker of Britain'.",
+      "He had only reluctantly agreed to become a bishop after a visit from King Ecgfrith himself.",
+      "After Christmas he gave up his see and went back to his island hermitage, where he died after a painful illness.",
+      "His remains later fled the Danes and came to rest at Durham, where his shrine gave rise to the city and its cathedral."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cuthbert (revision 1387561963)",
+        "url": "https://en.wikipedia.org/wiki/Cuthbert?oldid=1387561963"
+      },
+      {
+        "title": "Newcastle University Co-Curate: Saint Cuthbert (634-687)",
+        "url": "https://co-curate.ncl.ac.uk/saint-cuthbert"
+      }
+    ],
+    "names": {
+      "fr": "Cuthbert",
+      "de": "Cuthbert von Lindisfarne"
+    }
+  },
+  {
+    "id": "birth-cuthbert-lindisfarne",
+    "qid": "Q504518",
+    "cid": "Q504518-birth",
+    "name": "Birth of Saint Cuthbert",
+    "year": 635,
+    "date": "0635",
+    "circa": true,
+    "slack": 2,
+    "kind": "birth",
+    "region": "Northumbria",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Northumbria",
+    "place": {
+      "name": "Dunbar",
+      "qid": "Q1002133",
+      "lat": 56.0027,
+      "lon": -2.5169
+    },
+    "people": [
+      "Q504518"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was born only a few years after King Edwin's conversion, around the time Irish monks founded Lindisfarne.",
+      "As a boy tending sheep, he saw a vision of Saint Aidan's soul being carried to heaven, and learned Aidan had died that night.",
+      "He seems to have served as a soldier before joining the new monastery at Melrose.",
+      "He became Northumbria's patron saint, with a cult centred on his tomb at Durham."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cuthbert (revision 1387561963)",
+        "url": "https://en.wikipedia.org/wiki/Cuthbert?oldid=1387561963"
+      },
+      {
+        "title": "Britannica: Saint Cuthbert",
+        "url": "https://www.britannica.com/biography/Saint-Cuthbert"
+      }
+    ],
+    "names": {
+      "fr": "Cuthbert",
+      "de": "Cuthbert von Lindisfarne"
+    },
+    "note": "Wikipedia: c. 634 or mid-630s; Britannica 634/635. Worklist place Smailholm; the article says perhaps Dunbar, or near Melrose. Dunbar chosen."
+  },
+  {
+    "id": "death-gertrude-nivelles",
+    "qid": "Q235619",
+    "cid": "Q235619-death",
+    "name": "Death of Gertrude of Nivelles",
+    "year": 659,
+    "date": "0659-03-17",
+    "kind": "death",
+    "region": "Brabant",
+    "country": "Belgium",
+    "realm": "Austrasia",
+    "place": {
+      "name": "Nivelles",
+      "qid": "Q319463",
+      "lat": 50.5833,
+      "lon": 4.3167
+    },
+    "people": [
+      "Q235619"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "She had welcomed Irish monks to her abbey, and herself found the body of the murdered Foillan.",
+      "She gave up the abbacy to her niece Wulfetrud and spent her last days praying in a secret hair shirt.",
+      "An Irish monk, Ultan, foretold she would die the next day, on Saint Patrick's feast.",
+      "Patron of travellers, she was the abbess who founded Nivelles with her mother Itta."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Gertrude of Nivelles (revision 1386537056)",
+        "url": "https://en.wikipedia.org/wiki/Gertrude_of_Nivelles?oldid=1386537056"
+      },
+      {
+        "title": "Catholic Encyclopedia (New Advent): St. Gertrude of Nivelles",
+        "url": "https://www.newadvent.org/cathen/06533c.htm"
+      }
+    ],
+    "names": {
+      "fr": "Gertrude de Nivelles",
+      "de": "Gertrud von Nivelles"
+    }
+  },
+  {
+    "id": "birth-gertrude-nivelles",
+    "qid": "Q235619",
+    "cid": "Q235619-birth",
+    "name": "Birth of Gertrude of Nivelles",
+    "year": 626,
+    "date": "0626",
+    "circa": true,
+    "slack": 2,
+    "kind": "birth",
+    "region": "Brabant",
+    "country": "Belgium",
+    "realm": "Austrasia",
+    "place": {
+      "name": "Landen",
+      "qid": "Q943502",
+      "lat": 50.75,
+      "lon": 5.0833
+    },
+    "people": [
+      "Q235619"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Her biographer asked who in Europe did not know the loftiness of her lineage.",
+      "As a girl at King Dagobert's court she refused a duke's son, declaring she would marry only Christ.",
+      "Her mother shaved her head into a tonsure to keep suitors from carrying her off.",
+      "Her father was Pepin of Landen, and her sister Begga's marriage founded the Carolingian line."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Gertrude of Nivelles (revision 1386537056)",
+        "url": "https://en.wikipedia.org/wiki/Gertrude_of_Nivelles?oldid=1386537056"
+      },
+      {
+        "title": "Encyclopedia.com: Gertrude of Nivelles (626–659)",
+        "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/gertrude-nivelles-626-659"
+      }
+    ],
+    "names": {
+      "fr": "Gertrude de Nivelles",
+      "de": "Gertrud von Nivelles"
+    },
+    "note": "Wikipedia lead says c. 628; New Advent and Encyclopedia.com 626. Birthplace unrecorded in the article; Landen, her family seat, as in Wikidata."
+  },
+  {
+    "id": "birth-bede",
+    "qid": "Q154938",
+    "cid": "Q154938-birth",
+    "name": "Birth of Bede",
+    "year": 672,
+    "date": "0672",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Northumbria",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Northumbria",
+    "place": {
+      "name": "Jarrow",
+      "qid": "Q782155",
+      "lat": 54.9814,
+      "lon": -1.49
+    },
+    "people": [
+      "Q154938"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "He said only that he was born 'on the lands of this monastery'; one tradition names Monkton, near Jarrow.",
+      "His family gave him to the monastery at Monkwearmouth at the age of seven, to be taught by Benedict Biscop.",
+      "As a boy he probably survived a plague that left only two monks able to sing the full office.",
+      "The Venerable Bede wrote the Ecclesiastical History of the English People."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bede (revision 1387637395)",
+        "url": "https://en.wikipedia.org/wiki/Bede?oldid=1387637395"
+      },
+      {
+        "title": "Newcastle University Co-Curate: Venerable Bede (673-735 AD)",
+        "url": "https://co-curate.ncl.ac.uk/venerable-bede"
+      }
+    ],
+    "names": {
+      "fr": "Bède le Vénérable",
+      "de": "Beda Venerabilis"
+    },
+    "note": "Worked back from his own statement that he was in his fifty-ninth year c. 731: 672 or 673."
+  },
+  {
+    "id": "death-eligius",
+    "qid": "Q360798",
+    "cid": "Q360798-death",
+    "name": "Death of Saint Eligius",
+    "year": 660,
+    "date": "0660-12-01",
+    "kind": "death",
+    "region": "Picardy",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Noyon",
+      "qid": "Q49831",
+      "lat": 49.5817,
+      "lon": 2.9997
+    },
+    "people": [
+      "Q360798"
+    ],
+    "themes": [
+      "church",
+      "art"
+    ],
+    "facts": [
+      "A legend says he once cured a possessed horse by cutting off its foreleg and miraculously putting it back.",
+      "He used his wealth and influence at court to ransom captive slaves.",
+      "Trained at the mint of Limoges, he rose to be the chief counsellor of King Dagobert.",
+      "Patron saint of goldsmiths and horses, he was known in French as Éloi."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Saint Eligius (revision 1386535060)",
+        "url": "https://en.wikipedia.org/wiki/Saint_Eligius?oldid=1386535060"
+      },
+      {
+        "title": "Catholic Encyclopedia (New Advent): St. Eligius",
+        "url": "https://www.newadvent.org/cathen/05386a.htm"
+      }
+    ],
+    "names": {
+      "fr": "Éloi de Noyon",
+      "de": "Eligius von Noyon"
+    }
+  },
+  {
+    "id": "death-phocas",
+    "qid": "Q31556",
+    "cid": "Q31556-death",
+    "name": "Execution of Phocas",
+    "year": 610,
+    "date": "0610-10-05",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q31556",
+      "Q41852"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "A gilded statue of him had stood on a column in the Roman Forum in Rome.",
+      "His own Count of the Excubitors, married to his daughter, invited the rebels in.",
+      "Asked 'Is this how you have ruled, wretch?', he answered 'And will you rule better?'",
+      "The young Heraclius, son of the exarch of Africa, beheaded him on the spot and took the throne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Phocas (revision 1386235453)",
+        "url": "https://en.wikipedia.org/wiki/Phocas?oldid=1386235453"
+      },
+      {
+        "title": "Britannica: Phocas",
+        "url": "https://www.britannica.com/biography/Phocas"
+      }
+    ],
+    "names": {
+      "fr": "Phocas",
+      "de": "Phokas"
+    }
+  },
+  {
+    "id": "accession-phocas",
+    "qid": "Q31556",
+    "cid": "Q31556-accession-Q18577504",
+    "name": "Phocas is crowned Byzantine emperor",
+    "year": 602,
+    "date": "0602-11-23",
+    "kind": "accession",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "end": "0610-10-05",
+    "place": {
+      "name": "Hebdomon",
+      "qid": "Q752528",
+      "lat": 40.9831,
+      "lon": 28.8536
+    },
+    "people": [
+      "Q31556"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Years earlier, arguing the army's case at court, he had his beard pulled by an outraged patrician.",
+      "Soldiers ordered to winter north of the Danube mutinied and made the junior officer their leader.",
+      "The patriarch crowned him in the church of St John the Baptist outside the walls; his predecessor and sons were soon executed.",
+      "Pope Gregory the Great praised him as a restorer of liberty, though he is remembered as a brutal usurper who overthrew Maurice."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Phocas (revision 1386235453)",
+        "url": "https://en.wikipedia.org/wiki/Phocas?oldid=1386235453"
+      },
+      {
+        "title": "Britannica: Phocas",
+        "url": "https://www.britannica.com/biography/Phocas"
+      }
+    ],
+    "names": {
+      "fr": "Phocas",
+      "de": "Phokas"
+    },
+    "note": "Crowned at the Hebdomon (today Bakırköy), entered Constantinople two days later."
+  },
+  {
+    "id": "accession-umar",
+    "qid": "Q8467",
+    "cid": "Q8467-accession-Q180465",
+    "name": "Umar becomes caliph",
+    "year": 634,
+    "date": "0634-08",
+    "kind": "accession",
+    "region": "Arabia",
+    "country": "Saudi Arabia",
+    "realm": "Rashidun Caliphate",
+    "end": "0644-11-06",
+    "place": {
+      "name": "Medina",
+      "qid": "Q35484",
+      "lat": 24.47,
+      "lon": 39.61
+    },
+    "people": [
+      "Q8467",
+      "Q334923"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "As a youth he had herded camels for a harsh father on the plains near Mecca.",
+      "Talha objected that his harsh, severe manner would make his rule hard to bear.",
+      "The dying caliph Abu Bakr nominated him, saying he had left the best of the people in charge.",
+      "He soon took the new title Amir al-Mu'minin, 'Commander of the Faithful', and later introduced the Hijri calendar."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Umar (revision 1386742033)",
+        "url": "https://en.wikipedia.org/wiki/Umar?oldid=1386742033"
+      },
+      {
+        "title": "Britannica: Umar I",
+        "url": "https://www.britannica.com/biography/Umar-I"
+      }
+    ],
+    "names": {
+      "fr": "Omar ibn al-Khattâb",
+      "de": "Umar ibn al-Chattab"
+    },
+    "note": "No coronation: the capital Medina used. Wikipedia gives August 634; Wikidata 22 August."
+  },
+  {
+    "id": "accession-uthman",
+    "qid": "Q37731",
+    "cid": "Q37731-accession-Q65997",
+    "name": "Uthman becomes caliph",
+    "year": 644,
+    "date": "0644-11",
+    "kind": "accession",
+    "region": "Arabia",
+    "country": "Saudi Arabia",
+    "realm": "Rashidun Caliphate",
+    "end": "0656-06-17",
+    "place": {
+      "name": "Medina",
+      "qid": "Q35484",
+      "lat": 24.47,
+      "lon": 39.61
+    },
+    "people": [
+      "Q37731"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Married in turn to two of Muhammad's daughters, he was called 'the Possessor of Two Lights'.",
+      "A council of six named by the dying Umar narrowed its choice to him and Ali.",
+      "Abd al-Rahman ibn Awf picked him after he alone promised to follow the ways of the two previous caliphs.",
+      "At about sixty-eight he was the oldest man to become caliph, and he later had a standard text of the Quran compiled."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Uthman (revision 1386799430)",
+        "url": "https://en.wikipedia.org/wiki/Uthman?oldid=1386799430"
+      },
+      {
+        "title": "Encyclopedia.com: Uthman ibn Affan (r. 644–656)",
+        "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/uthman-ibn-affan-r-644-656"
+      }
+    ],
+    "names": {
+      "fr": "Othmân ibn Affân",
+      "de": "Uthman ibn Affan"
+    },
+    "note": "Worklist realm Hejaz; the state was the Rashidun Caliphate. No coronation: Medina, the capital, used."
+  },
+  {
+    "id": "death-maximus-confessor",
+    "qid": "Q206842",
+    "cid": "Q206842-death",
+    "name": "Death of Maximus the Confessor",
+    "year": 662,
+    "date": "0662-08-13",
+    "kind": "death",
+    "region": "Lazica",
+    "country": "Georgia",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Tsageri",
+      "qid": "Q140314",
+      "lat": 42.6472,
+      "lon": 42.77
+    },
+    "people": [
+      "Q206842"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "Before becoming a monk he had been a senior aide to Emperor Heraclius.",
+      "He insisted, against the emperor and the patriarch, that Christ had both a human and a divine will.",
+      "After his last trial for heresy his tongue was cut out and his right hand cut off, so he could neither speak nor write.",
+      "Exiled to a fortress in the Caucasus, he died soon after; a council in Constantinople upheld his theology within a generation."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Maximus the Confessor (revision 1387064547)",
+        "url": "https://en.wikipedia.org/wiki/Maximus_the_Confessor?oldid=1387064547"
+      },
+      {
+        "title": "Schaff-Herzog Encyclopedia (CCEL): Maximus Confessor, Later Life, Trials, and Death",
+        "url": "https://ccel.org/ccel/schaff/encyc07/htm/ii.ix.xxviii.i.i.htm"
+      }
+    ],
+    "names": {
+      "fr": "Maxime le Confesseur",
+      "de": "Maximus Confessor"
+    },
+    "note": "Died at the fortress of Schemaris, perhaps Muris-Tsikhe near Tsageri."
+  },
+  {
+    "id": "accession-hasan-ibn-ali",
+    "qid": "Q182914",
+    "cid": "Q182914-accession-Q180465",
+    "name": "Hasan ibn Ali is acknowledged caliph",
+    "year": 661,
+    "date": "0661-01",
+    "kind": "accession",
+    "region": "Iraq",
+    "country": "Iraq",
+    "realm": "Rashidun Caliphate",
+    "end": "0661-08",
+    "place": {
+      "name": "Kufa",
+      "qid": "Q186234",
+      "lat": 32.03,
+      "lon": 44.4
+    },
+    "people": [
+      "Q182914",
+      "Q181154"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Shia Muslims count him as their second Imam, after his father.",
+      "A Kharijite badly wounded him in an attempt on his life, and his army melted away.",
+      "The governor of Syria refused to recognise him and marched on his city, pressing him by letter to abdicate.",
+      "Muhammad's grandson took power after Ali's assassination but gave up the caliphate to Mu'awiya within months."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Hasan ibn Ali (revision 1387570405)",
+        "url": "https://en.wikipedia.org/wiki/Hasan_ibn_Ali?oldid=1387570405"
+      },
+      {
+        "title": "Britannica: Hasan",
+        "url": "https://www.britannica.com/biography/Hasan"
+      }
+    ],
+    "names": {
+      "fr": "Al-Hassan ibn Ali",
+      "de": "Hasan ibn ʿAlī"
+    },
+    "note": "No coronation: acknowledged at Kufa, Ali's capital."
+  },
+  {
+    "id": "death-pope-boniface-iv",
+    "qid": "Q170505",
+    "cid": "Q170505-death",
+    "name": "Death of Pope Boniface IV",
+    "year": 615,
+    "date": "0615-05-08",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Duchy of Rome",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8933,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q170505"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "The son of a physician named John, he had been a deacon under Gregory the Great.",
+      "He received Mellitus, the first bishop of London, who carried a council's decrees back to England.",
+      "The Irish missionary Columbanus wrote to warn him that he was suspected of heresy.",
+      "He retired to the monastery he had made of his own house; he is remembered for turning the Pantheon into a church."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Boniface IV (revision 1371742648)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Boniface_IV?oldid=1371742648"
+      },
+      {
+        "title": "Britannica: Saint Boniface IV",
+        "url": "https://www.britannica.com/biography/Saint-Boniface-IV"
+      }
+    ],
+    "names": {
+      "fr": "Boniface IV",
+      "de": "Bonifatius IV."
+    },
+    "note": "Worklist realm Byzantine Empire; written as the imperial Duchy of Rome."
+  },
+  {
+    "id": "accession-yazid-i",
+    "qid": "Q217442",
+    "cid": "Q217442-accession-Q67497236",
+    "name": "Yazid I becomes Umayyad caliph",
+    "year": 680,
+    "date": "0680-04",
+    "kind": "accession",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "Umayyad Caliphate",
+    "end": "0683-11-11",
+    "place": {
+      "name": "Damascus",
+      "qid": "Q3766",
+      "lat": 33.5131,
+      "lon": 36.3094
+    },
+    "people": [
+      "Q217442",
+      "Q181154"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His mother Maysun was the daughter of a chieftain of the Bedouin Banu Kalb.",
+      "His father had employed poets to win public opinion over to his succession.",
+      "Husayn and Ibn al-Zubayr refused to recognise him and took sanctuary in Mecca.",
+      "He was the first caliph to inherit the office, from his father Mu'awiya."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Yazid I (revision 1385623789)",
+        "url": "https://en.wikipedia.org/wiki/Yazid_I?oldid=1385623789"
+      },
+      {
+        "title": "New World Encyclopedia: Yazid I",
+        "url": "https://newworldencyclopedia.org/entry/Yazid_I"
+      }
+    ],
+    "names": {
+      "fr": "Yazīd Ier",
+      "de": "Yazid I."
+    },
+    "note": "No coronation: the capital Damascus used. Wikipedia gives April 680 (Mu'awiya died 7 April per other sources); worklist 27 April."
+  },
+  {
+    "id": "death-constantine-iv",
+    "qid": "Q41605",
+    "cid": "Q41605-death",
+    "name": "Death of Constantine IV",
+    "year": 685,
+    "date": "0685-07-10",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41605"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He is often wrongly called 'the Bearded', a nickname that belonged to his father.",
+      "He had his two brothers' noses slit so that they could never rule.",
+      "Ill health forced him to leave his army on the Danube, which then panicked and lost to the Bulgars.",
+      "He died of dysentery, leaving the throne to his son, whom he had named Justinian."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Constantine IV (revision 1386534470)",
+        "url": "https://en.wikipedia.org/wiki/Constantine_IV?oldid=1386534470"
+      },
+      {
+        "title": "World History Encyclopedia: Constantine IV",
+        "url": "https://www.worldhistory.org/Constantine_IV/"
+      }
+    ],
+    "names": {
+      "fr": "Constantin IV",
+      "de": "Konstantin IV."
+    },
+    "note": "Wikipedia gives 10 July 685; the Wikipedia article on his wife Anastasia says September."
+  },
+  {
+    "id": "accession-abd-al-malik",
+    "qid": "Q36788",
+    "cid": "Q36788-accession-Q67497236",
+    "name": "Abd al-Malik becomes Umayyad caliph",
+    "year": 685,
+    "date": "0685-04",
+    "kind": "accession",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "Umayyad Caliphate",
+    "end": "0705-10-09",
+    "place": {
+      "name": "Damascus",
+      "qid": "Q3766",
+      "lat": 33.5131,
+      "lon": 36.3094
+    },
+    "people": [
+      "Q36788"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "As a young man in Medina he had witnessed the assassination of Caliph Uthman.",
+      "His father's naming of him as heir overturned a deal that should have passed the throne to Yazid's son Khalid.",
+      "He took over peacefully on his father Marwan's death, with the backing of the Yamani nobles.",
+      "He went on to introduce an Islamic coinage and to found the Dome of the Rock in Jerusalem."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Abd al-Malik ibn Marwan (revision 1387591522)",
+        "url": "https://en.wikipedia.org/wiki/Abd_al-Malik_ibn_Marwan?oldid=1387591522"
+      },
+      {
+        "title": "Britannica: ʿAbd al-Malik summary",
+        "url": "https://www.britannica.com/summary/Abd-al-Malik-Umayyad-caliph"
+      }
+    ],
+    "names": {
+      "fr": "Abd al-Malik",
+      "de": "Abd al-Malik"
+    },
+    "note": "No coronation: the capital Damascus used. Worklist realm blank; Umayyad Caliphate."
+  },
+  {
+    "id": "death-caedwalla-wessex",
+    "qid": "Q545062",
+    "cid": "Q545062-death",
+    "name": "Death of Cædwalla of Wessex",
+    "year": 689,
+    "date": "0689-04-20",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Duchy of Rome",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8933,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q545062"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "His name comes from the Welsh Cadwallon.",
+      "Conquering the Isle of Wight, he set out to kill every native on it, and was wounded in the fighting.",
+      "Still unbaptised, the West Saxon king gave up his throne and travelled to Rome to be baptised by Pope Sergius.",
+      "He died about ten days after his baptism, 'still in his white garments', and was buried in St Peter's."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cædwalla (revision 1373013948)",
+        "url": "https://en.wikipedia.org/wiki/C%C3%A6dwalla?oldid=1373013948"
+      },
+      {
+        "title": "Britannica: Caedwalla",
+        "url": "https://www.britannica.com/biography/Caedwalla"
+      }
+    ],
+    "names": {
+      "fr": "Cædwalla",
+      "de": "Caedwalla"
+    }
+  },
+  {
+    "id": "accession-justinian-ii",
+    "qid": "Q42021",
+    "cid": "Q42021-accession-Q18577504",
+    "name": "Justinian II becomes Byzantine emperor",
+    "year": 685,
+    "date": "0685",
+    "kind": "accession",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "end": "0695",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q42021",
+      "Q41605"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His father had named him after the great emperor of the previous century, to echo that age of renewal.",
+      "He was only sixteen when he became sole emperor.",
+      "He was the first emperor to put the image of Christ on his coins.",
+      "Deposed a decade later, he lost his nose, which earned him the nickname 'the Slit-Nosed'."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Justinian II (revision 1380905214)",
+        "url": "https://en.wikipedia.org/wiki/Justinian_II?oldid=1380905214"
+      },
+      {
+        "title": "Britannica: Justinian II",
+        "url": "https://www.britannica.com/biography/Justinian-II"
+      }
+    ],
+    "names": {
+      "fr": "Justinien II",
+      "de": "Justinian II."
+    },
+    "note": "Wikipedia infobox: 10 July 685 (his father's death); Britannica says his father died in September 685, and the worklist has 14 September. Left at the year."
+  },
+  {
+    "id": "death-pope-conon",
+    "qid": "Q171537",
+    "cid": "Q171537-death",
+    "name": "Death of Pope Conon",
+    "year": 687,
+    "date": "0687-09-21",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Duchy of Rome",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8933,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q171537"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "A Greek, he was the son of an officer from the Thracesian Theme and was educated in Sicily.",
+      "Rome's clergy and soldiers, unable to agree, set aside their own candidates for the old man of venerable appearance.",
+      "He consecrated the Irish missionary Kilian as a bishop and sent him to preach in Franconia.",
+      "He died less than a year into his papacy and was buried in St Peter's."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Conon (revision 1359688086)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Conon?oldid=1359688086"
+      },
+      {
+        "title": "Encyclopedia.com: Conon, Pope",
+        "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/conon-pope"
+      }
+    ],
+    "names": {
+      "fr": "Conon",
+      "de": "Konon"
+    },
+    "note": "Worklist date 24 September; Wikipedia 21 September. Realm written as the imperial Duchy of Rome."
+  },
+  {
+    "id": "death-pope-sabinian",
+    "qid": "Q170498",
+    "cid": "Q170498-death",
+    "name": "Death of Pope Sabinian",
+    "year": 606,
+    "date": "0606-02-22",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Duchy of Rome",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8933,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q170498"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "A later writer credited him with ringing bells at the canonical hours, the root of the word 'o'clock'.",
+      "As envoy in Constantinople he had angered his patron by his lack of resolve over the title 'ecumenical patriarch'.",
+      "Where Gregory the Great had handed out grain, his successor sold it to the Romans, and legends later had Gregory punishing him for greed.",
+      "His funeral procession had to change course to avoid hostile Romans."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Sabinian (revision 1371743118)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Sabinian?oldid=1371743118"
+      },
+      {
+        "title": "University of Oxford, Cult of Saints: E01425, the short Life of Sabinianus, bishop of Rome 604-606, in the Liber Pontificalis",
+        "url": "https://portal.sds.ox.ac.uk/articles/online_resource/E01425_The_short_Life_of_Sabinianus_bishop_of_Rome_604-606_in_the_Liber_Pontificalis_written_in_Latin_in_Rome_early_in_the_7th_c_mentions_his_provision_of_lights_in_St_Peter_s_the_Apostle_S00036_his_funerary_procession_which_left_the_city_b/13807394/1"
+      }
+    ],
+    "names": {
+      "fr": "Sabinien",
+      "de": "Sabinianus"
+    },
+    "note": "Realm written as the imperial Duchy of Rome."
+  },
+  {
+    "id": "death-pope-boniface-iii",
+    "qid": "Q170297",
+    "cid": "Q170297-death",
+    "name": "Death of Pope Boniface III",
+    "year": 607,
+    "date": "0607-11-12",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Duchy of Rome",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8933,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q170297"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Gregory the Great had sent him as envoy to the imperial court, where he won the esteem of Emperor Phocas.",
+      "He forbade, on pain of excommunication, any talk of a pope's successor while the pope still lived.",
+      "He obtained a decree from Phocas that the see of Peter was 'the head of all the Churches'.",
+      "His papacy lasted less than a year, after a vacancy of almost a year waiting for his return from Constantinople."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Boniface III (revision 1371743126)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Boniface_III?oldid=1371743126"
+      },
+      {
+        "title": "Encyclopedia.com: Boniface III, Pope",
+        "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/boniface-iii-pope"
+      }
+    ],
+    "names": {
+      "fr": "Boniface III",
+      "de": "Bonifatius III."
+    },
+    "note": "Wikipedia gives 12 November; Encyclopedia.com 10 November. Realm written as the imperial Duchy of Rome."
+  },
+  {
+    "id": "death-pope-john-v",
+    "qid": "Q199533",
+    "cid": "Q199533-death",
+    "name": "Death of Pope John V",
+    "year": 686,
+    "date": "0686-08-02",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Duchy of Rome",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8933,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q199533"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Born in Antioch, he had been papal legate to the council in Constantinople that condemned Monothelitism.",
+      "He was the first pope of the Byzantine era consecrated without waiting for the emperor's consent.",
+      "He began a line of ten popes in a row of Eastern origin.",
+      "He died in his bed after little more than a year, leaving the clergy and the army to quarrel over his successor."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope John V (revision 1357283034)",
+        "url": "https://en.wikipedia.org/wiki/Pope_John_V?oldid=1357283034"
+      },
+      {
+        "title": "Catholic Encyclopedia (New Advent): Pope John V",
+        "url": "https://www.newadvent.org/cathen/08422c.htm"
+      }
+    ],
+    "names": {
+      "fr": "Jean V",
+      "de": "Johannes V."
+    },
+    "note": "Realm written as the imperial Duchy of Rome."
+  }
+]

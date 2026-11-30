@@ -1,0 +1,1300 @@
+[
+  {
+    "id": "death-bede",
+    "qid": "Q154938",
+    "cid": "Q154938-death",
+    "name": "Death of Bede",
+    "year": 735,
+    "date": "0735-05-26",
+    "kind": "death",
+    "region": "Northumbria",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Northumbria",
+    "place": {
+      "name": "Jarrow",
+      "qid": "Q782155",
+      "lat": 54.9814,
+      "lon": -1.49
+    },
+    "people": [
+      "Q154938"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "He was still dictating to a scribe in his last days, despite growing breathlessness.",
+      "A disciple named Cuthbert described his final hours in a letter, along with a short Old English death song.",
+      "He died on the Feast of the Ascension in the monastery where he had spent almost his whole life.",
+      "His Ecclesiastical History of the English People helped popularise dating years from the birth of Christ."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bede (revision 1387637395)",
+        "url": "https://en.wikipedia.org/wiki/Bede?oldid=1387637395"
+      },
+      {
+        "title": "Britannica: St. Bede the Venerable",
+        "url": "https://www.britannica.com/biography/Saint-Bede-the-Venerable"
+      }
+    ],
+    "names": {
+      "fr": "Bède le Vénérable",
+      "de": "Beda Venerabilis"
+    },
+    "note": "Wikipedia gives 26 May (he died after sunset, which counted as the next day); Britannica gives 25 May. 26 May chosen."
+  },
+  {
+    "id": "death-boniface",
+    "qid": "Q160445",
+    "cid": "Q160445-death",
+    "name": "Martyrdom of Saint Boniface",
+    "year": 754,
+    "date": "0754-06-05",
+    "kind": "death",
+    "region": "Frisia",
+    "country": "Netherlands",
+    "realm": "Francia",
+    "place": {
+      "name": "Dokkum",
+      "qid": "Q41976",
+      "lat": 53.3253,
+      "lon": 5.9989
+    },
+    "people": [
+      "Q160445"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "The attackers broke open his chests hoping for gold, and found only books.",
+      "The aged archbishop is said to have told his companions to lay down their arms rather than fight.",
+      "He was killed by armed robbers while waiting to confirm new converts, along with dozens of companions.",
+      "An English monk born Wynfreth, he is remembered as the Apostle to the Germans and lies buried at Fulda."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Saint Boniface (revision 1386643372)",
+        "url": "https://en.wikipedia.org/wiki/Saint_Boniface?oldid=1386643372"
+      },
+      {
+        "title": "Britannica: Saint Boniface",
+        "url": "https://www.britannica.com/summary/Saint-Boniface"
+      }
+    ],
+    "names": {
+      "fr": "Boniface de Mayence",
+      "de": "Bonifatius"
+    },
+    "note": "Worklist realm (Wessex) is his homeland; Frisia was under Frankish rule."
+  },
+  {
+    "id": "death-abd-al-rahman-i",
+    "qid": "Q29000",
+    "cid": "Q29000-death",
+    "name": "Death of Abd al-Rahman I",
+    "year": 788,
+    "date": "0788-09-30",
+    "kind": "death",
+    "region": "al-Andalus",
+    "country": "Spain",
+    "realm": "Emirate of Córdoba",
+    "place": {
+      "name": "Córdoba",
+      "qid": "Q5818",
+      "lat": 37.89,
+      "lon": -4.78
+    },
+    "people": [
+      "Q29000"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was known as al-Dakhil, 'the Immigrant', and as 'the Falcon of Quraysh'.",
+      "He was supposedly buried beneath the site of the great mosque he had begun in his capital.",
+      "A survivor of the dynasty overthrown in Damascus, he refused to recognise the new Abbasid caliphs.",
+      "As founder of the Emirate of Córdoba, he was succeeded by his son Hisham."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Abd al-Rahman I (revision 1387612781)",
+        "url": "https://en.wikipedia.org/wiki/Abd_al-Rahman_I?oldid=1387612781"
+      },
+      {
+        "title": "Encyclopedia.com: Abd al-Rahman I",
+        "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abd-al-rahman-i"
+      }
+    ],
+    "names": {
+      "fr": "Abd al-Rahman Ier",
+      "de": "Abd ar-Rahman I."
+    }
+  },
+  {
+    "id": "death-offa",
+    "qid": "Q233573",
+    "cid": "Q233573-death",
+    "name": "Death of Offa of Mercia",
+    "year": 796,
+    "date": "0796-07-29",
+    "kind": "death",
+    "region": "Mercia",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Mercia",
+    "place": {
+      "name": "Tamworth",
+      "qid": "Q704864",
+      "lat": 52.6339,
+      "lon": -1.6958
+    },
+    "people": [
+      "Q233573"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "A coffin dug up in Hemel Hempstead centuries later bore an inscription claiming to hold his ashes.",
+      "His coins show his queen Cynethryth, the only Anglo-Saxon queen ever depicted on a coin.",
+      "He persuaded the pope to create a new archbishopric at Lichfield, cutting Canterbury down to size.",
+      "The great earthwork along the Welsh border is named after him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Offa of Mercia (revision 1379547714)",
+        "url": "https://en.wikipedia.org/wiki/Offa_of_Mercia?oldid=1379547714"
+      },
+      {
+        "title": "Britannica: Offa",
+        "url": "https://www.britannica.com/biography/Offa-Anglo-Saxon-king"
+      }
+    ],
+    "names": {
+      "fr": "Offa",
+      "de": "Offa von Mercien"
+    },
+    "note": "Place of death unrecorded; Tamworth, the Mercian royal centre, used. The worklist's Bedford is his possible burial place."
+  },
+  {
+    "id": "death-stephen-ii",
+    "qid": "Q211789",
+    "cid": "Q211789-death",
+    "name": "Death of Pope Stephen II",
+    "year": 757,
+    "date": "0757-04-26",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q211789"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was succeeded by his own brother, Paul.",
+      "He was chosen after the man first elected to follow Pope Zachary died before he could be consecrated.",
+      "He crossed the Alps to seek Frankish help against the Lombard king Aistulf.",
+      "Pepin the Short's gift of land to him led to the Papal States."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Stephen II (revision 1388542598)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Stephen_II?oldid=1388542598"
+      },
+      {
+        "title": "Britannica: Stephen II",
+        "url": "https://britannica.com/biography/Stephen-II-or-III"
+      }
+    ],
+    "names": {
+      "fr": "Étienne II",
+      "de": "Stephan II."
+    }
+  },
+  {
+    "id": "death-pepin-herstal",
+    "qid": "Q91392",
+    "cid": "Q91392-death",
+    "name": "Death of Pepin of Herstal",
+    "year": 714,
+    "date": "0714-12-16",
+    "kind": "death",
+    "region": "Francia",
+    "country": "Belgium",
+    "realm": "Francia",
+    "place": {
+      "name": "Jupille",
+      "qid": "Q1713746",
+      "lat": 50.6469,
+      "lon": 5.6328
+    },
+    "people": [
+      "Q91392"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His wife Plectrude persuaded him to name a young grandson, Theudoald, as heir.",
+      "He had united the Frankish realms by conquering Neustria and Burgundy, ruling as mayor of the palace while kings reigned in name.",
+      "Three years of civil war after his death ended with his son Charles Martel in power."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pepin of Herstal (revision 1381025537)",
+        "url": "https://en.wikipedia.org/wiki/Pepin_of_Herstal?oldid=1381025537"
+      },
+      {
+        "title": "Britannica: Pippin II",
+        "url": "https://www.britannica.com/biography/Pippin-II-Carolingian-mayor"
+      }
+    ],
+    "names": {
+      "fr": "Pépin de Herstal",
+      "de": "Pippin der Mittlere"
+    }
+  },
+  {
+    "id": "death-zachary",
+    "qid": "Q139467",
+    "cid": "Q139467-death",
+    "name": "Death of Pope Zachary",
+    "year": 752,
+    "date": "0752-03-15",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Duchy of Rome",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q139467"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He forbade the traffic of slaves in Rome.",
+      "He built the original church of Santa Maria sopra Minerva.",
+      "The man elected to succeed him died within days.",
+      "He sanctioned Pepin the Short's seizure of the Frankish throne from the last Merovingian king."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Zachary (revision 1384728758)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Zachary?oldid=1384728758"
+      },
+      {
+        "title": "Britannica: Saint Zacharias",
+        "url": "https://www.britannica.com/biography/Saint-Zacharias"
+      }
+    ],
+    "names": {
+      "fr": "Zacharie",
+      "de": "Zacharias"
+    },
+    "note": "Wikipedia gives 15 March; Britannica 14 or 22 March. Wikipedia's date kept. Realm: Rome was still nominally Byzantine (Duchy of Rome)."
+  },
+  {
+    "id": "death-carloman-i",
+    "qid": "Q191003",
+    "cid": "Q191003-death",
+    "name": "Death of Carloman I",
+    "year": 771,
+    "date": "0771-12-04",
+    "kind": "death",
+    "region": "Francia",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Samoussy",
+      "qid": "Q325777",
+      "lat": 49.585,
+      "lon": 3.7339
+    },
+    "people": [
+      "Q191003"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "A severe nosebleed is sometimes blamed for his sudden death.",
+      "His widow Gerberga fled with their sons to the Lombard court of Desiderius.",
+      "He and his brother were close to open war when he died.",
+      "His death let his brother Charlemagne take all of Francia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Carloman I (revision 1359701247)",
+        "url": "https://en.wikipedia.org/wiki/Carloman_I?oldid=1359701247"
+      },
+      {
+        "title": "Britannica: Carloman",
+        "url": "https://www.britannica.com/biography/Carloman-king-of-the-Franks-751-771"
+      }
+    ],
+    "names": {
+      "fr": "Carloman Ier",
+      "de": "Karlmann I."
+    },
+    "note": "Worklist date 8 December; Wikipedia gives 4 December."
+  },
+  {
+    "id": "death-gregory-ii",
+    "qid": "Q103321",
+    "cid": "Q103321-death",
+    "name": "Death of Pope Gregory II",
+    "year": 731,
+    "date": "0731-02-11",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Duchy of Rome",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q103321"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "The Lombard king Liutprand gave him Sutri and some hill towns, the first papal land beyond the Duchy of Rome.",
+      "He gave the missionary Wynfreth the name Boniface and sent him to Germania.",
+      "He defied the iconoclast emperor Leo III over the veneration of images."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Gregory II (revision 1368251622)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Gregory_II?oldid=1368251622"
+      },
+      {
+        "title": "Britannica: Saint Gregory II",
+        "url": "https://www.britannica.com/biography/Saint-Gregory-II"
+      }
+    ],
+    "names": {
+      "fr": "Grégoire II",
+      "de": "Gregor II."
+    }
+  },
+  {
+    "id": "death-pope-constantine",
+    "qid": "Q103314",
+    "cid": "Q103314-death",
+    "name": "Death of Pope Constantine",
+    "year": 715,
+    "date": "0715-04-09",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Duchy of Rome",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q103314"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Born in Tyre to a Greek family, he was the only true pope to bear an emperor's Eastern name.",
+      "He entered the imperial capital wearing a diadem normally reserved for the emperor at great festivals.",
+      "He compromised with Justinian II over the disputed canons of the Quinisext Council.",
+      "No other pope visited Constantinople for well over a thousand years after him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Constantine (revision 1357282232)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Constantine?oldid=1357282232"
+      },
+      {
+        "title": "Britannica: Constantine (pope)",
+        "url": "https://www.britannica.com/biography/Constantine-pope"
+      }
+    ],
+    "names": {
+      "fr": "Constantin",
+      "de": "Konstantin I."
+    }
+  },
+  {
+    "id": "death-leo-iii-isaurian",
+    "qid": "Q31755",
+    "cid": "Q31755-death",
+    "name": "Death of Emperor Leo III the Isaurian",
+    "year": 741,
+    "date": "0741-06-18",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q31755"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He died of dropsy and was buried in the Church of the Holy Apostles.",
+      "Born Konon in Germanikeia, he is said to have spoken Arabic as his native language.",
+      "He issued edicts against the veneration of images, starting a long iconoclast conflict.",
+      "He had beaten off a year-long Arab siege of his capital, helped by Greek fire."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Leo III the Isaurian (revision 1380882600)",
+        "url": "https://en.wikipedia.org/wiki/Leo_III_the_Isaurian?oldid=1380882600"
+      },
+      {
+        "title": "Britannica: Leo III",
+        "url": "https://www.britannica.com/biography/Leo-III"
+      }
+    ],
+    "names": {
+      "fr": "Léon III l'Isaurien",
+      "de": "Leo III."
+    }
+  },
+  {
+    "id": "accession-leo-iii-isaurian",
+    "qid": "Q31755",
+    "cid": "Q31755-accession-Q18577504",
+    "name": "Leo III the Isaurian becomes Byzantine emperor",
+    "year": 717,
+    "date": "0717-03-25",
+    "kind": "accession",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "end": "0741-06-18",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q31755"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had been commander of the Anatolic Theme, with his ally Artabasdos to whom his daughter was betrothed.",
+      "He forced his predecessor Theodosius to abdicate after capturing his son at Nicomedia; Theodosius became a monk.",
+      "Patriarch Germanus crowned him in the Hagia Sophia.",
+      "Within months an Arab army and fleet laid siege to his capital."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Leo III the Isaurian (revision 1380882600)",
+        "url": "https://en.wikipedia.org/wiki/Leo_III_the_Isaurian?oldid=1380882600"
+      },
+      {
+        "title": "Britannica: Leo III",
+        "url": "https://www.britannica.com/biography/Leo-III"
+      }
+    ],
+    "names": {
+      "fr": "Léon III l'Isaurien",
+      "de": "Leo III."
+    }
+  },
+  {
+    "id": "death-adrian-i",
+    "qid": "Q103292",
+    "cid": "Q103292-death",
+    "name": "Death of Pope Adrian I",
+    "year": 795,
+    "date": "0795-12-25",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q103292"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He restored some of Rome's ancient aqueducts and rebuilt Santa Maria in Cosmedin.",
+      "He refused the Lombard king Desiderius's demand to crown Carloman's sons kings of the Franks.",
+      "Charlemagne took the Lombard crown and restored papal lands during his pontificate.",
+      "His was the longest papacy since Saint Peter's until the reign of Pius VI."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Adrian I (revision 1372221201)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Adrian_I?oldid=1372221201"
+      },
+      {
+        "title": "Britannica: Adrian I",
+        "url": "https://www.britannica.com/biography/Adrian-I"
+      }
+    ],
+    "names": {
+      "fr": "Adrien Ier",
+      "de": "Hadrian I."
+    }
+  },
+  {
+    "id": "birth-pepin-short",
+    "qid": "Q81212",
+    "cid": "Q81212-birth",
+    "name": "Birth of Pepin the Short",
+    "year": 714,
+    "date": "0714",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Francia",
+    "country": "Belgium",
+    "realm": "Francia",
+    "place": {
+      "name": "Liège",
+      "qid": "Q3992",
+      "lat": 50.6397,
+      "lon": 5.5706
+    },
+    "people": [
+      "Q81212"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was educated by the monks of Saint-Denis, where he would later be buried.",
+      "His father was Charles Martel, and with his brother Carloman he later shared his father's office of mayor of the palace.",
+      "He would depose the last Merovingian king and become the first Carolingian King of the Franks.",
+      "He was the father of Charlemagne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pepin the Short (revision 1388540294)",
+        "url": "https://en.wikipedia.org/wiki/Pepin_the_Short?oldid=1388540294"
+      },
+      {
+        "title": "Britannica: Pippin III",
+        "url": "https://www.britannica.com/biography/Pippin-III"
+      }
+    ],
+    "names": {
+      "fr": "Pépin le Bref",
+      "de": "Pippin der Jüngere"
+    },
+    "note": "Wikipedia and Britannica give c. 714 (worklist 715). Birthplace unrecorded; the worklist's Liège, near the Pippinid seats of Herstal and Jupille, kept."
+  },
+  {
+    "id": "death-sergius-i",
+    "qid": "Q173086",
+    "cid": "Q173086-death",
+    "name": "Death of Pope Sergius I",
+    "year": 701,
+    "date": "0701-09-08",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Duchy of Rome",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q173086"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He came from a Syrian family from Antioch that had settled in Palermo.",
+      "He baptised the West Saxon king Cædwalla in Rome and ordained Willibrord bishop of the Frisians.",
+      "He was chosen after rival factions backing two other candidates fought over the Lateran Palace.",
+      "Roman crowds and soldiers stopped the emperor's men from taking him to Constantinople after he rejected the Quinisext Council."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Sergius I (revision 1368544342)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Sergius_I?oldid=1368544342"
+      },
+      {
+        "title": "Britannica: Saint Sergius I",
+        "url": "https://www.britannica.com/biography/Saint-Sergius-I"
+      }
+    ],
+    "names": {
+      "fr": "Serge Ier",
+      "de": "Sergius I."
+    }
+  },
+  {
+    "id": "death-stephen-iii",
+    "qid": "Q320531",
+    "cid": "Q320531-death",
+    "name": "Death of Pope Stephen III",
+    "year": 772,
+    "date": "0772-01-24",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q320531"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He had been a Benedictine monk working in the Lateran Palace under Pope Zachary.",
+      "His supporters blinded and mutilated followers of the ousted antipope Constantine II.",
+      "His Lateran Council tried to limit the nobles' influence over papal elections, with twelve Frankish bishops attending.",
+      "He saw his own allies Christophorus and Sergius blinded after they fell into Lombard hands."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Stephen III (revision 1386877156)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Stephen_III?oldid=1386877156"
+      },
+      {
+        "title": "Britannica: Stephen III (or IV)",
+        "url": "https://www.britannica.com/biography/Stephen-III-or-IV"
+      }
+    ],
+    "names": {
+      "fr": "Étienne III",
+      "de": "Stephan III."
+    }
+  },
+  {
+    "id": "death-carloman-mayor",
+    "qid": "Q310440",
+    "cid": "Q310440-death",
+    "name": "Death of Carloman, son of Charles Martel",
+    "year": 754,
+    "date": "0754-08-17",
+    "kind": "death",
+    "region": "Francia",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Vienne",
+      "qid": "Q26849",
+      "lat": 45.5256,
+      "lon": 4.8747
+    },
+    "people": [
+      "Q310440"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "He was buried at Monte Cassino, the monastery he had made his home.",
+      "He had crossed the Alps, at the Lombard king's request, to talk his brother out of invading Italy.",
+      "Years earlier he gave up ruling Austrasia to become a monk, a new kind of saintly prince.",
+      "He was the elder brother of Pepin the Short and the eldest son of Charles Martel."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Carloman (mayor of the palace) (revision 1378255330)",
+        "url": "https://en.wikipedia.org/wiki/Carloman_%28mayor_of_the_palace%29?oldid=1378255330"
+      },
+      {
+        "title": "Britannica: Carloman (715–754)",
+        "url": "https://www.britannica.com/biography/Carloman-king-of-the-Franks-715-754"
+      }
+    ],
+    "names": {
+      "fr": "Carloman",
+      "de": "Karlmann"
+    },
+    "note": "Britannica snippet did not show the death date; its page title gives the year."
+  },
+  {
+    "id": "accession-theodosius-iii",
+    "qid": "Q41836",
+    "cid": "Q41836-accession-Q18577504",
+    "name": "Theodosius III becomes Byzantine emperor",
+    "year": 715,
+    "date": "0715",
+    "kind": "accession",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "end": "0717-03-25",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41836"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Before his elevation he was a tax collector at Adramyttium.",
+      "The navy and troops of the Opsician Theme, in revolt, acclaimed him much against his will.",
+      "He took the capital from Anastasius II after a siege of several months.",
+      "The generals of the Anatolic and Armeniac themes, Leo and Artabasdos, never accepted him as legitimate."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Theodosius III (revision 1375338742)",
+        "url": "https://en.wikipedia.org/wiki/Theodosius_III?oldid=1375338742"
+      },
+      {
+        "title": "De Imperatoribus Romanis: Theodosius III",
+        "url": "https://roman-emperors.sites.luc.edu/theodiii.htm"
+      }
+    ],
+    "names": {
+      "fr": "Théodose III",
+      "de": "Theodosios III."
+    },
+    "note": "Acclaimed c. May 715 (worklist 0715-05); he entered Constantinople in November 715. Place: the capital."
+  },
+  {
+    "id": "death-sisinnius",
+    "qid": "Q103277",
+    "cid": "Q103277-death",
+    "name": "Death of Pope Sisinnius",
+    "year": 708,
+    "date": "0708-02-04",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Duchy of Rome",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q103277"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "His election waited months for confirmation from the exarch of Ravenna.",
+      "He was so crippled by gout that he could not feed himself.",
+      "In his few weeks in office he consecrated a bishop for Corsica and ordered Rome's walls strengthened.",
+      "His papacy lasted only about twenty days."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Sisinnius (revision 1367091056)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Sisinnius?oldid=1367091056"
+      },
+      {
+        "title": "Prosopography of the Byzantine Empire: Sisinnios 35",
+        "url": "https://pbe.kcl.ac.uk/data/D69/F40.htm"
+      }
+    ],
+    "names": {
+      "fr": "Sisinnius",
+      "de": "Sisinnius"
+    }
+  },
+  {
+    "id": "death-bertrada-laon",
+    "qid": "Q266751",
+    "cid": "Q266751-death",
+    "name": "Death of Bertrada of Laon",
+    "year": 783,
+    "date": "0783-07-12",
+    "kind": "death",
+    "region": "Francia",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Choisy-au-Bac",
+      "qid": "Q741010",
+      "lat": 49.4386,
+      "lon": 2.8775
+    },
+    "people": [
+      "Q266751"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Later poets called her Bertha Broadfoot, though no contemporary source mentions anything odd about her feet.",
+      "She retired to a royal house at Choisy, a burial place of Merovingian kings.",
+      "She was buried at Saint-Denis beside her husband, Pepin the Short.",
+      "The first Carolingian queen, she was the mother of Charlemagne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bertrada of Laon (revision 1388541933)",
+        "url": "https://en.wikipedia.org/wiki/Bertrada_of_Laon?oldid=1388541933"
+      },
+      {
+        "title": "Encyclopedia.com: Bertha (719–783)",
+        "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/bertha-719-783"
+      }
+    ],
+    "names": {
+      "fr": "Bertrade de Laon",
+      "de": "Bertrada die Jüngere"
+    }
+  },
+  {
+    "id": "death-john-vi",
+    "qid": "Q199487",
+    "cid": "Q199487-death",
+    "name": "Death of Pope John VI",
+    "year": 705,
+    "date": "0705-01-11",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Duchy of Rome",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q199487"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "A Greek from Ephesus, he heard the appeal of Wilfrid of York before a synod of Greek-speaking bishops.",
+      "He sent priests with money into a Lombard camp to ransom captives.",
+      "He persuaded Duke Gisulf of Benevento to pull back from the walls of Rome.",
+      "He shielded the exarch Theophylact from the anger of the Romans."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope John VI (revision 1363825176)",
+        "url": "https://en.wikipedia.org/wiki/Pope_John_VI?oldid=1363825176"
+      },
+      {
+        "title": "Britannica: John VI",
+        "url": "https://www.britannica.com/biography/John-VI-pope"
+      }
+    ],
+    "names": {
+      "fr": "Jean VI",
+      "de": "Johannes VI."
+    }
+  },
+  {
+    "id": "accession-gregory-iii",
+    "qid": "Q103268",
+    "cid": "Q103268-accession-Q19546",
+    "name": "Gregory III becomes Pope",
+    "year": 731,
+    "date": "0731-02-11",
+    "kind": "accession",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Duchy of Rome",
+    "end": "0741-11-28",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q103268"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was chosen by popular acclamation, reportedly during his predecessor's funeral.",
+      "He was the last pope to seek the Byzantine exarch of Ravenna's approval of his election.",
+      "Within months he held a synod that condemned iconoclasm outright.",
+      "He was the last pope born outside Europe until Pope Francis."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Gregory III (revision 1366129596)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Gregory_III?oldid=1366129596"
+      },
+      {
+        "title": "Britannica: Saint Gregory III",
+        "url": "https://www.britannica.com/biography/Saint-Gregory-III"
+      }
+    ],
+    "names": {
+      "fr": "Grégoire III",
+      "de": "Gregor III."
+    },
+    "note": "Elected 11 February 731, consecrated 18 March after the exarch's approval (worklist 15 February)."
+  },
+  {
+    "id": "death-alfonso-i-asturias",
+    "qid": "Q333609",
+    "cid": "Q333609-death",
+    "name": "Death of Alfonso I of Asturias",
+    "year": 757,
+    "date": "0757",
+    "kind": "death",
+    "region": "Asturias",
+    "country": "Spain",
+    "realm": "Kingdom of Asturias",
+    "place": {
+      "name": "Cangas de Onís",
+      "qid": "Q225515",
+      "lat": 43.3504,
+      "lon": -5.1305
+    },
+    "people": [
+      "Q333609"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He deliberately emptied the land south of the mountains, creating a no-man's-land along the Duero.",
+      "He was the son-in-law of Pelagius, the victor of Covadonga.",
+      "Taking advantage of a Berber revolt, he reconquered Galicia and took León.",
+      "He was remembered as 'the Catholic', and his tomb inscription says he died in Cangas."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alfonso I of Asturias (revision 1379587702)",
+        "url": "https://en.wikipedia.org/wiki/Alfonso_I_of_Asturias?oldid=1379587702"
+      },
+      {
+        "title": "Britannica: Alfonso I (king of Asturias)",
+        "url": "https://www.britannica.com/biography/Alfonso-I-king-of-Asturias"
+      }
+    ],
+    "names": {
+      "fr": "Alphonse Ier",
+      "de": "Alfons I."
+    },
+    "note": "Britannica places his death at a Cangas in Galicia; his epitaph and most sources say Cangas de Onís. Worklist realm Duchy of Cantabria (his father's) corrected to Kingdom of Asturias."
+  },
+  {
+    "id": "death-pope-elect-stephen",
+    "qid": "Q383322",
+    "cid": "Q383322-death",
+    "name": "Death of Pope-elect Stephen",
+    "year": 752,
+    "date": "0752-03-26",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Duchy of Rome",
+    "place": {
+      "name": "Lateran Palace, Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q383322"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Until the twentieth century he was counted as a pope, which is why later Stephens have two numbers.",
+      "He suffered a stroke while giving household orders to his family.",
+      "He died at the Lateran only days after being chosen, before he could be consecrated.",
+      "He had been elected to succeed Pope Zachary."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope-elect Stephen (revision 1359690600)",
+        "url": "https://en.wikipedia.org/wiki/Pope-elect_Stephen?oldid=1359690600"
+      },
+      {
+        "title": "Britannica: Stephen (II), unconsecrated pope",
+        "url": "https://www.britannica.com/biography/Stephen-II-unconsecrated-pope"
+      }
+    ],
+    "names": {
+      "fr": "Étienne",
+      "de": "Stephan"
+    }
+  },
+  {
+    "id": "accession-constantine-v",
+    "qid": "Q41635",
+    "cid": "Q41635-accession-Q18577504",
+    "name": "Constantine V becomes Byzantine emperor",
+    "year": 741,
+    "date": "0741-06-18",
+    "kind": "accession",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "end": "0775-09-14",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41635"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His enemies later called him 'Dung-Named', claiming he had soiled the font at his baptism.",
+      "He had been crowned co-emperor as a small child by Patriarch Germanus.",
+      "Soon after he took power, his brother-in-law Artabasdos attacked him and seized the capital.",
+      "He succeeded his father, Leo III, and continued his iconoclast policy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Constantine V (revision 1386280278)",
+        "url": "https://en.wikipedia.org/wiki/Constantine_V?oldid=1386280278"
+      },
+      {
+        "title": "Britannica: Constantine V Copronymus",
+        "url": "https://www.britannica.com/biography/Constantine-V-Copronymus"
+      }
+    ],
+    "names": {
+      "fr": "Constantin V",
+      "de": "Konstantin V."
+    }
+  },
+  {
+    "id": "death-willibrord",
+    "qid": "Q160714",
+    "cid": "Q160714-death",
+    "name": "Death of Willibrord",
+    "year": 739,
+    "date": "0739-11-07",
+    "kind": "death",
+    "region": "Austrasia",
+    "country": "Luxembourg",
+    "realm": "Francia",
+    "place": {
+      "name": "Echternach",
+      "qid": "Q204317",
+      "lat": 49.8117,
+      "lon": 6.4217
+    },
+    "people": [
+      "Q160714"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Wells along his missionary routes were later visited by people seeking cures for nervous illnesses.",
+      "He spent years at Rath Melsigi in Ireland before setting out for the continent.",
+      "The pagan Frisian king Radbod once drove him out, burning churches and killing missionaries.",
+      "The Apostle to the Frisians and first Bishop of Utrecht, he was buried in the abbey he founded."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Willibrord (revision 1386534291)",
+        "url": "https://en.wikipedia.org/wiki/Willibrord?oldid=1386534291"
+      },
+      {
+        "title": "Britannica: Saint Willibrord",
+        "url": "https://britannica.com/biography/Saint-Willibrord"
+      }
+    ],
+    "names": {
+      "fr": "Willibrord d'Utrecht",
+      "de": "Willibrord"
+    },
+    "note": "Worklist realm Northumbria is his homeland; Echternach was in Frankish Austrasia."
+  },
+  {
+    "id": "death-anastasius-ii",
+    "qid": "Q41620",
+    "cid": "Q41620-death",
+    "name": "Execution of former emperor Anastasius II",
+    "year": 719,
+    "date": "0719-06-01",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41620"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had been born Artemios and took a new name when soldiers made him emperor.",
+      "A message asking the commander of the city walls to open the gates was intercepted.",
+      "He marched on the capital from Thessalonica with Bulgarian troops and gold from Khan Tervel.",
+      "The Bulgarians handed him over to Leo III, who had him put to death."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Anastasius II (emperor) (revision 1367051745)",
+        "url": "https://en.wikipedia.org/wiki/Anastasius_II_%28emperor%29?oldid=1367051745"
+      },
+      {
+        "title": "De Imperatoribus Romanis: Anastasius II",
+        "url": "https://roman-emperors.sites.luc.edu/anastasii.htm"
+      }
+    ],
+    "names": {
+      "fr": "Anastase II",
+      "de": "Anastasios II."
+    },
+    "note": "Wikipedia gives only 719; De Imperatoribus Romanis gives 1 June 719. Britannica dates the attempt to 720. Place of execution not given; Constantinople (worklist) kept."
+  },
+  {
+    "id": "birth-constantine-vi",
+    "qid": "Q41661",
+    "cid": "Q41661-birth",
+    "name": "Birth of Constantine VI",
+    "year": 771,
+    "date": "0771-01-14",
+    "slack": 1,
+    "kind": "birth",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41661"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Years later, a rebel named Thomas the Slav claimed to be him.",
+      "He would be the last ruler recognised as Roman emperor in both East and West.",
+      "He was the only child of Leo IV and Irene of Athens.",
+      "His own mother had him deposed and blinded so she could rule alone."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Constantine VI (revision 1381023759)",
+        "url": "https://en.wikipedia.org/wiki/Constantine_VI?oldid=1381023759"
+      },
+      {
+        "title": "Britannica: Constantine VI",
+        "url": "https://www.britannica.com/biography/Constantine-VI"
+      }
+    ],
+    "names": {
+      "fr": "Constantin VI",
+      "de": "Konstantin VI."
+    },
+    "note": "Wikipedia gives 14 January 771; Britannica gives 770. Wikipedia kept, slack 1."
+  },
+  {
+    "id": "accession-leo-iv-khazar",
+    "qid": "Q41645",
+    "cid": "Q41645-accession-Q18577504",
+    "name": "Leo IV the Khazar becomes Byzantine emperor",
+    "year": 775,
+    "date": "0775-09-14",
+    "kind": "accession",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "end": "0780-09-08",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41645"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His nickname came from his mother Tzitzak, a Khazar princess.",
+      "He had been made co-emperor while still an infant.",
+      "He pardoned two half-brothers caught plotting against him.",
+      "He took over when his father Constantine V died on campaign against the Bulgars."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Leo IV the Khazar (revision 1380905211)",
+        "url": "https://en.wikipedia.org/wiki/Leo_IV_the_Khazar?oldid=1380905211"
+      },
+      {
+        "title": "Britannica: Leo IV",
+        "url": "https://www.britannica.com/biography/Leo-IV"
+      }
+    ],
+    "names": {
+      "fr": "Léon IV le Khazar",
+      "de": "Leo IV."
+    }
+  }
+]

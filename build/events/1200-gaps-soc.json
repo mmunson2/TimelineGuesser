@@ -1,0 +1,128 @@
+[
+ {
+  "id": "santo-spirito-hospital-rome",
+  "qid": "Q3621743",
+  "name": "Innocent III founds the Hospital of the Holy Spirit in Rome",
+  "year": 1201,
+  "date": "1201",
+  "circa": true,
+  "slack": 3,
+  "kind": "founding",
+  "region": "Papal States",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Borgo, Rome",
+   "qid": "Q220",
+   "lat": 41.9006,
+   "lon": 12.4636
+  },
+  "people": [
+   "Q128076"
+  ],
+  "themes": [
+   "church",
+   "society"
+  ],
+  "facts": [
+   "It stood on the site of the Schola Saxonum, a hostel built for English pilgrims by a king of Wessex.",
+   "Legend says the pope was moved by fishermen who showed him the bodies of babies thrown into the Tiber.",
+   "It was entrusted to Guy de Montpellier and his Order of the Holy Spirit, and took in abandoned babies through a revolving hatch.",
+   "It is often called the oldest hospital in Europe."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ospedale di Santo Spirito in Sassia (revision 1362312106)",
+    "url": "https://en.wikipedia.org/wiki/Ospedale_di_Santo_Spirito_in_Sassia?oldid=1362312106"
+   },
+   {
+    "title": "Pope Francis, motu proprio Fide incensus (Vatican)",
+    "url": "https://www.vatican.va/content/francesco/en/motu_proprio/documents/20240518-fide-incensus.html"
+   }
+  ],
+  "note": "Founded by Innocent III between 1198 and 1201 (Vatican); the church and hospital were given to Guy de Montpellier in December 1201, and the bull Inter opera pietatis of 1204 confirmed it. Dated 1201, slack 3 to cover 1198-1204.",
+  "check": {
+   "skip": "Wikidata P571 (727) is the Saxon school on the site, not Innocent III's hospital"
+  }
+ },
+ {
+  "id": "bethlem-founded",
+  "qid": "Q831377",
+  "name": "Founding of Bethlem, the hospital called Bedlam",
+  "year": 1247,
+  "date": "1247",
+  "kind": "founding",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Bishopsgate, outside the walls of London",
+   "qid": "Q779444",
+   "lat": 51.5178,
+   "lon": -0.0817
+  },
+  "people": [],
+  "themes": [
+   "society",
+   "church"
+  ],
+  "facts": [
+   "Its founder was an Italian, the bishop-elect of Bethlehem, whose see had been ruined when Khwarazmian Turks sacked the town.",
+   "It was first a priory to collect alms for the Crusader Church; its brothers wore a star on their cloaks.",
+   "It stood on land given by a London alderman, where Liverpool Street Station is today.",
+   "Its nickname became an English word for uproar and confusion."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bethlem Royal Hospital (revision 1385232592)",
+    "url": "https://en.wikipedia.org/wiki/Bethlem_Royal_Hospital?oldid=1385232592"
+   },
+   {
+    "title": "Historic England: From Bethlehem to Bedlam",
+    "url": "https://cms.historicengland.org.uk/research/inclusive-heritage/disability-history/1050-1485/from-bethlehem-to-bedlam"
+   }
+  ],
+  "note": "Founded 1247 as the Priory of St Mary of Bethlehem; it became a hospital in the medical sense only later (first so called c. 1323-1330)."
+ },
+ {
+  "id": "statute-of-kalisz",
+  "qid": "Q2915090",
+  "name": "Statute of Kalisz protects the Jews of Greater Poland",
+  "year": 1264,
+  "date": "1264-09-08",
+  "kind": "law",
+  "region": "Poland",
+  "country": "Poland",
+  "realm": "Duchy of Greater Poland",
+  "place": {
+   "name": "Kalisz",
+   "qid": "Q52842",
+   "lat": 51.7611,
+   "lon": 18.0911
+  },
+  "people": [
+   "Q2452949"
+  ],
+  "themes": [
+   "law",
+   "society"
+  ],
+  "facts": [
+   "It gave Jewish courts sole jurisdiction over Jewish matters and set rules of evidence for cases between Christians and Jews.",
+   "It was issued by Bolesław the Pious, Duke of Greater Poland.",
+   "Later Polish kings, Casimir the Great among them, ratified it again for the whole kingdom.",
+   "While western kingdoms were expelling their Jews, it helped make Poland a refuge for them."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Statute of Kalisz (revision 1379479122)",
+    "url": "https://en.wikipedia.org/wiki/Statute_of_Kalisz?oldid=1379479122"
+   },
+   {
+    "title": "YIVO: The First Privilege of Polish Jews, Le Statut de Kalisz",
+    "url": "https://vilnacollections.yivo.org/Highlight-Statut-de-Kaliszs"
+   }
+  ],
+  "note": "Wikipedia: 8 September 1264; YIVO gives 16 August 1264."
+ }
+]

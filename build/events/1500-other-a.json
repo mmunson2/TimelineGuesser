@@ -1,0 +1,2003 @@
+[
+  {
+    "id": "university-edinburgh",
+    "qid": "Q160302",
+    "cid": "Q160302-founding",
+    "name": "University of Edinburgh opens",
+    "year": 1583,
+    "date": "1583-10-14",
+    "kind": "founding",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Kirk o' Field, Edinburgh",
+      "qid": "Q3815598",
+      "lat": 55.9473,
+      "lon": -3.1874
+    },
+    "people": [
+      "Q79972",
+      "Q7349365"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "A bishop's bequest to build a college sat unpaid for decades, held up by Scotland's religious revolution.",
+      "Founded by a town council rather than the Church, it was first known as the Tounis College.",
+      "King James VI granted the charter, and the theologian Robert Rollock taught the first students almost single-handed."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of Edinburgh (revision 1386250620)",
+        "url": "https://en.wikipedia.org/wiki/University_of_Edinburgh?oldid=1386250620"
+      },
+      {
+        "title": "University of Edinburgh: University of Edinburgh is founded",
+        "url": "https://sw100.ed.ac.uk/timeline/event/university-edinburgh-founded"
+      }
+    ],
+    "names": {
+      "fr": "Université d'Édimbourg",
+      "de": "Universität von Edinburgh"
+    },
+    "note": "Royal charter 14 April 1582; teaching began 14 October 1583, the year Wikidata and the university give. Place: the Kirk o' Field site where the college opened."
+  },
+  {
+    "id": "council-trent",
+    "qid": "Q172991",
+    "cid": "Q172991-council",
+    "name": "Council of Trent",
+    "year": 1545,
+    "date": "1545-12-13",
+    "end": "1563-12-04",
+    "kind": "council",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Prince-Bishopric of Trent",
+    "place": {
+      "name": "Trento Cathedral",
+      "qid": "Q621060",
+      "lat": 46.067,
+      "lon": 11.1216
+    },
+    "people": [
+      "Q133001"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "It was the last Catholic ecumenical council held outside the city of Rome.",
+      "It met in a city of the Holy Roman Empire, across three popes and long interruptions.",
+      "Called by Pope Paul III, it answered the Protestant Reformation by defining Catholic doctrine on scripture, the sacraments and salvation."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Council of Trent (revision 1388107420)",
+        "url": "https://en.wikipedia.org/wiki/Council_of_Trent?oldid=1388107420"
+      },
+      {
+        "title": "Britannica: Council of Trent",
+        "url": "https://www.britannica.com/event/Council-of-Trent"
+      }
+    ],
+    "names": {
+      "fr": "concile de Trente",
+      "de": "Konzil von Trient"
+    },
+    "note": "Worklist people Q712264 is not the convoking pope; replaced with Paul III.",
+    "span": true
+  },
+  {
+    "id": "dancing-plague-strasbourg",
+    "qid": "Q3295141",
+    "cid": "Q3295141-other",
+    "name": "Dancing plague of Strasbourg",
+    "year": 1518,
+    "date": "1518-07",
+    "kind": "disaster",
+    "region": "Alsace",
+    "country": "France",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Strasbourg",
+      "qid": "Q6602",
+      "lat": 48.5833,
+      "lon": 7.7458
+    },
+    "people": [],
+    "themes": [
+      "society",
+      "disaster"
+    ],
+    "facts": [
+      "Physicians told the city council the cause was 'hot blood', and prescribed more dancing to shake it off.",
+      "Most chronicles name the first sufferer as a woman called Frau Troffea, whose husband soon joined in.",
+      "For weeks over a summer, scores or even hundreds of people danced uncontrollably in the streets of an Alsatian city."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Dancing plague of 1518 (revision 1388443049)",
+        "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518?oldid=1388443049"
+      },
+      {
+        "title": "Britannica: Dancing plague of 1518",
+        "url": "https://www.britannica.com/event/dancing-plague-of-1518"
+      }
+    ],
+    "names": {
+      "fr": "épidémie dansante de 1518",
+      "de": "Straßburger Tanzwut"
+    }
+  },
+  {
+    "id": "university-leiden",
+    "qid": "Q156598",
+    "cid": "Q156598-founding",
+    "name": "Founding of Leiden University",
+    "year": 1575,
+    "date": "1575-02-08",
+    "kind": "founding",
+    "region": "Holland",
+    "country": "Netherlands",
+    "realm": "County of Holland",
+    "place": {
+      "name": "Leiden",
+      "qid": "Q43631",
+      "lat": 52.1569,
+      "lon": 4.4853
+    },
+    "people": [
+      "Q78454"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "The northern Netherlands had no university; the nearest ones lay in lands firmly held by Spain.",
+      "Tradition says the town was chosen as a reward for holding out against a Spanish siege the year before.",
+      "William of Orange founded it as a Protestant institution, the oldest university in the Netherlands today."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Leiden University (revision 1380729479)",
+        "url": "https://en.wikipedia.org/wiki/Leiden_University?oldid=1380729479"
+      },
+      {
+        "title": "Leiden University: It began with William of Orange",
+        "url": "https://www.universiteitleiden.nl/en/dossiers/leiden-and-the-royal-family/founding-of-the-university"
+      }
+    ],
+    "names": {
+      "fr": "Université de Leyde",
+      "de": "Universität Leiden"
+    }
+  },
+  {
+    "id": "peace-augsburg",
+    "qid": "Q154577",
+    "cid": "Q154577-treaty",
+    "name": "Peace of Augsburg",
+    "year": 1555,
+    "date": "1555-09-25",
+    "kind": "treaty",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Augsburg",
+      "qid": "Q2749",
+      "lat": 48.3689,
+      "lon": 10.8978
+    },
+    "people": [
+      "Q32500",
+      "Q150611"
+    ],
+    "themes": [
+      "church",
+      "law"
+    ],
+    "facts": [
+      "Calvinists, Zwinglians and Anabaptists were left out, their worship still treated as heresy.",
+      "The emperor's brother Ferdinand negotiated it with the Lutheran princes of the Schmalkaldic League.",
+      "Its rule 'whose realm, his religion' let each German prince choose Lutheranism or Catholicism for his lands."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Peace of Augsburg (revision 1381481674)",
+        "url": "https://en.wikipedia.org/wiki/Peace_of_Augsburg?oldid=1381481674"
+      },
+      {
+        "title": "Britannica: Peace of Augsburg",
+        "url": "https://www.britannica.com/event/Peace-of-Augsburg"
+      }
+    ],
+    "names": {
+      "fr": "paix d'Augsbourg",
+      "de": "Augsburger Reichs- und Religionsfrieden"
+    }
+  },
+  {
+    "id": "trinity-college-dublin",
+    "qid": "Q2496094",
+    "cid": "Q2496094-founding",
+    "name": "Founding of Trinity College Dublin",
+    "year": 1592,
+    "date": "1592",
+    "kind": "founding",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Kingdom of Ireland",
+    "place": {
+      "name": "Trinity College Dublin",
+      "qid": "Q258464",
+      "lat": 53.3444,
+      "lon": -6.2577
+    },
+    "people": [
+      "Q7207",
+      "Q1243510"
+    ],
+    "themes": [
+      "learning",
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "It was built on the site of a priory that Henry VIII had suppressed.",
+      "Provost Adam Loftus named it after a college at Cambridge, and for centuries it served the Protestant ruling elite.",
+      "Queen Elizabeth I's royal charter founded what is still Ireland's oldest university, home today to the Book of Kells."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Trinity College Dublin (revision 1388117535)",
+        "url": "https://en.wikipedia.org/wiki/Trinity_College_Dublin?oldid=1388117535"
+      },
+      {
+        "title": "Trinity College Dublin: History",
+        "url": "https://www.tcd.ie/about/history/"
+      }
+    ],
+    "names": {
+      "fr": "Université de Dublin",
+      "de": "Universität Dublin"
+    },
+    "note": "Royal charter of 1592; the site was granted on 21 July 1592. qid is the University of Dublin (the worklist row); facts from the Trinity College article."
+  },
+  {
+    "id": "midsummer-nights-dream",
+    "qid": "Q104871",
+    "cid": "Q104871-culture",
+    "name": "Shakespeare's A Midsummer Night's Dream",
+    "year": 1595,
+    "circa": true,
+    "slack": 2,
+    "kind": "culture",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "London",
+      "qid": "Q84",
+      "lat": 51.5072,
+      "lon": -0.1275
+    },
+    "people": [
+      "Q692"
+    ],
+    "themes": [
+      "art"
+    ],
+    "facts": [
+      "A band of amateur actors rehearses a lamentable comedy to stage at a duke's wedding.",
+      "A weaver named Bottom ends up with the head of an ass, adored by the queen of the fairies.",
+      "Shakespeare set this comedy in a forest outside Athens, where Oberon and Puck meddle with four young lovers."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: A Midsummer Night's Dream (revision 1388240640)",
+        "url": "https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream?oldid=1388240640"
+      },
+      {
+        "title": "Britannica: A Midsummer Night's Dream",
+        "url": "https://www.britannica.com/topic/A-Midsummer-Nights-Dream-play-by-Shakespeare"
+      }
+    ],
+    "names": {
+      "fr": "Le Songe d'une nuit d'été",
+      "de": "Ein Sommernachtstraum"
+    },
+    "check": {
+      "skip": "Wikidata gives the 1600 quarto; the play was written c. 1595-96"
+    },
+    "note": "Written 1594-96 (Wikipedia), c. 1595-96 (Britannica); listed by Meres in 1598, printed 1600. Year 1595 with slack 2 covers composition and first staging."
+  },
+  {
+    "id": "julius-caesar-play",
+    "qid": "Q215750",
+    "cid": "Q215750-culture",
+    "name": "Shakespeare's Julius Caesar is staged",
+    "year": 1599,
+    "date": "1599-09-21",
+    "kind": "culture",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Globe Theatre, Southwark",
+      "qid": "Q272434",
+      "lat": 51.5067,
+      "lon": -0.0947
+    },
+    "people": [
+      "Q692"
+    ],
+    "themes": [
+      "art"
+    ],
+    "facts": [
+      "A Swiss traveller, Thomas Platter, noted in his diary seeing a tragedy about the first emperor in London.",
+      "Drawn from North's translation of Plutarch, it gives its dying hero the words 'Et tu, Brute?'",
+      "It was among the first plays performed at Shakespeare's new Globe Theatre."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Julius Caesar (play) (revision 1388043817)",
+        "url": "https://en.wikipedia.org/wiki/Julius_Caesar_(play)?oldid=1388043817"
+      },
+      {
+        "title": "Folger Shakespeare Library: What are the Ides of March?",
+        "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/what-are-the-ides-of-march/"
+      },
+      {
+        "title": "Shakespeare's Globe: Globe Theatre",
+        "url": "https://www.shakespearesglobe.com/discover/about-us/globe-theatre/"
+      }
+    ],
+    "names": {
+      "fr": "Jules César",
+      "de": "Julius Cäsar"
+    },
+    "note": "Date is Platter's diary entry for a performance at the Globe; the play is believed written and first performed that year."
+  },
+  {
+    "id": "university-marburg",
+    "qid": "Q155354",
+    "cid": "Q155354-founding",
+    "name": "Founding of the University of Marburg",
+    "year": 1527,
+    "date": "1527-05-30",
+    "kind": "founding",
+    "region": "Hesse",
+    "country": "Germany",
+    "realm": "Landgraviate of Hesse",
+    "place": {
+      "name": "Marburg",
+      "qid": "Q3869",
+      "lat": 50.81,
+      "lon": 8.7708
+    },
+    "people": [
+      "Q169319"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "It moved into buildings left empty by Dominican and Franciscan friars.",
+      "Its landgrave soon hosted a famous debate there between Luther and Zwingli.",
+      "Philip I of Hesse founded it, and it is the oldest Protestant university still operating."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Marburg University (revision 1385421519)",
+        "url": "https://en.wikipedia.org/wiki/Marburg_University?oldid=1385421519"
+      },
+      {
+        "title": "Philipps-Universität Marburg: History",
+        "url": "https://www.uni-marburg.de/en/university/profile/history"
+      }
+    ],
+    "names": {
+      "fr": "Université de Marbourg",
+      "de": "Philipps-Universität Marburg"
+    },
+    "note": "Founded by decree 30 May 1527, inaugurated 1 July 1527."
+  },
+  {
+    "id": "edict-nantes",
+    "qid": "Q179788",
+    "cid": "Q179788-other",
+    "name": "Edict of Nantes",
+    "year": 1598,
+    "date": "1598-04",
+    "kind": "law",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Nantes",
+      "qid": "Q12191",
+      "lat": 47.2181,
+      "lon": -1.5528
+    },
+    "people": [
+      "Q936976"
+    ],
+    "themes": [
+      "church",
+      "law",
+      "monarchy"
+    ],
+    "facts": [
+      "Its supplementary letters let Protestants hold fortified towns such as La Rochelle.",
+      "The king's grandson revoked it, driving a mass exodus of Huguenots.",
+      "Henry IV granted French Calvinists freedom of conscience, helping end decades of the Wars of Religion."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edict of Nantes (revision 1384777395)",
+        "url": "https://en.wikipedia.org/wiki/Edict_of_Nantes?oldid=1384777395"
+      },
+      {
+        "title": "Britannica: Henry IV, king of France",
+        "url": "https://www.britannica.com/biography/Henry-IV-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "édit de Nantes",
+      "de": "Edikt von Nantes"
+    },
+    "note": "The edict says only 'given at Nantes in April'; Wikipedia gives 18 April or probably 30 April, Britannica and the worklist 13 April. Date kept to the month."
+  },
+  {
+    "id": "magellan-expedition",
+    "qid": "Q1225170",
+    "cid": "Q1225170-other",
+    "name": "Magellan's fleet sets sail to circle the globe",
+    "year": 1519,
+    "date": "1519-09-20",
+    "kind": "exploration",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Sanlúcar de Barrameda",
+      "qid": "Q210887",
+      "lat": 36.7667,
+      "lon": -6.35
+    },
+    "people": [
+      "Q1496",
+      "Q201510"
+    ],
+    "themes": [
+      "exploration",
+      "trade"
+    ],
+    "facts": [
+      "Of five ships, only the Victoria made it home, with a few survivors aboard.",
+      "Its leader was killed in the Philippines, and Juan Sebastián Elcano brought the voyage home.",
+      "Ferdinand Magellan, a Portuguese captain in Spanish service, sought a western route to the Spice Islands."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Magellan expedition (revision 1388502149)",
+        "url": "https://en.wikipedia.org/wiki/Magellan_expedition?oldid=1388502149"
+      },
+      {
+        "title": "Britannica: Ferdinand Magellan - Allegiance to Spain",
+        "url": "https://www.britannica.com/biography/Ferdinand-Magellan/Allegiance-to-Spain"
+      }
+    ],
+    "names": {
+      "fr": "circumnavigation de Magellan-Elcano",
+      "de": "Magellan-Expedition"
+    },
+    "note": "The worklist's 10 August 1519 is the departure from Seville down the river; the fleet left Spain from Sanlúcar on 20 September (Wikipedia, Britannica). Returned 6 September 1522."
+  },
+  {
+    "id": "book-common-prayer",
+    "qid": "Q784710",
+    "cid": "Q784710-culture",
+    "name": "First Book of Common Prayer",
+    "year": 1549,
+    "date": "1549-06-09",
+    "kind": "religion",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "London",
+      "qid": "Q84",
+      "lat": 51.5072,
+      "lon": -0.1275
+    },
+    "people": [
+      "Q199894",
+      "Q83229"
+    ],
+    "themes": [
+      "church",
+      "law"
+    ],
+    "facts": [
+      "An Act of Uniformity required every parish to use it from Whitsunday.",
+      "It was the first prayer book to set out the complete forms of daily and Sunday worship in English.",
+      "Archbishop Thomas Cranmer edited it under the boy king Edward VI."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Book of Common Prayer (revision 1387734634)",
+        "url": "https://en.wikipedia.org/wiki/Book_of_Common_Prayer?oldid=1387734634"
+      },
+      {
+        "title": "Britannica: Book of Common Prayer",
+        "url": "https://www.britannica.com/topic/Book-of-Common-Prayer"
+      }
+    ],
+    "names": {
+      "fr": "Livre de la prière commune",
+      "de": "Book of Common Prayer"
+    },
+    "note": "Date is Whitsunday, when use became compulsory; the Act of Uniformity passed 21 January 1549.",
+    "check": {
+      "prop": "P577"
+    }
+  },
+  {
+    "id": "dissolution-monasteries",
+    "qid": "Q759837",
+    "cid": "Q759837-other",
+    "name": "Dissolution of the monasteries begins",
+    "year": 1536,
+    "kind": "religion",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Westminster",
+      "qid": "Q189960",
+      "lat": 51.4947,
+      "lon": -0.1353
+    },
+    "people": [
+      "Q38370",
+      "Q294435"
+    ],
+    "themes": [
+      "church",
+      "monarchy",
+      "society"
+    ],
+    "facts": [
+      "Thomas Cromwell's visitors gathered tales of monastic vice that may have been exaggerated.",
+      "It has been called the greatest upheaval of people and property since the Norman Conquest.",
+      "Henry VIII began closing the smaller religious houses and seizing their wealth for the Crown."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Dissolution of the monasteries (revision 1384910016)",
+        "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_monasteries?oldid=1384910016"
+      },
+      {
+        "title": "Britannica: United Kingdom - The break with Rome",
+        "url": "https://www.britannica.com/place/United-Kingdom/The-break-with-Rome"
+      }
+    ],
+    "names": {
+      "fr": "dissolution des monastères",
+      "de": "Auflösung der englischen Klöster"
+    },
+    "note": "The process ran 1536-1541; the first suppression act was passed in early 1536 (dated 1535 in the old-style year). Place: Parliament at Westminster."
+  },
+  {
+    "id": "valladolid-debate",
+    "qid": "Q1229264",
+    "cid": "Q1229264-other",
+    "name": "Valladolid debate",
+    "year": 1550,
+    "date": "1550-08",
+    "kind": "other",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Colegio de San Gregorio, Valladolid",
+      "qid": "Q570586",
+      "lat": 41.6572,
+      "lon": -4.7237
+    },
+    "people": [
+      "Q207416",
+      "Q940132"
+    ],
+    "themes": [
+      "church",
+      "law",
+      "society"
+    ],
+    "facts": [
+      "Both sides claimed victory, and no record settles who won.",
+      "The humanist Juan Ginés de Sepúlveda argued that conquest and war were justified.",
+      "Bartolomé de las Casas defended the Indigenous peoples of the Americas as free men owed the same consideration as the colonisers."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Valladolid debate (revision 1386097722)",
+        "url": "https://en.wikipedia.org/wiki/Valladolid_debate?oldid=1386097722"
+      },
+      {
+        "title": "World History Encyclopedia: Bartolomé de Las Casas",
+        "url": "https://www.worldhistory.org/Bartolome_de_las_Casas/"
+      },
+      {
+        "title": "Britannica: Juan Ginés de Sepúlveda",
+        "url": "https://www.britannica.com/biography/Juan-Gines-de-Sepulveda"
+      }
+    ],
+    "names": {
+      "fr": "Controverse de Valladolid",
+      "de": "Disput von Valladolid"
+    },
+    "note": "Held in August 1550 and continued in 1551; the worklist's 15 August is not in the sources, so the date is kept to the month."
+  },
+  {
+    "id": "praise-of-folly",
+    "qid": "Q569869",
+    "cid": "Q569869-culture",
+    "name": "Erasmus's In Praise of Folly is printed",
+    "year": 1511,
+    "date": "1511-06",
+    "kind": "culture",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Bucklersbury, City of London",
+      "qid": "Q84",
+      "lat": 51.5127,
+      "lon": -0.0915
+    },
+    "people": [
+      "Q43499",
+      "Q42544"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "Its Latin title is also a pun on the name of the friend in whose house it was written.",
+      "Pope Leo X is said to have found it amusing; the trouble it caused came from theologians.",
+      "Folly herself delivers a satirical oration mocking princes, popes and monks, by Erasmus of Rotterdam."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: In Praise of Folly (revision 1388272308)",
+        "url": "https://en.wikipedia.org/wiki/In_Praise_of_Folly?oldid=1388272308"
+      },
+      {
+        "title": "Britannica: Praise of Folly",
+        "url": "https://www.britannica.com/topic/Praise-of-Folly-by-Erasmus"
+      }
+    ],
+    "names": {
+      "fr": "Éloge de la Folie",
+      "de": "Lob der Torheit"
+    },
+    "note": "Written 1509 at Thomas More's house in Bucklersbury, London (the place used), first printed June 1511."
+  },
+  {
+    "id": "lazarillo-de-tormes",
+    "qid": "Q770895",
+    "cid": "Q770895-culture",
+    "name": "Lazarillo de Tormes is published",
+    "year": 1554,
+    "kind": "culture",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Alcalá de Henares",
+      "qid": "Q46940",
+      "lat": 40.4667,
+      "lon": -3.3667
+    },
+    "people": [],
+    "themes": [
+      "art",
+      "society"
+    ],
+    "facts": [
+      "Its author stayed anonymous, probably because the book mocks the clergy.",
+      "A poor boy from Salamanca learns cunning as the servant of a cruel blind beggar.",
+      "This Spanish novella set the pattern for the picaresque novel."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Lazarillo de Tormes (revision 1384226457)",
+        "url": "https://en.wikipedia.org/wiki/Lazarillo_de_Tormes?oldid=1384226457"
+      },
+      {
+        "title": "Britannica: Lazarillo de Tormes",
+        "url": "https://www.britannica.com/topic/Lazarillo-de-Tormes-Spanish-novel"
+      }
+    ],
+    "names": {
+      "fr": "La Vie de Lazarillo de Tormes",
+      "de": "Lazarillo de Tormes"
+    },
+    "note": "The oldest surviving editions (Alcalá, Burgos, Medina del Campo, Antwerp) are all of this year; a lost earlier edition is suspected."
+  },
+  {
+    "id": "act-of-abjuration",
+    "qid": "Q634839",
+    "cid": "Q634839-other",
+    "name": "Act of Abjuration",
+    "year": 1581,
+    "date": "1581-07-26",
+    "kind": "law",
+    "region": "the Netherlands",
+    "country": "Netherlands",
+    "realm": "Seventeen Provinces",
+    "place": {
+      "name": "The Hague",
+      "qid": "Q36600",
+      "lat": 52.08,
+      "lon": 4.31
+    },
+    "people": [
+      "Q34417"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "Its long list of grievances against a king has been compared with the American Declaration of Independence.",
+      "Magistrates of the Union of Utrecht were freed from their oaths, on the grounds that their lord had oppressed them.",
+      "The rebel Dutch provinces declared that Philip II of Spain had forfeited his right to rule them."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Act of Abjuration (revision 1381296286)",
+        "url": "https://en.wikipedia.org/wiki/Act_of_Abjuration?oldid=1381296286"
+      },
+      {
+        "title": "Britannica: Act of Abjuration",
+        "url": "https://www.britannica.com/topic/Act-of-Abjuration"
+      }
+    ],
+    "names": {
+      "fr": "Acte de La Haye",
+      "de": "Plakkaat van Verlatinghe"
+    }
+  },
+  {
+    "id": "shulchan-aruch",
+    "qid": "Q822206",
+    "cid": "Q822206-culture",
+    "name": "Joseph Karo's Shulchan Aruch is printed",
+    "year": 1565,
+    "kind": "religion",
+    "region": "Venice",
+    "country": "Italy",
+    "realm": "Republic of Venice",
+    "place": {
+      "name": "Venice",
+      "qid": "Q641",
+      "lat": 45.4375,
+      "lon": 12.3358
+    },
+    "people": [
+      "Q467148",
+      "Q1949189"
+    ],
+    "themes": [
+      "church",
+      "law"
+    ],
+    "facts": [
+      "Its title means 'Set Table', and a later Polish rabbi's glosses on it were called the 'Tablecloth'.",
+      "It was written in Safed, in Galilee, and printed in an Italian city.",
+      "Joseph Karo's code of Jewish law became the most widely consulted in Rabbinic Judaism."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Shulchan Aruch (revision 1387436338)",
+        "url": "https://en.wikipedia.org/wiki/Shulchan_Aruch?oldid=1387436338"
+      },
+      {
+        "title": "Jewish Virtual Library: Timeline of Jewish History in Italy",
+        "url": "https://jewishvirtuallibrary.org/timeline-of-jewish-history-in-italy"
+      },
+      {
+        "title": "Britannica: Joseph ben Ephraim Karo",
+        "url": "https://www.britannica.com/biography/Joseph-ben-Ephraim-Karo"
+      }
+    ],
+    "names": {
+      "fr": "Choulhan Aroukh",
+      "de": "Schulchan Aruch"
+    },
+    "note": "Written in Safed in 1563, printed in Venice in 1565 (Wikipedia, JVL); Britannica dates it 1564-65. One JVL page puts the first printing in Safed.",
+    "check": {
+      "prop": "P577"
+    }
+  },
+  {
+    "id": "theatrum-orbis-terrarum",
+    "qid": "Q1368633",
+    "cid": "Q1368633-culture",
+    "name": "Ortelius publishes the first modern atlas",
+    "year": 1570,
+    "date": "1570-05-20",
+    "kind": "culture",
+    "region": "Brabant",
+    "country": "Belgium",
+    "realm": "Habsburg Netherlands",
+    "place": {
+      "name": "Antwerp",
+      "qid": "Q12892",
+      "lat": 51.2178,
+      "lon": 4.4003
+    },
+    "people": [
+      "Q232916"
+    ],
+    "themes": [
+      "science",
+      "exploration"
+    ],
+    "facts": [
+      "Unusually, it listed the mapmakers whose work it drew on, and the list grew with every edition.",
+      "Its title page showed the known continents as allegorical women, with Europe as queen.",
+      "Abraham Ortelius bound uniform engraved map sheets with text into a single book, the Theatre of the World."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Theatrum Orbis Terrarum (revision 1384746146)",
+        "url": "https://en.wikipedia.org/wiki/Theatrum_Orbis_Terrarum?oldid=1384746146"
+      },
+      {
+        "title": "Britannica: Abraham Ortelius",
+        "url": "https://www.britannica.com/biography/Abraham-Ortelius"
+      },
+      {
+        "title": "Library of Congress: Theater of the World",
+        "url": "https://www.loc.gov/item/2021666800/"
+      }
+    ],
+    "names": {
+      "fr": "Theatrum Orbis Terrarum",
+      "de": "Theatrum Orbis Terrarum"
+    }
+  },
+  {
+    "id": "institutes-christian-religion",
+    "qid": "Q371558",
+    "cid": "Q371558-culture",
+    "name": "Calvin's Institutes of the Christian Religion",
+    "year": 1536,
+    "kind": "religion",
+    "region": "Switzerland",
+    "country": "Switzerland",
+    "realm": "Old Swiss Confederacy",
+    "place": {
+      "name": "Basel",
+      "qid": "Q78",
+      "lat": 47.5581,
+      "lon": 7.5878
+    },
+    "people": [
+      "Q37577"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "Its author later put it into his native French, and the final Latin edition was several times longer.",
+      "The young exile who wrote it dedicated it to the king of France, in defence of French Protestants.",
+      "John Calvin's textbook of Protestant theology became the core reference of the Reformed churches."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Institutes of the Christian Religion (revision 1384745929)",
+        "url": "https://en.wikipedia.org/wiki/Institutes_of_the_Christian_Religion?oldid=1384745929"
+      },
+      {
+        "title": "Britannica: Institutes of the Christian Religion",
+        "url": "https://www.britannica.com/topic/Institutes-of-the-Christian-Religion"
+      }
+    ],
+    "names": {
+      "fr": "Institution de la religion chrétienne",
+      "de": "Institutio Christianae Religionis"
+    },
+    "note": "First Latin edition, Basel; the dedication to Francis I is from Britannica.",
+    "check": {
+      "prop": "P577"
+    }
+  },
+  {
+    "id": "fifth-lateran-council",
+    "qid": "Q542845",
+    "cid": "Q542845-council",
+    "name": "Fifth Council of the Lateran",
+    "year": 1512,
+    "date": "1512-05-03",
+    "end": "1517-03-16",
+    "kind": "council",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Lateran Palace, Rome",
+      "qid": "Q848394",
+      "lat": 41.8867,
+      "lon": 12.5053
+    },
+    "people": [
+      "Q80516",
+      "Q49237"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "The pope called it to counter a rival council that French cardinals had gathered at Pisa.",
+      "Its reforms allowed interest-free lending by the charitable monti di pietà.",
+      "Called by the warrior pope Julius II and continued under Leo X, it closed just months before Luther's challenge."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Fifth Council of the Lateran (revision 1385296427)",
+        "url": "https://en.wikipedia.org/wiki/Fifth_Council_of_the_Lateran?oldid=1385296427"
+      },
+      {
+        "title": "Britannica: Fifth Lateran Council",
+        "url": "https://www.britannica.com/event/Lateran-Council-Fifth-1512-1517"
+      },
+      {
+        "title": "Catholic Encyclopedia: Fifth Lateran Council",
+        "url": "https://www.newadvent.org/cathen/09018b.htm"
+      }
+    ],
+    "names": {
+      "fr": "cinquième concile du Latran",
+      "de": "Fünftes Laterankonzil"
+    },
+    "span": true
+  },
+  {
+    "id": "marburg-colloquy",
+    "qid": "Q672138",
+    "cid": "Q672138-other",
+    "name": "Marburg Colloquy",
+    "year": 1529,
+    "date": "1529-10-01",
+    "kind": "religion",
+    "region": "Hesse",
+    "country": "Germany",
+    "realm": "Landgraviate of Hesse",
+    "place": {
+      "name": "Marburg Castle",
+      "qid": "Q538301",
+      "lat": 50.8102,
+      "lon": 8.767
+    },
+    "people": [
+      "Q9554",
+      "Q123034",
+      "Q76325",
+      "Q169319"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Its host's real aim was political: a united alliance of the Protestant states.",
+      "Both sides rejected transubstantiation, yet could not agree whether Christ's body and blood are present in the Eucharist.",
+      "Philip of Hesse brought Martin Luther and Ulrich Zwingli face to face at his castle."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Marburg Colloquy (revision 1377717188)",
+        "url": "https://en.wikipedia.org/wiki/Marburg_Colloquy?oldid=1377717188"
+      },
+      {
+        "title": "Britannica: Which religious issue divided Martin Luther and Huldrych Zwingli at the Colloquy of Marburg?",
+        "url": "https://www.britannica.com/biography/Which-religious-issue-divided-Martin-Luther-and-Huldrych-Zwingli-at-the-Colloquy-of-Marburg"
+      }
+    ],
+    "names": {
+      "fr": "colloque de Marbourg",
+      "de": "Marburger Religionsgespräch"
+    },
+    "note": "1-4 October 1529 (Wikipedia); one older account gives 29 September-3 October."
+  },
+  {
+    "id": "regnans-in-excelsis",
+    "qid": "Q668398",
+    "cid": "Q668398-culture",
+    "name": "Pope Pius V excommunicates Elizabeth I",
+    "year": 1570,
+    "date": "1570-02-25",
+    "kind": "religion",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8933,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q131945",
+      "Q7207"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "John Felton was among those who helped make it known in England.",
+      "Its publication spurred a plot for the Duke of Norfolk to seize the queen and put Mary, Queen of Scots, in her place.",
+      "A papal bull called the Queen of England a heretic and 'the servant of crime' and released her subjects from obeying her."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Regnans in Excelsis (revision 1282091593)",
+        "url": "https://en.wikipedia.org/wiki/Regnans_in_Excelsis?oldid=1282091593"
+      },
+      {
+        "title": "Royal Museums Greenwich: Elizabeth I and Mary, Queen of Scots",
+        "url": "https://www.rmg.co.uk/stories/royal-history/elizabeth-i-mary-queen-scots"
+      },
+      {
+        "title": "Catholic Encyclopedia: England (Since the Reformation)",
+        "url": "https://www.newadvent.org/cathen/05445a.htm"
+      }
+    ],
+    "names": {
+      "fr": "Regnans in Excelsis",
+      "de": "Regnans in Excelsis"
+    },
+    "check": {
+      "prop": "P577"
+    }
+  },
+  {
+    "id": "gregorian-calendar",
+    "qid": "Q766456",
+    "cid": "Q766456-culture",
+    "name": "Pope Gregory XIII reforms the calendar",
+    "year": 1582,
+    "date": "1582-02-24",
+    "kind": "law",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8933,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q83029",
+      "Q76728"
+    ],
+    "themes": [
+      "science",
+      "church"
+    ],
+    "facts": [
+      "The aim was to bring the spring equinox back to where it stood at the Council of Nicaea, so Easter fell right.",
+      "That autumn the fourth of October was followed directly by the fifteenth.",
+      "A papal bull of Gregory XIII replaced the Julian calendar with the one most of the world uses today."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Inter gravissimas (revision 1387006106)",
+        "url": "https://en.wikipedia.org/wiki/Inter_gravissimas?oldid=1387006106"
+      },
+      {
+        "title": "Britannica: Inter gravissimas",
+        "url": "https://www.britannica.com/topic/Inter-gravissimas"
+      },
+      {
+        "title": "Britannica: Gregorian calendar",
+        "url": "https://www.britannica.com/topic/Gregorian-calendar"
+      }
+    ],
+    "names": {
+      "fr": "Inter gravissimas",
+      "de": "Inter gravissimas"
+    },
+    "check": {
+      "prop": "P577"
+    },
+    "note": "Dated by the bull (24 February); the change itself took effect in October."
+  },
+  {
+    "id": "treaty-cambrai",
+    "qid": "Q14043328",
+    "cid": "Q14043328-treaty",
+    "name": "Ladies' Peace of Cambrai",
+    "year": 1529,
+    "date": "1529-08",
+    "kind": "treaty",
+    "region": "France",
+    "country": "France",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Cambrai",
+      "qid": "Q181285",
+      "lat": 50.1758,
+      "lon": 3.2347
+    },
+    "people": [
+      "Q157100",
+      "Q233192",
+      "Q129857",
+      "Q32500"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "It confirmed Habsburg control of Milan and Naples, softening an earlier treaty made at Madrid.",
+      "The French king gave up his claims in Italy and ransomed his two sons held captive by the emperor.",
+      "It was negotiated by two women: Margaret of Austria for Charles V and Louise of Savoy for her son Francis I."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Cambrai (revision 1321589828)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Cambrai?oldid=1321589828"
+      },
+      {
+        "title": "Britannica: Why was the Treaty of Cambrai called the Peace of the Ladies?",
+        "url": "https://www.britannica.com/biography/Why-was-the-Treaty-of-Cambrai-called-the-Peace-of-the-Ladies"
+      }
+    ],
+    "names": {
+      "fr": "paix des Dames",
+      "de": "Damenfriede von Cambrai"
+    },
+    "note": "Wikipedia and the worklist give 5 August, Britannica 3 August; date kept to the month. Cambrai was an imperial prince-bishopric. Worklist people included a state (Q12548); replaced with the negotiators and their principals. Ransom fact is from Britannica."
+  },
+  {
+    "id": "leipzig-debate",
+    "qid": "Q688998",
+    "cid": "Q688998-other",
+    "name": "Leipzig Debate",
+    "year": 1519,
+    "date": "1519-06",
+    "kind": "religion",
+    "region": "Saxony",
+    "country": "Germany",
+    "realm": "Duchy of Saxony",
+    "place": {
+      "name": "Pleissenburg, Leipzig",
+      "qid": "Q880657",
+      "lat": 51.3361,
+      "lon": 12.3722
+    },
+    "people": [
+      "Q9554",
+      "Q60298",
+      "Q60589"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "It was held before Duke George of Saxony, an opponent of the reformer.",
+      "Karlstadt began it, defending a colleague against criticism of his theses on indulgences.",
+      "Johann Eck drew Martin Luther into disputing papal authority, purgatory and penance, which led to threats of excommunication."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Leipzig Debate (revision 1368357730)",
+        "url": "https://en.wikipedia.org/wiki/Leipzig_Debate?oldid=1368357730"
+      },
+      {
+        "title": "Britannica: Leipzig disputation",
+        "url": "https://www.britannica.com/topic/Leipzig-disputation"
+      }
+    ],
+    "names": {
+      "fr": "Disputatio de Leipzig",
+      "de": "Leipziger Disputation"
+    },
+    "note": "June-July 1519; Luther arrived in July."
+  },
+  {
+    "id": "earthquake-constantinople-1509",
+    "qid": "Q1188930",
+    "cid": "Q1188930-disaster",
+    "name": "Great earthquake strikes Constantinople",
+    "year": 1509,
+    "date": "1509-09-10",
+    "kind": "disaster",
+    "region": "the Ottoman Empire",
+    "country": "Turkey",
+    "realm": "Ottoman Empire",
+    "place": {
+      "name": "Sea of Marmara, off Istanbul",
+      "qid": "Q35367",
+      "lat": 40.9,
+      "lon": 28.7
+    },
+    "people": [
+      "Q165983"
+    ],
+    "themes": [
+      "disaster"
+    ],
+    "facts": [
+      "Ottomans called it the 'Minor Judgment Day', and its aftershocks went on for weeks.",
+      "Waves topped the walls and flooded houses in Galata.",
+      "Sultan Bayezid II escaped only because he had risen for prayer before his bedroom collapsed."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: 1509 Constantinople earthquake (revision 1380981610)",
+        "url": "https://en.wikipedia.org/wiki/1509_Constantinople_earthquake?oldid=1380981610"
+      },
+      {
+        "title": "Daily Sabah: A glimpse of doom: Istanbul's earthquakes in history",
+        "url": "https://www.dailysabah.com/opinion/op-ed/a-glimpse-of-doom-istanbuls-earthquakes-in-history"
+      },
+      {
+        "title": "Harvard (HUM 54): Earthquake of 1509",
+        "url": "https://hum54-15.omeka.fas.harvard.edu/items/show/1639"
+      }
+    ],
+    "names": {
+      "fr": "séisme de 1509 à Istanbul",
+      "de": "Erdbeben von Istanbul 1509"
+    },
+    "note": "Bayezid II's article gives 14 September; the earthquake article 10 September."
+  },
+  {
+    "id": "act-of-supremacy-1534",
+    "qid": "Q392226",
+    "name": "Act of Supremacy makes Henry VIII head of the Church",
+    "year": 1534,
+    "date": "1534-11-03",
+    "kind": "law",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Palace of Westminster",
+      "qid": "Q62408",
+      "lat": 51.4992,
+      "lon": -0.1247
+    },
+    "people": [
+      "Q38370"
+    ],
+    "themes": [
+      "church",
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "A companion treason law made it a capital crime to deny the king his title, a law Thomas More would resist.",
+      "It was repealed under the king's Catholic daughter, and a successor law later made her sister 'Supreme Governor'.",
+      "Parliament declared Henry VIII and his successors Supreme Head of the Church of England in place of the pope."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Acts of Supremacy (revision 1383289683)",
+        "url": "https://en.wikipedia.org/wiki/Acts_of_Supremacy?oldid=1383289683"
+      },
+      {
+        "title": "Britannica: Act of Supremacy (England, 1534)",
+        "url": "https://www.britannica.com/topic/Act-of-Supremacy-England-1534"
+      },
+      {
+        "title": "UK Parliament: Act of Supremacy 1534",
+        "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/collections/common-prayer/act-of-supremacy/"
+      }
+    ],
+    "note": "Hand-added; the qid covers both Acts of Supremacy, so this event is the first (passed 3 November 1534).",
+    "check": {
+      "skip": "Wikidata item covers both Acts of Supremacy and has no date"
+    },
+    "names": {
+      "fr": "Acte de suprématie",
+      "de": "Suprematsakte"
+    }
+  },
+  {
+    "id": "elizabethan-religious-settlement",
+    "qid": "Q1521636",
+    "name": "Elizabethan Religious Settlement",
+    "year": 1559,
+    "date": "1559-04",
+    "kind": "law",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Palace of Westminster",
+      "qid": "Q62408",
+      "lat": 51.4992,
+      "lon": -0.1247
+    },
+    "people": [
+      "Q7207"
+    ],
+    "themes": [
+      "church",
+      "law",
+      "monarchy"
+    ],
+    "facts": [
+      "Every bishop in the House of Lords voted against it, but only one lay peer joined them.",
+      "Instead of 'Supreme Head', the new queen took the title 'Supreme Governor' of the Church.",
+      "Acts of Supremacy and Uniformity under Elizabeth I restored the Church of England's break with Rome and its English prayer book."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Elizabethan religious settlement (revision 1379887681)",
+        "url": "https://en.wikipedia.org/wiki/Elizabethan_religious_settlement?oldid=1379887681"
+      },
+      {
+        "title": "Royal Museums Greenwich: Elizabeth I's religious settlement",
+        "url": "https://www.rmg.co.uk/stories/topics/elizabeth-religious-settlement"
+      },
+      {
+        "title": "Britannica: Act of Supremacy (England, 1559)",
+        "url": "https://www.britannica.com/topic/Act-of-Supremacy-England-1559"
+      }
+    ],
+    "note": "Hand-added. The acts are styled '1558' (regnal/old-style year) but passed in April 1559; the settlement was carried through to 1563.",
+    "check": {
+      "skip": "Wikidata gives no date for the settlement"
+    },
+    "names": {
+      "fr": "Règlement élisabéthain",
+      "de": "Religionsregelung"
+    }
+  },
+  {
+    "id": "tyndale-new-testament",
+    "qid": "Q2462802",
+    "name": "Tyndale's English New Testament is printed",
+    "year": 1526,
+    "kind": "religion",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Worms",
+      "qid": "Q3852",
+      "lat": 49.6319,
+      "lon": 8.3653
+    },
+    "people": [
+      "Q219639",
+      "Q110362"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "A first attempt at Cologne was cut short when its translator was betrayed and had to flee the city.",
+      "The Bishop of London had copies bought up and burned; many of its phrases later passed into the King James Bible.",
+      "William Tyndale's translation, made from the Greek, was printed abroad and smuggled into England by the thousand."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Tyndale Bible (revision 1376066951)",
+        "url": "https://en.wikipedia.org/wiki/Tyndale_Bible?oldid=1376066951"
+      },
+      {
+        "title": "British Library: Sacred Texts - Tyndale New Testament",
+        "url": "http://www.bl.uk/onlinegallery/sacredtexts/tyndale.html"
+      }
+    ],
+    "check": {
+      "skip": "the Tyndale Bible item covers translations made over many years; this is the first complete New Testament"
+    },
+    "note": "Hand-added. Printed at Worms by Peter Schöffer the Younger (Wikipedia, British Library).",
+    "names": {
+      "fr": "Bible Tyndale",
+      "de": "Tyndale-Bibelübersetzung"
+    }
+  },
+  {
+    "id": "laws-in-wales-act",
+    "qid": "Q988326",
+    "name": "Laws in Wales Act unites Wales with England",
+    "year": 1536,
+    "slack": 1,
+    "kind": "law",
+    "region": "Wales",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Palace of Westminster",
+      "qid": "Q62408",
+      "lat": 51.4992,
+      "lon": -0.1247
+    },
+    "people": [
+      "Q38370"
+    ],
+    "themes": [
+      "law",
+      "monarchy"
+    ],
+    "facts": [
+      "The marcher lordships were abolished and new counties were drawn on Welsh lands.",
+      "Welsh law gave way to English law, and only English-speakers could hold office.",
+      "Under Henry VIII, Wales was absorbed into the Kingdom of England and given members in Parliament."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Laws in Wales Acts 1535 and 1542 (revision 1376262907)",
+        "url": "https://en.wikipedia.org/wiki/Laws_in_Wales_Acts_1535_and_1542?oldid=1376262907"
+      },
+      {
+        "title": "Britannica: Act of Union (England and Wales, 1536)",
+        "url": "https://www.britannica.com/topic/Act-of-Union-England-and-Wales-1536"
+      }
+    ],
+    "note": "Hand-added. The act is styled 1535 (the parliamentary session of 1535-36) but passed in 1536, the year Britannica gives; slack 1 covers both. A second act followed in 1542/43.",
+    "names": {
+      "fr": "Acte d'Union (1536)",
+      "de": "Gesetze zur Eingliederung von Wales 1535–1542"
+    }
+  },
+  {
+    "id": "globe-theatre",
+    "qid": "Q272434",
+    "name": "Globe Theatre opens",
+    "year": 1599,
+    "kind": "building",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Globe Theatre, Southwark",
+      "qid": "Q272434",
+      "lat": 51.5067,
+      "lon": -0.0947
+    },
+    "people": [
+      "Q692",
+      "Q433717",
+      "Q5196769"
+    ],
+    "themes": [
+      "art",
+      "architecture"
+    ],
+    "facts": [
+      "Its name supposedly alludes to the Latin tag 'all the world plays the player'.",
+      "It was built from the timbers of an older playhouse in Shoreditch, taken down after a dispute with the landlord.",
+      "Shakespeare's company, the Lord Chamberlain's Men, built it on the south bank of the Thames, and he was one of its shareholders."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Globe Theatre (revision 1384229996)",
+        "url": "https://en.wikipedia.org/wiki/Globe_Theatre?oldid=1384229996"
+      },
+      {
+        "title": "Shakespeare's Globe: The Globe",
+        "url": "https://www.shakespearesglobe.com/discover/shakespeares-world/the-globe/"
+      }
+    ],
+    "note": "Hand-added.",
+    "names": {
+      "fr": "théâtre du Globe",
+      "de": "Globe Theatre"
+    }
+  },
+  {
+    "id": "east-india-company-charter",
+    "qid": "Q83164",
+    "name": "East India Company is chartered",
+    "year": 1600,
+    "date": "1600-12-31",
+    "kind": "founding",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "London",
+      "qid": "Q84",
+      "lat": 51.5072,
+      "lon": -0.1275
+    },
+    "people": [
+      "Q7207"
+    ],
+    "themes": [
+      "trade",
+      "exploration"
+    ],
+    "facts": [
+      "The seizure of a treasure-laden Portuguese carrack had shown London merchants what eastern trade could be worth.",
+      "Its founders consulted Ralph Fitch, back from a long overland journey to India and Southeast Asia.",
+      "Queen Elizabeth I's charter gave the 'Governor and Company of Merchants of London Trading into the East-Indies' its monopoly."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: East India Company (revision 1388206847)",
+        "url": "https://en.wikipedia.org/wiki/East_India_Company?oldid=1388206847"
+      },
+      {
+        "title": "Britannica: East India Company",
+        "url": "https://www.britannica.com/topic/East-India-Company"
+      },
+      {
+        "title": "Royal Museums Greenwich: Research guide F5, The East India Company",
+        "url": "https://www.rmg.co.uk/collections/research-guides/research-guide-f5-east-india-company"
+      }
+    ],
+    "names": {
+      "fr": "Compagnie anglaise des Indes orientales",
+      "de": "Britische Ostindien-Kompanie"
+    },
+    "note": "Hand-added."
+  },
+  {
+    "id": "royal-exchange-opens",
+    "qid": "Q1241240",
+    "name": "Elizabeth I opens the Royal Exchange",
+    "year": 1571,
+    "date": "1571-01-23",
+    "kind": "building",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Royal Exchange, City of London",
+      "qid": "Q1241240",
+      "lat": 51.5136,
+      "lon": -0.0872
+    },
+    "people": [
+      "Q318673",
+      "Q7324802",
+      "Q7207"
+    ],
+    "themes": [
+      "trade",
+      "architecture"
+    ],
+    "facts": [
+      "Its golden grasshopper weathervane was its founder's family crest.",
+      "Modelled on the bourse of Antwerp, it was built partly of stone, slate and glass shipped from there.",
+      "Sir Thomas Gresham built it as a centre of commerce for the City, and the queen gave it its royal name."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Royal Exchange, London (revision 1384195339)",
+        "url": "https://en.wikipedia.org/wiki/Royal_Exchange,_London?oldid=1384195339"
+      },
+      {
+        "title": "London Museum: A history of the Royal Exchange",
+        "url": "https://www.londonmuseum.org.uk/collections/london-stories/history-royal-exchange/"
+      }
+    ],
+    "check": {
+      "skip": "Wikidata dates the building's founding, not the royal opening"
+    },
+    "note": "Hand-added. Built from 1566; Elizabeth I opened it and named it on 23 January 1571 (Wikipedia, London Museum).",
+    "names": {
+      "fr": "Royal Exchange",
+      "de": "Royal Exchange"
+    }
+  },
+  {
+    "id": "diet-of-worms",
+    "qid": "Q536822",
+    "name": "Luther refuses to recant at the Diet of Worms",
+    "year": 1521,
+    "date": "1521-04-18",
+    "kind": "religion",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Worms",
+      "qid": "Q3852",
+      "lat": 49.6319,
+      "lon": 8.3653
+    },
+    "people": [
+      "Q9554",
+      "Q32500",
+      "Q77233"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "He travelled under a safe conduct, and on the way home his own prince had him 'kidnapped' to hide him in the Wartburg.",
+      "Tradition says he declared, 'Here I stand, I cannot do otherwise.'",
+      "Before Emperor Charles V, Martin Luther defended his writings, and the emperor's edict then condemned him as a notorious heretic."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Diet of Worms (revision 1388507241)",
+        "url": "https://en.wikipedia.org/wiki/Diet_of_Worms?oldid=1388507241"
+      },
+      {
+        "title": "Britannica: Diet of Worms",
+        "url": "https://www.britannica.com/event/Diet-of-Worms-Germany-1521"
+      },
+      {
+        "title": "Britannica: Edict of Worms",
+        "url": "https://www.britannica.com/topic/Edict-of-Worms"
+      }
+    ],
+    "names": {
+      "fr": "Diète de Worms",
+      "de": "Reichstag zu Worms"
+    },
+    "note": "Hand-added. Diet 28 January-25 May 1521; Luther refused to recant on 18 April; the Edict of Worms is dated 25 May."
+  },
+  {
+    "id": "chambord-begun",
+    "qid": "Q205367",
+    "name": "Work begins on the Château de Chambord",
+    "year": 1519,
+    "date": "1519-09-06",
+    "slack": 1,
+    "kind": "building",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Château de Chambord",
+      "qid": "Q205367",
+      "lat": 47.6161,
+      "lon": 1.5172
+    },
+    "people": [
+      "Q129857",
+      "Q2361926"
+    ],
+    "themes": [
+      "architecture",
+      "monarchy"
+    ],
+    "facts": [
+      "Its roofline of towers and chimneys has been likened to the skyline of a town.",
+      "At its heart an open double-spiral staircase lets two people climb without ever meeting, a design some credit to Leonardo da Vinci.",
+      "Francis I commissioned the largest château of the Loire as a hunting lodge."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Château de Chambord (revision 1364378402)",
+        "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord?oldid=1364378402"
+      },
+      {
+        "title": "Domaine national de Chambord: The History of Chambord",
+        "url": "https://www.chambord.org/en/le-domaine/histoire-et-patrimoine/histoire-de-chambord"
+      },
+      {
+        "title": "Britannica: Chateau de Chambord",
+        "url": "https://www.britannica.com/topic/Chateau-de-Chambord"
+      }
+    ],
+    "names": {
+      "fr": "château de Chambord",
+      "de": "Schloss Chambord"
+    },
+    "check": {
+      "prop": "P571"
+    },
+    "note": "Hand-added. The works were launched on 6 September 1519, when a superintendent was appointed; building probably began in spring 1520 (Chambord estate), hence slack 1."
+  },
+  {
+    "id": "ordinance-villers-cotterets",
+    "qid": "Q1118068",
+    "name": "Ordinance of Villers-Cotterêts",
+    "year": 1539,
+    "date": "1539-08-10",
+    "kind": "law",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Château de Villers-Cotterêts",
+      "qid": "Q2971015",
+      "lat": 49.2559,
+      "lon": 3.0924
+    },
+    "people": [
+      "Q129857",
+      "Q3120144"
+    ],
+    "themes": [
+      "law",
+      "society"
+    ],
+    "facts": [
+      "It also ordered parishes to keep registers of baptisms, a step towards civil records.",
+      "It is the oldest French legislation still partly used by the courts.",
+      "Francis I's edict required legal documents to be drawn up in French instead of Latin."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ordinance of Villers-Cotterêts (revision 1359629086)",
+        "url": "https://en.wikipedia.org/wiki/Ordinance_of_Villers-Cotter%C3%AAts?oldid=1359629086"
+      },
+      {
+        "title": "Cité internationale de la langue française: The Ordinance of Villers-Cotterêts",
+        "url": "https://www.cite-langue-francaise.fr/en/discover/the-ordinance-of-villers-cotterets"
+      },
+      {
+        "title": "Britannica: Edict of Villers-Cotterêts",
+        "url": "https://www.britannica.com/topic/Edict-of-Villers-Cotterets"
+      }
+    ],
+    "names": {
+      "fr": "Ordonnance de Villers-Cotterêts",
+      "de": "Edikt von Villers-Cotterêts"
+    },
+    "note": "Hand-added; drafted largely by Chancellor Guillaume Poyet."
+  },
+  {
+    "id": "mercator-world-map",
+    "qid": "Q6818052",
+    "name": "Mercator's world map for navigators",
+    "year": 1569,
+    "kind": "invention",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Duisburg",
+      "qid": "Q2100",
+      "lat": 51.4347,
+      "lon": 6.7625
+    },
+    "people": [
+      "Q6353"
+    ],
+    "themes": [
+      "science",
+      "exploration"
+    ],
+    "facts": [
+      "By the nineteenth century only one copy of its large printing was known, in the French national library.",
+      "Printed on many sheets from copper plates its maker engraved himself, it described a fictitious geography of the North Pole.",
+      "Gerardus Mercator drew courses of constant bearing as straight lines, a projection still used for sea charts."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Mercator 1569 world map (revision 1380347548)",
+        "url": "https://en.wikipedia.org/wiki/Mercator_1569_world_map?oldid=1380347548"
+      },
+      {
+        "title": "Britannica: Gerardus Mercator",
+        "url": "https://www.britannica.com/biography/Gerardus-Mercator"
+      },
+      {
+        "title": "Britannica: Mercator projection",
+        "url": "https://www.britannica.com/science/Mercator-projection"
+      }
+    ],
+    "names": {
+      "fr": "mercator 1569",
+      "de": "Mercator Weltkarte von 1569"
+    },
+    "note": "Hand-added; made at Duisburg (Britannica)."
+  },
+  {
+    "id": "tycho-supernova",
+    "qid": "Q554280",
+    "name": "Tycho Brahe sees a new star in Cassiopeia",
+    "year": 1572,
+    "date": "1572-11-11",
+    "kind": "other",
+    "region": "Denmark",
+    "country": "Sweden",
+    "realm": "Denmark-Norway",
+    "place": {
+      "name": "Herrevad Abbey, Scania",
+      "qid": "Q1335155",
+      "lat": 56.088,
+      "lon": 13.2325
+    },
+    "people": [
+      "Q36620"
+    ],
+    "themes": [
+      "science"
+    ],
+    "facts": [
+      "At its brightest it was compared with Venus.",
+      "Its lack of daily parallax showed it lay beyond the Moon, against the old belief that the heavens never change.",
+      "Tycho Brahe's little book on it coined the word 'nova' for a new star; it was in fact a supernova."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: SN 1572 (revision 1378413471)",
+        "url": "https://en.wikipedia.org/wiki/SN_1572?oldid=1378413471"
+      },
+      {
+        "title": "Wikipedia: Tycho Brahe (revision 1385564332)",
+        "url": "https://en.wikipedia.org/wiki/Tycho_Brahe?oldid=1385564332"
+      },
+      {
+        "title": "Britannica: When did Tycho Brahe observe the new star in Cassiopeia?",
+        "url": "https://www.britannica.com/biography/When-did-Tycho-Brahe-observe-the-new-star-in-Cassiopeia"
+      },
+      {
+        "title": "ESA: 11 November",
+        "url": "https://esa.int/Our_Activities/Space_Science/11_November"
+      }
+    ],
+    "check": {
+      "skip": "Wikidata gives no discovery date for SN 1572"
+    },
+    "note": "Hand-added. The star appeared soon after 2 November; Tycho first saw it on 11 November from Herrevad Abbey (Wikipedia: Tycho Brahe; Britannica). Facts on parallax and 'nova' are from the Tycho Brahe article."
+  },
+  {
+    "id": "roanoke-colony",
+    "qid": "Q59222",
+    "name": "Founding of the Roanoke Colony",
+    "year": 1585,
+    "kind": "exploration",
+    "region": "North America",
+    "country": "United States",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Roanoke Island",
+      "qid": "Q1636839",
+      "lat": 35.889,
+      "lon": -75.661
+    },
+    "people": [
+      "Q189144",
+      "Q1133984",
+      "Q389665"
+    ],
+    "themes": [
+      "exploration"
+    ],
+    "facts": [
+      "Two Native Americans, Manteo and Wanchese, had been brought to England the year before and helped prepare the venture.",
+      "Short of supplies and at odds with local tribes, the first settlers went home with Francis Drake.",
+      "Sir Walter Raleigh sent Governor Ralph Lane to found England's first settlement in North America; a later group became the Lost Colony."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Roanoke Colony (revision 1385825689)",
+        "url": "https://en.wikipedia.org/wiki/Roanoke_Colony?oldid=1385825689"
+      },
+      {
+        "title": "National Park Service (Fort Raleigh): 1585, The Military Colony",
+        "url": "https://www.nps.gov/fora/learn/historyculture/1585-the-military-colony.htm"
+      },
+      {
+        "title": "Britannica: Roanoke Island",
+        "url": "https://www.britannica.com/place/Roanoke-Island"
+      }
+    ],
+    "names": {
+      "fr": "Colonie de Roanoke",
+      "de": "Roanoke"
+    },
+    "check": {
+      "skip": "Wikidata's 1584 is Raleigh's charter and scouting voyage; the colony was planted in 1585"
+    },
+    "note": "Hand-added; the first colony was evacuated in 1586."
+  },
+  {
+    "id": "moscow-patriarchate",
+    "qid": "Q849170",
+    "cid": "Q849170-other",
+    "name": "Moscow gets its own patriarch",
+    "year": 1589,
+    "kind": "religion",
+    "region": "Russia",
+    "country": "Russia",
+    "realm": "Tsardom of Russia",
+    "place": {
+      "name": "Dormition Cathedral, Moscow Kremlin",
+      "qid": "Q748910",
+      "lat": 55.7511,
+      "lon": 37.6169
+    },
+    "people": [
+      "Q1652629",
+      "Q965258"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "The visiting Patriarch of Constantinople, short of funds, consecrated the new patriarch.",
+      "The decree creating it called the Russian tsardom a 'third Rome'.",
+      "Metropolitan Job became the first Patriarch of Moscow, ending the Russian Church's dependence on Constantinople."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Patriarch of Moscow and all Rus' (revision 1383997526)",
+        "url": "https://en.wikipedia.org/wiki/Patriarch_of_Moscow_and_all_Rus%27?oldid=1383997526"
+      },
+      {
+        "title": "Britannica: How did the Moscow patriarchate begin in 1589?",
+        "url": "https://www.britannica.com/topic/How-did-the-Moscow-patriarchate-begin-in-1589"
+      }
+    ],
+    "names": {
+      "fr": "patriarche de Moscou et de toutes les Russies",
+      "de": "Patriarchat von Moskau"
+    },
+    "note": "Worklist row is the office; written as its creation. Place: the Kremlin cathedral where metropolitans and patriarchs were installed (not stated in the sources)."
+  },
+  {
+    "id": "english-college-douai",
+    "qid": "Q2983716",
+    "cid": "Q2983716-founding",
+    "name": "English College at Douai founded",
+    "year": 1568,
+    "date": "1568-09-29",
+    "kind": "founding",
+    "region": "Flanders",
+    "country": "France",
+    "realm": "Habsburg Netherlands",
+    "place": {
+      "name": "English College, Douai",
+      "qid": "Q2983716",
+      "lat": 50.3696,
+      "lon": 3.0859
+    },
+    "people": [
+      "Q1234966"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "It is best known for an English Catholic translation of the Bible.",
+      "About a third of the priests it trained were executed after returning home.",
+      "William Allen opened a seminary in the Spanish Netherlands to train exiled English Catholics as priests for England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: English College, Douai (revision 1375365437)",
+        "url": "https://en.wikipedia.org/wiki/English_College,_Douai?oldid=1375365437"
+      },
+      {
+        "title": "Catholic Encyclopedia: Douai",
+        "url": "https://www.newadvent.org/cathen/05138a.htm"
+      },
+      {
+        "title": "Britannica: William Allen",
+        "url": "https://www.britannica.com/biography/William-Allen-English-cardinal"
+      }
+    ],
+    "names": {
+      "fr": "collège anglais de Douai"
+    },
+    "note": "Opened in a rented house on Michaelmas Day (Catholic Encyclopedia)."
+  }
+]

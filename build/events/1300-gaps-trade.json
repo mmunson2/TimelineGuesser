@@ -1,0 +1,185 @@
+[
+ {
+  "id": "first-hanseatic-diet",
+  "qid": "Q1583778",
+  "name": "First general Diet of the Hanseatic League",
+  "year": 1356,
+  "date": "1356-02-02",
+  "slack": 2,
+  "kind": "founding",
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "Free City of Lübeck",
+  "place": {
+   "name": "Lübeck",
+   "qid": "Q2843",
+   "lat": 53.8697,
+   "lon": 10.6864
+  },
+  "people": [],
+  "themes": [
+   "trade",
+   "law"
+  ],
+  "facts": [
+   "Decisions were reached by consensus: a proposal dictated to the scribe passed if nobody present objected, so the doubters kept quiet.",
+   "Towns that skipped it were fined, yet only ten or a dozen usually turned up, and envoys sometimes left early so their towns need not ratify anything.",
+   "All three regional groupings of the league - Wendish-Saxon, Westphalian-Prussian and Gotland-Livonian - sent envoys to this assembly of merchant cities.",
+   "It met in the Baltic city that was the league's de facto capital, and the trading kontors abroad were soon subordinated to its decisions."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Hanseatic Diet (revision 1385375888)",
+    "url": "https://en.wikipedia.org/wiki/Hanseatic_Diet?oldid=1385375888"
+   },
+   {
+    "title": "Wikipedia: Hanseatic League (revision 1386980485)",
+    "url": "https://en.wikipedia.org/wiki/Hanseatic_League?oldid=1386980485"
+   },
+   {
+    "title": "Hansische Geschichtsblätter: on the first Hanseatic diets",
+    "url": "https://journals.ub.uni-frankfurt.de/hgbll/index.php/hgbll/article/download/65/30"
+   }
+  ],
+  "note": "Hanseatic Diet article: first meeting 2 February 1356 in Lübeck. The Hanseatic League article hedges 'formalized since 1358 (or possibly 1356)'; some historians argue for 1358 or even 1379. Slack 2 covers 1358.",
+  "check": {
+   "skip": "Wikidata item is the institution; no date for its first meeting"
+  }
+ },
+ {
+  "id": "medici-bank-founded",
+  "qid": "Q806191",
+  "cid": "Q806191-founding",
+  "name": "Founding of the Medici Bank",
+  "year": 1397,
+  "date": "1397",
+  "kind": "founding",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "people": [
+   "Q333393"
+  ],
+  "themes": [
+   "trade"
+  ],
+  "facts": [
+   "Its founder had learned the trade managing a distant cousin's Rome branch, whose steady business was taking deposits from the Church.",
+   "Once its partners had been raised, it began with ten thousand gold florins, and soon opened branches in Venice and later Bruges, London and Avignon.",
+   "Most of its profits for years came from Rome, where the papal Curia kept far more on deposit than the whole firm's capital.",
+   "Giovanni di Bicci split from his nephew's bank and moved his small firm from Rome back to his home city on the Arno."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Medici Bank (revision 1370012998)",
+    "url": "https://en.wikipedia.org/wiki/Medici_Bank?oldid=1370012998"
+   },
+   {
+    "title": "All About History: Rise of the Medicis",
+    "url": "https://www.pressreader.com/uk/all-about-history/20210617/281633898178288"
+   }
+  ],
+  "names": {
+   "fr": "banque des Médicis",
+   "de": "Banco Medici"
+  },
+  "note": "Usually dated 1397, when Giovanni di Bicci separated his bank from Averardo's and moved it to Florence; registered with the Arte del Cambio that autumn."
+ },
+ {
+  "id": "calais-wool-staple",
+  "qid": "Q136894827",
+  "name": "The wool staple is fixed at Calais",
+  "year": 1363,
+  "date": "1363-02-09",
+  "kind": "law",
+  "region": "Pale of Calais",
+  "country": "France",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Calais",
+   "qid": "Q6454",
+   "lat": 50.9481,
+   "lon": 1.8564
+  },
+  "people": [
+   "Q129247"
+  ],
+  "themes": [
+   "trade",
+   "law"
+  ],
+  "facts": [
+   "The compulsory market had earlier moved between Antwerp, Saint-Omer, Bruges and even Westminster.",
+   "A company of just twenty-six traders was incorporated there and given a monopoly on English wool exports in return for help with taxes.",
+   "Its customs at times brought in a third of the English crown's revenue; Dick Whittington was later mayor of it and of London at once.",
+   "The port taken by Edward III after a long siege became the one place English wool could be sold abroad - 'the brightest jewel in the English crown'."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Calais (revision 1383960163)",
+    "url": "https://en.wikipedia.org/wiki/Calais?oldid=1383960163"
+   },
+   {
+    "title": "Wikipedia: Merchants of the Staple (revision 1347988108)",
+    "url": "https://en.wikipedia.org/wiki/Merchants_of_the_Staple?oldid=1347988108"
+   },
+   {
+    "title": "Archives Hub: Records of the Company of the Merchants of the Staple of England",
+    "url": "https://archiveshub.ac.uk/search/archives/3ef33f27-958c-3f6f-8ee6-ade9efa393f6"
+   }
+  ],
+  "note": "Calais article: made an English staple port on 9 February 1363. The staple moved away again briefly and the Good Parliament returned it to Calais in 1376.",
+  "check": {
+   "skip": "Calais Staple item has no date"
+  }
+ },
+ {
+  "id": "bryggen-hanseatic-kontor",
+  "qid": "Q153430",
+  "name": "The Hanse opens its kontor at Bryggen",
+  "year": 1350,
+  "date": "1350",
+  "circa": true,
+  "slack": 10,
+  "kind": "founding",
+  "region": "Norway",
+  "country": "Norway",
+  "realm": "Kingdom of Norway",
+  "place": {
+   "name": "Bryggen, Bergen",
+   "qid": "Q153430",
+   "lat": 60.3975,
+   "lon": 5.3245
+  },
+  "people": [],
+  "themes": [
+   "trade"
+  ],
+  "facts": [
+   "Its warehouses held stockfish - dried cod from the far north - and grain shipped in from Europe.",
+   "The German merchants gradually took over the wooden wharf buildings, which have burned and been rebuilt again and again.",
+   "Digs after a modern fire turned up everyday messages carved in runes, and the wharf is now a World Heritage Site.",
+   "The German merchant league set up its trading office on the harbourside of Norway's chief port."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bryggen (revision 1375184269)",
+    "url": "https://en.wikipedia.org/wiki/Bryggen?oldid=1375184269"
+   },
+   {
+    "title": "UNESCO World Heritage Centre: Bryggen",
+    "url": "https://whc.unesco.org/en/list/59"
+   }
+  ],
+  "note": "Wikipedia and UNESCO: around 1350; other popular sources say about 1360. Circa 1350, slack 10 covers both.",
+  "check": {
+   "skip": "Wikidata dates the wharf/site, not the kontor"
+  }
+ }
+]

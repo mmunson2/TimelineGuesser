@@ -1,0 +1,1332 @@
+[
+  {
+    "id": "death-charles-martel",
+    "qid": "Q3301",
+    "cid": "Q3301-death",
+    "name": "Death of Charles Martel",
+    "year": 741,
+    "date": "0741-10-22",
+    "kind": "death",
+    "region": "Francia",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Quierzy",
+      "qid": "Q176873",
+      "lat": 49.5714,
+      "lon": 3.1442
+    },
+    "people": [
+      "Q3301"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "For his last four years he ruled with the Frankish throne left empty, appointing no Merovingian king at all.",
+      "A year before he died he divided his lands between his sons Carloman and Pepin, leaving a smaller share to Grifo.",
+      "He died at a royal palace on the Oise and was buried at the basilica of Saint-Denis.",
+      "His nickname means 'the Hammer', earned in a career of campaigns that made the Franks masters of Gaul."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charles Martel (revision 1388543632)",
+        "url": "https://en.wikipedia.org/wiki/Charles_Martel?oldid=1388543632"
+      },
+      {
+        "title": "Britannica: Charles Martel",
+        "url": "https://www.britannica.com/biography/Charles-Martel"
+      }
+    ],
+    "names": {
+      "fr": "Charles Martel",
+      "de": "Karl Martell"
+    },
+    "note": "Catholic Encyclopedia gives 21 October; Wikipedia and Britannica 22 October."
+  },
+  {
+    "id": "death-pepin-the-short",
+    "qid": "Q81212",
+    "cid": "Q81212-death",
+    "name": "Death of Pepin the Short",
+    "year": 768,
+    "date": "0768-09-24",
+    "kind": "death",
+    "region": "Francia",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Saint-Denis",
+      "qid": "Q160506",
+      "lat": 48.9356,
+      "lon": 2.3539
+    },
+    "people": [
+      "Q81212"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had just finished a brutal war in Aquitaine; its duke Waiofar was murdered by his own followers the same year.",
+      "He had been educated by the monks of the abbey church where he was buried.",
+      "His kingdom was split between his sons Charlemagne and Carloman.",
+      "He was the first Carolingian to wear the Frankish crown."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pepin the Short (revision 1388540294)",
+        "url": "https://en.wikipedia.org/wiki/Pepin_the_Short?oldid=1388540294"
+      },
+      {
+        "title": "Britannica: Pippin III",
+        "url": "https://www.britannica.com/biography/Pippin-III"
+      }
+    ],
+    "names": {
+      "fr": "Pépin le Bref",
+      "de": "Pippin der Jüngere"
+    },
+    "note": "Wikipedia says only that he died on campaign; Britannica gives Saint-Denis, on the way back from Aquitaine."
+  },
+  {
+    "id": "death-gregory-iii",
+    "qid": "Q103268",
+    "cid": "Q103268-death",
+    "name": "Death of Pope Gregory III",
+    "year": 741,
+    "date": "0741-11-28",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Duchy of Rome (Byzantine Empire)",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q103268"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was the son of a Syrian Christian, and no pope after him was born outside Europe for over a thousand years.",
+      "He was the last pope to wait for the Byzantine exarch of Ravenna to approve his election.",
+      "Against the Lombards he restored Rome's Aurelian Walls and appealed, in vain, to Charles Martel.",
+      "He was buried in an oratory he had built in St Peter's for relics of the saints."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Gregory III (revision 1366129596)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Gregory_III?oldid=1366129596"
+      },
+      {
+        "title": "Britannica: Saint Gregory III",
+        "url": "https://www.britannica.com/biography/Saint-Gregory-III"
+      }
+    ],
+    "names": {
+      "fr": "Grégoire III",
+      "de": "Gregor III."
+    },
+    "note": "Britannica gives only November 741; Wikipedia 28 November."
+  },
+  {
+    "id": "death-pelagius",
+    "qid": "Q14655",
+    "cid": "Q14655-death",
+    "name": "Death of Pelagius of Asturias",
+    "year": 737,
+    "date": "0737",
+    "kind": "death",
+    "region": "Asturias",
+    "country": "Spain",
+    "realm": "Kingdom of Asturias",
+    "place": {
+      "name": "Cangas de Onís",
+      "qid": "Q3326365",
+      "lat": 43.3484,
+      "lon": -5.1275
+    },
+    "people": [
+      "Q14655"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He reigned for some eighteen or nineteen years and was succeeded by his son Fafila.",
+      "He was buried in the church of Santa Eulalia de Abamia; Alfonso X later moved his remains to the Holy Cave of Covadonga.",
+      "His daughter Ermesinda married the future Alfonso I, founding the line of later Asturian kings.",
+      "He is credited with beginning the Christian Reconquista of Iberia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pelagius of Asturias (revision 1382946656)",
+        "url": "https://en.wikipedia.org/wiki/Pelagius_of_Asturias?oldid=1382946656"
+      },
+      {
+        "title": "Britannica: Battle of Covadonga",
+        "url": "https://www.britannica.com/topic/Battle-of-Covadonga"
+      }
+    ],
+    "names": {
+      "fr": "Pélage le Conquérant",
+      "de": "Pelayo"
+    },
+    "note": "Placed at his capital Cangas de Onís; buried at nearby Abamia."
+  },
+  {
+    "id": "accession-pelagius",
+    "qid": "Q14655",
+    "cid": "Q14655-accession-Q58769733",
+    "name": "Pelagius is elected leader of the Astures",
+    "year": 718,
+    "date": "0718",
+    "circa": true,
+    "slack": 1,
+    "kind": "accession",
+    "region": "Asturias",
+    "country": "Spain",
+    "realm": "Kingdom of Asturias",
+    "place": {
+      "name": "Covadonga",
+      "qid": "Q1018048",
+      "lat": 43.2734,
+      "lon": -4.9807
+    },
+    "people": [
+      "Q14655"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "The chronicles say he had been exiled from Toledo by the Visigothic king Wittiza.",
+      "Gathering the Astures on a mountain called Auseva, he was elected their princeps.",
+      "His small kingdom, first centred on eastern Asturias, grew into the seed of Christian Spain.",
+      "Moorish chroniclers mocked his band of followers as 'thirty wild donkeys'."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pelagius of Asturias (revision 1382946656)",
+        "url": "https://en.wikipedia.org/wiki/Pelagius_of_Asturias?oldid=1382946656"
+      },
+      {
+        "title": "Britannica: Pelayo",
+        "url": "https://www.britannica.com/EBchecked/topic/449116/Pelayo"
+      }
+    ],
+    "names": {
+      "fr": "Pélage le Conquérant",
+      "de": "Pelayo"
+    },
+    "note": "Britannica: elected c. 718; the related battle is dated 718, 719 or 722, so circa with slack 1."
+  },
+  {
+    "id": "birth-charlemagne",
+    "qid": "Q3044",
+    "cid": "Q3044-birth",
+    "name": "Birth of Charlemagne",
+    "year": 748,
+    "date": "0748-04-02",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Francia",
+    "country": "Belgium",
+    "realm": "Francia",
+    "place": {
+      "name": "Herstal",
+      "qid": "Q211033",
+      "lat": 50.6644,
+      "lon": 5.63
+    },
+    "people": [
+      "Q3044",
+      "Q81212"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His birthday was remembered on the second of April by the monks of Lorsch.",
+      "An older tradition, built on his reported age at death, put his birth several years earlier.",
+      "His parents were Pepin the Short and Bertrada; they married only a few years before.",
+      "Herstal, Quierzy and Vaires-sur-Marne have all been suggested as his birthplace."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charlemagne (revision 1386337766)",
+        "url": "https://en.wikipedia.org/wiki/Charlemagne?oldid=1386337766"
+      },
+      {
+        "title": "Britannica: Charlemagne",
+        "url": "https://www.britannica.com/biography/Charlemagne"
+      }
+    ],
+    "names": {
+      "fr": "Charlemagne",
+      "de": "Karl der Große"
+    },
+    "note": "Birthplace unknown: placed at Herstal, the family seat, one of the suggested sites. Wikipedia: most scholars accept 748; Britannica gives 747?; an older tradition says 742. fr label is Wikidata's mul label."
+  },
+  {
+    "id": "birth-louis-the-pious",
+    "qid": "Q43974",
+    "cid": "Q43974-birth",
+    "name": "Birth of Louis the Pious",
+    "year": 778,
+    "date": "0778-04-16",
+    "kind": "birth",
+    "region": "Aquitaine",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Chasseneuil-du-Poitou",
+      "qid": "Q845994",
+      "lat": 46.6511,
+      "lon": 0.3722
+    },
+    "people": [
+      "Q43974",
+      "Q3044"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was born at a villa near Poitiers while his father was away on campaign across the Pyrenees.",
+      "He had a twin brother, Lothair, who died as a small child.",
+      "The twins were given old Merovingian names, perhaps to hint at a link with the earlier dynasty.",
+      "He was crowned King of Aquitaine at the age of three."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis the Pious (revision 1387602192)",
+        "url": "https://en.wikipedia.org/wiki/Louis_the_Pious?oldid=1387602192"
+      },
+      {
+        "title": "Britannica: Louis I (Holy Roman emperor)",
+        "url": "https://www.britannica.com/biography/Louis-I-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Louis le Pieux",
+      "de": "Ludwig der Fromme"
+    },
+    "note": "Day from Britannica; Wikipedia gives only the year."
+  },
+  {
+    "id": "accession-childeric-iii",
+    "qid": "Q295157",
+    "cid": "Q295157-accession-Q22923081",
+    "name": "Childeric III is made King of the Franks",
+    "year": 743,
+    "date": "0743-03",
+    "kind": "accession",
+    "region": "Francia",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Compiègne",
+      "qid": "Q180871",
+      "lat": 49.4142,
+      "lon": 2.8222
+    },
+    "people": [
+      "Q295157",
+      "Q81212"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "The mayors Carloman and Pepin filled a throne that had stood empty for six years.",
+      "His charters name the two mayors almost as co-rulers; one calls Carloman the man 'who placed us upon the throne'.",
+      "Einhard mocked such kings, carted to assemblies by oxen, with long hair and an empty title.",
+      "He was the last of the Merovingian line."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Childeric III (revision 1371260693)",
+        "url": "https://en.wikipedia.org/wiki/Childeric_III?oldid=1371260693"
+      },
+      {
+        "title": "Britannica: Childeric III",
+        "url": "https://www.britannica.com/biography/Childeric-III"
+      }
+    ],
+    "names": {
+      "fr": "Childéric III",
+      "de": "Childerich III."
+    },
+    "note": "Raised between 16 Feb and 2 Mar 743, perhaps at the Marchfield on 1 March. No coronation place: Compiègne, where his first charter was issued."
+  },
+  {
+    "id": "death-childeric-iii",
+    "qid": "Q295157",
+    "cid": "Q295157-death",
+    "name": "Death of Childeric III",
+    "year": 755,
+    "date": "0755",
+    "circa": true,
+    "slack": 3,
+    "kind": "death",
+    "region": "Francia",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Abbey of Saint-Bertin, Saint-Omer",
+      "qid": "Q334144",
+      "lat": 50.7507,
+      "lon": 2.2639
+    },
+    "people": [
+      "Q295157"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "After his deposition his long hair, the symbol of his dynasty's royal power, was shorn.",
+      "He was confined in a Benedictine monastery near Saint-Omer.",
+      "A pope's answer to Pepin, that the title of king should go to whoever held real power, had sealed his fate.",
+      "His son Theuderic was sent to the monastery of Fontenelle."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Childeric III (revision 1371260693)",
+        "url": "https://en.wikipedia.org/wiki/Childeric_III?oldid=1371260693"
+      },
+      {
+        "title": "Britannica: Childeric III",
+        "url": "https://www.britannica.com/biography/Childeric-III"
+      }
+    ],
+    "names": {
+      "fr": "Childéric III",
+      "de": "Childerich III."
+    },
+    "note": "Wikipedia: accounts range from 753 to 758; Britannica gives 755. Written c. 755, slack 3."
+  },
+  {
+    "id": "birth-lothair-i",
+    "qid": "Q150735",
+    "cid": "Q150735-birth",
+    "name": "Birth of Lothair I",
+    "year": 795,
+    "date": "0795",
+    "kind": "birth",
+    "region": "Francia",
+    "country": "Germany",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Altdorf",
+      "qid": "Q435221",
+      "lat": 48.5667,
+      "lon": 12.1167
+    },
+    "people": [
+      "Q150735",
+      "Q43974"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His mother was Ermengarde of Hesbaye.",
+      "His father Louis was already King of Aquitaine when he was born.",
+      "His grandfather Charlemagne was the reigning king of the Franks.",
+      "He would later be sent to govern Bavaria for his father."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Lothair I (revision 1382649061)",
+        "url": "https://en.wikipedia.org/wiki/Lothair_I?oldid=1382649061"
+      },
+      {
+        "title": "Britannica: Lothar I",
+        "url": "https://www.britannica.com/biography/Lothar-I"
+      }
+    ],
+    "names": {
+      "fr": "Lothaire Ier",
+      "de": "Lothar I."
+    },
+    "note": "Wikipedia gives no birthplace; Altdorf is Wikidata's."
+  },
+  {
+    "id": "death-hubert-of-liege",
+    "qid": "Q159834",
+    "cid": "Q159834-death",
+    "name": "Death of Saint Hubert",
+    "year": 727,
+    "date": "0727-05-30",
+    "kind": "death",
+    "region": "Low Countries",
+    "country": "Belgium",
+    "realm": "Francia",
+    "place": {
+      "name": "Voeren",
+      "qid": "Q460479",
+      "lat": 50.75,
+      "lon": 5.7833
+    },
+    "people": [
+      "Q159834"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He had moved the relics of his murdered mentor Lambert from Maastricht and made a small village his bishop's seat.",
+      "A courtier of Pepin of Herstal, he withdrew to hunt in the Ardennes forests after his wife died in childbirth.",
+      "He died at a place the Latin sources call Fura, long said to be Tervuren but now thought to be Voeren.",
+      "He is the patron saint of hunters, and 'Saint Hubert's Key' was used against rabies."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Hubert of Liège (revision 1386535171)",
+        "url": "https://en.wikipedia.org/wiki/Hubert_of_Liège?oldid=1386535171"
+      },
+      {
+        "title": "Encyclopaedia Britannica (1911): Hubert, St (via StudyLight)",
+        "url": "https://studylight.org/encyclopedias/eng/bri/s/st-18.html?print=yes"
+      }
+    ],
+    "names": {
+      "fr": "Hubert de Liège",
+      "de": "Hubertus von Lüttich"
+    },
+    "note": "Worklist place Tervuren; Wikipedia says recent scholarship prefers Voeren. Some sources say 727 or 728."
+  },
+  {
+    "id": "death-justinian-ii",
+    "qid": "Q42021",
+    "cid": "Q42021-death",
+    "name": "Death of Justinian II",
+    "year": 711,
+    "date": "0711-11-04",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Damatrys, Bithynia (east of Constantinople)",
+      "qid": "Q373189",
+      "lat": 40.97,
+      "lon": 29.25
+    },
+    "people": [
+      "Q42021",
+      "Q44560"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Earlier deposed and mutilated, he had come back to rule wearing a golden nose.",
+      "Cherson, where he had once been exiled, rose against him and proclaimed Bardanes emperor.",
+      "He was away with his army heading east when the rebels took the capital, and was killed by mutinous soldiers.",
+      "His head was displayed in Rome and Ravenna, and his young son was dragged from a church altar and murdered."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Justinian II (revision 1380905214)",
+        "url": "https://en.wikipedia.org/wiki/Justinian_II?oldid=1380905214"
+      },
+      {
+        "title": "Britannica: Justinian II",
+        "url": "https://www.britannica.com/biography/Justinian-II"
+      }
+    ],
+    "names": {
+      "fr": "Justinien II",
+      "de": "Justinian II."
+    },
+    "note": "Worklist place Sinop and date 11 Dec are wrong; Wikipedia gives 4 November 711 at Damatrys; Britannica December 711, Asia Minor; De Imperatoribus Romanis 4 or 24 November. Damatrys has no Wikidata item: Bithynia's QID, coordinates approximate (Asian shore east of Constantinople)."
+  },
+  {
+    "id": "death-paul-i",
+    "qid": "Q103404",
+    "cid": "Q103404-death",
+    "name": "Death of Pope Paul I",
+    "year": 767,
+    "date": "0767-06-28",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q103404"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "As a deacon he had often negotiated with the Lombard kings for his brother, the previous pope.",
+      "He and his brother had been educated for the priesthood at the Lateran Palace.",
+      "He won the papacy over a faction backing the archdeacon Theophylact.",
+      "His death set off a violent contest between rival factions over who would follow him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Paul I (revision 1372220827)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Paul_I?oldid=1372220827"
+      },
+      {
+        "title": "Britannica: Saint Paul I",
+        "url": "https://www.britannica.com/biography/Saint-Paul-I"
+      }
+    ],
+    "names": {
+      "fr": "Paul Ier",
+      "de": "Paul I."
+    }
+  },
+  {
+    "id": "execution-leontius-tiberius",
+    "qid": "Q44386",
+    "cid": "Q44386-death",
+    "name": "Execution of the emperors Leontius and Tiberius III",
+    "year": 706,
+    "date": "0706-02-15",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q44386",
+      "Q41637",
+      "Q42021"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Both had been emperor; one had overthrown the other and slit his nose.",
+      "The emperor they had deposed came back with help from the Bulgar ruler Tervel.",
+      "In the Hippodrome he placed his feet on their necks before a jeering crowd, then had them beheaded.",
+      "Their bodies were thrown into the sea; one was later recovered and buried on the island of Prote."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Leontius (revision 1367051437)",
+        "url": "https://en.wikipedia.org/wiki/Leontius?oldid=1367051437"
+      },
+      {
+        "title": "Executed Today: 706",
+        "url": "https://www.executedtoday.com/tag/706/"
+      }
+    ],
+    "names": {
+      "fr": "Léonce",
+      "de": "Leontios"
+    },
+    "note": "One event for the joint execution (Tiberius III's death, Q41637-death, folded in). Date from the Chronicon Altinate; Tiberius III's article allows Aug 705 to Feb 706."
+  },
+  {
+    "id": "death-hildegard-queen",
+    "qid": "Q234410",
+    "cid": "Q234410-death",
+    "name": "Death of Queen Hildegard",
+    "year": 783,
+    "date": "0783-04-30",
+    "kind": "death",
+    "region": "Francia",
+    "country": "France",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Thionville",
+      "qid": "Q22640",
+      "lat": 49.3581,
+      "lon": 6.1683
+    },
+    "people": [
+      "Q234410",
+      "Q3044"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She had married Charlemagne at thirteen or fourteen, and bore him nine children in eleven years.",
+      "She died days after giving birth to a daughter, who was named after her and died soon after.",
+      "Charlemagne had her tomb at Saint-Arnould in Metz kept lit forever, and Paul the Deacon wrote her epitaph.",
+      "Her son Louis the Pious would become emperor."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Hildegard (queen) (revision 1382693313)",
+        "url": "https://en.wikipedia.org/wiki/Hildegard_(queen)?oldid=1382693313"
+      },
+      {
+        "title": "Prosopography of the Byzantine Empire (King's College London): Hildegard 1",
+        "url": "https://pbe.kcl.ac.uk/data/D33/F52.htm"
+      }
+    ],
+    "names": {
+      "fr": "Hildegarde de Vintzgau, reine des Francs",
+      "de": "Hildegard"
+    }
+  },
+  {
+    "id": "death-walpurga",
+    "qid": "Q160686",
+    "cid": "Q160686-death",
+    "name": "Death of Saint Walpurga",
+    "year": 779,
+    "date": "0779-02-25",
+    "circa": true,
+    "slack": 2,
+    "kind": "death",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Heidenheim",
+      "qid": "Q548982",
+      "lat": 49.0167,
+      "lon": 10.75
+    },
+    "people": [
+      "Q160686"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Born in the West Country, she had been educated by the nuns of Wimborne.",
+      "She followed her uncle Boniface and her brothers Willibald and Winibald to convert the Germans.",
+      "She ruled a double monastery of monks and nuns, founded by her brother.",
+      "The eve of the feast of her relics' transfer, May Day, still bears her name: Walpurgis Night."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Saint Walpurga (revision 1386537167)",
+        "url": "https://en.wikipedia.org/wiki/Saint_Walpurga?oldid=1386537167"
+      },
+      {
+        "title": "Britannica: Saint Walburga",
+        "url": "https://britannica.com/biography/Saint-Walburga"
+      }
+    ],
+    "names": {
+      "fr": "Walburge",
+      "de": "Walburga"
+    },
+    "note": "Wikipedia: 777 or 779; Britannica and Wikidata 779. Written 779 with slack 2."
+  },
+  {
+    "id": "death-cynewulf-of-wessex",
+    "qid": "Q465515",
+    "cid": "Q465515-death",
+    "name": "Death of Cynewulf of Wessex",
+    "year": 786,
+    "date": "0786",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "Marten (Merantun), Wiltshire",
+      "qid": "Q521269",
+      "lat": 51.335,
+      "lon": -1.625
+    },
+    "people": [
+      "Q465515"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He had taken the throne by deposing his predecessor, Sigeberht.",
+      "Years earlier Offa of Mercia had beaten him at Bensington and taken Berkshire.",
+      "He tried to drive out his predecessor's brother, Cyneheard, who caught him visiting his mistress.",
+      "King and attacker both died in the fight that followed; the king was buried at Winchester."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cynewulf of Wessex (revision 1363929524)",
+        "url": "https://en.wikipedia.org/wiki/Cynewulf_of_Wessex?oldid=1363929524"
+      },
+      {
+        "title": "Britannica: Cynewulf (king of Wessex)",
+        "url": "https://britannica.com/biography/Cynewulf-king-of-Wessex"
+      }
+    ],
+    "names": {
+      "fr": "Cynewulf",
+      "de": "Cynewulf"
+    },
+    "note": "Wikipedia: Meretun; Britannica: Marten, Wiltshire (Merantune), others Merton in Surrey; placed at Marten (Grafton parish item). Britannica dates it 785; the Chronicle annal 784 is 786."
+  },
+  {
+    "id": "birth-carloman-i",
+    "qid": "Q191003",
+    "cid": "Q191003-birth",
+    "name": "Birth of Carloman I",
+    "year": 751,
+    "date": "0751-06-28",
+    "kind": "birth",
+    "region": "Francia",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Soissons",
+      "qid": "Q167152",
+      "lat": 49.3811,
+      "lon": 3.3225
+    },
+    "people": [
+      "Q191003",
+      "Q81212"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the second surviving son of Pepin the Short and Bertrada of Laon.",
+      "As a small boy he was anointed king alongside his father and brother by a visiting pope.",
+      "He and his elder brother Charlemagne are said to have disliked each other.",
+      "His early death let his brother take all of Francia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Carloman I (revision 1359701247)",
+        "url": "https://en.wikipedia.org/wiki/Carloman_I?oldid=1359701247"
+      },
+      {
+        "title": "Britannica: Carloman (king of the Franks, 751–771)",
+        "url": "https://www.britannica.com/biography/Carloman-king-of-the-Franks-751-771"
+      }
+    ],
+    "names": {
+      "fr": "Carloman Ier",
+      "de": "Karlmann I."
+    },
+    "note": "Birthplace unrecorded; placed at Soissons, later his capital (worklist place)."
+  },
+  {
+    "id": "death-chilperic-ii",
+    "qid": "Q109240",
+    "cid": "Q109240-death",
+    "name": "Death of Chilperic II",
+    "year": 721,
+    "date": "0721-02-13",
+    "kind": "death",
+    "region": "Francia",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Attigny",
+      "qid": "Q244711",
+      "lat": 49.4783,
+      "lon": 4.5783
+    },
+    "people": [
+      "Q109240",
+      "Q3301"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Hidden in a monastery as a baby after his parents were murdered, he lived there as 'Daniel' until middle age.",
+      "Raised on a shield as king, he led his troops in person against Charles Martel.",
+      "Defeated, he was handed over by Duke Odo of Aquitaine and gave up real power to Charles.",
+      "He was buried at Noyon."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Chilperic II (revision 1386250301)",
+        "url": "https://en.wikipedia.org/wiki/Chilperic_II?oldid=1386250301"
+      },
+      {
+        "title": "Britannica: Chilperic II",
+        "url": "https://www.britannica.com/biography/Chilperic-II"
+      }
+    ],
+    "names": {
+      "fr": "Chilpéric II",
+      "de": "Chilperich II."
+    },
+    "note": "Worklist place Noyon is his burial; Wikipedia says he died at Attigny. Britannica gives Soissons."
+  },
+  {
+    "id": "accession-irene",
+    "qid": "Q206737",
+    "cid": "Q206737-accession-Q18577504",
+    "name": "Irene of Athens becomes sole ruler of the Byzantine Empire",
+    "year": 797,
+    "date": "0797-08",
+    "kind": "accession",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q206737",
+      "Q41661"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Years before, as regent, she had called a church council that condemned iconoclasm.",
+      "Her supporters seized her son, the emperor, and gouged out his eyes; he probably died soon after.",
+      "No woman had ruled the Roman Empire alone before.",
+      "The pope used her sex as a pretext to call the throne vacant and crown Charlemagne emperor."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Irene of Athens (revision 1377050191)",
+        "url": "https://en.wikipedia.org/wiki/Irene_of_Athens?oldid=1377050191"
+      },
+      {
+        "title": "World History Encyclopedia: Empress Irene",
+        "url": "https://www.worldhistory.org/Empress_Irene/"
+      }
+    ],
+    "names": {
+      "fr": "Irène l'Athénienne",
+      "de": "Irene von Athen"
+    },
+    "note": "Britannica (Constantine VI) dates the blinding to August 797; Wikipedia (Constantine VI) to 19 August."
+  },
+  {
+    "id": "death-john-vii",
+    "qid": "Q199496",
+    "cid": "Q199496-death",
+    "name": "Death of Pope John VII",
+    "year": 707,
+    "date": "0707-10-18",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Duchy of Rome (Byzantine Empire)",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q199496"
+    ],
+    "themes": [
+      "church",
+      "art"
+    ],
+    "facts": [
+      "A Greek from Calabria, he was the first pope whose father was a Byzantine official.",
+      "Pressed by Justinian II to approve a council's canons, he sent them back untouched.",
+      "He built an oratory to the Virgin in Old St Peter's; fragments of its mosaics survive in the Vatican Grottoes.",
+      "His name is tied to the frescoed church of Santa Maria Antiqua below the Palatine."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope John VII (revision 1357283047)",
+        "url": "https://en.wikipedia.org/wiki/Pope_John_VII?oldid=1357283047"
+      },
+      {
+        "title": "Britannica: John VII",
+        "url": "https://www.britannica.com/biography/John-VII"
+      }
+    ],
+    "names": {
+      "fr": "Jean VII",
+      "de": "Johannes VII."
+    },
+    "note": "Worklist date 22 Oct; Wikipedia and Britannica give 18 October."
+  },
+  {
+    "id": "birth-alcuin",
+    "qid": "Q154332",
+    "cid": "Q154332-birth",
+    "name": "Birth of Alcuin",
+    "year": 735,
+    "date": "0735",
+    "circa": true,
+    "slack": 5,
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Northumbria",
+    "place": {
+      "name": "York",
+      "qid": "Q42462",
+      "lat": 53.95,
+      "lon": -1.0833
+    },
+    "people": [
+      "Q154332"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "Almost nothing is known of his parents; his biography calls him of 'noble English stock'.",
+      "He was related by blood to the missionary saint Willibrord.",
+      "He studied at York under Archbishop Ecgbert, a disciple of Bede.",
+      "Einhard called him 'the most learned man anywhere to be found'."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alcuin (revision 1386533209)",
+        "url": "https://en.wikipedia.org/wiki/Alcuin?oldid=1386533209"
+      },
+      {
+        "title": "MacTutor (University of St Andrews): Alcuin of York",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Alcuin/"
+      }
+    ],
+    "names": {
+      "fr": "Alcuin",
+      "de": "Alkuin"
+    },
+    "note": "Wikipedia: c. 735 (worklist 740); written c. 735, slack 5. Birthplace disputed; York, where he grew up."
+  },
+  {
+    "id": "accession-offa",
+    "qid": "Q233573",
+    "cid": "Q233573-accession-Q21013651",
+    "name": "Offa becomes King of Mercia",
+    "year": 757,
+    "date": "0757",
+    "kind": "accession",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Mercia",
+    "place": {
+      "name": "Tamworth",
+      "qid": "Q704864",
+      "lat": 52.6339,
+      "lon": -1.695
+    },
+    "people": [
+      "Q233573"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "The powerful king Æthelbald had been assassinated, and civil war followed.",
+      "He drove out a rival claimant, Beornred.",
+      "He was the son of Thingfrith and traced his line back to Eowa.",
+      "He went on to make himself overlord of most of southern England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Offa of Mercia (revision 1379547714)",
+        "url": "https://en.wikipedia.org/wiki/Offa_of_Mercia?oldid=1379547714"
+      },
+      {
+        "title": "Britannica: Offa",
+        "url": "https://www.britannica.com/EBchecked/topic/425632/Offa"
+      }
+    ],
+    "names": {
+      "fr": "Offa",
+      "de": "Offa von Mercien"
+    },
+    "note": "No coronation recorded: placed at Tamworth, the Mercian royal seat. One argument from a charter puts his accession no earlier than 758."
+  },
+  {
+    "id": "death-constantine-v",
+    "qid": "Q41635",
+    "cid": "Q41635-death",
+    "name": "Death of Constantine V",
+    "year": 775,
+    "date": "0775-09-14",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Bulgaria",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Thrace (on campaign)",
+      "qid": "Q41741",
+      "lat": 42.0,
+      "lon": 26.0
+    },
+    "people": [
+      "Q41635"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "The Bulgar ruler Telerig tricked him into naming his spies in Bulgaria, who were promptly killed.",
+      "He set out on a new campaign but developed carbuncles on his legs.",
+      "He died on the way home to the capital.",
+      "Iconophile writers loathed him for persecuting monks and parading them in the Hippodrome."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Constantine V (revision 1386280278)",
+        "url": "https://en.wikipedia.org/wiki/Constantine_V?oldid=1386280278"
+      },
+      {
+        "title": "Britannica: Constantine V Copronymus",
+        "url": "https://www.britannica.com/biography/Constantine-V-Copronymus"
+      }
+    ],
+    "names": {
+      "fr": "Constantin V",
+      "de": "Konstantin V."
+    },
+    "note": "Britannica: died in what is now Bulgaria; Wikipedia: on his return journey. Placed in Thrace, coordinates approximate."
+  },
+  {
+    "id": "death-leo-iv-khazar",
+    "qid": "Q41645",
+    "cid": "Q41645-death",
+    "name": "Death of Leo IV the Khazar",
+    "year": 780,
+    "date": "0780-09-08",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41645",
+      "Q206737",
+      "Q41661"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His nickname came from his mother, a Khazar princess.",
+      "He pardoned his half-brothers when they were caught plotting for his throne.",
+      "He died of a violent fever brought on by tuberculosis.",
+      "His nine-year-old son became emperor, with the boy's mother Irene as regent."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Leo IV the Khazar (revision 1380905211)",
+        "url": "https://en.wikipedia.org/wiki/Leo_IV_the_Khazar?oldid=1380905211"
+      },
+      {
+        "title": "Britannica: Leo IV",
+        "url": "https://www.britannica.com/biography/Leo-IV"
+      }
+    ],
+    "names": {
+      "fr": "Léon IV le Khazar",
+      "de": "Leo IV."
+    },
+    "note": "Also covers Constantine VI's accession the same day (Q41661-accession, skipped)."
+  },
+  {
+    "id": "accession-pope-constantine",
+    "qid": "Q103314",
+    "cid": "Q103314-accession-Q19546",
+    "name": "Constantine becomes Pope",
+    "year": 708,
+    "date": "0708-03-25",
+    "kind": "accession",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Duchy of Rome (Byzantine Empire)",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q103314"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was born in Tyre, of Greek descent, and was at ease with Eastern rites.",
+      "His predecessor Sisinnius had been pope for only twenty days.",
+      "Summoned by Justinian II, he went to Constantinople himself and compromised over the Trullan canons.",
+      "No later pope set foot in that city until modern times."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Constantine (revision 1357282232)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Constantine?oldid=1357282232"
+      },
+      {
+        "title": "Catholic Encyclopedia (New Advent): Pope Constantine",
+        "url": "https://www.newadvent.org/cathen/04294b.htm"
+      }
+    ],
+    "names": {
+      "fr": "Constantin",
+      "de": "Konstantin I."
+    }
+  },
+  {
+    "id": "death-childebert-iii",
+    "qid": "Q109223",
+    "cid": "Q109223-death",
+    "name": "Death of Childebert III",
+    "year": 711,
+    "date": "0711-04-23",
+    "kind": "death",
+    "region": "Francia",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Clairoix, near Compiègne",
+      "qid": "Q669796",
+      "lat": 49.4431,
+      "lon": 2.8478
+    },
+    "people": [
+      "Q109223"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was called 'the Just', perhaps for judgements he gave even against Pepin of Herstal's family.",
+      "He spent nearly all his life on a royal estate on the Oise.",
+      "During his reign Bishop Aubert founded the monastery of Mont-Saint-Michel.",
+      "After his death Burgundy, Aquitaine and Provence began to slip from Frankish control."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Childebert III (revision 1381082478)",
+        "url": "https://en.wikipedia.org/wiki/Childebert_III?oldid=1381082478"
+      },
+      {
+        "title": "Britannica: Childebert III",
+        "url": "https://www.britannica.com/biography/Childebert-III"
+      }
+    ],
+    "names": {
+      "fr": "Childebert IV",
+      "de": "Childebert III."
+    },
+    "note": "Wikipedia/Wikidata say he died at Saint-Étienne (Loire), implausible for a king who lived on the Oise; placed at Clairoix, his burial church. Worklist date 14 Apr; Wikipedia 23 April."
+  },
+  {
+    "id": "birth-bernard-of-italy",
+    "qid": "Q333319",
+    "cid": "Q333319-birth",
+    "name": "Birth of Bernard of Italy",
+    "year": 797,
+    "date": "0797",
+    "kind": "birth",
+    "region": "Francia",
+    "country": "France",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Vermandois",
+      "qid": "Q26385",
+      "lat": 49.85,
+      "lon": 3.2833
+    },
+    "people": [
+      "Q333319"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was an illegitimate son of Pepin, King of Italy.",
+      "His grandfather was Charlemagne, who confirmed him as king of Italy after his father died.",
+      "His uncle Louis the Pious would have him blinded for rebellion, which killed him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bernard of Italy (revision 1374926542)",
+        "url": "https://en.wikipedia.org/wiki/Bernard_of_Italy?oldid=1374926542"
+      },
+      {
+        "title": "Britannica: Bernard (king of Italy)",
+        "url": "https://www.britannica.com/biography/Bernard-king-of-Italy"
+      }
+    ],
+    "names": {
+      "fr": "Bernard d'Italie",
+      "de": "Bernhard"
+    },
+    "note": "Birthplace not in Wikipedia; genealogies give Vermandois (worklist: Hauts-de-France)."
+  },
+  {
+    "id": "accession-philippicus",
+    "qid": "Q44560",
+    "cid": "Q44560-accession-Q18577504",
+    "name": "Philippicus seizes the Byzantine throne",
+    "year": 711,
+    "date": "0711",
+    "kind": "accession",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q44560",
+      "Q42021"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Born Bardanes, he had been exiled to Cephalonia after dreaming that an eagle shaded his head.",
+      "Sent away again, he fled to the Khazars before the rebels of Cherson recalled him.",
+      "The fleet sent to crush Cherson joined him instead and carried him to the capital, which hardly resisted.",
+      "He backed monothelitism, and within two years he was blinded in the Hippodrome."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Philippicus (revision 1387582339)",
+        "url": "https://en.wikipedia.org/wiki/Philippicus?oldid=1387582339"
+      },
+      {
+        "title": "Britannica: Philippicus Bardanes",
+        "url": "https://www.britannica.com/biography/Philippicus-Bardanes"
+      }
+    ],
+    "names": {
+      "fr": "Philippicos",
+      "de": "Philippikos Bardanes"
+    },
+    "note": "Wikipedia dates his reign from 4 November 711 (worklist 15 Dec); written as 711 only."
+  }
+]

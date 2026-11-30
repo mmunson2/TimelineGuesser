@@ -1,0 +1,55 @@
+[
+ {
+  "id": "catalan-atlas",
+  "qid": "Q1356297",
+  "cid": "Q1356297-artwork",
+  "name": "Catalan Atlas",
+  "year": 1375,
+  "date": "1375",
+  "circa": true,
+  "slack": 5,
+  "kind": "artwork",
+  "region": "Majorca",
+  "country": "Spain",
+  "realm": "Crown of Aragon",
+  "place": {
+   "name": "Palma, Majorca",
+   "qid": "Q8826",
+   "lat": 39.5667,
+   "lon": 2.65
+  },
+  "people": [
+   "Q329893",
+   "Q167782"
+  ],
+  "themes": [
+   "exploration",
+   "art",
+   "learning"
+  ],
+  "facts": [
+   "Its labels face outwards towards the edges, suggesting it was meant to be laid flat and walked around.",
+   "It carries the first compass rose known on a chart of its kind, and its eastern half draws on Marco Polo's book.",
+   "A Jewish master mapmaker of Majorca painted it in gold and silver, with Mansa Musa of Mali enthroned holding a golden orb, and it soon reached the French royal library."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Catalan Atlas (revision 1385016054)",
+    "url": "https://en.wikipedia.org/wiki/Catalan_Atlas?oldid=1385016054"
+   },
+   {
+    "title": "Northwestern University Libraries, Caravans of Gold: Atlas of Maritime Charts (The Catalan Atlas)",
+    "url": "https://caravans.library.northwestern.edu/works/26/"
+   },
+   {
+    "title": "British Library: African kings on medieval and Renaissance maps",
+    "url": "https://www.bl.uk/stories/blogs/posts/african-kings-on-medieval-and-renaissance-maps"
+   }
+  ],
+  "names": {
+   "fr": "Atlas catalan",
+   "de": "Katalanischer Weltatlas"
+  },
+  "note": "Conventionally dated 1375; Wikipedia says probably late 1370s or early 1380s, and it was in Charles V's library by 1380. Slack 5. Place is where it was made (the candidate's Paris is where it is kept)."
+ }
+]

@@ -1,0 +1,446 @@
+[
+ {
+  "id": "columbus-fourth-voyage",
+  "qid": "Q5793320",
+  "cid": "Q5793320-exploration",
+  "name": "Columbus's last voyage to the Americas",
+  "year": 1502,
+  "date": "1502-05-09",
+  "end": "1504-11-07",
+  "span": true,
+  "kind": "exploration",
+  "region": "Caribbean and Central America",
+  "country": "Jamaica",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "St Ann's Bay, Jamaica",
+   "qid": "Q630692",
+   "lat": 18.4333,
+   "lon": -77.2
+  },
+  "people": [
+   "Q7322",
+   "Q186138",
+   "Q1406718"
+  ],
+  "themes": [
+   "exploration"
+  ],
+  "facts": [
+   "Off the Bay of Honduras his men met a richly laden trading canoe, possibly the first European contact with the Maya.",
+   "With his worm-eaten ships beached and his crew marooned for a year, he used a predicted lunar eclipse to frighten the Taino into feeding them.",
+   "He was refused shelter in Santo Domingo by its governor, rode out a hurricane anyway, and came home to find Queen Isabella dead."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Fourth voyage of Columbus (revision 1376869351)",
+    "url": "https://en.wikipedia.org/wiki/Fourth_voyage_of_Columbus?oldid=1376869351"
+   },
+   {
+    "title": "Britannica: Christopher Columbus - The fourth voyage and final years",
+    "url": "https://www.britannica.com/biography/Christopher-Columbus/The-fourth-voyage-and-final-years"
+   },
+   {
+    "title": "Science News: Eclipse saved Columbus",
+    "url": "https://www.sciencenews.org/article/eclipse-saved-columbus"
+   }
+  ],
+  "note": "Sailed from Cádiz 9 May 1502; back at Sanlúcar 7 November 1504. Queen Isabella died later that month, so the last fact is just inside the span."
+ },
+ {
+  "id": "fall-of-tenochtitlan",
+  "qid": "Q593267",
+  "cid": "Q593267-siege",
+  "name": "Fall of Tenochtitlan",
+  "year": 1521,
+  "date": "1521-05",
+  "end": "1521-08-13",
+  "kind": "siege",
+  "region": "Mexico",
+  "country": "Mexico",
+  "realm": "Aztec Empire",
+  "place": {
+   "name": "Tenochtitlan",
+   "qid": "Q13695",
+   "lat": 19.435,
+   "lon": -99.1314
+  },
+  "people": [
+   "Q7326",
+   "Q297050",
+   "Q230314"
+  ],
+  "themes": [
+   "war",
+   "exploration"
+  ],
+  "facts": [
+   "The besiegers cut the aqueduct from the springs of Chapultepec that supplied much of the city's water.",
+   "Smallpox had already killed much of the city's leadership, while the Spanish, long exposed to it, were barely touched.",
+   "Cortés had sloops built to fight the defenders' canoes on the lake, and thousands of Tlaxcaltec warriors fought on his side."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Fall of Tenochtitlan (revision 1386660113)",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan?oldid=1386660113"
+   },
+   {
+    "title": "Britannica: Fall of Tenochtitlan",
+    "url": "https://www.britannica.com/event/Fall-of-Tenochtitlan"
+   },
+   {
+    "title": "World History Encyclopedia: The Fall of Tenochtitlan",
+    "url": "https://www.worldhistory.org/article/2028/the-fall-of-tenochtitlan/"
+   }
+  ],
+  "names": {
+   "fr": "siège de Tenochtitlan"
+  },
+  "note": "Siege from late May (Britannica: 22 May; Wikidata 10 May) to the capture of Cuauhtémoc on 13 August 1521."
+ },
+ {
+  "id": "battle-cajamarca",
+  "qid": "Q1425362",
+  "cid": "Q1425362-battle",
+  "name": "Pizarro seizes Atahualpa at Cajamarca",
+  "year": 1532,
+  "date": "1532-11-16",
+  "kind": "battle",
+  "region": "Peru",
+  "country": "Peru",
+  "realm": "Inca Empire",
+  "place": {
+   "name": "Cajamarca",
+   "qid": "Q205119",
+   "lat": -7.1569,
+   "lon": -78.5175
+  },
+  "people": [
+   "Q44741",
+   "Q179577"
+  ],
+  "themes": [
+   "war",
+   "exploration"
+  ],
+  "facts": [
+   "The ruler had hoped to capture a few of the strangers, among them a barber his spies believed could make people young again.",
+   "His bearers held up his feather-lined litter even after the attackers had cut off their hands.",
+   "A friar with a cross and missal demanded the Inca accept Christianity and Charles V as his sovereign, and then the hidden guns opened fire on the square."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Cajamarca (revision 1379997957)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Cajamarca?oldid=1379997957"
+   },
+   {
+    "title": "Britannica: Battle of Cajamarca",
+    "url": "https://www.britannica.com/event/Battle-of-Cajamarca-1532"
+   },
+   {
+    "title": "History.com: Pizarro traps Incan emperor Atahualpa",
+    "url": "https://www.history.com/this-day-in-history/november-16/pizarro-traps-incan-emperor-atahualpa"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Cajamarca",
+   "de": "Schlacht von Cajamarca"
+  },
+  "note": "Usually 16 November 1532; Britannica gives 15 November (the Spanish arrival)."
+ },
+ {
+  "id": "verrazzano-voyage",
+  "qid": "Q147676",
+  "name": "Verrazzano explores the Atlantic coast of North America for France",
+  "year": 1524,
+  "date": "1524-04-17",
+  "kind": "exploration",
+  "region": "North America",
+  "country": "United States",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "New York Bay",
+   "qid": "Q1138301",
+   "lat": 40.6667,
+   "lon": -74.0333
+  },
+  "people": [
+   "Q147676",
+   "Q129857"
+  ],
+  "themes": [
+   "exploration",
+   "trade"
+  ],
+  "facts": [
+   "The voyage was paid for by a consortium of Florentine merchants based in Lyon and Rouen.",
+   "Reaching a great lagoon on the Carolina coast, he was convinced it was the Pacific and a way through to China.",
+   "In a great bay he was met by Lenape in dozens of canoes and saw what he took for a lake: the mouth of the Hudson."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Giovanni da Verrazzano (revision 1387389866)",
+    "url": "https://en.wikipedia.org/wiki/Giovanni_da_Verrazzano?oldid=1387389866"
+   },
+   {
+    "title": "Britannica: Giovanni da Verrazzano",
+    "url": "https://www.britannica.com/biography/Giovanni-da-Verrazzano"
+   },
+   {
+    "title": "The Mariners' Museum: Giovanni da Verrazzano",
+    "url": "https://exploration.marinersmuseum.org/subject/giovanni-da-verrazzano/"
+   }
+  ],
+  "check": {
+   "skip": "qid is the explorer; Wikidata has no item for the voyage"
+  },
+  "note": "Hand-added. La Dauphine left Madeira on 17 January 1524, reached Cape Fear in March, entered New York Bay on 17 April and was back in Dieppe on 8 July."
+ },
+ {
+  "id": "willoughby-chancellor-voyage",
+  "qid": "Q603740",
+  "name": "Willoughby and Chancellor sail in search of a north-east passage",
+  "year": 1553,
+  "date": "1553-05-10",
+  "kind": "exploration",
+  "region": "Russia",
+  "country": "Russia",
+  "realm": "Tsardom of Russia",
+  "place": {
+   "name": "Mouth of the Northern Dvina, White Sea",
+   "qid": "Q8187",
+   "lat": 64.55,
+   "lon": 40.53
+  },
+  "people": [
+   "Q763357",
+   "Q603740",
+   "Q7996",
+   "Q446591"
+  ],
+  "themes": [
+   "exploration",
+   "trade"
+  ],
+  "facts": [
+   "Its backers, London merchants advised by Sebastian Cabot, also hoped to find a new market for English woollen cloth.",
+   "After a storm split the fleet, the commander and all his men froze to death on the Kola Peninsula, and fishermen found their bodies and journals in the spring.",
+   "The surviving navigator travelled by sleigh to Moscow, where Ivan the Terrible gave him letters promising English traders privileges."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Richard Chancellor (revision 1377114526)",
+    "url": "https://en.wikipedia.org/wiki/Richard_Chancellor?oldid=1377114526"
+   },
+   {
+    "title": "Britannica: Richard Chancellor",
+    "url": "https://www.britannica.com/biography/Richard-Chancellor"
+   },
+   {
+    "title": "Dartmouth College, Encyclopedia Arctica: Richard Chancellor",
+    "url": "https://collections.dartmouth.edu/teitexts/arctica/diplomatic/EA15-16-diplomatic.html"
+   }
+  ],
+  "check": {
+   "skip": "qid is the navigator; Wikidata has no item for the voyage"
+  },
+  "note": "Hand-added. Left London 10 May 1553; Chancellor anchored at the Dvina mouth on 24 August 1553 and was back in England in summer 1554. Place is his landfall."
+ },
+ {
+  "id": "frobisher-first-voyage",
+  "qid": "Q80288",
+  "name": "Frobisher sails into the 'strait' he hopes leads to Asia",
+  "year": 1576,
+  "date": "1576-06-07",
+  "kind": "exploration",
+  "region": "Arctic Canada",
+  "country": "Canada",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Frobisher Bay, Baffin Island",
+   "qid": "Q1004067",
+   "lat": 62.9,
+   "lon": -66.5
+  },
+  "people": [
+   "Q80288",
+   "Q6832294",
+   "Q7207"
+  ],
+  "themes": [
+   "exploration",
+   "trade"
+  ],
+  "facts": [
+   "Five of his men rowed off with an Inuit guide and were never seen by their crewmates again.",
+   "A black stone picked up as a keepsake was declared worthless by three assayers, but an Italian alchemist claimed it held gold.",
+   "Queen Elizabeth waved the little ships off from a window of Greenwich Palace, and the captain mistook Greenland for a fabled island."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Martin Frobisher (revision 1383920768)",
+    "url": "https://en.wikipedia.org/wiki/Martin_Frobisher?oldid=1383920768"
+   },
+   {
+    "title": "Royal Museums Greenwich: Martin Frobisher's North-West Passage expedition, 1576-78",
+    "url": "https://www.rmg.co.uk/stories/maritime-history/martin-frobisher-north-west-passage-expedition-1576-78"
+   },
+   {
+    "title": "Dictionary of Canadian Biography: Frobisher, Martin",
+    "url": "https://www.biographi.ca/en/bio/frobisher_martin_1E.html"
+   }
+  ],
+  "check": {
+   "skip": "qid is the explorer; Wikidata has no item for the voyage"
+  },
+  "note": "Hand-added. Left Blackwall 7 June 1576, met the Inuit in Frobisher Bay in August and was back in London on 9 October."
+ },
+ {
+  "id": "first-dutch-east-indies",
+  "qid": "Q2787168",
+  "cid": "Q2787168-exploration",
+  "name": "First Dutch expedition to the East Indies",
+  "year": 1595,
+  "date": "1595-04-02",
+  "end": "1597-08-14",
+  "span": true,
+  "kind": "exploration",
+  "region": "Java",
+  "country": "Indonesia",
+  "realm": "Sultanate of Banten",
+  "place": {
+   "name": "Banten (Bantam)",
+   "qid": "Q2086056",
+   "lat": -6.03,
+   "lon": 106.15
+  },
+  "people": [
+   "Q558994",
+   "Q961926",
+   "Q333534"
+  ],
+  "themes": [
+   "exploration",
+   "trade"
+  ],
+  "facts": [
+   "Its leader had first been sent to Lisbon posing as a merchant to check the secret sailing charts.",
+   "Held up for months at Madagascar by sickness, the fleet lost dozens of men, and at Bantam its commander bombarded the town after being ransomed.",
+   "Fewer than half the crew came home, yet spice prices were so high that the voyage made a profit and opened the way for the Dutch East India Company."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: First Dutch Expedition to the East Indies (revision 1372320337)",
+    "url": "https://en.wikipedia.org/wiki/First_Dutch_Expedition_to_the_East_Indies?oldid=1372320337"
+   },
+   {
+    "title": "EBSCO Research Starters: Dutch Dominate Southeast Asian Trade",
+    "url": "https://www.ebsco.com/research-starters/economics/dutch-dominate-southeast-asian-trade"
+   }
+  ],
+  "names": {
+   "de": "Erste Schiff­fahrt"
+  },
+  "note": "Left Texel 2 April 1595, reached Bantam June 1596, back at Texel 14 August 1597."
+ },
+ {
+  "id": "piri-reis-map",
+  "qid": "Q1128599",
+  "cid": "Q1128599-artwork",
+  "name": "Piri Reis draws his world map",
+  "year": 1513,
+  "date": "1513",
+  "kind": "artwork",
+  "region": "Ottoman Empire",
+  "country": "Turkey",
+  "realm": "Ottoman Empire",
+  "place": {
+   "name": "Gallipoli",
+   "qid": "Q216907",
+   "lat": 40.4139,
+   "lon": 26.6703
+  },
+  "people": [
+   "Q217915",
+   "Q494660"
+  ],
+  "themes": [
+   "exploration",
+   "learning",
+   "art"
+  ],
+  "facts": [
+   "Only the western third survives, drawn on gazelle-skin parchment, and it lay forgotten in a palace library until scholars found it while turning the palace into a museum.",
+   "A disproven modern theory claimed its southern coast showed Antarctica free of ice.",
+   "An Ottoman admiral who had sailed as a corsair with his uncle copied part of it from a now-lost map by Christopher Columbus."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Piri Reis map (revision 1376840318)",
+    "url": "https://en.wikipedia.org/wiki/Piri_Reis_map?oldid=1376840318"
+   },
+   {
+    "title": "Ohio State University: Maps to Know - World Map, Piri Reis",
+    "url": "https://u.osu.edu/wagner.19/maps-to-know/1513-piri-reis"
+   },
+   {
+    "title": "Atlas Obscura: Piri Reis Map at Topkapı Palace",
+    "url": "https://atlasobscura.com/places/piri-reis-map-at-topkapi-palace"
+   }
+  ],
+  "names": {
+   "fr": "Carte de Piri Reis",
+   "de": "Karte des Piri Reis"
+  },
+  "note": "Dated Muharram 919 AH (March-April 1513). Begun at Gallipoli in 1511, so place is Gallipoli; the candidate's Topkapı Palace is where it is kept."
+ },
+ {
+  "id": "hawkins-first-slave-voyage",
+  "qid": "Q315490",
+  "name": "John Hawkins's first slaving voyage",
+  "year": 1562,
+  "date": "1562",
+  "end": "1563",
+  "kind": "exploration",
+  "region": "West Africa",
+  "country": "Sierra Leone",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Sierra Leone coast",
+   "qid": "Q1044",
+   "lat": 8.48,
+   "lon": -13.23
+  },
+  "people": [
+   "Q315490"
+  ],
+  "themes": [
+   "trade",
+   "society",
+   "exploration"
+  ],
+  "facts": [
+   "His backers included his father-in-law, a senior Royal Navy administrator, who shared the cost and risk.",
+   "With no licence from Spain or Portugal, he sold his captives in small Hispaniola ports where officials ignored the embargo, for pearls, hides and sugar.",
+   "The profits were so great that the College of Arms granted the Plymouth seaman a coat of arms showing a bound African captive."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John Hawkins (naval commander) (revision 1388572746)",
+    "url": "https://en.wikipedia.org/wiki/John_Hawkins_(naval_commander)?oldid=1388572746"
+   },
+   {
+    "title": "Royal Museums Greenwich: Sir John Hawkins",
+    "url": "https://rmg.co.uk/discover/explore/sir-john-hawkins"
+   },
+   {
+    "title": "Bristol Museums: Britain's first slave trading voyage to Africa",
+    "url": "https://museums.bristol.gov.uk/narratives.php?irn=8417"
+   }
+  ],
+  "check": {
+   "skip": "qid is the seaman; Wikidata has no item for the voyage"
+  },
+  "note": "Hand-added. Sailed in 1562 (usually given as October) with the Saloman, Jonas and Swallow and returned in 1563; about 300 captives (some sources say up to 500)."
+ }
+]

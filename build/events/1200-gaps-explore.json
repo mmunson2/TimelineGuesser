@@ -1,0 +1,153 @@
+[
+ {
+  "id": "marco-polo-travels",
+  "qid": "Q654562",
+  "name": "Marco Polo recounts his travels to a fellow prisoner in Genoa",
+  "year": 1298,
+  "date": "1298",
+  "end": "1299",
+  "span": true,
+  "kind": "culture",
+  "region": "Genoa",
+  "country": "Italy",
+  "realm": "Republic of Genoa",
+  "place": {
+   "name": "Genoa",
+   "qid": "Q1449",
+   "lat": 44.4111,
+   "lon": 8.9328
+  },
+  "people": [
+   "Q6101",
+   "Q366741"
+  ],
+  "themes": [
+   "exploration",
+   "learning",
+   "trade"
+  ],
+  "facts": [
+   "Its opening address to 'emperors and kings, dukes and marquises' was lifted from an Arthurian romance by the same writer.",
+   "Its Italian title, 'The Million', may refer to the million lies readers thought it contained.",
+   "A Venetian captive told a romance writer from Pisa about his years at the court of Kublai Khan, and the book was written down in Franco-Venetian."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: The Travels of Marco Polo (revision 1384229089)",
+    "url": "https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo?oldid=1384229089"
+   },
+   {
+    "title": "World History Encyclopedia: Marco Polo",
+    "url": "https://www.worldhistory.org/Marco_Polo/"
+   },
+   {
+    "title": "Encyclopedia.com: The Travels of Marco Polo",
+    "url": "https://www.encyclopedia.com/arts/culture-magazines/travels-marco-polo"
+   }
+  ],
+  "note": "Hand-added. Traditionally dictated to Rustichello da Pisa in a Genoese prison between 1298 and 1299 (Latham: written 1298-1299); Polo was freed under the peace of 1299."
+ },
+ {
+  "id": "rubruck-mission",
+  "qid": "Q316083",
+  "name": "William of Rubruck's mission to the Great Khan's court",
+  "year": 1253,
+  "date": "1253-05-07",
+  "end": "1255-08-15",
+  "span": true,
+  "kind": "exploration",
+  "region": "Mongolia",
+  "country": "Mongolia",
+  "realm": "Mongol Empire",
+  "place": {
+   "name": "Karakorum",
+   "qid": "Q62677",
+   "lat": 47.1972,
+   "lon": 102.8233
+  },
+  "people": [
+   "Q316083",
+   "Q346",
+   "Q7521"
+  ],
+  "themes": [
+   "exploration",
+   "church"
+  ],
+  "facts": [
+   "At the khan's court he met a woman from Lorraine who cooked his Easter dinner and a French silversmith making ornaments for the khan.",
+   "He took part in a formal debate staged by the khan between Christians, Buddhists and Muslims.",
+   "A Flemish Franciscan sent by Louis IX, he showed in writing that the Caspian was an inland sea, and Roger Bacon read his report closely."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: William of Rubruck (revision 1385562450)",
+    "url": "https://en.wikipedia.org/wiki/William_of_Rubruck?oldid=1385562450"
+   },
+   {
+    "title": "University of Washington, Silk Road Seattle: William of Rubruck's Account of the Mongols",
+    "url": "https://depts.washington.edu/silkroad/texts/rubruck.html"
+   },
+   {
+    "title": "Museo Galileo: William of Rubruck",
+    "url": "https://mostre.museogalileo.it/framauro/en/cosmography-and-sources/missionaries-and-ambassadors/william-of-rubruck.html"
+   }
+  ],
+  "check": {
+   "skip": "qid is the friar; Wikidata has no item for the journey"
+  },
+  "note": "Hand-added. Set out 7 May 1253 (some sources say from Acre), audience with Möngke 4 January 1254, back in the County of Tripoli 15 August 1255."
+ },
+ {
+  "id": "carpine-mission",
+  "qid": "Q315149",
+  "name": "Giovanni da Pian del Carpine's papal mission to the Mongols",
+  "year": 1245,
+  "date": "1245-04-16",
+  "end": "1247",
+  "span": true,
+  "kind": "exploration",
+  "region": "Mongolia",
+  "country": "Mongolia",
+  "realm": "Mongol Empire",
+  "place": {
+   "name": "Sira Ordu, near Karakorum",
+   "qid": "Q62677",
+   "lat": 47.1972,
+   "lon": 102.8233
+  },
+  "people": [
+   "Q315149",
+   "Q160609",
+   "Q7520",
+   "Q816911"
+  ],
+  "themes": [
+   "exploration",
+   "church"
+  ],
+  "facts": [
+   "Before meeting the Mongol commander on the Volga, the envoys had to walk between two fires to burn away any evil intent or poison.",
+   "They arrived just in time to watch a new Great Khan enthroned, and he answered the Pope by demanding Europe's rulers come and swear allegiance to him.",
+   "An elderly Franciscan, a companion of Saint Francis, rode out from Lyon on Easter day carrying a letter from Innocent IV."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Giovanni da Pian del Carpine (revision 1385561500)",
+    "url": "https://en.wikipedia.org/wiki/Giovanni_da_Pian_del_Carpine?oldid=1385561500"
+   },
+   {
+    "title": "Britannica: Giovanni da Pian del Carpini",
+    "url": "https://britannica.com/print/article/234098"
+   },
+   {
+    "title": "Museo Galileo: Giovanni da Pian del Carpine",
+    "url": "https://mostre.museogalileo.it/framauro/en/cosmography-and-sources/missionaries-and-ambassadors/giovanni-da-pian-del-carpine.html"
+   }
+  ],
+  "check": {
+   "skip": "qid is the friar; Wikidata has no item for the mission"
+  },
+  "note": "Hand-added. Left Lyon on Easter day, 16 April 1245; at Güyük's enthronement 24 August 1246; back in Kiev 10 June 1247 and then on to the Pope at Lyon."
+ }
+]

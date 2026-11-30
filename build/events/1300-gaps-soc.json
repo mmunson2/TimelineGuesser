@@ -1,0 +1,87 @@
+[
+ {
+  "id": "clement-vi-condemns-flagellants",
+  "qid": "Q740885",
+  "name": "Pope Clement VI condemns the flagellants",
+  "year": 1349,
+  "date": "1349-10-20",
+  "kind": "religion",
+  "region": "Avignon",
+  "country": "France",
+  "realm": "Papal States",
+  "place": {
+   "name": "Avignon",
+   "qid": "Q6397",
+   "lat": 43.9493,
+   "lon": 4.8055
+  },
+  "people": [
+   "Q170863"
+  ],
+  "themes": [
+   "church",
+   "society"
+  ],
+  "facts": [
+   "Bands of penitents had sprung up across northern and central Europe, whipping themselves in public processions to ward off the plague.",
+   "The Church had at first tolerated them, and monks and priests joined in, but the movement spread alarmingly fast.",
+   "The pope wrote from Avignon ordering bishops to suppress the processions, and the bands soon broke up.",
+   "A later pope linked them with the Beghards and set inquisitors on them."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Flagellant (revision 1382816765)",
+    "url": "https://en.wikipedia.org/wiki/Flagellant?oldid=1382816765"
+   },
+   {
+    "title": "Christian History Institute: Don't whip yourself for faith, said the pope (20 October 1349)",
+    "url": "https://christianhistoryinstitute.org/dailystory/permalink/dont-whip-yourself-for-faith-said-the-pope"
+   }
+  ],
+  "check": {
+   "skip": "the bull has no Wikidata item; qid is the flagellant movement"
+  },
+  "note": "Bull of 20 October 1349."
+ },
+ {
+  "id": "ciompi-revolt",
+  "qid": "Q1092673",
+  "name": "Revolt of the Ciompi",
+  "year": 1378,
+  "date": "1378-07",
+  "kind": "revolt",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "people": [
+   "Q786761"
+  ],
+  "themes": [
+   "society",
+   "trade"
+  ],
+  "facts": [
+   "The rebels were labourers in the wool trade who belonged to no guild and so had no say in the city's government.",
+   "They forced the Signoria to create new guilds for them, and a wool carder, Michele di Lando, rose to head the government.",
+   "Their regime declared a moratorium on debt before the city's conservative guildsmen crushed it.",
+   "The name comes from the wool carders, the most radical of the rebel groups."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ciompi Revolt (revision 1376014610)",
+    "url": "https://en.wikipedia.org/wiki/Ciompi_Revolt?oldid=1376014610"
+   },
+   {
+    "title": "Britannica: Revolt of the Ciompi",
+    "url": "https://www.britannica.com/event/Revolt-of-the-Ciompi"
+   }
+  ],
+  "note": "Unrest began in June 1378; the Ciompi seized the government on 21-22 July (Britannica: 22 July-31 August 1378). Wikipedia counts the regime's aftermath to 1382; dated to the July rising."
+ }
+]

@@ -1,0 +1,379 @@
+[
+ {
+  "id": "battle-saule",
+  "qid": "Q853754",
+  "cid": "Q853754-battle",
+  "name": "Battle of Saule",
+  "year": 1236,
+  "date": "1236-09-22",
+  "kind": "battle",
+  "region": "Lithuania",
+  "country": "Lithuania",
+  "realm": "Samogitia",
+  "place": {
+   "name": "Šiauliai",
+   "qid": "Q134712",
+   "lat": 55.9333,
+   "lon": 23.3167
+  },
+  "people": [
+   "Q645798",
+   "Q1387766"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "Crusaders from Holstein refused to fight on foot for fear of losing their horses in the swamp, so the knights had to camp for the night.",
+   "Samogitian and Semigallian light cavalry hurled javelins at close range, cutting down the heavy knights and their Master Volkwin.",
+   "The shattered Livonian Brothers of the Sword were soon absorbed into the Teutonic Order, and Latvia and Lithuania now mark the day as Baltic Unity Day."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Saule (revision 1376210378)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Saule?oldid=1376210378"
+   },
+   {
+    "title": "Britannica: Order of the Brothers of the Sword",
+    "url": "https://www.britannica.com/topic/Order-of-the-Brothers-of-the-Sword"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Saule",
+   "de": "Schlacht von Schaulen"
+  },
+  "note": "The exact site is unknown (Šiauliai, Vecsaule or Jauniūnai are proposed); placed at Šiauliai, the traditional identification."
+ },
+ {
+  "id": "aragonese-crusade",
+  "qid": "Q625133",
+  "cid": "Q625133-war",
+  "name": "Aragonese Crusade",
+  "year": 1284,
+  "date": "1284",
+  "end": "1285",
+  "kind": "war",
+  "region": "Catalonia",
+  "country": "Spain",
+  "realm": "Crown of Aragon",
+  "place": {
+   "name": "Girona",
+   "qid": "Q7038",
+   "lat": 41.9833,
+   "lon": 2.8167
+  },
+  "people": [
+   "Q312311",
+   "Q172203",
+   "Q227719",
+   "Q283466",
+   "Q270438"
+  ],
+  "themes": [
+   "war",
+   "church",
+   "monarchy"
+  ],
+  "facts": [
+   "When the French prince was crowned king of the land he had been promised, a cardinal used his own hat as the crown, earning him the nickname 'king of the hat'.",
+   "The pope declared it against Peter III of Aragon, as punishment for seizing Sicily, and handed his kingdom to Charles of Valois.",
+   "Admiral Roger de Lauria destroyed the French fleet, dysentery swept the invaders' camp, and the French king died at Perpignan during the retreat."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Aragonese Crusade (revision 1382772027)",
+    "url": "https://en.wikipedia.org/wiki/Aragonese_Crusade?oldid=1382772027"
+   },
+   {
+    "title": "Gran Enciclopèdia Catalana: croada contra Catalunya",
+    "url": "https://www.enciclopedia.cat/EC-GEC-0016432"
+   }
+  ],
+  "names": {
+   "fr": "Croisade d'Aragon",
+   "de": "Aragonesischer Kreuzzug"
+  },
+  "note": "Wikipedia and the Enciclopèdia Catalana date the crusade 1284-1285 (French armies entered Roussillon in 1284; the main invasion was 1285). Wikidata's 1283 is the pope's grant of Aragon to Charles of Valois.",
+  "check": {
+   "skip": "Wikidata P580 gives 1283, the pope's grant of Aragon to Charles of Valois; the crusade ran 1284-1285"
+  }
+ },
+ {
+  "id": "reconquest-constantinople-1261",
+  "qid": "Q1400402",
+  "cid": "Q1400402-battle",
+  "name": "Byzantine Reconquest of Constantinople",
+  "year": 1261,
+  "date": "1261-07-25",
+  "kind": "battle",
+  "region": "Byzantium",
+  "country": "Turkey",
+  "realm": "Latin Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "people": [
+   "Q471132",
+   "Q200033",
+   "Q269573"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Local farmers told the general that the whole garrison and the Venetian fleet were away raiding an island in the Black Sea.",
+   "A small advance force slipped in by night through a secret passage near the Gate of the Spring, while the Latin emperor Baldwin II fled by ship.",
+   "Alexios Strategopoulos took the city for Nicaea, and Michael VIII Palaiologos was crowned in the Hagia Sophia, restoring the Byzantine Empire."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Reconquest of Constantinople (revision 1386841318)",
+    "url": "https://en.wikipedia.org/wiki/Reconquest_of_Constantinople?oldid=1386841318"
+   },
+   {
+    "title": "Foundation of the Hellenic World: Politics in the Late Byzantine Period",
+    "url": "https://www.fhw.gr/chronos/10/en/p/pb2/pb2b.html"
+   }
+  ],
+  "names": {
+   "fr": "Reconquête de Constantinople",
+   "de": "Rückeroberung von Konstantinopel 1261"
+  }
+ },
+ {
+  "id": "franco-flemish-war",
+  "qid": "Q195983",
+  "cid": "Q195983-war",
+  "name": "Franco-Flemish War",
+  "year": 1297,
+  "date": "1297",
+  "end": "1305",
+  "kind": "war",
+  "region": "Flanders",
+  "country": "Belgium",
+  "realm": "County of Flanders",
+  "place": {
+   "name": "County of Flanders",
+   "qid": "Q157070",
+   "lat": 51.06,
+   "lon": 3.72
+  },
+  "people": [
+   "Q130969",
+   "Q28531",
+   "Q82457"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The French king treated the betrothal of the count's daughter to the English heir as treason, and kept her in Paris until she died.",
+   "Count Guy of Dampierre renounced his allegiance to Philip IV and allied with Edward I of England, who gave him little help.",
+   "French knights were cut down by the militia of the Flemish towns at the Battle of the Golden Spurs, after the townsmen of Bruges massacred a French garrison at dawn."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Franco-Flemish War (revision 1388375906)",
+    "url": "https://en.wikipedia.org/wiki/Franco-Flemish_War?oldid=1388375906"
+   },
+   {
+    "title": "Britannica: Guy, count of Flanders",
+    "url": "https://www.britannica.com/biography/Guy-count-of-Flanders"
+   }
+  ],
+  "names": {
+   "fr": "guerre de Flandre"
+  },
+  "note": "Britannica's Guy page gives the French conquest (1300) and the Treaty of Athis-sur-Orge (1305), not the 1297 start; the start year is from Wikipedia."
+ },
+ {
+  "id": "battle-pelagonia",
+  "qid": "Q763428",
+  "cid": "Q763428-battle",
+  "name": "Battle of Pelagonia",
+  "year": 1259,
+  "date": "1259",
+  "kind": "battle",
+  "region": "Macedonia",
+  "country": "North Macedonia",
+  "realm": "Despotate of Epirus",
+  "place": {
+   "name": "Pelagonia",
+   "qid": "Q1138800",
+   "lat": 40.8167,
+   "lon": 21.5667
+  },
+  "people": [
+   "Q200033",
+   "Q451156",
+   "Q729407",
+   "Q498352"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The Prince of Achaea was found after the battle hiding in a haystack, and later bought his freedom with three fortresses in the Morea.",
+   "On the eve of battle the Epirote Greeks abandoned their Latin allies, and the despot's own bastard son went over to the enemy.",
+   "Michael VIII Palaiologos's Nicaeans routed the knights of Achaea and Manfred of Sicily, clearing the way to recover Constantinople."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Pelagonia (revision 1370271697)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Pelagonia?oldid=1370271697"
+   },
+   {
+    "title": "A. A. Vasiliev, History of the Byzantine Empire: The Empire of Nicaea (Elpenor)",
+    "url": "https://www.ellopos.net/Elpenor/vasilief/restoration-of-byzantine-empire.asp?pg=3"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Pélagonia",
+   "de": "Schlacht bei Pelagonia"
+  },
+  "note": "Month disputed (July per Nicol, September per Geanakoplos); site disputed (Pelagonia/Bitola or Kastoria). Date kept to the year."
+ },
+ {
+  "id": "battle-durbe",
+  "qid": "Q600609",
+  "cid": "Q600609-battle",
+  "name": "Battle of Durbe",
+  "year": 1260,
+  "date": "1260-07-13",
+  "kind": "battle",
+  "region": "Livonia",
+  "country": "Latvia",
+  "realm": "Terra Mariana",
+  "place": {
+   "name": "Durbe",
+   "qid": "Q840801",
+   "lat": 56.595,
+   "lon": 21.35
+  },
+  "people": [
+   "Q72505"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "Danes from Estonia refused to dismount from heavy horses that floundered in the swampy ground.",
+   "The local Curonians deserted the knights mid-battle, angry that their captured kinsmen would not be freed from the enemy camp.",
+   "Samogitians killed the Livonian master and some of the Teutonic Knights' worst losses ever, sparking the Great Prussian Uprising."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Durbe (revision 1376027658)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Durbe?oldid=1376027658"
+   },
+   {
+    "title": "Lituanistika: V. Rakutis, Battle of Durbė from the military perspective",
+    "url": "https://www.lituanistika.lt/content/65421"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Durbe",
+   "de": "Schlacht an der Durbe"
+  }
+ },
+ {
+  "id": "battle-bornhoved-1227",
+  "qid": "Q490223",
+  "cid": "Q490223-battle",
+  "name": "Battle of Bornhöved",
+  "year": 1227,
+  "date": "1227-07-22",
+  "kind": "battle",
+  "region": "Holstein",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Bornhöved",
+   "qid": "Q520795",
+   "lat": 54.0667,
+   "lon": 10.2
+  },
+  "people": [
+   "Q362728",
+   "Q157799",
+   "Q703249"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The king lost an eye and had several horses killed under him in the fighting.",
+   "The Danes might have won had the men of Dithmarschen not changed sides at the critical moment.",
+   "Count Adolf IV of Holstein, with troops from Lübeck and Hamburg, ended Valdemar II's hold on northern Germany and pushed the Danish border back to the Eider."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Bornhöved (1227) (revision 1378861704)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Bornh%C3%B6ved_(1227)?oldid=1378861704"
+   },
+   {
+    "title": "Wikisource (de): Schlacht bei Bornhöved (1227)",
+    "url": "https://de.wikisource.org/wiki/Schlacht_bei_Bornh%C3%B6ved_(1227)"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Bornhöved",
+   "de": "Schlacht bei Bornhöved"
+  }
+ },
+ {
+  "id": "battle-forbie",
+  "qid": "Q578201",
+  "cid": "Q578201-battle",
+  "name": "Battle of La Forbie",
+  "year": 1244,
+  "date": "1244-10-17",
+  "kind": "battle",
+  "region": "the Holy Land",
+  "country": "Israel",
+  "realm": "Ayyubid Sultanate",
+  "place": {
+   "name": "Hiribya",
+   "qid": "Q5769818",
+   "lat": 31.6058,
+   "lon": 34.5464
+  },
+  "people": [
+   "Q611914",
+   "Q293559",
+   "Q4702814"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "The Emir of Homs urged a defensive camp to wait for the unruly mercenaries to drift away, but the Christian commander would not refuse battle with the larger army.",
+   "Khwarezmian horsemen who had just sacked Jerusalem fought for the Egyptian sultan, against crusaders allied with Muslim Damascus, Homs and Kerak.",
+   "Only a few dozen Templars and Hospitallers survived; the disaster near Gaza led to the call for the Seventh Crusade."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Forbie (revision 1376852522)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Forbie?oldid=1376852522"
+   },
+   {
+    "title": "Medievalists.net: The Battle of La Forbie 1244 and its aftermath",
+    "url": "https://www.medievalists.net/2013/06/the-battle-of-la-forbie-1244-and-its-aftermath/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Forbie",
+   "de": "Schlacht von La Forbie"
+  },
+  "note": "Fought over two days, 17-18 October; date gives the first. Candidate row had lat/lon swapped."
+ }
+]

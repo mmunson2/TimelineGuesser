@@ -1,0 +1,1565 @@
+[
+  {
+    "id": "notre-dame-paris-begun",
+    "qid": "Q2981",
+    "cid": "Q2981-building",
+    "name": "Notre-Dame de Paris begun",
+    "year": 1163,
+    "date": "1163",
+    "kind": "building",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Île de la Cité, Paris",
+      "qid": "Q190063",
+      "lat": 48.853,
+      "lon": 2.3498
+    },
+    "people": [
+      "Q727818",
+      "Q134259",
+      "Q160116"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "The bishop demolished the old cathedral and recycled its stone, choosing the new style first tried at the royal abbey of Saint-Denis.",
+      "Its vault stones, studied after a modern fire, came from quarries in the Vexin and were probably shipped up the Seine.",
+      "The cornerstone was laid in the presence of King Louis VII and Pope Alexander III, under Bishop Maurice de Sully."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Notre-Dame de Paris (revision 1388147215)",
+        "url": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris?oldid=1388147215"
+      },
+      {
+        "title": "Britannica: Maurice de Sully",
+        "url": "https://www.britannica.com/biography/Maurice-de-Sully"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale Notre-Dame de Paris",
+      "de": "Notre-Dame de Paris"
+    },
+    "note": "Jean de Saint-Victor puts the cornerstone between 24 March and 25 April 1163."
+  },
+  {
+    "id": "st-stephens-vienna-founded",
+    "qid": "Q5943",
+    "cid": "Q5943-building",
+    "name": "St Stephen's church in Vienna founded",
+    "year": 1137,
+    "date": "1137",
+    "kind": "building",
+    "region": "Austria",
+    "country": "Austria",
+    "realm": "Margraviate of Austria",
+    "place": {
+      "name": "Vienna",
+      "qid": "Q1741",
+      "lat": 48.2084,
+      "lon": 16.3733
+    },
+    "people": [
+      "Q280495"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "Excavations for a heating system found Roman-era graves beneath it, so it was likely built on an ancient cemetery.",
+      "The same agreement that made room for it was the first to call Vienna a civitas, a proper city.",
+      "Margrave Leopold IV and the Bishop of Passau set it up by the Treaty of Mautern; it was dedicated to St Stephen as crusaders gathered to leave."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: St. Stephen's Cathedral, Vienna (revision 1387138927)",
+        "url": "https://en.wikipedia.org/wiki/St._Stephen%27s_Cathedral,_Vienna?oldid=1387138927"
+      },
+      {
+        "title": "Stephanskirche: History timeline",
+        "url": "https://stephanskirche.at/history.php?setLang=en"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale Saint-Étienne de Vienne",
+      "de": "Stephansdom"
+    },
+    "note": "Founded 1137 after the Treaty of Mautern; the first church was dedicated in 1147, which Britannica gives as its establishment."
+  },
+  {
+    "id": "st-patricks-dublin-founded",
+    "qid": "Q846365",
+    "cid": "Q846365-building",
+    "name": "St Patrick's Cathedral, Dublin founded",
+    "year": 1191,
+    "date": "1191-03-17",
+    "kind": "building",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Lordship of Ireland",
+    "place": {
+      "name": "Dublin",
+      "qid": "Q1761",
+      "lat": 53.3394,
+      "lon": -6.2714
+    },
+    "people": [
+      "Q6226825"
+    ],
+    "themes": [
+      "church",
+      "architecture"
+    ],
+    "facts": [
+      "It stood beside a holy well on an island between two branches of the River Poddle, just outside the city walls.",
+      "A city that already had a cathedral, Christ Church, ended up with two - a very unusual arrangement.",
+      "John Comyn, the first Anglo-Norman archbishop of Dublin, raised an old parish church of Ireland's patron saint to a collegiate church."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: St Patrick's Cathedral, Dublin (revision 1379531878)",
+        "url": "https://en.wikipedia.org/wiki/St_Patrick%27s_Cathedral,_Dublin?oldid=1379531878"
+      },
+      {
+        "title": "Archiseek: 1191 – St Patrick's Cathedral, Patrick Street, Dublin",
+        "url": "https://www.archiseek.com/1191-st-patricks-cathedral-patrick-street-dublin/"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale Saint-Patrick de Dublin",
+      "de": "St. Patrick’s Cathedral"
+    },
+    "note": "Dedicated 17 March 1191; Comyn's charter is dated 1191 or 1192, and cathedral status came later."
+  },
+  {
+    "id": "founding-premonstratensians",
+    "qid": "Q339332",
+    "cid": "Q339332-founding",
+    "name": "Founding of the Premonstratensians",
+    "year": 1120,
+    "date": "1120",
+    "kind": "founding",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Prémontré Abbey, near Laon",
+      "qid": "Q334110",
+      "lat": 49.5458,
+      "lon": 3.3986
+    },
+    "people": [
+      "Q160374"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "In Britain and Ireland they were called the White Canons, after the colour of their habit.",
+      "They were canons rather than monks, so they preached and often ran parishes near their abbeys.",
+      "Norbert of Xanten, a friend of Bernard of Clairvaux, started it with thirteen companions in a rural spot near Laon."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Premonstratensians (revision 1383421131)",
+        "url": "https://en.wikipedia.org/wiki/Premonstratensians?oldid=1383421131"
+      },
+      {
+        "title": "Britannica: Premonstratensian",
+        "url": "https://www.britannica.com/topic/Premonstratensians"
+      }
+    ],
+    "names": {
+      "fr": "Prémontrés",
+      "de": "Prämonstratenser"
+    }
+  },
+  {
+    "id": "palermo-cathedral-begun",
+    "qid": "Q1478407",
+    "cid": "Q1478407-building",
+    "name": "Palermo Cathedral begun",
+    "year": 1185,
+    "date": "1185",
+    "kind": "building",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "Kingdom of Sicily",
+    "place": {
+      "name": "Palermo",
+      "qid": "Q2656",
+      "lat": 38.1144,
+      "lon": 13.3561
+    },
+    "people": [
+      "Q922249"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "It replaced a basilica that the Arabs had turned into a mosque after they took the city.",
+      "Its royal tombs hold Roger II, the first King of Sicily, and the emperor Frederick II.",
+      "Its builder, Archbishop Walter Ophamil, was King William II's minister and lies in its crypt."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Palermo Cathedral (revision 1367242108)",
+        "url": "https://en.wikipedia.org/wiki/Palermo_Cathedral?oldid=1367242108"
+      },
+      {
+        "title": "Université de Caen, Mondes normands: Palermo",
+        "url": "https://mondes-normands.caen.fr/angleterre/archeo/italie/pouvoir/025.htm"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale de Palerme",
+      "de": "Kathedrale von Palermo"
+    },
+    "note": "Some sources give 1184 as the founding year; the article and Caen give 1185."
+  },
+  {
+    "id": "glasgow-cathedral-consecrated",
+    "qid": "Q1473348",
+    "cid": "Q1473348-building",
+    "name": "Glasgow Cathedral consecrated",
+    "year": 1136,
+    "date": "1136",
+    "kind": "building",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Glasgow Cathedral",
+      "qid": "Q1473348",
+      "lat": 55.8631,
+      "lon": -4.2346
+    },
+    "people": [
+      "Q216787",
+      "Q430334"
+    ],
+    "themes": [
+      "church",
+      "architecture"
+    ],
+    "facts": [
+      "Its odd hillside site above the Molendinar Burn is probably explained by the saint's grave beneath it.",
+      "Excavations found pieces of this first stone church under the floor of the present one.",
+      "David I attended with his court, having revived the city's bishopric over the tomb of St Mungo."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Glasgow Cathedral (revision 1385678172)",
+        "url": "https://en.wikipedia.org/wiki/Glasgow_Cathedral?oldid=1385678172"
+      },
+      {
+        "title": "Glasgow Life: Glasgow Cathedral - Times Past",
+        "url": "https://www.glasgowlife.org.uk/libraries/family-history/stories-and-blogs-from-the-mitchell/times-past-blogs/glasgow-cathedral-times-past"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale Saint-Mungo de Glasgow",
+      "de": "St. Mungo’s Cathedral"
+    },
+    "note": "This is the first stone cathedral; its replacement was dedicated in 1197."
+  },
+  {
+    "id": "history-kings-britain",
+    "qid": "Q238693",
+    "cid": "Q238693-culture",
+    "name": "Geoffrey of Monmouth's History of the Kings of Britain",
+    "year": 1136,
+    "date": "1136",
+    "circa": true,
+    "slack": 3,
+    "kind": "culture",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Oxford",
+      "qid": "Q34217",
+      "lat": 51.7519,
+      "lon": -1.2578
+    },
+    "people": [
+      "Q188344"
+    ],
+    "themes": [
+      "learning",
+      "art"
+    ],
+    "facts": [
+      "Its author claimed to be translating an ancient book given him by Walter, Archdeacon of Oxford - a claim modern historians dismiss.",
+      "It holds the earliest known version of the story of King Lear and his three daughters.",
+      "This Welsh cleric's 'history' runs from Trojan founders to the Saxons and did much to spread the legend of King Arthur and Merlin."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Historia Regum Britanniae (revision 1387091830)",
+        "url": "https://en.wikipedia.org/wiki/Historia_Regum_Britanniae?oldid=1387091830"
+      },
+      {
+        "title": "Britannica: Historia regum Britanniae",
+        "url": "https://www.britannica.com/topic/Historia-regum-Britanniae"
+      }
+    ],
+    "names": {
+      "fr": "Histoire des rois de Bretagne",
+      "de": "Historia Regum Britanniae"
+    },
+    "note": "Britannica: written between 1135 and 1139; Wikipedia: around 1136. Place is Oxford, where Geoffrey's charters place him."
+  },
+  {
+    "id": "founding-order-santiago",
+    "qid": "Q757097",
+    "cid": "Q757097-founding",
+    "name": "Founding of the Order of Santiago",
+    "year": 1170,
+    "date": "1170",
+    "kind": "founding",
+    "region": "León",
+    "country": "Spain",
+    "realm": "Kingdom of León",
+    "place": {
+      "name": "Cáceres",
+      "qid": "Q15678",
+      "lat": 39.4753,
+      "lon": -6.3724
+    },
+    "people": [
+      "Q316768"
+    ],
+    "themes": [
+      "church",
+      "war"
+    ],
+    "facts": [
+      "Unlike its rivals it let its knights marry, as long as they kept apart during Advent and Lent.",
+      "It took the milder rule of the Augustinian canons rather than the strict Cistercian one of Calatrava and Alcántara.",
+      "Named for St James, it set out to guard pilgrims on the road to Compostela and fight the Moors."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Order of Santiago (revision 1367562627)",
+        "url": "https://en.wikipedia.org/wiki/Order_of_Santiago?oldid=1367562627"
+      },
+      {
+        "title": "Britannica: Order of Santiago",
+        "url": "https://www.britannica.com/topic/Order-of-Santiago"
+      }
+    ],
+    "names": {
+      "fr": "ordre de Santiago",
+      "de": "Santiagoorden"
+    },
+    "note": "Founded at Cáceres in 1170 (Britannica: 1 August 1170) under Ferdinand II of León; the first rule came in 1171 and papal approval in 1175."
+  },
+  {
+    "id": "st-andrews-cathedral-begun",
+    "qid": "Q2361738",
+    "cid": "Q2361738-building",
+    "name": "St Andrews Cathedral begun",
+    "year": 1160,
+    "date": "1160",
+    "circa": true,
+    "slack": 2,
+    "kind": "building",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "St Andrews",
+      "qid": "Q207736",
+      "lat": 56.34,
+      "lon": -2.7877
+    },
+    "people": [],
+    "themes": [
+      "church",
+      "architecture"
+    ],
+    "facts": [
+      "Its west end blew down in a storm and had to be rebuilt.",
+      "Legend says Robert the Bruce rode up its aisle on horseback when it was finally consecrated.",
+      "Now a ruin, it was the largest church ever built in Scotland, the seat of the kingdom's leading bishops."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: St Andrews Cathedral (revision 1384926113)",
+        "url": "https://en.wikipedia.org/wiki/St_Andrews_Cathedral?oldid=1384926113"
+      },
+      {
+        "title": "Historic Environment Scotland: St Andrews Cathedral",
+        "url": "https://www.historicenvironment.scot/visit/all/st-andrews-cathedral/"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale de Saint Andrews",
+      "de": "St Andrews Cathedral"
+    },
+    "note": "Wikipedia and Wikidata give 1158; Historic Environment Scotland says work began 1160-2 under Bishop Arnold. Chose c. 1160, slack 2, which covers both."
+  },
+  {
+    "id": "founding-order-calatrava",
+    "qid": "Q756910",
+    "cid": "Q756910-founding",
+    "name": "Founding of the Order of Calatrava",
+    "year": 1158,
+    "date": "1158",
+    "kind": "founding",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of Castile",
+    "place": {
+      "name": "Calatrava la Vieja",
+      "qid": "Q371063",
+      "lat": 39.0731,
+      "lon": -3.8339
+    },
+    "people": [
+      "Q3099596",
+      "Q315076"
+    ],
+    "themes": [
+      "church",
+      "war"
+    ],
+    "facts": [
+      "Its fortress sat on Castile's southern frontier, guarding the roads to Córdoba and Toledo.",
+      "The Knights Templar had already failed to hold the castle before these volunteers took it on.",
+      "Raymond, Cistercian abbot of Fitero, offered his monks and lay brothers when Sancho III needed defenders."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Order of Calatrava (revision 1381751579)",
+        "url": "https://en.wikipedia.org/wiki/Order_of_Calatrava?oldid=1381751579"
+      },
+      {
+        "title": "Britannica: Order of Calatrava",
+        "url": "https://www.britannica.com/topic/Order-of-Calatrava"
+      }
+    ],
+    "names": {
+      "fr": "ordre de Calatrava",
+      "de": "Orden von Calatrava"
+    },
+    "note": "Britannica: 1158, when Sancho III ceded Calatrava to Raymond of Fitero; papal confirmation 1164."
+  },
+  {
+    "id": "tabula-rogeriana",
+    "qid": "Q1089336",
+    "cid": "Q1089336-culture",
+    "name": "Al-Idrisi completes the Tabula Rogeriana",
+    "year": 1154,
+    "date": "1154",
+    "kind": "culture",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "Kingdom of Sicily",
+    "place": {
+      "name": "Palermo",
+      "qid": "Q2656",
+      "lat": 38.1144,
+      "lon": 13.3561
+    },
+    "people": [
+      "Q173441",
+      "Q193901"
+    ],
+    "themes": [
+      "science",
+      "exploration",
+      "learning"
+    ],
+    "facts": [
+      "Its maker kept only what travellers agreed on, and sent agents abroad to check their reports.",
+      "The Norman king himself sometimes sat in on the interviews with travellers.",
+      "A Muslim geographer at Roger II's court in Palermo compiled this atlas of the known world."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Tabula Rogeriana (revision 1385316434)",
+        "url": "https://en.wikipedia.org/wiki/Tabula_Rogeriana?oldid=1385316434"
+      },
+      {
+        "title": "Medievalists.net: Al-Idrisi and His World Map (1154)",
+        "url": "https://www.medievalists.net/?p=30142"
+      }
+    ],
+    "names": {
+      "fr": "Tabula Rogeriana",
+      "de": "Tabula Rogeriana"
+    },
+    "note": "Commissioned around 1138, finished 1154, weeks before Roger II died."
+  },
+  {
+    "id": "kuzari",
+    "qid": "Q2315123",
+    "cid": "Q2315123-culture",
+    "name": "Judah Halevi's Kuzari",
+    "year": 1140,
+    "date": "1140",
+    "circa": true,
+    "slack": 2,
+    "kind": "culture",
+    "region": "Spain",
+    "country": "Spain",
+    "realm": "Kingdom of Castile",
+    "place": {
+      "name": "Toledo",
+      "qid": "Q5836",
+      "lat": 39.8567,
+      "lon": -4.0244
+    },
+    "people": [
+      "Q299200"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "Written in Arabic, it was soon translated into Hebrew by Judah ibn Tibbon.",
+      "It is a dialogue in which a rabbi instructs the king of the Khazars, who is weighing Judaism against Christianity and Islam.",
+      "Its author, a Spanish Jewish poet and physician, finished it shortly before leaving for the Holy Land."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Kuzari (revision 1387572040)",
+        "url": "https://en.wikipedia.org/wiki/Kuzari?oldid=1387572040"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy: Judah Halevi",
+        "url": "https://plato.stanford.edu/entries/halevi/"
+      }
+    ],
+    "names": {
+      "fr": "Kuzari",
+      "de": "Kuzari"
+    },
+    "note": "Completed in Hebrew year 4900 (1139-40), just before Halevi left Spain in 1140. Place of writing unrecorded: Toledo, where he practised medicine."
+  },
+  {
+    "id": "dormition-cathedral-vladimir",
+    "qid": "Q775487",
+    "cid": "Q775487-building",
+    "name": "Dormition Cathedral, Vladimir begun",
+    "year": 1158,
+    "date": "1158",
+    "kind": "building",
+    "region": "Russia",
+    "country": "Russia",
+    "realm": "Vladimir-Suzdal",
+    "place": {
+      "name": "Vladimir",
+      "qid": "Q2684",
+      "lat": 56.1271,
+      "lon": 40.4092
+    },
+    "people": [
+      "Q315191"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "Its interior was later repainted by the icon painter Andrei Rublev.",
+      "It served as the model for the cathedral of the same name in the Moscow Kremlin.",
+      "Prince Andrew the Pious (Andrey Bogolyubsky) built it in his new capital, for long the largest church in Russia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Dormition Cathedral, Vladimir (revision 1379078465)",
+        "url": "https://en.wikipedia.org/wiki/Dormition_Cathedral,_Vladimir?oldid=1379078465"
+      },
+      {
+        "title": "World Heritage Site: White Monuments of Vladimir and Suzdal",
+        "url": "https://www.worldheritagesite.org/list/id/633"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale de la Dormition",
+      "de": "Mariä-Entschlafens-Kathedrale"
+    },
+    "note": "Built 1158-1160, expanded 1185-1189."
+  },
+  {
+    "id": "second-lateran-council",
+    "qid": "Q243702",
+    "cid": "Q243702-council",
+    "name": "Second Lateran Council",
+    "year": 1139,
+    "date": "1139-04",
+    "kind": "council",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Lateran Palace, Rome",
+      "qid": "Q848394",
+      "lat": 41.8859,
+      "lon": 12.5062
+    },
+    "people": [
+      "Q170386"
+    ],
+    "themes": [
+      "church",
+      "law"
+    ],
+    "facts": [
+      "One of its canons banned the use of crossbows and bows against fellow Christians.",
+      "It excommunicated Roger II of Sicily and banished the reformer Arnold of Brescia from Italy.",
+      "Pope Innocent II called nearly a thousand clerics to Rome to heal the schism left by the antipope Anacletus II."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Second Council of the Lateran (revision 1378396937)",
+        "url": "https://en.wikipedia.org/wiki/Second_Council_of_the_Lateran?oldid=1378396937"
+      },
+      {
+        "title": "Fordham Medieval Sourcebook: Second Lateran Council, 1139",
+        "url": "https://sourcebooks.web.fordham.edu/halsall/basis/lateran2.asp"
+      }
+    ],
+    "names": {
+      "fr": "deuxième concile du Latran",
+      "de": "Zweites Laterankonzil"
+    },
+    "note": "Opened April 1139 (Fordham: 4 April; some say 2 April)."
+  },
+  {
+    "id": "aleppo-earthquake",
+    "qid": "Q733739",
+    "cid": "Q733739-disaster",
+    "name": "Aleppo earthquake",
+    "year": 1138,
+    "date": "1138-10-11",
+    "kind": "disaster",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "Zengid dynasty",
+    "place": {
+      "name": "Aleppo",
+      "qid": "Q41183",
+      "lat": 36.2167,
+      "lon": 37.1667
+    },
+    "people": [],
+    "themes": [
+      "disaster"
+    ],
+    "facts": [
+      "A smaller shock the day before gave warning, and many fled before the main quake.",
+      "The crusader citadel at Harem was worst hit; its castle was destroyed and its church fell in.",
+      "Often listed as one of the deadliest earthquakes in history, it shattered the walls and citadel of a great Syrian city."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: 1138 Aleppo earthquake (revision 1375845620)",
+        "url": "https://en.wikipedia.org/wiki/1138_Aleppo_earthquake?oldid=1375845620"
+      },
+      {
+        "title": "Britannica: Aleppo earthquake of 1138",
+        "url": "https://www.britannica.com/event/Aleppo-earthquake-of-1138"
+      }
+    ],
+    "names": {
+      "fr": "séisme de 1138 à Alep",
+      "de": "Erdbeben von Aleppo 1138"
+    },
+    "note": "The often-quoted toll of 230,000 probably conflates several quakes of 1137-1139."
+  },
+  {
+    "id": "all-saints-flood-1170",
+    "qid": "Q688380",
+    "cid": "Q688380-disaster",
+    "name": "All Saints' Flood in the Netherlands",
+    "year": 1170,
+    "date": "1170-11-01",
+    "kind": "disaster",
+    "region": "Holland",
+    "country": "Netherlands",
+    "realm": "County of Holland",
+    "place": {
+      "name": "Kennemerland",
+      "qid": "Q652480",
+      "lat": 52.45,
+      "lon": 4.65
+    },
+    "people": [],
+    "themes": [
+      "disaster"
+    ],
+    "facts": [
+      "A chronicle claims sea water reached the walls of Utrecht, where a whiting was caught.",
+      "It made the settlement that preceded Rotterdam uninhabitable, and cut off Wieringen and Texel as islands.",
+      "A storm surge on a saint's feast night began turning the freshwater lake Almere into the Zuiderzee."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: All Saints' Flood (1170) (revision 1355299041)",
+        "url": "https://en.wikipedia.org/wiki/All_Saints%27_Flood_(1170)?oldid=1355299041"
+      },
+      {
+        "title": "Tijdschrift voor Historische Geografie (Amsterdam University Press)",
+        "url": "https://www.aup-online.com/content/journals/10.5117/THG2021.2.001.BROG"
+      }
+    ],
+    "names": {
+      "fr": "Inondation de la Toussaint en 1170",
+      "de": "Allerheiligenflut 1170"
+    },
+    "note": "Night of 1-2 November 1170; the Annales Egmundenses are the only source for Kennemerland, used as the place."
+  },
+  {
+    "id": "roman-de-brut",
+    "qid": "Q281852",
+    "cid": "Q281852-culture",
+    "name": "Wace's Roman de Brut",
+    "year": 1155,
+    "date": "1155",
+    "kind": "culture",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Caen",
+      "qid": "Q41185",
+      "lat": 49.1828,
+      "lon": -0.3706
+    },
+    "people": [
+      "Q5382"
+    ],
+    "themes": [
+      "art",
+      "learning"
+    ],
+    "facts": [
+      "Its poet, born on Jersey, presented a copy to Eleanor of Aquitaine.",
+      "It turned Geoffrey of Monmouth's Latin history of Britain into some fifteen thousand lines of Norman-French verse.",
+      "It is the first work to mention King Arthur's Round Table."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Roman de Brut (revision 1383797380)",
+        "url": "https://en.wikipedia.org/wiki/Roman_de_Brut?oldid=1383797380"
+      },
+      {
+        "title": "Britannica: Wace",
+        "url": "https://www.britannica.com/biography/Wace"
+      }
+    ],
+    "names": {
+      "fr": "Roman de Brut"
+    },
+    "note": "Place unrecorded: Caen, where Wace lived and wrote."
+  },
+  {
+    "id": "peace-of-constance",
+    "qid": "Q693411",
+    "cid": "Q693411-treaty",
+    "name": "Peace of Constance",
+    "year": 1183,
+    "date": "1183-06-25",
+    "kind": "treaty",
+    "region": "Holy Roman Empire",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Constance",
+      "qid": "Q3834",
+      "lat": 47.6633,
+      "lon": 9.1753
+    },
+    "people": [
+      "Q79789",
+      "Q150953"
+    ],
+    "themes": [
+      "law",
+      "monarchy"
+    ],
+    "facts": [
+      "It was issued as an imperial privilege, because an emperor could not formally sign a treaty with his own subjects.",
+      "It made permanent the six-year truce agreed at Venice, after the emperor's defeat at Legnano.",
+      "Frederick Barbarossa kept the Lombard cities' fealty but recognised their self-government."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Peace of Constance (revision 1388364500)",
+        "url": "https://en.wikipedia.org/wiki/Peace_of_Constance?oldid=1388364500"
+      },
+      {
+        "title": "Britannica: Lombard League",
+        "url": "https://www.britannica.com/topic/Lombard-League"
+      }
+    ],
+    "names": {
+      "fr": "paix de Constance",
+      "de": "Friede von Konstanz"
+    }
+  },
+  {
+    "id": "charter-ban-kulin",
+    "qid": "Q1261016",
+    "cid": "Q1261016-treaty",
+    "name": "Charter of Ban Kulin",
+    "year": 1189,
+    "date": "1189-08-29",
+    "kind": "treaty",
+    "region": "Bosnia",
+    "country": "Bosnia and Herzegovina",
+    "realm": "Banate of Bosnia",
+    "place": {
+      "name": "Dubrovnik",
+      "qid": "Q1722",
+      "lat": 42.6403,
+      "lon": 18.1083
+    },
+    "people": [
+      "Q389903"
+    ],
+    "themes": [
+      "trade",
+      "law"
+    ],
+    "facts": [
+      "It is written in Latin and an early form of the local Slavic speech, in Bosnian Cyrillic, by a scribe named Radoje.",
+      "A Russian consul later claimed to have saved it, and it was eventually stolen from the archive that held it.",
+      "Bosnia's ruler promised the merchants of Ragusa (Dubrovnik) free movement and trade across his land."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charter of Ban Kulin (revision 1350182442)",
+        "url": "https://en.wikipedia.org/wiki/Charter_of_Ban_Kulin?oldid=1350182442"
+      },
+      {
+        "title": "National Museum of Bosnia and Herzegovina: The charter of Bosnian Ban Kulin",
+        "url": "https://zemaljskimuzej.ba/en/the-charter-of-bosnian-ban-kulin/"
+      }
+    ],
+    "names": {
+      "fr": "Charte de Ban Kulin"
+    },
+    "note": "Place of signing unrecorded: Dubrovnik, the other party."
+  },
+  {
+    "id": "treaty-of-falaise",
+    "qid": "Q3298878",
+    "cid": "Q3298878-treaty",
+    "name": "Treaty of Falaise",
+    "year": 1174,
+    "date": "1174-12",
+    "kind": "treaty",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Falaise",
+      "qid": "Q193306",
+      "lat": 48.8972,
+      "lon": -0.1975
+    },
+    "people": [
+      "Q312594",
+      "Q102140"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "It was later cancelled when Richard the Lionheart, raising money for crusade, sold back the Scots' freedom.",
+      "It handed Edinburgh, Stirling, Berwick and other castles to English garrisons.",
+      "A Scottish king captured at Alnwick had to accept Henry II's overlordship of Scotland in writing."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Falaise (revision 1377148630)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Falaise?oldid=1377148630"
+      },
+      {
+        "title": "The National Archives: Treaty of Falaise (catalogue C3557023)",
+        "url": "https://beta.nationalarchives.gov.uk/catalogue/id/C3557023"
+      }
+    ],
+    "names": {
+      "fr": "traité de Falaise",
+      "de": "Vertrag von Falaise"
+    },
+    "note": "The National Archives copy is dated 8 December 1174 (issued at Valognes); ratified at York in 1175."
+  },
+  {
+    "id": "privilegium-minus",
+    "qid": "Q648060",
+    "cid": "Q648060-other",
+    "name": "Privilegium Minus makes Austria a duchy",
+    "year": 1156,
+    "date": "1156-09-17",
+    "kind": "law",
+    "region": "Austria",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Regensburg",
+      "qid": "Q2978",
+      "lat": 49.0167,
+      "lon": 12.0833
+    },
+    "people": [
+      "Q79789",
+      "Q168647"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "The new duke only had to send troops to wars near his own lands, and attend imperial diets held in Bavaria.",
+      "Unusually, the title could pass through the female line, and a childless duke could name his heir.",
+      "Frederick Barbarossa granted it to Henry Jasomirgott, who gave up Bavaria to Henry the Lion in return."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Privilegium Minus (revision 1322512589)",
+        "url": "https://en.wikipedia.org/wiki/Privilegium_Minus?oldid=1322512589"
+      },
+      {
+        "title": "Austria-Forum (AEIOU): Privilegium minus",
+        "url": "https://austria-forum.org/af/AEIOU/Privilegium_minus/Privilegium_minus_english"
+      }
+    ],
+    "names": {
+      "fr": "Privilegium Minus",
+      "de": "Privilegium Minus"
+    },
+    "note": "Issued at the imperial diet at Regensburg (Austria-Forum)."
+  },
+  {
+    "id": "quantum-praedecessores",
+    "qid": "Q125436",
+    "cid": "Q125436-culture",
+    "name": "Quantum praedecessores calls a new crusade",
+    "year": 1145,
+    "date": "1145-12-01",
+    "kind": "religion",
+    "region": "Papal States",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Vetralla",
+      "qid": "Q180271",
+      "lat": 42.3206,
+      "lon": 12.0569
+    },
+    "people": [
+      "Q167610",
+      "Q134259"
+    ],
+    "themes": [
+      "church",
+      "war"
+    ],
+    "facts": [
+      "It was the first papal bull whose subject was a crusade.",
+      "Addressed to Louis VII of France, it promised remission of sins and protection for crusaders' families and goods.",
+      "Pope Eugenius III issued it after news came that Edessa had fallen."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Quantum praedecessores (revision 1336915458)",
+        "url": "https://en.wikipedia.org/wiki/Quantum_praedecessores?oldid=1336915458"
+      },
+      {
+        "title": "Medievalists.net: The Origin of the Second Crusade",
+        "url": "https://www.medievalists.net/2011/01/the-origin-of-the-second-crusade/"
+      }
+    ],
+    "names": {
+      "fr": "Quantum praedecessores",
+      "de": "Quantum praedecessores"
+    },
+    "note": "Reissued 1 March 1146; some writers confuse the two issues.",
+    "check": {
+      "prop": "P577"
+    }
+  },
+  {
+    "id": "audita-tremendi",
+    "qid": "Q758915",
+    "cid": "Q758915-culture",
+    "name": "Audita tremendi calls a new crusade",
+    "year": 1187,
+    "date": "1187-10-29",
+    "kind": "religion",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Ferrara",
+      "qid": "Q13362",
+      "lat": 44.8353,
+      "lon": 11.6199
+    },
+    "people": [
+      "Q101866"
+    ],
+    "themes": [
+      "church",
+      "war"
+    ],
+    "facts": [
+      "Historians have called it the most emotive crusade bull of all; parts may have been drafted by the previous pope.",
+      "It blamed the disaster on the sins of the crusader states and freed crusaders from interest on their loans.",
+      "A newly elected Pope Gregory VIII issued it after Saladin's victory at Hattin and the loss of the True Cross."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Audita tremendi (revision 1384303893)",
+        "url": "https://en.wikipedia.org/wiki/Audita_tremendi?oldid=1384303893"
+      },
+      {
+        "title": "Penn Press: Medieval Monday: Pope Gregory VIII, the Audita tremendi, and the Third Crusade",
+        "url": "https://pennpress.org/?p=581"
+      }
+    ],
+    "names": {
+      "fr": "Audita tremendi",
+      "de": "Audita tremendi"
+    },
+    "check": {
+      "prop": "P577"
+    },
+    "note": "Read out at the papal court in Ferrara; reissued 30 October and 3 November 1187."
+  },
+  {
+    "id": "synod-of-kells",
+    "qid": "Q2053482",
+    "cid": "Q2053482-council",
+    "name": "Synod of Kells",
+    "year": 1152,
+    "date": "1152-03",
+    "kind": "council",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Gaelic Ireland",
+    "place": {
+      "name": "Kells, County Meath",
+      "qid": "Q917848",
+      "lat": 53.728,
+      "lon": -6.8776
+    },
+    "people": [
+      "Q2619071",
+      "Q2740972"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Its sessions were split between two abbeys, one of them the new Cistercian house of Mellifont.",
+      "Dublin was brought into the Irish church at last, as one of four archbishoprics with Armagh, Cashel and Tuam.",
+      "A papal legate, Cardinal Paparo, handed out the pallia that St Malachy had died trying to obtain."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Synod of Kells (revision 1364647528)",
+        "url": "https://en.wikipedia.org/wiki/Synod_of_Kells?oldid=1364647528"
+      },
+      {
+        "title": "Ireland in History: 6 March 1152 - Synod of Kells",
+        "url": "https://irelandinhistory.blogspot.com/2017/03/6-march-1152-synod-of-kells-ceannas-mor.html"
+      }
+    ],
+    "names": {
+      "fr": "synode de Kells"
+    },
+    "note": "The Kells session ended by 6 March 1152, then reconvened at Mellifont."
+  },
+  {
+    "id": "synod-rath-breasail",
+    "qid": "Q1137846",
+    "cid": "Q1137846-council",
+    "name": "Synod of Ráth Breasail",
+    "year": 1111,
+    "date": "1111",
+    "kind": "council",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Gaelic Ireland",
+    "place": {
+      "name": "near Mountrath, County Laois",
+      "qid": "Q2083030",
+      "lat": 52.9993,
+      "lon": -7.4723
+    },
+    "people": [
+      "Q18671342",
+      "Q1052985"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Nobody is sure where it met: sites in Armagh, Laois, Tipperary and Cork have all been proposed.",
+      "Waterford, a Norse city that had looked to Canterbury, was placed under the Archbishop of Cashel.",
+      "It turned the Irish church from monasteries to bishops, creating the provinces of Armagh and Cashel."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Synod of Ráth Breasail (revision 1368944222)",
+        "url": "https://en.wikipedia.org/wiki/Synod_of_R%C3%A1th_Breasail?oldid=1368944222"
+      },
+      {
+        "title": "Katolsk.no: Chronology of Catholic Dioceses: Ireland",
+        "url": "https://www.katolsk.no/organisasjon/verden/chronology/ireland"
+      }
+    ],
+    "names": {
+      "fr": "synode de Ráth Breasail",
+      "de": "Synode von Rathbreasail"
+    },
+    "note": "Location uncertain; Mountrath is the traditional site."
+  },
+  {
+    "id": "council-london-1102",
+    "qid": "Q3690709",
+    "cid": "Q3690709-council",
+    "name": "Anselm's Council of Westminster",
+    "year": 1102,
+    "date": "1102-09-29",
+    "kind": "council",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Westminster",
+      "qid": "Q189960",
+      "lat": 51.4994,
+      "lon": -0.1336
+    },
+    "people": [
+      "Q43939"
+    ],
+    "themes": [
+      "church",
+      "law",
+      "society"
+    ],
+    "facts": [
+      "It even regulated clerical dress, banning the fashionable pointed shoes of the day.",
+      "It passed a resolution against the slave trade, aimed mostly at selling English people to Ireland.",
+      "The Archbishop of Canterbury, barred from holding councils under William Rufus, used it to ban marriage for priests."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Council of London in 1102 (revision 1335325335)",
+        "url": "https://en.wikipedia.org/wiki/Council_of_London_in_1102?oldid=1335325335"
+      },
+      {
+        "title": "Schaff, History of the Christian Church, vol. V (CCEL)",
+        "url": "https://ccel.org/ccel/schaff/hcc5/hcc5.ii.v.vi.html"
+      }
+    ],
+    "note": "Held at Michaelmas (29 September) 1102."
+  },
+  {
+    "id": "council-of-sens-abelard",
+    "qid": "Q1658219",
+    "cid": "Q1658219-council",
+    "name": "Council of Sens",
+    "year": 1141,
+    "date": "1141-05-25",
+    "circa": true,
+    "slack": 1,
+    "kind": "council",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Sens",
+      "qid": "Q212420",
+      "lat": 48.1975,
+      "lon": 3.2833
+    },
+    "people": [
+      "Q4295",
+      "Q188411",
+      "Q134259"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "It was first called just to show off relics the archbishop had given to his cathedral.",
+      "The accused refused to defend himself and appealed to the pope, who sentenced him to perpetual silence.",
+      "Bernard of Clairvaux used it to condemn the teachings of Peter Abelard, before King Louis VII."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Council of Sens (revision 1276499023)",
+        "url": "https://en.wikipedia.org/wiki/Council_of_Sens?oldid=1276499023"
+      },
+      {
+        "title": "Church History (Cambridge): The Council of Sens Reconsidered",
+        "url": "https://www.cambridge.org/core/journals/church-history/article/council-of-sens-reconsidered-masters-monks-or-judges/1027C7540FBDE088177214EEF430F11B"
+      }
+    ],
+    "names": {
+      "fr": "concile de Sens",
+      "de": "Konzil von Sens"
+    },
+    "note": "Traditionally 2 June 1140 (Wikidata 1140); Constant Mews dates it to Pentecost, 25 May 1141, which Wikipedia follows. Slack 1 covers both."
+  },
+  {
+    "id": "charter-of-liberties",
+    "qid": "Q1067837",
+    "name": "Henry I's Charter of Liberties",
+    "year": 1100,
+    "date": "1100",
+    "kind": "law",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Westminster",
+      "qid": "Q189960",
+      "lat": 51.4994,
+      "lon": -0.1336
+    },
+    "people": [
+      "Q101384"
+    ],
+    "themes": [
+      "law",
+      "monarchy"
+    ],
+    "facts": [
+      "It was issued in Latin, Anglo-Norman and Old English, a sign of English's rising status.",
+      "Later kings ignored it until an Archbishop of Canterbury reminded the barons of it on the road to Magna Carta.",
+      "A new king promised to end his brother William Rufus's abuses: over-taxing barons and milking vacant bishoprics."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charter of Liberties (revision 1357162819)",
+        "url": "https://en.wikipedia.org/wiki/Charter_of_Liberties?oldid=1357162819"
+      },
+      {
+        "title": "Fordham Medieval Sourcebook: Henry I, Coronation Charter, 1100",
+        "url": "https://sourcebooks.web.fordham.edu/source/hcoronation.asp"
+      }
+    ],
+    "note": "Issued at Henry I's coronation at Westminster, August 1100. Hand-added."
+  },
+  {
+    "id": "assize-of-clarendon",
+    "qid": "Q3625646",
+    "name": "Assize of Clarendon",
+    "year": 1166,
+    "date": "1166-02",
+    "kind": "law",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Clarendon Palace, Wiltshire",
+      "qid": "Q404530",
+      "lat": 51.0717,
+      "lon": -1.7303
+    },
+    "people": [
+      "Q102140"
+    ],
+    "themes": [
+      "law",
+      "monarchy"
+    ],
+    "facts": [
+      "It was proclaimed at a royal hunting lodge in Wiltshire.",
+      "Trial by combat, one of the old methods it began to displace, was not formally abolished until the age of steam.",
+      "Henry II's act set up assize courts and juries of local men to present suspected criminals, a root of trial by jury."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Assize of Clarendon (revision 1303235581)",
+        "url": "https://en.wikipedia.org/wiki/Assize_of_Clarendon?oldid=1303235581"
+      },
+      {
+        "title": "Britannica: Assize of Clarendon",
+        "url": "https://www.britannica.com/event/Assize-of-Clarendon"
+      }
+    ],
+    "note": "Great council at Clarendon, February 1166 (Cambridge, English Judiciary). Hand-added."
+  },
+  {
+    "id": "treaty-of-windsor-1175",
+    "qid": "Q1653852",
+    "name": "Treaty of Windsor between Henry II and the High King of Ireland",
+    "year": 1175,
+    "date": "1175-10-06",
+    "kind": "treaty",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Windsor, Berkshire",
+      "qid": "Q464955",
+      "lat": 51.4817,
+      "lon": -0.6136
+    },
+    "people": [
+      "Q102140",
+      "Q1660081"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "Tribute was to be paid in cow hides: one for every ten cattle.",
+      "The two sides read it differently - one saw a vassal, the other a restored high king paying a light tribute.",
+      "Rory O'Connor kept Ireland outside Leinster, Dublin and Waterford, as long as he paid tribute to Henry II."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Windsor (1175) (revision 1291638874)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Windsor_(1175)?oldid=1291638874"
+      },
+      {
+        "title": "Encyclopedia.com: Windsor, treaty of",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/windsor-treaty"
+      }
+    ],
+    "note": "The text dates it to the octave of Michaelmas (6 October) 1175. Hand-added.",
+    "check": {
+      "skip": "Wikidata item has no date"
+    }
+  },
+  {
+    "id": "founding-fontevraud-abbey",
+    "qid": "Q283254",
+    "name": "Founding of Fontevraud Abbey",
+    "year": 1101,
+    "date": "1101",
+    "circa": true,
+    "slack": 2,
+    "kind": "founding",
+    "region": "Anjou",
+    "country": "France",
+    "realm": "County of Anjou",
+    "place": {
+      "name": "Fontevraud-l'Abbaye",
+      "qid": "Q632276",
+      "lat": 47.1817,
+      "lon": 0.0517
+    },
+    "people": [
+      "Q1346861"
+    ],
+    "themes": [
+      "church",
+      "society"
+    ],
+    "facts": [
+      "Much later it served as a prison for more than a century and a half.",
+      "Its double monasteries of men and women were all ruled by an abbess.",
+      "The wandering preacher Robert of Arbrissel founded it; Henry II, Eleanor of Aquitaine and Richard the Lionheart lie buried there."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Fontevraud Abbey (revision 1379558092)",
+        "url": "https://en.wikipedia.org/wiki/Fontevraud_Abbey?oldid=1379558092"
+      },
+      {
+        "title": "Encyclopedia.com: Fontevrault, Convent of",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/fontevrault-convent"
+      }
+    ],
+    "note": "Britannica gives 1099 or 1101; Encyclopedia.com 'probably 1101'. Hand-added."
+  },
+  {
+    "id": "saint-denis-choir-consecrated",
+    "qid": "Q184407",
+    "name": "Suger's choir at Saint-Denis consecrated",
+    "year": 1144,
+    "date": "1144-06-11",
+    "kind": "building",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Basilica of Saint-Denis",
+      "qid": "Q184407",
+      "lat": 48.9356,
+      "lon": 2.3597
+    },
+    "people": [
+      "Q137934",
+      "Q134259"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "The abbey kept the French coronation regalia, and kings rode to war under its saint's banner, the oriflamme.",
+      "Its abbot, a minister to two kings, rebuilt the old church because it could not cope with the crowds of pilgrims.",
+      "Abbot Suger's new choir is widely seen as the first building to use all the elements of Gothic architecture."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Basilica of Saint-Denis (revision 1379759065)",
+        "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Denis?oldid=1379759065"
+      },
+      {
+        "title": "Fordham Medieval Sourcebook: Abbot Suger on the abbey church of St.-Denis",
+        "url": "https://sourcebooks.web.fordham.edu/source/sugar.asp"
+      }
+    ],
+    "check": {
+      "skip": "the item is the basilica; its Wikidata date is the abbey's founding"
+    },
+    "note": "Dedicated 11 June 1144 (Hérodote; Fordham). Hand-added."
+  },
+  {
+    "id": "canterbury-choir-fire-1174",
+    "qid": "Q29265",
+    "name": "Fire destroys Canterbury Cathedral's choir",
+    "year": 1174,
+    "date": "1174-09-05",
+    "kind": "disaster",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Canterbury Cathedral",
+      "qid": "Q29265",
+      "lat": 51.2798,
+      "lon": 1.0828
+    },
+    "people": [
+      "Q2544172"
+    ],
+    "themes": [
+      "disaster",
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "A monk named Gervase recorded the blaze and the rebuilding year by year.",
+      "Its French master mason was injured falling from the scaffolding and replaced by an English assistant.",
+      "William of Sens rebuilt the choir in the new Gothic style, in stone from Caen, to receive pilgrims to Becket's shrine."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Canterbury Cathedral (revision 1385306423)",
+        "url": "https://en.wikipedia.org/wiki/Canterbury_Cathedral?oldid=1385306423"
+      },
+      {
+        "title": "University of Kentucky: Canterbury Cathedral - The Fire of 1174 and Reconstruction",
+        "url": "https://omeka.as.uky.edu/exhibits/show/canterburyfire"
+      }
+    ],
+    "check": {
+      "skip": "the item is the cathedral; Wikidata has no date for the fire"
+    },
+    "note": "5 September 1174 per Gervase. Hand-added."
+  },
+  {
+    "id": "assize-of-arms-1181",
+    "qid": "Q742754",
+    "name": "Assize of Arms",
+    "year": 1181,
+    "date": "1181",
+    "kind": "law",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Westminster",
+      "qid": "Q189960",
+      "lat": 51.4994,
+      "lon": -0.1336
+    },
+    "people": [
+      "Q102140"
+    ],
+    "themes": [
+      "law",
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "It barred English Jews from owning chainmail and banned exports of arms, ships and timber.",
+      "It set out exactly which weapons and armour each man must keep, by rank and wealth.",
+      "Henry II revived the old Anglo-Saxon fyrd by obliging every freeman to own arms for the king's service."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Assize of Arms of 1181 (revision 1377824284)",
+        "url": "https://en.wikipedia.org/wiki/Assize_of_Arms_of_1181?oldid=1377824284"
+      },
+      {
+        "title": "Constitution Society: The Assize of Arms (1181)",
+        "url": "https://constitution.org/1-History/sech/sech_034.htm"
+      }
+    ],
+    "note": "Place of issue unrecorded; Westminster used as the seat of government. Hand-added."
+  },
+  {
+    "id": "becket-canonised",
+    "qid": "Q192236",
+    "name": "Thomas Becket canonised",
+    "year": 1173,
+    "date": "1173-02-21",
+    "kind": "religion",
+    "region": "Papal States",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Segni",
+      "qid": "Q243458",
+      "lat": 41.6906,
+      "lon": 13.0225
+    },
+    "people": [
+      "Q192236",
+      "Q160116"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "The same year, his sister was made abbess of Barking in reparation.",
+      "It came barely two years after his killing, at a small hill town where the pope was living.",
+      "Pope Alexander III declared the murdered Archbishop of Canterbury a saint."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Thomas Becket (revision 1387778462)",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Becket?oldid=1387778462"
+      },
+      {
+        "title": "The Pilgrims' Way: Thomas Becket canonisation anniversary",
+        "url": "https://www.thepilgrimsway.co.uk/2023/02/thomas-becket-canonisation-anniversary/"
+      }
+    ],
+    "group": "Q192236",
+    "check": {
+      "skip": "the item is the person; Wikidata has no canonisation date"
+    },
+    "note": "St Peter's Church, Segni, 21 February 1173. Hand-added."
+  }
+]

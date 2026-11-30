@@ -1,0 +1,289 @@
+[
+ {
+  "id": "mondino-anathomia",
+  "qid": "Q1247917",
+  "name": "Mondino de Luzzi writes his Anathomia",
+  "year": 1316,
+  "date": "1316",
+  "kind": "treatise",
+  "region": "Bologna",
+  "country": "Italy",
+  "realm": "Commune of Bologna",
+  "place": {
+   "name": "Bologna",
+   "qid": "Q1891",
+   "lat": 44.4939,
+   "lon": 11.3428
+  },
+  "people": [
+   "Q1247917"
+  ],
+  "themes": [
+   "science",
+   "learning"
+  ],
+  "facts": [
+   "It suggests closing a wounded gut by letting large ants bite its edges, then cutting off their heads.",
+   "It repeats Galen's error of a 'miraculous network' of vessels under the human brain, which only hoofed animals have.",
+   "For three centuries the statutes of many medical schools made lecturers use it as their textbook.",
+   "A Bologna professor who had revived the public dissection of human corpses wrote it as a dissection manual."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mondino de Luzzi (revision 1385563086)",
+    "url": "https://en.wikipedia.org/wiki/Mondino_de_Luzzi?oldid=1385563086"
+   },
+   {
+    "title": "Britannica: Mondino de' Luzzi",
+    "url": "https://britannica.com/biography/Mondino-de-Luzzi"
+   },
+   {
+    "title": "University of Bologna: Mondino de' Liuzzi",
+    "url": "https://www.unibo.it/en/university/who-we-are/our-history/famous-people-and-students/mondino-de-liuzzi"
+   }
+  ],
+  "check": {
+   "skip": "the book has no item; qid is the author"
+  }
+ },
+ {
+  "id": "milemete-cannon",
+  "qid": "Q81103",
+  "cid": "Q81103-invention",
+  "name": "A cannon is drawn in a book for the young Edward III",
+  "year": 1326,
+  "date": "1326",
+  "slack": 1,
+  "kind": "invention",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "London",
+   "qid": "Q84",
+   "lat": 51.5072,
+   "lon": -0.1275
+  },
+  "people": [
+   "Q2546904",
+   "Q130005"
+  ],
+  "themes": [
+   "war",
+   "science"
+  ],
+  "facts": [
+   "The book is a treatise on kingship, commissioned by Queen Isabella of France from a scholar in his early twenties.",
+   "Another page shows knights flying a kite laden with a firebomb over a city wall.",
+   "Its text never mentions guns, and some doubt the artist drew a real weapon.",
+   "In the margin a soldier fires a vase-shaped gun at a fortification - probably the first picture of a firearm in Europe."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Walter de Milemete (revision 1371072353)",
+    "url": "https://en.wikipedia.org/wiki/Walter_de_Milemete?oldid=1371072353"
+   },
+   {
+    "title": "Oxford Cabinet of Curiosities: Firearms: the earliest European image, 1326-7",
+    "url": "https://www.cabinet.ox.ac.uk/node/7215"
+   },
+   {
+    "title": "Bodleian: Christ Church MS. 92 (Walter of Milemete)",
+    "url": "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_3966"
+   }
+  ],
+  "note": "Manuscript dated London, 1326-7 (Bodleian catalogue), now Christ Church, Oxford MS 92. qid is the cannon item from gaps.csv (P575 1326)."
+ },
+ {
+  "id": "wallingford-clock",
+  "qid": "Q2066873",
+  "name": "Richard of Wallingford designs the St Albans astronomical clock",
+  "year": 1327,
+  "end": "1336",
+  "span": true,
+  "kind": "invention",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "St Albans Abbey",
+   "qid": "Q334377",
+   "lat": 51.7503,
+   "lon": -0.3425
+  },
+  "people": [
+   "Q2066873"
+  ],
+  "themes": [
+   "science",
+   "church"
+  ],
+  "facts": [
+   "It was apparently destroyed when Henry VIII dissolved the monastery that housed it.",
+   "William of Walsham finished building it long after its designer had died.",
+   "It gave mean time in equal and unequal hours, true solar time, and the phases of the moon.",
+   "An abbot who was also an Oxford-trained astronomer set out its design in his Tractatus Horologii Astronomici."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Richard of Wallingford (revision 1385563263)",
+    "url": "https://en.wikipedia.org/wiki/Richard_of_Wallingford?oldid=1385563263"
+   },
+   {
+    "title": "Oxford Cabinet of Curiosities: Richard of Wallingford's Astronomical Clock",
+    "url": "https://www.cabinet.ox.ac.uk/node/7893"
+   },
+   {
+    "title": "Linda Hall Library: Scientist of the Day - Richard of Wallingford",
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/richard-of-wallingford/"
+   }
+  ],
+  "check": {
+   "skip": "the clock has no item; qid is the designer"
+  },
+  "note": "Span = Richard's abbacy (elected 1327, the Tractatus' date, to his death in 1336), when he designed it; completed c. 1356 by William of Walsham."
+ },
+ {
+  "id": "bradwardine-proportions",
+  "qid": "Q461116",
+  "name": "Thomas Bradwardine's treatise on the ratios of speeds",
+  "year": 1328,
+  "date": "1328",
+  "kind": "treatise",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Merton College, Oxford",
+   "qid": "Q82513",
+   "lat": 51.7509,
+   "lon": -1.2522
+  },
+  "people": [
+   "Q461116"
+  ],
+  "themes": [
+   "science",
+   "learning"
+  ],
+  "facts": [
+   "Chaucer ranked its author alongside Augustine and Boethius.",
+   "It extended Eudoxus' theory of proportions, anticipating the idea of exponential growth.",
+   "Its rule for how speed depends on force and resistance was quickly accepted and spread to Paris and Italy.",
+   "Its author was one of the Oxford Calculators, Merton dons who applied mathematics to motion."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Thomas Bradwardine (revision 1385562629)",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Bradwardine?oldid=1385562629"
+   },
+   {
+    "title": "MacTutor: Thomas Bradwardine",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bradwardine/"
+   },
+   {
+    "title": "Encyclopedia.com: Bradwardine, Thomas",
+    "url": "https://www.encyclopedia.com/people/science-and-technology/mathematics-biographies/thomas-bradwardine"
+   }
+  ],
+  "check": {
+   "skip": "the treatise has no item; qid is the author"
+  }
+ },
+ {
+  "id": "dondi-astrarium",
+  "qid": "Q2868533",
+  "name": "Giovanni de' Dondi builds his Astrarium",
+  "year": 1348,
+  "end": "1364",
+  "span": true,
+  "kind": "invention",
+  "region": "Padua",
+  "country": "Italy",
+  "realm": "Lordship of Padua",
+  "place": {
+   "name": "Padua",
+   "qid": "Q617",
+   "lat": 45.4064,
+   "lon": 11.8778
+  },
+  "people": [
+   "Q1296705"
+  ],
+  "themes": [
+   "science"
+  ],
+  "facts": [
+   "Its maker took the idea from the Theorica planetarum of Campanus of Novara.",
+   "His father, a doctor, had built a great astronomical clock in the tower of the Palazzo Capitaniato.",
+   "Gian Galeazzo Visconti installed it in the library of his castle at Pavia; what became of it is unknown.",
+   "This clockwork showed the motions of the Sun, Moon and planets along with the religious and civil calendars."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Giovanni Dondi dall'Orologio (revision 1385846602)",
+    "url": "https://en.wikipedia.org/wiki/Giovanni_Dondi_dall'Orologio?oldid=1385846602"
+   },
+   {
+    "title": "Oxford Cabinet of Curiosities: Giovanni Dondi's Astrarium, 1364",
+    "url": "https://www.cabinet.ox.ac.uk/giovanni-dondis-astrarium-1364-0"
+   },
+   {
+    "title": "Linda Hall Library: Scientist of the Day - Giovanni Dondi",
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/giovanni-dondi/"
+   }
+  ],
+  "note": "Begun 1348, finished 1364 after sixteen years' work: span.",
+  "check": {
+   "skip": "Wikidata item has no date; built 1348-1364 per Dondi's own account"
+  }
+ },
+ {
+  "id": "salisbury-cathedral-clock",
+  "qid": "Q7404840",
+  "name": "Salisbury Cathedral clock",
+  "year": 1386,
+  "date": "1386",
+  "circa": true,
+  "slack": 3,
+  "kind": "invention",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Salisbury Cathedral",
+   "qid": "Q390150",
+   "lat": 51.0651,
+   "lon": -1.7975
+  },
+  "people": [],
+  "themes": [
+   "science",
+   "church"
+  ],
+  "facts": [
+   "It has no dial: its job was to strike a bell, perhaps for the daily Masses.",
+   "Its iron frame is held together with wedged tenons, as nuts and bolts had not yet been invented.",
+   "It lay forgotten in a tower until an enthusiast rediscovered it, and was set going again after a restoration.",
+   "Guinness lists this English cathedral's verge-and-foliot machine as the oldest working clock in the world."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Salisbury Cathedral clock (revision 1367712858)",
+    "url": "https://en.wikipedia.org/wiki/Salisbury_Cathedral_clock?oldid=1367712858"
+   },
+   {
+    "title": "Guinness World Records: Oldest clock",
+    "url": "https://www.guinnessworldrecords.com/world-records/oldest-clock"
+   },
+   {
+    "title": "Linda Hall Library: Scientist of the Day - Salisbury Cathedral Clock",
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/salisbury-cathedral-clock/"
+   }
+  ],
+  "note": "Dated from a deed of 1386 mentioning the clock's bell-tower (T.R. Robinson); some think the surviving clock is later.",
+  "check": {
+   "skip": "Wikidata item has no date; c. 1386 from the bell-tower deed"
+  }
+ }
+]

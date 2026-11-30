@@ -1,0 +1,1766 @@
+[
+  {
+    "id": "death-charlemagne",
+    "qid": "Q3044",
+    "cid": "Q3044-death",
+    "name": "Death of Charlemagne",
+    "year": 814,
+    "date": "0814-01-28",
+    "kind": "death",
+    "region": "Francia",
+    "country": "Germany",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Aachen",
+      "qid": "Q1017",
+      "lat": 50.7762,
+      "lon": 6.0838
+    },
+    "people": [
+      "Q3044"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He fell ill in the autumn and spent his last months praying, fasting and studying the gospels.",
+      "Pleurisy kept him in bed for a week before he died one winter morning.",
+      "He was buried the same day in the chapel of his favourite palace, his imperial capital.",
+      "His only surviving son, Louis the Pious, arrived a month later to take over the empire."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charlemagne (revision 1386337766)",
+        "url": "https://en.wikipedia.org/wiki/Charlemagne?oldid=1386337766"
+      },
+      {
+        "title": "Britannica: Charlemagne (facts)",
+        "url": "https://www.britannica.com/facts/Charlemagne"
+      }
+    ],
+    "names": {
+      "fr": "Charlemagne",
+      "de": "Karl der Große"
+    },
+    "note": "fr label is Wikidata's mul label (no fr label set)."
+  },
+  {
+    "id": "death-charles-the-bald",
+    "qid": "Q71231",
+    "cid": "Q71231-death",
+    "name": "Death of Charles the Bald",
+    "year": 877,
+    "date": "0877-10-06",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Avrieux",
+      "qid": "Q731486",
+      "lat": 45.2153,
+      "lon": 6.7208
+    },
+    "people": [
+      "Q71231"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Pope John VIII, menaced by the Saracens, had begged him to come to Italy's defence.",
+      "Ill and abandoned by his own nobles, he died crossing an Alpine pass on his way home to Gaul.",
+      "The stench of his body forced his bearers to bury him hastily at Nantua; he was later moved to Saint-Denis.",
+      "Grandson of Charlemagne, he had been king of West Francia since the Treaty of Verdun and emperor for under two years."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charles the Bald (revision 1387602322)",
+        "url": "https://en.wikipedia.org/wiki/Charles_the_Bald?oldid=1387602322"
+      },
+      {
+        "title": "EBSCO Research Starters: Charles the Bald",
+        "url": "https://ebsco.com/research-starters/biography/charles-bald"
+      }
+    ],
+    "names": {
+      "fr": "Charles II le Chauve",
+      "de": "Karl der Kahle"
+    },
+    "note": "Wikipedia says he died at Brides-les-Bains near the Mont Cenis pass; Wikidata and other sources say Avrieux, used here."
+  },
+  {
+    "id": "birth-charles-the-bald",
+    "qid": "Q71231",
+    "cid": "Q71231-birth",
+    "name": "Birth of Charles the Bald",
+    "year": 823,
+    "date": "0823-06-13",
+    "kind": "birth",
+    "region": "Francia",
+    "country": "Germany",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Frankfurt",
+      "qid": "Q1794",
+      "lat": 50.1106,
+      "lon": 8.6822
+    },
+    "people": [
+      "Q71231"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His elder brothers were already adults with sub-kingdoms of their own when he was born.",
+      "His mother was Judith, the second wife of Emperor Louis the Pious.",
+      "His father's efforts to carve out a kingdom for him set off rebellions by his half-brothers.",
+      "He would become the first king of West Francia, the kingdom that grew into France."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charles the Bald (revision 1387602322)",
+        "url": "https://en.wikipedia.org/wiki/Charles_the_Bald?oldid=1387602322"
+      },
+      {
+        "title": "EBSCO Research Starters: Charles the Bald",
+        "url": "https://ebsco.com/research-starters/biography/charles-bald"
+      }
+    ],
+    "names": {
+      "fr": "Charles II le Chauve",
+      "de": "Karl der Kahle"
+    }
+  },
+  {
+    "id": "death-ecgberht",
+    "qid": "Q154934",
+    "cid": "Q154934-death",
+    "name": "Death of Ecgberht of Wessex",
+    "year": 839,
+    "date": "0839",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q154934"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "As a young man he had been driven into exile at Charlemagne's court by Offa of Mercia.",
+      "Shortly before his death he was arranging safe passage for a pilgrimage with the Frankish king Louis the Pious.",
+      "His will left land only to male members of his family, so estates would not pass out of the royal house by marriage.",
+      "The Anglo-Saxon Chronicle called him a bretwalda; his descendants ruled Wessex and then England almost continuously."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ecgberht, King of Wessex (revision 1382986039)",
+        "url": "https://en.wikipedia.org/wiki/Ecgberht%2C_King_of_Wessex?oldid=1382986039"
+      },
+      {
+        "title": "Britain Express: Egbert of Wessex",
+        "url": "https://www.britainexpress.com/History/Egbert-of-Wessex.htm"
+      }
+    ],
+    "names": {
+      "fr": "Ecgberht",
+      "de": "Egbert von Wessex"
+    },
+    "note": "Place of death unrecorded; Winchester is his burial place and the West Saxon royal centre."
+  },
+  {
+    "id": "death-lothair-i",
+    "qid": "Q150735",
+    "cid": "Q150735-death",
+    "name": "Death of Emperor Lothair I",
+    "year": 855,
+    "date": "0855-09-29",
+    "kind": "death",
+    "region": "Lotharingia",
+    "country": "Germany",
+    "realm": "Middle Francia",
+    "place": {
+      "name": "Prüm Abbey",
+      "qid": "Q334114",
+      "lat": 50.2064,
+      "lon": 6.4258
+    },
+    "people": [
+      "Q150735"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "Despairing of recovery from a serious illness, he renounced his throne.",
+      "He divided his lands among his three sons, giving the eldest Italy and the imperial title.",
+      "He entered a monastery in the Eifel hills and died there six days later; his remains were found there long after.",
+      "The eldest son of Louis the Pious, he had fought his brothers for the whole Carolingian Empire."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Lothair I (revision 1382649061)",
+        "url": "https://en.wikipedia.org/wiki/Lothair_I?oldid=1382649061"
+      },
+      {
+        "title": "Britannica: Lothar I",
+        "url": "https://www.britannica.com/biography/Lothar-I"
+      }
+    ],
+    "names": {
+      "fr": "Lothaire Ier",
+      "de": "Lothar I."
+    }
+  },
+  {
+    "id": "death-aethelwulf",
+    "qid": "Q272326",
+    "cid": "Q272326-death",
+    "name": "Death of Æthelwulf",
+    "year": 858,
+    "date": "0858-01-13",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "Steyning",
+      "qid": "Q610998",
+      "lat": 50.8868,
+      "lon": -0.3279
+    },
+    "people": [
+      "Q272326"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "On his way home from a pilgrimage to Rome he married Judith, the young daughter of Charles the Bald.",
+      "His eldest surviving son Æthelbald rebelled and kept the western half of the kingdom.",
+      "He was first buried at Steyning in Sussex, but his body was later moved to Winchester, probably by Alfred.",
+      "Scandalously, his son Æthelbald then married his widow, Judith."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Æthelwulf, King of Wessex (revision 1386784094)",
+        "url": "https://en.wikipedia.org/wiki/%C3%86thelwulf%2C_King_of_Wessex?oldid=1386784094"
+      },
+      {
+        "title": "Britain Express: Aethelwulf (Ethelwulf)",
+        "url": "https://www.britainexpress.com/History/articles.htm?article=24"
+      }
+    ],
+    "names": {
+      "fr": "Æthelwulf",
+      "de": "Æthelwulf"
+    },
+    "note": "Place of death unrecorded; Steyning is his first burial place (Annals of St Neots)."
+  },
+  {
+    "id": "birth-alfred-the-great",
+    "qid": "Q83476",
+    "cid": "Q83476-birth",
+    "name": "Birth of Alfred the Great",
+    "year": 849,
+    "date": "0849",
+    "circa": true,
+    "slack": 2,
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "Wantage",
+      "qid": "Q953957",
+      "lat": 51.589,
+      "lon": -1.427
+    },
+    "people": [
+      "Q83476"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His biographer Asser says he was born at a royal estate in Berkshire, named for a wood where box trees grew.",
+      "He was the youngest of six children of King Æthelwulf and Osburh.",
+      "Three of his elder brothers reigned in turn before him.",
+      "He would defend Wessex against the Vikings and be the only English king called 'the Great'."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alfred the Great (revision 1379500950)",
+        "url": "https://en.wikipedia.org/wiki/Alfred_the_Great?oldid=1379500950"
+      },
+      {
+        "title": "The Royal Family: Alfred 'The Great' (r. 871-899)",
+        "url": "https://www.royal.uk/alfred-great-r-871-899"
+      }
+    ],
+    "names": {
+      "fr": "Alfred le Grand",
+      "de": "Alfred der Große"
+    },
+    "note": "Asser gives 849; some historians allow 847/848."
+  },
+  {
+    "id": "death-stephen-vi",
+    "qid": "Q238947",
+    "cid": "Q238947-death",
+    "name": "Death of Pope Stephen VI",
+    "year": 897,
+    "date": "0897-08",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q238947"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Pope Formosus had made him bishop of Anagni, possibly against his will.",
+      "He had his predecessor's rotting corpse dug up, propped on a throne and put on trial.",
+      "The scandal caused a tumult in Rome; he was thrown in prison and strangled.",
+      "The trial he staged is known as the Cadaver Synod."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Stephen VI (revision 1370760071)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Stephen_VI?oldid=1370760071"
+      },
+      {
+        "title": "Britannica: Stephen VI",
+        "url": "https://www.britannica.com/print/article/565449"
+      }
+    ],
+    "names": {
+      "fr": "Étienne VI",
+      "de": "Stephan VI."
+    },
+    "note": "Britannica gives July or August 897."
+  },
+  {
+    "id": "death-alcuin",
+    "qid": "Q154332",
+    "cid": "Q154332-death",
+    "name": "Death of Alcuin",
+    "year": 804,
+    "date": "0804-05-19",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Tours",
+      "qid": "Q288",
+      "lat": 47.3928,
+      "lon": 0.6883
+    },
+    "people": [
+      "Q154332"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "He came from York, where he had run the cathedral school.",
+      "He taught Charlemagne himself, and his sons, at the palace school in Aachen.",
+      "As abbot of Marmoutier he worked on perfecting the Carolingian minuscule script.",
+      "He was a leading scholar of the Carolingian Renaissance at Charlemagne's court."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alcuin (revision 1386533209)",
+        "url": "https://en.wikipedia.org/wiki/Alcuin?oldid=1386533209"
+      },
+      {
+        "title": "Britannica: Alcuin",
+        "url": "https://www.britannica.com/biography/Alcuin"
+      }
+    ],
+    "names": {
+      "fr": "Alcuin",
+      "de": "Alkuin"
+    }
+  },
+  {
+    "id": "death-louis-the-stammerer",
+    "qid": "Q182840",
+    "cid": "Q182840-death",
+    "name": "Death of Louis the Stammerer",
+    "year": 879,
+    "date": "0879-04-10",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Compiègne",
+      "qid": "Q180871",
+      "lat": 49.4142,
+      "lon": 2.8222
+    },
+    "people": [
+      "Q182840"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "A chronicler said he was called this because he was 'somewhat impeded and slow in speech'.",
+      "He was physically weak and outlived his father by only a year and a half.",
+      "His realms were divided between his sons Louis and Carloman.",
+      "His last child, the future Charles the Simple, was born after his death."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis the Stammerer (revision 1387603485)",
+        "url": "https://en.wikipedia.org/wiki/Louis_the_Stammerer?oldid=1387603485"
+      },
+      {
+        "title": "Britannica: Louis II (king of France)",
+        "url": "https://britannica.com/biography/Louis-II-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Louis II le Bègue",
+      "de": "Ludwig II."
+    }
+  },
+  {
+    "id": "coronation-louis-the-stammerer",
+    "qid": "Q182840",
+    "cid": "Q182840-accession-Q29168087",
+    "name": "Louis the Stammerer is crowned King of West Francia",
+    "year": 877,
+    "date": "0877-10-08",
+    "kind": "accession",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Compiègne",
+      "qid": "Q180871",
+      "lat": 49.4142,
+      "lon": 2.8222
+    },
+    "people": [
+      "Q182840"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His father Charles the Bald had died crossing the Alps two days earlier.",
+      "He took all of West Francia, with Provence, but not Italy, so he did not become emperor.",
+      "Archbishop Hincmar of Reims crowned him; the pope crowned him a second time at Troyes the following year.",
+      "He had already ruled Aquitaine, succeeding his younger brother Charles the Child."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis the Stammerer (revision 1387603485)",
+        "url": "https://en.wikipedia.org/wiki/Louis_the_Stammerer?oldid=1387603485"
+      },
+      {
+        "title": "Britannica: Louis II (king of France)",
+        "url": "https://britannica.com/biography/Louis-II-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Louis II le Bègue",
+      "de": "Ludwig II."
+    },
+    "note": "Wikipedia: crowned at Compiègne on 8 October 877 (worklist date 6 Oct is his father's death). Britannica says elected in December 877."
+  },
+  {
+    "id": "death-arnulf-of-carinthia",
+    "qid": "Q154936",
+    "cid": "Q154936-death",
+    "name": "Death of Arnulf of Carinthia",
+    "year": 899,
+    "date": "0899-12-08",
+    "kind": "death",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "East Francia",
+    "place": {
+      "name": "Regensburg",
+      "qid": "Q2978",
+      "lat": 49.0167,
+      "lon": 12.0833
+    },
+    "people": [
+      "Q154936"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had overthrown his uncle, Emperor Charles the Fat, to take the East Frankish crown.",
+      "Suffering the after-effects of a stroke, he was also plagued by lice on his eyelid.",
+      "He is entombed in St Emmeram's Basilica, now part of the Thurn und Taxis palace.",
+      "His young son Louis the Child, the last of the East Frankish Carolingians, succeeded him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Arnulf of Carinthia (revision 1373935471)",
+        "url": "https://en.wikipedia.org/wiki/Arnulf_of_Carinthia?oldid=1373935471"
+      },
+      {
+        "title": "Britannica: Arnulf (facts)",
+        "url": "https://www.britannica.com/facts/Arnulf-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Arnulf de Carinthie",
+      "de": "Arnulf von Kärnten"
+    }
+  },
+  {
+    "id": "death-nicholas-i",
+    "qid": "Q170503",
+    "cid": "Q170503-death",
+    "name": "Death of Pope Nicholas the Great",
+    "year": 867,
+    "date": "0867-11-13",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q170503"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He refused King Lothair II's request to annul his marriage, even when Carolingian troops besieged Rome.",
+      "He decreed that a rooster be placed on every church, a reminder of Peter's denial of Christ.",
+      "His quarrel with Patriarch Photius led the Greeks to excommunicate him.",
+      "He is the last of the three popes the Vatican lists with the title 'the Great'."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Nicholas I (revision 1373024867)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Nicholas_I?oldid=1373024867"
+      },
+      {
+        "title": "Britannica: Saint Nicholas I",
+        "url": "https://www.britannica.com/biography/Saint-Nicholas-I"
+      }
+    ],
+    "names": {
+      "fr": "Nicolas Ier",
+      "de": "Nikolaus I."
+    }
+  },
+  {
+    "id": "death-aethelbald-wessex",
+    "qid": "Q272157",
+    "cid": "Q272157-death",
+    "name": "Death of Æthelbald of Wessex",
+    "year": 860,
+    "date": "0860",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "Sherborne",
+      "qid": "Q586895",
+      "lat": 50.9491,
+      "lon": -2.5183
+    },
+    "people": [
+      "Q272157"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had fought beside his father against the Vikings at the Battle of Aclea.",
+      "He refused to give the throne back when his father returned from a pilgrimage to Rome.",
+      "Asser called his reign 'two and a half lawless years' and denounced his marriage to his stepmother Judith.",
+      "His brother Æthelberht took over both Wessex and Kent after him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Æthelbald, King of Wessex (revision 1342790561)",
+        "url": "https://en.wikipedia.org/wiki/%C3%86thelbald%2C_King_of_Wessex?oldid=1342790561"
+      },
+      {
+        "title": "Britain Express: Aethelbald of Wessex",
+        "url": "https://britainexpress.com/History/Aethelbald-of-Wessex.htm"
+      }
+    ],
+    "names": {
+      "fr": "Æthelbald",
+      "de": "Æthelbald"
+    },
+    "note": "Place of death unrecorded; Sherborne is his burial place (Anglo-Saxon Chronicle, per the search). Day unsure: c. July (Wikidata) or 20 December (other sites)."
+  },
+  {
+    "id": "death-leo-iv",
+    "qid": "Q228205",
+    "cid": "Q228205-death",
+    "name": "Death of Pope Leo IV",
+    "year": 855,
+    "date": "0855-07-17",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q228205"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was chosen pope soon after an Arab raid had plundered churches outside Rome's walls.",
+      "His league of Campanian sea towns destroyed a Saracen fleet off Ostia, aided by a storm.",
+      "He was the first to enclose the Vatican hill with a wall, creating the Leonine City.",
+      "Shortly before he died he welcomed King Æthelwulf of Wessex and the boy Alfred as pilgrims."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Leo IV (revision 1387811980)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Leo_IV?oldid=1387811980"
+      },
+      {
+        "title": "Britannica: Saint Leo IV",
+        "url": "https://www.britannica.com/biography/Saint-Leo-IV"
+      }
+    ],
+    "names": {
+      "fr": "Léon IV",
+      "de": "Leo IV."
+    }
+  },
+  {
+    "id": "death-pepin-of-italy",
+    "qid": "Q299645",
+    "cid": "Q299645-death",
+    "name": "Death of Pepin of Italy",
+    "year": 810,
+    "date": "0810-07-08",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Kingdom of Italy",
+    "place": {
+      "name": "Milan",
+      "qid": "Q490",
+      "lat": 45.4669,
+      "lon": 9.19
+    },
+    "people": [
+      "Q299645"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was born Carloman and renamed when the pope baptised him and crowned him king as a small boy.",
+      "His campaign against the Avars took their stronghold and led to the collapse of their state.",
+      "He may have been a victim of an epidemic that spread from cattle and killed several of his relatives.",
+      "His death upset Charlemagne's plans, and his son Bernard was made ruler of Italy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pepin of Italy (revision 1372711738)",
+        "url": "https://en.wikipedia.org/wiki/Pepin_of_Italy?oldid=1372711738"
+      },
+      {
+        "title": "Britannica: Pippin (king of Italy)",
+        "url": "https://www.britannica.com/biography/Pippin-king-of-Italy"
+      }
+    ],
+    "names": {
+      "fr": "Pépin d'Italie",
+      "de": "Pippin"
+    },
+    "note": "Place of death (Milan) is Wikidata's; the article names none. One source links it to illness from the siege of Venice."
+  },
+  {
+    "id": "birth-charles-the-simple",
+    "qid": "Q187519",
+    "cid": "Q187519-birth",
+    "name": "Birth of Charles the Simple",
+    "year": 879,
+    "date": "0879-09-17",
+    "kind": "birth",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Laon",
+      "qid": "Q167141",
+      "lat": 49.5644,
+      "lon": 3.6206
+    },
+    "people": [
+      "Q187519"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was born months after his father, King Louis the Stammerer, had died.",
+      "As a child he was passed over twice, first for Charles the Fat and then for Count Odo.",
+      "His mother was Adelaide of Paris, his father's second wife.",
+      "As king he would grant Rollo's Vikings the land that became Normandy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charles the Simple (revision 1382842504)",
+        "url": "https://en.wikipedia.org/wiki/Charles_the_Simple?oldid=1382842504"
+      },
+      {
+        "title": "Britannica: Charles III (king of France)",
+        "url": "https://britannica.com/biography/Charles-III-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Charles III le Simple",
+      "de": "Karl III."
+    },
+    "note": "Birthplace unrecorded; Wikidata's Péronne is where he died. Laon, the late Carolingian royal seat, is used."
+  },
+  {
+    "id": "death-halfdan-ragnarsson",
+    "qid": "Q779168",
+    "cid": "Q779168-death",
+    "name": "Death of Halfdan Ragnarsson",
+    "year": 877,
+    "date": "0877",
+    "kind": "death",
+    "region": "Ireland",
+    "country": "United Kingdom",
+    "realm": "Ulaid",
+    "place": {
+      "name": "Strangford Lough",
+      "qid": "Q937070",
+      "lat": 54.483,
+      "lon": -5.583
+    },
+    "people": [
+      "Q779168"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The sagas make him one of the sons of Ragnar Lodbrok, a brother of Ivar the Boneless.",
+      "He led the Great Heathen Army and became the first Viking king of Northumbria.",
+      "Deposed in Dublin while he was away in York, he sailed back to Ireland to win it back.",
+      "He was killed in battle with the 'Fair Heathens', Vikings settled longer in Ireland."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Halfdan Ragnarsson (revision 1369562879)",
+        "url": "https://en.wikipedia.org/wiki/Halfdan_Ragnarsson?oldid=1369562879"
+      },
+      {
+        "title": "Collingwood, Scandinavian Britain (Project Runeberg)",
+        "url": "https://runeberg.org/scanbrit/0124.html"
+      }
+    ],
+    "names": {
+      "fr": "Halfdan Ragnarsson",
+      "de": "Halfdan Ragnarsson"
+    },
+    "note": "The Annals of Ulster record 'Albann' killed at Strangford Lough under 876 (recte 877); Albann is usually identified with Halfdan."
+  },
+  {
+    "id": "death-robert-the-strong",
+    "qid": "Q433440",
+    "cid": "Q433440-death",
+    "name": "Death of Robert the Strong",
+    "year": 866,
+    "date": "0866-07-02",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Brissarthe",
+      "qid": "Q1104304",
+      "lat": 47.7008,
+      "lon": -0.4503
+    },
+    "people": [
+      "Q433440"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Charles the Bald had made him a royal envoy and given him the defence of the lands around the Loire.",
+      "A joint army of Bretons under King Salomon and Vikings under Hastein had been raiding around Le Mans.",
+      "He took off his armour to besiege Vikings trapped in a church, and was cut down when they burst out.",
+      "Two of his sons became kings, and he was the ancestor of every Capetian king of France."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Robert the Strong (revision 1386535022)",
+        "url": "https://en.wikipedia.org/wiki/Robert_the_Strong?oldid=1386535022"
+      },
+      {
+        "title": "University of Hamburg, ERIS conflict database: Battle of Brissarthe",
+        "url": "https://ml-s-eris.rrz.uni-hamburg.de/receive/Antiquity_conflict_00000775"
+      }
+    ],
+    "names": {
+      "fr": "Robert le Fort",
+      "de": "Robert der Tapfere"
+    },
+    "note": "Wikipedia gives 2 July 866 (Battle of Brissarthe); the worklist's 15 September is not supported."
+  },
+  {
+    "id": "death-irene-of-athens",
+    "qid": "Q206737",
+    "cid": "Q206737-death",
+    "name": "Death of Empress Irene",
+    "year": 803,
+    "date": "0803-08-09",
+    "kind": "death",
+    "region": "Aegean",
+    "country": "Greece",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Lesbos",
+      "qid": "Q128087",
+      "lat": 39.21,
+      "lon": 26.28
+    },
+    "people": [
+      "Q206737"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She had ruled as regent for her son, then had his eyes gouged out and took the throne alone.",
+      "Her finance minister Nikephoros deposed her and was crowned in the Hagia Sophia.",
+      "Banished first to Prinkipo and then to an Aegean island, she supported herself by spinning wool.",
+      "Theodore the Studite praised her as a saint for restoring the icons and the monasteries."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Irene of Athens (revision 1377050191)",
+        "url": "https://en.wikipedia.org/wiki/Irene_of_Athens?oldid=1377050191"
+      },
+      {
+        "title": "Britannica: Irene (Byzantine empress)",
+        "url": "https://britannica.com/print/article/293922"
+      }
+    ],
+    "names": {
+      "fr": "Irène l'Athénienne",
+      "de": "Irene von Athen"
+    }
+  },
+  {
+    "id": "death-edmund-the-martyr",
+    "qid": "Q381815",
+    "cid": "Q381815-death",
+    "name": "Death of Edmund the Martyr",
+    "year": 869,
+    "date": "0869-11-20",
+    "kind": "death",
+    "region": "East Anglia",
+    "country": "United Kingdom",
+    "realm": "Kingdom of East Anglia",
+    "place": {
+      "name": "Hoxne",
+      "qid": "Q239776",
+      "lat": 52.35,
+      "lon": 1.2
+    },
+    "people": [
+      "Q381815"
+    ],
+    "themes": [
+      "war",
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "The Great Heathen Army had taken winter quarters at Thetford.",
+      "Legend says Danish archers shot him full of arrows and his severed head was found guarded by a wolf.",
+      "His body was later moved to Beodricesworth, a town that came to bear his name.",
+      "He was a patron saint of England until Saint George replaced him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edmund the Martyr (revision 1386756872)",
+        "url": "https://en.wikipedia.org/wiki/Edmund_the_Martyr?oldid=1386756872"
+      },
+      {
+        "title": "University of Oxford, Old English coursepack: St Edmund, king and martyr",
+        "url": "https://english.nsms.ox.ac.uk/oecoursepack/edmund/context/edmund.html"
+      }
+    ],
+    "names": {
+      "fr": "Edmond le Martyr",
+      "de": "Edmund der Märtyrer"
+    },
+    "note": "Where he died is unknown (Haegelisdun); Hoxne is the traditional site."
+  },
+  {
+    "id": "death-pepin-the-hunchback",
+    "qid": "Q302212",
+    "cid": "Q302212-death",
+    "name": "Death of Pepin the Hunchback",
+    "year": 811,
+    "date": "0811",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "Lotharingia",
+    "country": "Germany",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Prüm Abbey",
+      "qid": "Q334114",
+      "lat": 50.2064,
+      "lon": 6.4258
+    },
+    "people": [
+      "Q302212"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He was Charlemagne's eldest son, by Himiltrude, whom chroniclers dismissed as a concubine.",
+      "Einhard called him 'handsome in face, but hunchbacked'.",
+      "He plotted with discontented nobles to overthrow his father, but the plan was discovered.",
+      "Spared execution, he lived out his days as a monk at a remote abbey in the Eifel, dying probably of plague."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pepin the Hunchback (revision 1387357999)",
+        "url": "https://en.wikipedia.org/wiki/Pepin_the_Hunchback?oldid=1387357999"
+      },
+      {
+        "title": "The Historian's Hut: The curious tale of Charlemagne's son Pippin the Hunchback",
+        "url": "https://thehistorianshut.com/2023/01/25/the-curious-tale-of-charlemagnes-son-pippin-the-hunchback"
+      }
+    ],
+    "names": {
+      "fr": "Pépin le Bossu",
+      "de": "Pippin der Bucklige"
+    },
+    "note": "Wikipedia: sometime around 811, evidence ranging from 810 to 811."
+  },
+  {
+    "id": "birth-abbas-ibn-firnas",
+    "qid": "Q305975",
+    "cid": "Q305975-birth",
+    "name": "Birth of Abbas ibn Firnas",
+    "year": 810,
+    "date": "0810",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Al-Andalus",
+    "country": "Spain",
+    "realm": "Emirate of Córdoba",
+    "place": {
+      "name": "Ronda",
+      "qid": "Q13153",
+      "lat": 36.7372,
+      "lon": -5.1647
+    },
+    "people": [
+      "Q305975"
+    ],
+    "themes": [
+      "science"
+    ],
+    "facts": [
+      "He was a client of the Umayyads, of Berber descent, and lived at the court in Córdoba.",
+      "He found a way to make colourless glass and to cut rock crystal, and made 'reading stones'.",
+      "A late account says he jumped from a height wearing feathers and wings, and flew some distance.",
+      "A crater on the Moon and a bridge in Córdoba are named after him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Abbas ibn Firnas (revision 1384902479)",
+        "url": "https://en.wikipedia.org/wiki/Abbas_ibn_Firnas?oldid=1384902479"
+      },
+      {
+        "title": "Muslim Heritage: Ibn Firnas",
+        "url": "https://muslimheritage.com/people/scholars/ibn-firnas-abbas/"
+      }
+    ],
+    "names": {
+      "fr": "Abbas Ibn Firnas",
+      "de": "Abbas ibn Firnas"
+    },
+    "note": "Wikipedia c. 809/810; Muslim Heritage 809. fr is Wikidata's mul label."
+  },
+  {
+    "id": "death-aella",
+    "qid": "Q271398",
+    "cid": "Q271398-death",
+    "name": "Death of Ælla of Northumbria",
+    "year": 867,
+    "date": "0867-03-21",
+    "kind": "death",
+    "region": "Northumbria",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Northumbria",
+    "place": {
+      "name": "York",
+      "qid": "Q42462",
+      "lat": 53.95,
+      "lon": -1.0833
+    },
+    "people": [
+      "Q271398"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The sagas say he had thrown the Viking Ragnar Lodbrok into a pit of snakes.",
+      "He joined forces with his rival Osberht to retake the city the Danes had seized.",
+      "The Anglo-Saxon Chronicle says 'both the kings were slain on the spot'.",
+      "Norse legend claims Ragnar's sons killed him by the 'blood eagle'."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ælla of Northumbria (revision 1386444288)",
+        "url": "https://en.wikipedia.org/wiki/%C3%86lla_of_Northumbria?oldid=1386444288"
+      },
+      {
+        "title": "Britannica: Aella of Northumbria",
+        "url": "https://www.britannica.com/biography/Aella-of-Northumbria"
+      }
+    ],
+    "names": {
+      "fr": "Ælle",
+      "de": "Ælle"
+    },
+    "note": "Britannica: 21 or 23 March 867."
+  },
+  {
+    "id": "birth-abd-al-rahman-iii",
+    "qid": "Q190418",
+    "cid": "Q190418-birth",
+    "name": "Birth of Abd al-Rahman III",
+    "year": 890,
+    "date": "0890-12-18",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Al-Andalus",
+    "country": "Spain",
+    "realm": "Emirate of Córdoba",
+    "place": {
+      "name": "Córdoba",
+      "qid": "Q5818",
+      "lat": 37.89,
+      "lon": -4.78
+    },
+    "people": [
+      "Q190418"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His mother Muzna was a Christian concubine, and his paternal grandmother a Navarrese princess.",
+      "His father was killed after his own brother accused him of plotting with a rebel.",
+      "He spent his youth in his mother's harem and was said to know the local Mozarabic language.",
+      "He would proclaim himself caliph and build the palace-city of Medina Azahara."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Abd al-Rahman III (revision 1386988247)",
+        "url": "https://en.wikipedia.org/wiki/Abd_al-Rahman_III?oldid=1386988247"
+      },
+      {
+        "title": "World History Encyclopedia: Abd al-Rahman III",
+        "url": "https://www.worldhistory.org/Abd_al-Rahman_III/"
+      }
+    ],
+    "names": {
+      "fr": "Abd al-Rahman III",
+      "de": "Abd ar-Rahman III."
+    },
+    "note": "Wikipedia and World History Encyclopedia: 18 December 890; Britannica and Wikidata: January 891; 889 also given."
+  },
+  {
+    "id": "death-michael-iii",
+    "qid": "Q41622",
+    "cid": "Q41622-death",
+    "name": "Murder of Emperor Michael III",
+    "year": 867,
+    "date": "0867-09-24",
+    "kind": "death",
+    "region": "Constantinople",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41622"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Hostile historians of the next dynasty gave him the nickname 'the Drunkard'.",
+      "In his reign the missionaries Cyril and Methodius were sent to the Slavs of Moravia.",
+      "His co-emperor Basil feared being displaced by another favourite, Basiliskianos.",
+      "Basil's accomplices killed him in his bedchamber as he lay insensible after a drinking bout."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Michael III (revision 1384259763)",
+        "url": "https://en.wikipedia.org/wiki/Michael_III?oldid=1384259763"
+      },
+      {
+        "title": "Britannica: Michael III",
+        "url": "https://www.britannica.com/EBchecked/topic/379827/Michael-III"
+      }
+    ],
+    "names": {
+      "fr": "Michel III",
+      "de": "Michael III."
+    },
+    "note": "Britannica gives 23 September 867 (the night of 23/24 September); Wikipedia 24 September."
+  },
+  {
+    "id": "death-aethelred-i-wessex",
+    "qid": "Q272233",
+    "cid": "Q272233-death",
+    "name": "Death of Æthelred I of Wessex",
+    "year": 871,
+    "date": "0871-04",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "Wimborne Minster",
+      "qid": "Q535233",
+      "lat": 50.804,
+      "lon": -1.978
+    },
+    "people": [
+      "Q272233"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "The Great Heathen Army invaded Wessex and dug in at Reading.",
+      "Days after a defeat at Reading, he and his brother won a victory over the Danes at Ashdown.",
+      "He died shortly after Easter and was buried at the royal minster founded by Saint Cuthburh in Dorset.",
+      "His sons were small children, so his youngest brother Alfred succeeded him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Æthelred I of Wessex (revision 1368991450)",
+        "url": "https://en.wikipedia.org/wiki/%C3%86thelred_I_of_Wessex?oldid=1368991450"
+      },
+      {
+        "title": "Britannica: Aethelred I",
+        "url": "https://www.britannica.com/biography/Aethelred-I"
+      }
+    ],
+    "names": {
+      "fr": "Æthelred Ier",
+      "de": "Æthelred"
+    },
+    "note": "Place of death unrecorded; Wimborne is his burial place. Some sites give 23 April."
+  },
+  {
+    "id": "death-lothair-ii",
+    "qid": "Q298945",
+    "cid": "Q298945-death",
+    "name": "Death of Lothair II",
+    "year": 869,
+    "date": "0869-08-07",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Kingdom of Italy",
+    "place": {
+      "name": "Piacenza",
+      "qid": "Q13329",
+      "lat": 45.05,
+      "lon": 9.7
+    },
+    "people": [
+      "Q298945"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He spent over ten years trying to divorce his wife Teutberga to marry his boyhood love Waldrada.",
+      "Pope Nicholas I had refused the annulment; he travelled to Rome to win over the next pope.",
+      "On the way home he fell ill with a fever as an epidemic killed many of his followers near Lucca.",
+      "His kingdom, between Frisia and the Alps, took its name from him: Lotharingia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Lothair II (revision 1388256311)",
+        "url": "https://en.wikipedia.org/wiki/Lothair_II?oldid=1388256311"
+      },
+      {
+        "title": "Britannica: Lothar II (king of Lotharingia)",
+        "url": "https://www.britannica.com/biography/Lothar-II-king-of-Lotharingia"
+      }
+    ],
+    "names": {
+      "fr": "Lothaire II",
+      "de": "Lothar II."
+    },
+    "note": "Wikipedia: died 7 August, the day after reaching Piacenza; Britannica and Wikidata: 8 August."
+  },
+  {
+    "id": "death-theodore-ii",
+    "qid": "Q172432",
+    "cid": "Q172432-death",
+    "name": "Death of Pope Theodore II",
+    "year": 897,
+    "date": "0897-12",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q172432"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He followed a pope who had been deposed and 'made a monk' after a few months.",
+      "His synod annulled the trial of Formosus and restored the clergy that pope had ordained.",
+      "He had Formosus's body recovered from the harbour of Portus and returned to St Peter's.",
+      "He reigned for only twenty days; the cause of his death is unknown."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Theodore II (revision 1368745665)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Theodore_II?oldid=1368745665"
+      },
+      {
+        "title": "Britannica: Theodore II",
+        "url": "https://www.britannica.com/biography/Theodore-II"
+      }
+    ],
+    "names": {
+      "fr": "Théodore II",
+      "de": "Theodor II."
+    }
+  },
+  {
+    "id": "birth-henry-the-fowler",
+    "qid": "Q150620",
+    "cid": "Q150620-birth",
+    "name": "Birth of Henry the Fowler",
+    "year": 876,
+    "date": "0876",
+    "circa": true,
+    "slack": 2,
+    "kind": "birth",
+    "region": "Saxony",
+    "country": "Germany",
+    "realm": "East Francia",
+    "place": {
+      "name": "Memleben",
+      "qid": "Q703786",
+      "lat": 51.2652,
+      "lon": 11.4901
+    },
+    "people": [
+      "Q150620"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was born into the Liudolfing line of Saxon dukes, the son of Otto the Illustrious.",
+      "His mother Hedwiga was probably a great-granddaughter of Charlemagne.",
+      "He would be the first king of East Francia who was not a Frank.",
+      "He founded the Ottonian dynasty and is often seen as the founder of the medieval German state."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry the Fowler (revision 1383416125)",
+        "url": "https://en.wikipedia.org/wiki/Henry_the_Fowler?oldid=1383416125"
+      },
+      {
+        "title": "Britannica: Henry I (king of Germany)",
+        "url": "https://www.britannica.com/biography/Henry-I-king-of-Germany"
+      }
+    ],
+    "names": {
+      "fr": "Henri Ier",
+      "de": "Heinrich I."
+    },
+    "note": "Britannica and Wikipedia: c. 876."
+  },
+  {
+    "id": "death-valentine",
+    "qid": "Q168733",
+    "cid": "Q168733-death",
+    "name": "Death of Pope Valentine",
+    "year": 827,
+    "date": "0827",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q168733"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "A Roman noble's son, he was schooled at the Lateran and made a deacon young.",
+      "He was rumoured to be the son or the lover of his predecessor, Eugene II.",
+      "Crowds took him from Santa Maria Maggiore and enthroned him before he was even ordained a priest.",
+      "He died after only about forty days as pope."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Valentine (revision 1372222528)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Valentine?oldid=1372222528"
+      },
+      {
+        "title": "Britannica: Valentine (pope)",
+        "url": "https://britannica.com/biography/Valentine-pope"
+      }
+    ],
+    "names": {
+      "fr": "Valentin",
+      "de": "Valentin"
+    },
+    "note": "Wikipedia: 10 October 827; Britannica and the Holy See: September 827. Only the year is given."
+  },
+  {
+    "id": "death-stephen-v",
+    "qid": "Q245030",
+    "cid": "Q245030-death",
+    "name": "Death of Pope Stephen V",
+    "year": 891,
+    "date": "0891-09-14",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q245030"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Facing a famine from drought and locusts, he used his father's fortune because the papal treasury was empty.",
+      "He forbade the Slavonic liturgy of Methodius's disciples in Moravia.",
+      "He adopted Guy of Spoleto 'as his son' and crowned him emperor.",
+      "He received many English pilgrims bringing Peter's Pence, and was buried in the portico of St Peter's."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Stephen V (revision 1378853576)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Stephen_V?oldid=1378853576"
+      },
+      {
+        "title": "Britannica: Stephen V (or VI)",
+        "url": "https://britannica.com/biography/Stephen-V-or-VI"
+      }
+    ],
+    "names": {
+      "fr": "Étienne V",
+      "de": "Stephan V."
+    }
+  },
+  {
+    "id": "death-benedict-iii",
+    "qid": "Q172445",
+    "cid": "Q172445-death",
+    "name": "Death of Pope Benedict III",
+    "year": 858,
+    "date": "0858-04-17",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q172445"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was elected only after the first choice of the clergy and people, Adrian, refused.",
+      "Imperial envoys installed Anastasius, whom Leo IV had excommunicated, as a rival pope.",
+      "He restored the English quarter, the Schola Anglorum, after a fire, and received King Æthelwulf in Rome.",
+      "Medieval legend put Pope Joan, a woman disguised as a man, just before him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Benedict III (revision 1384400809)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Benedict_III?oldid=1384400809"
+      },
+      {
+        "title": "Britannica: Benedict III",
+        "url": "https://www.britannica.com/biography/Benedict-III"
+      }
+    ],
+    "names": {
+      "fr": "Benoît III",
+      "de": "Benedikt III."
+    },
+    "note": "Wikipedia and Britannica: 17 April 858 (worklist and GCatholic: 7 April)."
+  },
+  {
+    "id": "death-rabanus-maurus",
+    "qid": "Q160441",
+    "cid": "Q160441-death",
+    "name": "Death of Rabanus Maurus",
+    "year": 856,
+    "date": "0856-02-04",
+    "kind": "death",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "East Francia",
+    "place": {
+      "name": "Winkel",
+      "qid": "Q2584478",
+      "lat": 49.9987,
+      "lon": 8.0085
+    },
+    "people": [
+      "Q160441"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "He studied under Alcuin at Tours and made the abbey school of Fulda a leading centre of learning.",
+      "He wrote the hymn Veni Creator Spiritus, still sung at papal conclaves.",
+      "His poems in praise of the cross are laid out as elaborate pictures in text.",
+      "Called 'the teacher of Germany', he died as Archbishop of Mainz at a village on the Rhine."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Rabanus Maurus (revision 1386535819)",
+        "url": "https://en.wikipedia.org/wiki/Rabanus_Maurus?oldid=1386535819"
+      },
+      {
+        "title": "Britannica: Rabanus Maurus",
+        "url": "https://www.britannica.com/biography/Rabanus-Maurus"
+      }
+    ],
+    "names": {
+      "fr": "Raban Maur",
+      "de": "Rabanus Maurus"
+    },
+    "note": "Died at Winkel in the Rheingau (Wikipedia, Britannica), not in Mainz as the worklist says."
+  },
+  {
+    "id": "death-sergius-ii",
+    "qid": "Q228644",
+    "cid": "Q228644-death",
+    "name": "Death of Pope Sergius II",
+    "year": 847,
+    "date": "0847-01-27",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q228644"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was consecrated without waiting for Frankish approval, so Emperor Lothair sent an army.",
+      "He crowned Lothair's son Louis king of Italy as part of the settlement.",
+      "He and his brother Benedict funded building works by selling church posts to the highest bidder.",
+      "Arab raiders sacked the basilicas of St Peter and St Paul outside the walls during his reign."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Sergius II (revision 1372222738)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Sergius_II?oldid=1372222738"
+      },
+      {
+        "title": "Britannica: Sergius II",
+        "url": "https://www.britannica.com/biography/Sergius-II-pope"
+      }
+    ],
+    "names": {
+      "fr": "Serge II",
+      "de": "Sergius II."
+    }
+  },
+  {
+    "id": "death-alfonso-ii-asturias",
+    "qid": "Q360388",
+    "cid": "Q360388-death",
+    "name": "Death of Alfonso II of Asturias",
+    "year": 842,
+    "date": "0842",
+    "kind": "death",
+    "region": "Asturias",
+    "country": "Spain",
+    "realm": "Kingdom of Asturias",
+    "place": {
+      "name": "Oviedo",
+      "qid": "Q14317",
+      "lat": 43.3625,
+      "lon": -5.8503
+    },
+    "people": [
+      "Q360388"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He was nicknamed 'the Chaste' and left no children.",
+      "He moved his capital to the city his father had founded, and built churches there.",
+      "He sent embassies to Charlemagne, and the Frankish annals first called Asturias a kingdom.",
+      "In his reign the supposed tomb of Saint James was found at Compostela; tradition makes him the first pilgrim."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alfonso II of Asturias (revision 1371220118)",
+        "url": "https://en.wikipedia.org/wiki/Alfonso_II_of_Asturias?oldid=1371220118"
+      },
+      {
+        "title": "Britannica: Alfonso II (king of Asturias)",
+        "url": "https://britannica.com/biography/Alfonso-II-king-of-Asturias"
+      }
+    ],
+    "names": {
+      "fr": "Alphonse II des Asturies",
+      "de": "Alfons II."
+    },
+    "note": "Britannica gives only the year; Wikidata 20 March 842."
+  },
+  {
+    "id": "birth-louis-the-child",
+    "qid": "Q157099",
+    "cid": "Q157099-birth",
+    "name": "Birth of Louis the Child",
+    "year": 893,
+    "date": "0893",
+    "kind": "birth",
+    "region": "Bavaria",
+    "country": "Germany",
+    "realm": "East Francia",
+    "place": {
+      "name": "Altötting",
+      "qid": "Q256669",
+      "lat": 48.2267,
+      "lon": 12.6783
+    },
+    "people": [
+      "Q157099"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the only legitimate son of Arnulf of Carinthia and his wife Ota.",
+      "His illegitimate elder brother Zwentibold ruled Lotharingia.",
+      "As a boy king he relied on Hatto of Mainz and Bishop Solomon of Constance as his chief councillors.",
+      "He would be the last East Frankish ruler of the Carolingian dynasty."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis the Child (revision 1385839124)",
+        "url": "https://en.wikipedia.org/wiki/Louis_the_Child?oldid=1385839124"
+      },
+      {
+        "title": "Britannica: Louis IV (king of the East Franks)",
+        "url": "https://www.britannica.com/biography/Louis-IV-king-of-the-East-Franks"
+      }
+    ],
+    "names": {
+      "fr": "Louis IV l'Enfant",
+      "de": "Ludwig das Kind"
+    },
+    "note": "Wikipedia: September or October 893 (worklist: July)."
+  },
+  {
+    "id": "accession-leo-vi",
+    "qid": "Q41618",
+    "cid": "Q41618-accession-Q18577504",
+    "name": "Leo VI the Wise becomes Byzantine emperor",
+    "year": 886,
+    "date": "0886-08-29",
+    "kind": "accession",
+    "region": "Constantinople",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41618"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Rumour held that his real father was Michael III, not Basil, since his mother was mistress of one and wife of the other.",
+      "Basil had almost had him blinded over a supposed plot.",
+      "Basil died after a hunting accident, claiming on his deathbed that there had been an attempt on his life.",
+      "One of his first acts was to rebury Michael III with great ceremony in the Church of the Holy Apostles."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Leo VI the Wise (revision 1375738402)",
+        "url": "https://en.wikipedia.org/wiki/Leo_VI_the_Wise?oldid=1375738402"
+      },
+      {
+        "title": "World History Encyclopedia: Leo VI",
+        "url": "https://www.worldhistory.org/Leo_VI/"
+      }
+    ],
+    "names": {
+      "fr": "Léon VI le Sage",
+      "de": "Leo VI."
+    }
+  },
+  {
+    "id": "death-krum",
+    "qid": "Q192104",
+    "cid": "Q192104-death",
+    "name": "Death of Khan Krum",
+    "year": 814,
+    "date": "0814-04-13",
+    "kind": "death",
+    "region": "Bulgaria",
+    "country": "Bulgaria",
+    "realm": "First Bulgarian Empire",
+    "place": {
+      "name": "Pliska",
+      "qid": "Q318889",
+      "lat": 43.362,
+      "lon": 27.1254
+    },
+    "people": [
+      "Q192104"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "Under him the Bulgar realm doubled in size, from the middle Danube to the Dnieper.",
+      "He is said to have had the skull of Emperor Nikephoros lined with silver and used as a drinking cup.",
+      "He gave Bulgaria its first known written law code, punishing drunkenness, slander and robbery.",
+      "He died while preparing a great assault on Constantinople."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Krum (revision 1378646528)",
+        "url": "https://en.wikipedia.org/wiki/Krum?oldid=1378646528"
+      },
+      {
+        "title": "Britannica: Krum",
+        "url": "https://www.britannica.com/biography/Krum"
+      }
+    ],
+    "names": {
+      "fr": "Kroum",
+      "de": "Krum"
+    },
+    "note": "Place (Pliska, his capital) is Wikidata's; the article names none. Britannica says he died during a second siege of Constantinople."
+  }
+]

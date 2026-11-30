@@ -1,0 +1,154 @@
+[
+ {
+  "id": "machaut-messe-nostre-dame",
+  "qid": "Q1510075",
+  "name": "Machaut composes the Messe de Nostre Dame",
+  "year": 1362,
+  "date": "1362",
+  "circa": true,
+  "slack": 5,
+  "kind": "music",
+  "region": "Champagne",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Reims Cathedral",
+   "qid": "Q206823",
+   "lat": 49.2539,
+   "lon": 4.0342
+  },
+  "people": [
+   "Q200580"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "facts": [
+   "It was probably sung at the Saturday Lady Mass of the cathedral where its composer was a canon.",
+   "Some scholars think he wrote it to mark his arrival in the cathedral precinct.",
+   "Under the wills of the composer and his brother Jean, it may later have served as a memorial for them both.",
+   "It is the earliest complete polyphonic setting of the Ordinary of the Mass known to be by a single composer."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Messe de Nostre Dame (revision 1361219300)",
+    "url": "https://en.wikipedia.org/wiki/Messe_de_Nostre_Dame?oldid=1361219300"
+   },
+   {
+    "title": "Notes (Project MUSE): review of Machaut's Messe de Nostre Dame",
+    "url": "https://muse.jhu.edu/article/24800"
+   },
+   {
+    "title": "IMSLP: Messe de Nostre Dame (Machaut)",
+    "url": "https://imslp.org/wiki/Missa_de_Notre_Dame_(Machaut,_Guillaume_de)"
+   }
+  ],
+  "names": {
+   "fr": "Messe de Notre Dame",
+   "de": "Messe de Nostre Dame"
+  },
+  "check": {
+   "skip": "Wikidata has no date for the mass"
+  },
+  "note": "Hand-added. Composed before 1365 (Wikipedia, IMSLP), 'early in the 1360s' (Notes); the old link to Charles V's coronation (1364) is abandoned. Written as c. 1362, slack 5."
+ },
+ {
+  "id": "froissart-chronicles-written",
+  "qid": "Q12826",
+  "name": "Jean Froissart writes his Chronicles",
+  "year": 1369,
+  "end": "1400",
+  "span": true,
+  "kind": "culture",
+  "region": "Hainaut",
+  "country": "Belgium",
+  "realm": "County of Hainaut",
+  "place": {
+   "name": "Chimay",
+   "qid": "Q95380",
+   "lat": 50.0479,
+   "lon": 4.3173
+  },
+  "people": [
+   "Q315000",
+   "Q7351459"
+  ],
+  "themes": [
+   "learning",
+   "war"
+  ],
+  "facts": [
+   "For the early years its author copied large parts of the chronicle of Jean Le Bel.",
+   "He went to Sluys to watch preparations for a French invasion of England that never happened.",
+   "His later patron, Guy II of Blois, was the grandson of Le Bel's own patron.",
+   "It is the chief record of the chivalric culture of England and France during the Hundred Years' War."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Froissart's Chronicles (revision 1383732550)",
+    "url": "https://en.wikipedia.org/wiki/Froissart's_Chronicles?oldid=1383732550"
+   },
+   {
+    "title": "EBSCO Research Starters: Jean Froissart Compiles His Chronicles",
+    "url": "https://www.ebsco.com/research-starters/history/jean-froissart-compiles-his-chronicles"
+   }
+  ],
+  "names": {
+   "fr": "Chroniques de Froissart",
+   "de": "Chroniken von Jean Froissart"
+  },
+  "note": "Hand-added. Book I begun after 1369 (EBSCO; Wikidata P577 1369), its first version probably composed June-December 1381 (Croenen, in Wikipedia); Book IV, to 1400, finished c. 1400. Span 1369-1400. Place: Chimay, where Froissart was a canon."
+ },
+ {
+  "id": "sir-gawain-green-knight",
+  "qid": "Q756715",
+  "name": "Sir Gawain and the Green Knight is written",
+  "year": 1390,
+  "date": "1390",
+  "circa": true,
+  "slack": 15,
+  "kind": "culture",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Cheshire (north-west Midlands)",
+   "qid": "Q23064",
+   "lat": 53.1667,
+   "lon": -2.5833
+  },
+  "people": [],
+  "themes": [
+   "art"
+  ],
+  "facts": [
+   "Each stanza of its alliterative verse ends in a short rhyming 'bob and wheel'.",
+   "Its unknown author, writing in a north-west Midlands dialect, probably also wrote Pearl, Patience and Cleanness.",
+   "It combines two folk motifs: a beheading game and an exchange of winnings.",
+   "A knight of King Arthur's court beheads a stranger, who picks up his head and reminds him of their bargain."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sir Gawain and the Green Knight (revision 1388332563)",
+    "url": "https://en.wikipedia.org/wiki/Sir_Gawain_and_the_Green_Knight?oldid=1388332563"
+   },
+   {
+    "title": "History Today: Sir Gawain - Patron's Place",
+    "url": "https://www.historytoday.com/node/48501"
+   },
+   {
+    "title": "Database of Middle English Romance: London, British Library, MS Cotton Nero A.x",
+    "url": "https://www.middleenglishromance.org.uk/manuscripts/london-british-library-ms-cotton-nero-ax2"
+   }
+  ],
+  "names": {
+   "fr": "Sire Gauvain et le Chevalier vert",
+   "de": "Sir Gawain and the Green Knight"
+  },
+  "check": {
+   "skip": "Wikidata gives only the century (1301 = 14th century)"
+  },
+  "note": "Hand-added. Late 14th century; manuscript c. 1375-1400 (History Today) or c. 1400. Written c. 1390, slack 15. Place stands for the poet's north-west Midlands dialect."
+ }
+]

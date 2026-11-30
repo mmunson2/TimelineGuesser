@@ -1,0 +1,888 @@
+[
+  {
+    "id": "augustine-arrives-kent",
+    "qid": "Q29282",
+    "cid": "Q29282-other",
+    "name": "Augustine arrives in Kent",
+    "year": 597,
+    "date": "0597",
+    "kind": "religion",
+    "region": "Kent",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Kent",
+    "place": {
+      "name": "Isle of Thanet",
+      "qid": "Q590422",
+      "lat": 51.35,
+      "lon": 1.3833
+    },
+    "people": [
+      "Q32520",
+      "Q272173",
+      "Q42827"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Soon after leaving Rome the missionaries lost heart and sent their leader back to ask leave to turn round; the pope refused.",
+      "The king's Frankish wife Bertha was already a Christian and worshipped in an old Roman church in his capital.",
+      "The mission landed on the Isle of Thanet and went on to Canterbury, where its leader became the first archbishop.",
+      "Pope Gregory the Great sent the prior of a Roman monastery with some forty companions to convert King Æthelberht."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Augustine of Canterbury (revision 1386684952)",
+        "url": "https://en.wikipedia.org/wiki/Augustine_of_Canterbury?oldid=1386684952"
+      },
+      {
+        "title": "Britannica: Saint Augustine of Canterbury",
+        "url": "https://www.britannica.com/biography/Saint-Augustine-of-Canterbury"
+      }
+    ],
+    "names": {
+      "fr": "archevêque de Cantorbéry",
+      "de": "Erzbischof von Canterbury"
+    },
+    "note": "Worklist row is the office (Q29282) dated 14 Apr 597; the article and Britannica give only 597 (Britannica: spring). Facts from the Augustine article."
+  },
+  {
+    "id": "plague-of-justinian",
+    "qid": "Q821711",
+    "cid": "Q821711-disaster",
+    "name": "Plague of Justinian",
+    "year": 541,
+    "date": "0541",
+    "kind": "disaster",
+    "region": "Byzantine Empire",
+    "country": "Egypt",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Pelusium",
+      "qid": "Q1145715",
+      "lat": 31.0417,
+      "lon": 32.545
+    },
+    "people": [
+      "Q41866"
+    ],
+    "themes": [
+      "disaster"
+    ],
+    "facts": [
+      "DNA from victims shows it was caused by the same bacterium as the Black Death, which probably came from near the Tian Shan mountains.",
+      "Contemporaries blamed rats on the grain ships that sailed from Egypt to the imperial capital.",
+      "The court historian Procopius wrote that bodies lay stacked in the open in Constantinople for want of room to bury them.",
+      "The emperor himself caught the disease and recovered."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Plague of Justinian (revision 1387612233)",
+        "url": "https://en.wikipedia.org/wiki/Plague_of_Justinian?oldid=1387612233"
+      },
+      {
+        "title": "Britannica: plague of Justinian",
+        "url": "https://www.britannica.com/print/article/2026522"
+      }
+    ],
+    "names": {
+      "fr": "peste de Justinien",
+      "de": "Justinianische Pest"
+    },
+    "note": "First reported at Pelusium in 541; reached Constantinople in 542. Waves returned until c. 750 (worklist end)."
+  },
+  {
+    "id": "council-constantinople-553",
+    "qid": "Q205227",
+    "cid": "Q205227-council",
+    "name": "Council of Constantinople condemns the Three Chapters",
+    "year": 553,
+    "date": "0553-05-05",
+    "kind": "council",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0125,
+      "lon": 28.98
+    },
+    "people": [
+      "Q41866",
+      "Q1266046",
+      "Q168734"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Of the hundred and fifty or so bishops present, only a handful came from the West, and none from Italy.",
+      "The pope, who was living in the imperial capital, refused to attend; he was struck from the diptychs and gave in months later.",
+      "It condemned writings of Theodore of Mopsuestia, Theodoret and Ibas of Edessa, confirming an edict of Justinian.",
+      "It is counted as the fifth ecumenical council."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Second Council of Constantinople (revision 1385639487)",
+        "url": "https://en.wikipedia.org/wiki/Second_Council_of_Constantinople?oldid=1385639487"
+      },
+      {
+        "title": "Britannica: Second Council of Constantinople",
+        "url": "https://www.britannica.com/event/Second-Council-of-Constantinople-553"
+      }
+    ],
+    "names": {
+      "fr": "deuxième concile de Constantinople",
+      "de": "Zweites Konzil von Konstantinopel"
+    },
+    "note": "Held 5 May to 2 June 553. Worklist realm 'Turkey' corrected to Byzantine Empire."
+  },
+  {
+    "id": "antioch-earthquake-526",
+    "qid": "Q541723",
+    "cid": "Q541723-disaster",
+    "name": "Antioch earthquake",
+    "year": 526,
+    "date": "0526-05",
+    "kind": "disaster",
+    "region": "Syria",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Antioch",
+      "qid": "Q200441",
+      "lat": 36.2047,
+      "lon": 36.1817
+    },
+    "people": [
+      "Q183445"
+    ],
+    "themes": [
+      "disaster"
+    ],
+    "facts": [
+      "The city was crowded with visitors from the countryside who had come in for the feast of the Ascension.",
+      "Fires burned for days afterwards, and the Great Church fell to the flames a week later.",
+      "The patriarch Euphrasius died after falling into a cauldron of pitch used by wineskin makers.",
+      "In Constantinople Emperor Justin I took off his diadem to mourn in church, then sent money to rebuild the city."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: 526 Antioch earthquake (revision 1371735135)",
+        "url": "https://en.wikipedia.org/wiki/526_Antioch_earthquake?oldid=1371735135"
+      },
+      {
+        "title": "EBSCO Research Starters: Antioch earthquake",
+        "url": "https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/antioch-earthquake"
+      }
+    ],
+    "names": {
+      "fr": "séisme de mai 526 à Antioche",
+      "de": "Erdbeben von Antiochia 526"
+    },
+    "note": "Wikipedia: late May, probably 20-29 May; EBSCO: evening of 29 May. Written to the month."
+  },
+  {
+    "id": "code-of-justinian",
+    "qid": "Q735763",
+    "cid": "Q735763-other",
+    "name": "Code of Justinian is issued",
+    "year": 529,
+    "date": "0529-04",
+    "kind": "law",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0125,
+      "lon": 28.98
+    },
+    "people": [
+      "Q41866"
+    ],
+    "themes": [
+      "law"
+    ],
+    "facts": [
+      "The commission charged with it finished in only fourteen months.",
+      "It replaced three older collections of imperial laws, among them the Theodosian Code.",
+      "Once in force it was the only valid source of imperial law, though the old jurists could still be cited.",
+      "It became one part of the Corpus Juris Civilis, beside the Digest and the Institutes."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Code of Justinian (revision 1385984335)",
+        "url": "https://en.wikipedia.org/wiki/Code_of_Justinian?oldid=1385984335"
+      },
+      {
+        "title": "Smith's Dictionary of Greek and Roman Antiquities (LacusCurtius): Codex Justinianeus",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Codex_Justinianeus.html"
+      }
+    ],
+    "names": {
+      "fr": "Code de Justinien",
+      "de": "Codex Iustinianus"
+    },
+    "note": "First edition. Worklist 7 April; Smith's 16 April; Wikipedia only April 529. Revised edition 534. Other-a's Corpus Juris Civilis row (528) is the whole project."
+  },
+  {
+    "id": "council-orange-529",
+    "qid": "Q1268643",
+    "cid": "Q1268643-council",
+    "name": "Council of Orange rules on grace",
+    "year": 529,
+    "date": "0529-07-03",
+    "kind": "council",
+    "region": "Gaul",
+    "country": "France",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Orange",
+      "qid": "Q187796",
+      "lat": 44.1383,
+      "lon": 4.8097
+    },
+    "people": [
+      "Q304832"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "The bishops met for the dedication of a church paid for by the praetorian prefect Liberius.",
+      "Its canons were lost for centuries and printed again only in the age of the Reformation.",
+      "It held that even the first stirrings of faith come from God's grace, not from unaided free will.",
+      "Caesarius of Arles led the bishops in backing Augustine of Hippo against what came to be called semi-Pelagianism."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Council of Orange (529) (revision 1361051761)",
+        "url": "https://en.wikipedia.org/wiki/Council_of_Orange_(529)?oldid=1361051761"
+      },
+      {
+        "title": "Britannica: councils of Orange",
+        "url": "https://britannica.com/topic/councils-of-Orange"
+      }
+    ],
+    "names": {
+      "fr": "concile d'Orange",
+      "de": "Synode von Orange"
+    },
+    "note": "Wikipedia: fourteen bishops; Britannica: fifteen."
+  },
+  {
+    "id": "monte-cassino-founded",
+    "qid": "Q334051",
+    "cid": "Q334051-building",
+    "name": "Benedict founds Monte Cassino",
+    "year": 529,
+    "date": "0529",
+    "circa": true,
+    "slack": 1,
+    "kind": "founding",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Monte Cassino",
+      "qid": "Q334051",
+      "lat": 41.49,
+      "lon": 13.814
+    },
+    "people": [
+      "Q44265"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "The hilltop had been the citadel of the Roman town of Casinum.",
+      "Pope Gregory the Great wrote that the founder smashed a statue of Apollo and turned its temple into a chapel of Saint Martin.",
+      "Lombard raiders sacked it within a few decades, and it lay empty for over a century.",
+      "Its founder wrote his Rule for monks for this community, which became the first house of his order."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Monte Cassino (revision 1387320046)",
+        "url": "https://en.wikipedia.org/wiki/Monte_Cassino?oldid=1387320046"
+      },
+      {
+        "title": "Britannica: Monte Cassino Abbey",
+        "url": "https://www.britannica.com/topic/Monte-Cassino"
+      }
+    ],
+    "names": {
+      "fr": "abbaye du Mont-Cassin",
+      "de": "Abtei Montecassino"
+    },
+    "note": "Wikipedia 'around 529', Britannica 529, worklist 530."
+  },
+  {
+    "id": "eternal-peace-532",
+    "qid": "Q1285884",
+    "cid": "Q1285884-treaty",
+    "name": "Eternal Peace between Byzantium and Persia",
+    "year": 532,
+    "date": "0532",
+    "kind": "treaty",
+    "region": "Persia",
+    "country": "Iraq",
+    "realm": "Sasanian Empire",
+    "place": {
+      "name": "Ctesiphon",
+      "qid": "Q192541",
+      "lat": 33.0936,
+      "lon": 44.5806
+    },
+    "people": [
+      "Q41866",
+      "Q207381"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "It ended a war that had begun with a revolt of the Iberians of the Caucasus against Persian rule.",
+      "The Roman frontier commander's base was pulled back from the fortress of Dara.",
+      "Justinian paid a great sum in gold, nominally towards defending the Caucasus passes, freeing him to fight in the West.",
+      "It was meant to last for ever, but Khosrau I attacked again within a decade."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Perpetual Peace (532) (revision 1384949534)",
+        "url": "https://en.wikipedia.org/wiki/Perpetual_Peace_(532)?oldid=1384949534"
+      },
+      {
+        "title": "Britannica: Treaty of Eternal Peace",
+        "url": "https://www.britannica.com/topic/Treaty-of-Eternal-Peace"
+      }
+    ],
+    "names": {
+      "fr": "paix éternelle",
+      "de": "Ewiger Frieden"
+    },
+    "note": "The article does not say where it was signed; the Byzantine envoys went to Khosrau, so placed at his capital Ctesiphon."
+  },
+  {
+    "id": "roman-plague-590",
+    "qid": "Q55631927",
+    "cid": "Q55631927-disaster",
+    "name": "Plague strikes Rome",
+    "year": 590,
+    "date": "0590",
+    "kind": "disaster",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8933,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q42827"
+    ],
+    "themes": [
+      "disaster",
+      "church"
+    ],
+    "facts": [
+      "A Tiber flood the winter before had ruined many of the city's granaries.",
+      "Gregory of Tours called it a plague of the groin, pointing to bubonic plague.",
+      "Dozens of people collapsed during a sevenfold penitential procession to the basilica of Mary Major.",
+      "It killed Pope Pelagius II, and the deacon Gregory was chosen to succeed him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Roman Plague of 590 (revision 1369366476)",
+        "url": "https://en.wikipedia.org/wiki/Roman_Plague_of_590?oldid=1369366476"
+      },
+      {
+        "title": "Britannica: Saint Gregory the Great",
+        "url": "https://www.britannica.com/biography/Saint-Gregory-I"
+      }
+    ],
+    "note": "Rome was under Byzantine rule (the later Duchy of Rome)."
+  },
+  {
+    "id": "treaty-of-dara-562",
+    "qid": "Q15051932",
+    "cid": "Q15051932-treaty",
+    "name": "Treaty of Dara",
+    "year": 562,
+    "date": "0562",
+    "kind": "treaty",
+    "region": "Mesopotamia",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Dara",
+      "qid": "Q585145",
+      "lat": 37.1833,
+      "lon": 40.9333
+    },
+    "people": [
+      "Q41866",
+      "Q207381",
+      "Q964738"
+    ],
+    "themes": [
+      "war",
+      "trade"
+    ],
+    "facts": [
+      "To stop spying, trade between the two empires was limited to a few towns such as Nisibis and Dvin.",
+      "A separate agreement promised freedom of worship to Christians under Persian rule.",
+      "Persia gave up Lazica on the Black Sea in return for a yearly payment of gold.",
+      "Peter the Patrician negotiated it for Justinian; meant to last half a century, it broke down within a decade."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Fifty-Year Peace Treaty (revision 1277779350)",
+        "url": "https://en.wikipedia.org/wiki/Fifty-Year_Peace_Treaty?oldid=1277779350"
+      },
+      {
+        "title": "Iranologie: A note on the rhetoric of peace negotiations, with reference to the 562 Sasanian-Byzantine peace negotiations",
+        "url": "https://iranologie.com/tag/usa/"
+      }
+    ],
+    "names": {
+      "fr": "traité de Dara",
+      "de": "Vertrag von Dara"
+    },
+    "note": "Talks at Dara began in 561; the treaty is dated 562."
+  },
+  {
+    "id": "council-dvin-555",
+    "qid": "Q3477024",
+    "cid": "Q3477024-council",
+    "name": "Council of Dvin rejects Chalcedon",
+    "year": 555,
+    "date": "0555-03-21",
+    "kind": "council",
+    "region": "Armenia",
+    "country": "Armenia",
+    "realm": "Sasanian Armenia",
+    "place": {
+      "name": "Dvin",
+      "qid": "Q429059",
+      "lat": 40.0044,
+      "lon": 44.5783
+    },
+    "people": [],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Too few bishops answered the first summons, so they met only on Palm Sunday the following spring.",
+      "Its canons also mark the start of the Armenian Church's calendar.",
+      "The bishops held that the decrees of Chalcedon had helped spread the teaching of Nestorius.",
+      "Under Catholicos Nerses II the Armenian Church formally broke with the doctrine accepted at Constantinople."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Second Council of Dvin (revision 1377304271)",
+        "url": "https://en.wikipedia.org/wiki/Second_Council_of_Dvin?oldid=1377304271"
+      },
+      {
+        "title": "The Eastern Church: The Second Council of Dvin (554 AD)",
+        "url": "https://www.theeasternchurch.com/saints/second-council-of-dvin"
+      }
+    ],
+    "names": {
+      "fr": "second concile de Dvin",
+      "de": "Zweites Konzil von Dvin"
+    },
+    "note": "Convoked 554; met 21 March 555 (Wikipedia). Many sources give 554."
+  },
+  {
+    "id": "council-agde-506",
+    "qid": "Q1290650",
+    "cid": "Q1290650-council",
+    "name": "Council of Agde",
+    "year": 506,
+    "date": "0506-09",
+    "kind": "council",
+    "region": "Septimania",
+    "country": "France",
+    "realm": "Visigothic Kingdom",
+    "place": {
+      "name": "Agde",
+      "qid": "Q191396",
+      "lat": 43.3108,
+      "lon": 3.4758
+    },
+    "people": [
+      "Q304832",
+      "Q110884"
+    ],
+    "themes": [
+      "church",
+      "law"
+    ],
+    "facts": [
+      "One canon forbade clergy to sell the church property they lived on, an early sign of the benefice system.",
+      "Married deacons and priests who went back to living with their wives were to lose their offices.",
+      "Caesarius of Arles presided over some three dozen bishops in a town on the Mediterranean coast.",
+      "The Arian king Alaric II let the Catholic bishops meet, the year before his death at Vouillé."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Council of Agde (revision 1325916497)",
+        "url": "https://en.wikipedia.org/wiki/Council_of_Agde?oldid=1325916497"
+      },
+      {
+        "title": "Catholic Encyclopedia (New Advent): Council of Agde",
+        "url": "https://www.newadvent.org/cathen/01206b.htm"
+      }
+    ],
+    "names": {
+      "fr": "concile d'Agde",
+      "de": "Synode von Agde"
+    },
+    "note": "September 506; sources give the 10th or 11th."
+  },
+  {
+    "id": "hagia-sophia-dedicated",
+    "qid": "Q12506",
+    "name": "Hagia Sophia is dedicated",
+    "year": 537,
+    "date": "0537-12-27",
+    "kind": "building",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Hagia Sophia, Constantinople",
+      "qid": "Q12506",
+      "lat": 41.0083,
+      "lon": 28.98
+    },
+    "people": [
+      "Q41866",
+      "Q298226",
+      "Q310028"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "Its designers, Anthemius of Tralles and Isidore of Miletus, were mathematicians rather than master builders.",
+      "Work began only weeks after the church before it burned down in the Nika riots.",
+      "On seeing it finished, the emperor is said to have cried: 'Solomon, I have surpassed thee.'",
+      "For centuries it was the largest church in the world, with one of the first domes set on pendentives."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Hagia Sophia (revision 1387328942)",
+        "url": "https://en.wikipedia.org/wiki/Hagia_Sophia?oldid=1387328942"
+      },
+      {
+        "title": "Oxford University Press blog, This Day in World History: Hagia Sophia consecrated",
+        "url": "https://blog.oup.com/?p=20401"
+      }
+    ],
+    "names": {
+      "fr": "Sainte-Sophie",
+      "de": "Hagia Sophia"
+    },
+    "note": "Inaugurated by Justinian and Patriarch Menas on 27 December 537. Hand-added."
+  },
+  {
+    "id": "san-vitale-consecrated",
+    "qid": "Q721817",
+    "name": "San Vitale in Ravenna is consecrated",
+    "year": 547,
+    "date": "0547",
+    "kind": "building",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Basilica of San Vitale, Ravenna",
+      "qid": "Q721817",
+      "lat": 44.4206,
+      "lon": 12.1964
+    },
+    "people": [
+      "Q41866"
+    ],
+    "themes": [
+      "architecture",
+      "art"
+    ],
+    "facts": [
+      "Building began while the city was still ruled by the Ostrogoths, on the orders of Bishop Ecclesius.",
+      "A local banker, Julius Argentarius, paid for it in thousands of gold solidi.",
+      "Bishop Maximian finished it after Justinian's armies had won the city back from the Goths.",
+      "Famous mosaic panels beside its apse show the emperor Justinian and Empress Theodora with their courts."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Basilica of San Vitale (revision 1385372087)",
+        "url": "https://en.wikipedia.org/wiki/Basilica_of_San_Vitale?oldid=1385372087"
+      },
+      {
+        "title": "Britannica: Church of San Vitale",
+        "url": "https://www.britannica.com/place/Church-of-San-Vitale"
+      }
+    ],
+    "names": {
+      "fr": "basilique Saint-Vital",
+      "de": "San Vitale"
+    },
+    "note": "Hand-added. Begun 526, consecrated 547 (Britannica).",
+    "check": {
+      "skip": "Wikidata P571 is century-precision (550) plus a later rebuild; consecration 547 per Britannica"
+    }
+  },
+  {
+    "id": "sant-apollinare-classe-consecrated",
+    "qid": "Q744552",
+    "name": "Sant'Apollinare in Classe is consecrated",
+    "year": 549,
+    "date": "0549-05-09",
+    "kind": "building",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Classe, near Ravenna",
+      "qid": "Q13364",
+      "lat": 44.4161,
+      "lon": 12.2017
+    },
+    "people": [],
+    "themes": [
+      "architecture",
+      "art",
+      "church"
+    ],
+    "facts": [
+      "It was built beside a Christian cemetery, and old tombstones were reused in its walls.",
+      "The carved capitals of its marble columns show acanthus leaves twisted as if blown by the wind.",
+      "Its apse mosaic shows the city's first bishop at prayer among twelve white lambs.",
+      "Bishop Maximian consecrated it at the port of Ravenna; the banker who paid for San Vitale also funded it."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Basilica of Sant'Apollinare in Classe (revision 1367240316)",
+        "url": "https://en.wikipedia.org/wiki/Basilica_of_Sant%27Apollinare_in_Classe?oldid=1367240316"
+      },
+      {
+        "title": "Bluffton University (M. Sullivan): Sant'Apollinare in Classe",
+        "url": "https://homepages.bluffton.edu/~SULLIVANM/italy/classe/santapollinare/santapollinare.html"
+      }
+    ],
+    "names": {
+      "fr": "basilique Saint-Apollinaire de Classe",
+      "de": "Sant’Apollinare in Classe"
+    },
+    "note": "Hand-added. The article has no coordinates; place uses Ravenna's (Q13364); the church is in Classe, a few km south-east.",
+    "check": {
+      "skip": "Wikidata P571 is century-precision (550); consecration 9 May 549"
+    }
+  },
+  {
+    "id": "academy-athens-closed",
+    "qid": "Q193093",
+    "name": "Justinian closes the Academy of Athens",
+    "year": 529,
+    "date": "0529",
+    "kind": "other",
+    "region": "Greece",
+    "country": "Greece",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Athens",
+      "qid": "Q1524",
+      "lat": 37.9842,
+      "lon": 23.7281
+    },
+    "people": [
+      "Q41866",
+      "Q315360"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "Several of its last teachers came from Syria and Phoenicia.",
+      "It claimed an unbroken line back to Plato, though Neoplatonists had in fact refounded it.",
+      "Its last head, Damascius, and his colleagues sought refuge at the court of the Persian king Khosrau.",
+      "Some of them may have carried its teaching on to Harran, and from there towards Baghdad."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Platonic Academy (revision 1383116816)",
+        "url": "https://en.wikipedia.org/wiki/Platonic_Academy?oldid=1383116816"
+      },
+      {
+        "title": "Watts, 'Justinian, Malalas, and the End of Athenian Philosophical Teaching in A.D. 529', Journal of Roman Studies",
+        "url": "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/justinian-malalas-and-the-end-of-athenian-philosophical-teaching-in-ad-529/29EE1A3509A5FE7B8A27EB4AB108C15D"
+      }
+    ],
+    "names": {
+      "fr": "Académie de Platon",
+      "de": "Platonische Akademie"
+    },
+    "check": {
+      "skip": "the qid is the Academy itself (founded c. 387 BC); Wikidata has no item for the closure"
+    },
+    "note": "Hand-added. Some historians (Alan Cameron) think funding was cut rather than the school formally closed."
+  },
+  {
+    "id": "reccared-converts",
+    "qid": "Q313057",
+    "name": "Reccared converts to Catholicism",
+    "year": 587,
+    "date": "0587-01",
+    "kind": "religion",
+    "group": "Q313057",
+    "region": "Spain",
+    "country": "Spain",
+    "realm": "Visigothic Kingdom",
+    "place": {
+      "name": "Toledo",
+      "qid": "Q5836",
+      "lat": 39.8567,
+      "lon": -4.0244
+    },
+    "people": [
+      "Q313057",
+      "Q577125"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "His elder brother Hermenegild had already turned Catholic and rebelled against their father.",
+      "Arian bishops and nobles rose against him in Septimania and Lusitania.",
+      "Bishop Leander of Seville, exiled by the old king, hurried back to Toledo as soon as he died.",
+      "Within a year of succeeding his father Leovigild, the Visigothic king renounced Arianism."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Reccared I (revision 1383949007)",
+        "url": "https://en.wikipedia.org/wiki/Reccared_I?oldid=1383949007"
+      },
+      {
+        "title": "Encyclopedia.com: Recared",
+        "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/recared"
+      }
+    ],
+    "names": {
+      "fr": "Récarède Ier",
+      "de": "Rekkared I."
+    },
+    "check": {
+      "skip": "the qid is Reccared himself; Wikidata has no item for the conversion"
+    },
+    "note": "Hand-added. Wikipedia: January 587; Encyclopedia.com: c. 587-589. The public confession at the Third Council of Toledo (589) is other-a's event."
+  },
+  {
+    "id": "saint-catherines-monastery-built",
+    "qid": "Q185362",
+    "name": "Justinian builds Saint Catherine's Monastery, Sinai",
+    "year": 556,
+    "date": "0556",
+    "circa": true,
+    "slack": 5,
+    "kind": "building",
+    "region": "Sinai",
+    "country": "Egypt",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Saint Catherine's Monastery",
+      "qid": "Q185362",
+      "lat": 28.5556,
+      "lon": 33.9761
+    },
+    "people": [
+      "Q41866"
+    ],
+    "themes": [
+      "church",
+      "architecture"
+    ],
+    "facts": [
+      "Its roof truss is the oldest known surviving one in the world.",
+      "Its library, among the oldest still in use, once held the Codex Sinaiticus.",
+      "Its walls take in a well where Moses is said to have met his wife Zipporah.",
+      "It was built around the spot where Moses is said to have seen the burning bush."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Saint Catherine's Monastery (revision 1386106278)",
+        "url": "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery?oldid=1386106278"
+      },
+      {
+        "title": "Egyptian Ministry of Tourism and Antiquities: Saint Catherine's Monastery and its surrounding area",
+        "url": "https://egymonuments.gov.eg/en/world-heritage/saint-catherine-s-monastery-and-its-surrounding-area/"
+      }
+    ],
+    "names": {
+      "fr": "monastère Sainte-Catherine du Sinaï",
+      "de": "Katharinenkloster"
+    },
+    "note": "Hand-added. Built 548-565 (Wikipedia, Egyptian ministry); written as the midpoint, c. 556 with slack 5.",
+    "check": {
+      "skip": "Wikidata has no inception date"
+    }
+  },
+  {
+    "id": "digest-of-justinian",
+    "qid": "Q838526",
+    "name": "Digest of Justinian is completed",
+    "year": 533,
+    "date": "0533",
+    "kind": "law",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0125,
+      "lon": 28.98
+    },
+    "people": [
+      "Q41866",
+      "Q310628"
+    ],
+    "themes": [
+      "law"
+    ],
+    "facts": [
+      "About two-fifths of it is drawn from the writings of the jurist Ulpian.",
+      "Commentaries on it were forbidden, as was citing the original jurists to explain it.",
+      "Its rediscovery in Italy helped spark the revival of Roman law and the rise of the University of Bologna.",
+      "Tribonian's commission boiled down the writings of the classical jurists into fifty books."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Digest (Roman law) (revision 1385984457)",
+        "url": "https://en.wikipedia.org/wiki/Digest_(Roman_law)?oldid=1385984457"
+      },
+      {
+        "title": "Smith's Dictionary of Greek and Roman Antiquities (LacusCurtius): Pandectae",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Pandectae.html"
+      }
+    ],
+    "names": {
+      "fr": "Digeste",
+      "de": "Pandekten"
+    },
+    "note": "Hand-added. Ordered 15 Dec 530; confirmed 16 Dec 533 (Smith's: 17 Kal. Jan.), in force 30 Dec 533.",
+    "check": {
+      "skip": "Wikidata P571 is the order to compile it (530); completed 533"
+    }
+  }
+]

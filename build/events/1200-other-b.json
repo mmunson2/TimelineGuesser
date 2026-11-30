@@ -1,0 +1,1610 @@
+[
+ {
+  "id": "cologne-cathedral-begun",
+  "qid": "Q4176",
+  "cid": "Q4176-building",
+  "name": "Cologne Cathedral begun",
+  "year": 1248,
+  "date": "1248-08-15",
+  "kind": "building",
+  "region": "Holy Roman Empire",
+  "country": "Germany",
+  "realm": "Electorate of Cologne",
+  "place": {
+   "name": "Cologne",
+   "qid": "Q365",
+   "lat": 50.9414,
+   "lon": 6.9583
+  },
+  "people": [
+   "Q77882"
+  ],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "facts": [
+   "While the old cathedral was being pulled down to make room, careless demolition and a fire destroyed nearly all of it; the Shrine of the Three Kings was saved.",
+   "The foundation stone was laid by Archbishop Konrad von Hochstaden, and Master Gerhard directed the work on the eastern arm, following French Gothic models.",
+   "Work stopped in the Renaissance with a huge crane left on the south tower, a landmark of the skyline for centuries until the building was finished in the age of the German Empire."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cologne Cathedral (revision 1388217519)",
+    "url": "https://en.wikipedia.org/wiki/Cologne_Cathedral?oldid=1388217519"
+   },
+   {
+    "title": "EBSCO Research Starters: Construction of Cologne Cathedral Begins",
+    "url": "https://ebsco.com/research-starters/architecture/construction-cologne-cathedral-begins"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale de Cologne",
+   "de": "Kölner Dom"
+  },
+  "note": "Wikipedia gives 15 August; EBSCO gives 14 August. Kept 15 August."
+ },
+ {
+  "id": "florence-cathedral-begun",
+  "qid": "Q191739",
+  "cid": "Q191739-building",
+  "name": "Florence Cathedral begun",
+  "year": 1296,
+  "date": "1296-09",
+  "kind": "building",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7731,
+   "lon": 11.2569
+  },
+  "people": [
+   "Q315249"
+  ],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "facts": [
+   "The new church was planned to rise over the old cathedral of Santa Reparata, whose area became its middle nave.",
+   "The first stone was laid by a cardinal who was the first papal legate ever sent to the city; the architect was Arnolfo di Cambio.",
+   "Arnolfo's plan called for an octagonal dome wider than any yet built - a problem solved only much later by Brunelleschi."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Florence Cathedral (revision 1386789422)",
+    "url": "https://en.wikipedia.org/wiki/Florence_Cathedral?oldid=1386789422"
+   },
+   {
+    "title": "Opera di Santa Maria del Fiore: The exterior of the Cathedral",
+    "url": "https://www.duomofirenze.it/en/?p=1115"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale Santa Maria del Fiore",
+   "de": "Kathedrale von Florenz"
+  },
+  "note": "Wikipedia says 9 September; the Opera del Duomo says the feast of the Nativity of the Virgin (8 September). Date kept to the month."
+ },
+ {
+  "id": "salisbury-cathedral-begun",
+  "qid": "Q390150",
+  "cid": "Q390150-building",
+  "name": "Salisbury Cathedral begun",
+  "year": 1220,
+  "date": "1220-04-28",
+  "kind": "building",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Salisbury",
+   "qid": "Q160642",
+   "lat": 51.0647,
+   "lon": -1.7975
+  },
+  "people": [
+   "Q3934862"
+  ],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "facts": [
+   "The clergy were leaving a cramped hilltop site at Old Sarum, reportedly after quarrels with the soldiers of its castle.",
+   "Legend says Bishop Richard Poore shot an arrow to choose the spot, and it killed a deer where the church now stands.",
+   "Built in under forty years, it has the most uniform style of any medieval English cathedral, and its later spire is the tallest in England."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Salisbury Cathedral (revision 1386008584)",
+    "url": "https://en.wikipedia.org/wiki/Salisbury_Cathedral?oldid=1386008584"
+   },
+   {
+    "title": "Salisbury Cathedral: The Cathedral that Moved",
+    "url": "https://www.salisburycathedral.org.uk/the-cathedral-that-moved/"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale de Salisbury",
+   "de": "Kathedrale von Salisbury"
+  }
+ },
+ {
+  "id": "university-of-padua",
+  "qid": "Q193510",
+  "cid": "Q193510-founding",
+  "name": "Founding of the University of Padua",
+  "year": 1222,
+  "kind": "founding",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Commune of Padua",
+  "place": {
+   "name": "Padua",
+   "qid": "Q617",
+   "lat": 45.42,
+   "lon": 11.87
+  },
+  "people": [],
+  "themes": [
+   "learning"
+  ],
+  "facts": [
+   "It was not created by pope or emperor: a large body of students and teachers walked out of an older university in search of academic freedom.",
+   "The group first settled in Vicenza before moving to its permanent home.",
+   "It later taught Copernicus, and Vesalius and Galileo worked there; it keeps the world's oldest surviving anatomical theatre."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: University of Padua (revision 1383331279)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Padua?oldid=1383331279"
+   },
+   {
+    "title": "Britannica: University of Padua",
+    "url": "https://www.britannica.com/topic/University-of-Padua"
+   }
+  ],
+  "names": {
+   "fr": "Université de Padoue",
+   "de": "Universität Padua"
+  },
+  "note": "The founding year is conventional; Britannica and the university both give it."
+ },
+ {
+  "id": "york-minster-gothic-begun",
+  "qid": "Q252575",
+  "cid": "Q252575-building",
+  "name": "Gothic rebuilding of York Minster begun",
+  "year": 1220,
+  "circa": true,
+  "slack": 5,
+  "kind": "building",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "York",
+   "qid": "Q42462",
+   "lat": 53.9619,
+   "lon": -1.0819
+  },
+  "people": [
+   "Q2546913"
+  ],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "facts": [
+   "Archbishop Walter de Gray wanted a Gothic church to rival Canterbury.",
+   "The north and south transepts came first, in Early English Gothic but with strikingly different wall designs.",
+   "The work took some two and a half centuries, making it the largest cathedral finished in the Gothic period itself."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: York Minster (revision 1382696056)",
+    "url": "https://en.wikipedia.org/wiki/York_Minster?oldid=1382696056"
+   },
+   {
+    "title": "Britannica: York Minster",
+    "url": "https://www.britannica.com/place/York-Minster"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale d'York",
+   "de": "York Minster"
+  },
+  "note": "Wikipedia and Britannica give 1220 for the start; another passage of the article says about 1230."
+ },
+ {
+  "id": "amiens-cathedral-begun",
+  "qid": "Q106934",
+  "cid": "Q106934-building",
+  "name": "Amiens Cathedral begun",
+  "year": 1220,
+  "kind": "building",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Amiens",
+   "qid": "Q41604",
+   "lat": 49.8946,
+   "lon": 2.3021
+  },
+  "people": [],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "facts": [
+   "It replaced a Romanesque cathedral destroyed by fire only two years before.",
+   "Master-builder Robert de Luzarches had stones cut to standard sizes and shapes instead of shaping each one for its place.",
+   "Built mostly within about half a century, it has an unusual unity of style and is a model of the Rayonnant Gothic."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Amiens Cathedral (revision 1382820845)",
+    "url": "https://en.wikipedia.org/wiki/Amiens_Cathedral?oldid=1382820845"
+   },
+   {
+    "title": "UNESCO World Heritage Centre: Amiens Cathedral",
+    "url": "https://whc.unesco.org/en/list/162"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale Notre-Dame d'Amiens",
+   "de": "Kathedrale von Amiens"
+  }
+ },
+ {
+  "id": "university-of-coimbra",
+  "qid": "Q368643",
+  "cid": "Q368643-founding",
+  "name": "King Denis founds Portugal's first university",
+  "year": 1290,
+  "date": "1290-03-01",
+  "kind": "founding",
+  "region": "Portugal",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Lisbon",
+   "qid": "Q597",
+   "lat": 38.7253,
+   "lon": -9.15
+  },
+  "people": [
+   "Q212890"
+  ],
+  "themes": [
+   "learning",
+   "monarchy"
+  ],
+  "facts": [
+   "The king's charter, Scientiae thesaurus mirabilis, created a general study teaching arts, law, canon law and medicine - but not theology.",
+   "Pope Nicholas IV confirmed it the same year.",
+   "It began in Lisbon and moved back and forth before settling for good in Coimbra, where it is now a World Heritage Site."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: University of Coimbra (revision 1386062744)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Coimbra?oldid=1386062744"
+   },
+   {
+    "title": "University of Coimbra: History",
+    "url": "https://www.uc.pt/en/sobrenos/history"
+   }
+  ],
+  "names": {
+   "fr": "Université de Coimbra",
+   "de": "Universität Coimbra"
+  },
+  "note": "Charter dated 1 March 1290 (some say 3 March, signed at Leiria). The University of Lisbon also claims this founding; the Q1122926 row is skipped as a duplicate."
+ },
+ {
+  "id": "burgos-cathedral-begun",
+  "qid": "Q744420",
+  "cid": "Q744420-building",
+  "name": "Burgos Cathedral begun",
+  "year": 1221,
+  "date": "1221-06-20",
+  "kind": "building",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Burgos",
+   "qid": "Q9580",
+   "lat": 42.3408,
+   "lon": -3.7045
+  },
+  "people": [
+   "Q243122"
+  ],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "facts": [
+   "Bishop Maurice proposed it after a trip north to arrange the king's marriage to Elisabeth of Swabia.",
+   "King Ferdinand III attended the laying of the first stone, and Pope Honorius III granted an indulgence to all who gave towards it.",
+   "Built in the French Gothic manner, it gained its openwork spires and Constable's Chapel only centuries later."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Burgos Cathedral (revision 1388070490)",
+    "url": "https://en.wikipedia.org/wiki/Burgos_Cathedral?oldid=1388070490"
+   },
+   {
+    "title": "UNESCO World Heritage Centre: Burgos Cathedral",
+    "url": "https://whc.unesco.org/en/list/316"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale Sainte-Marie de Burgos",
+   "de": "Kathedrale von Burgos"
+  },
+  "note": "Wikipedia gives 20 June; Structurae gives 12 June."
+ },
+ {
+  "id": "fourth-lateran-council",
+  "qid": "Q719992",
+  "cid": "Q719992-council",
+  "name": "Fourth Council of the Lateran",
+  "year": 1215,
+  "date": "1215-11-11",
+  "kind": "council",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Lateran Palace, Rome",
+   "qid": "Q848394",
+   "lat": 41.8867,
+   "lon": 12.5053
+  },
+  "people": [
+   "Q128076"
+  ],
+  "themes": [
+   "church",
+   "law"
+  ],
+  "facts": [
+   "The pope summoned it more than two years ahead, so bishops from all over Christendom could make the journey.",
+   "Its canons, probably drafted by the pope himself, were not debated and were adopted on the last day.",
+   "It ordered every Christian to confess at least once a year and made Jews and Muslims wear distinctive dress or badges."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Fourth Council of the Lateran (revision 1386526802)",
+    "url": "https://en.wikipedia.org/wiki/Fourth_Council_of_the_Lateran?oldid=1386526802"
+   },
+   {
+    "title": "Britannica: Fourth Lateran Council",
+    "url": "https://www.britannica.com/event/Lateran-Council-Fourth-1215"
+   }
+  ],
+  "names": {
+   "fr": "quatrième concile du Latran",
+   "de": "Viertes Laterankonzil"
+  },
+  "note": "Opened 11 November 1215 and ran to the end of the month."
+ },
+ {
+  "id": "orvieto-cathedral-begun",
+  "qid": "Q10924",
+  "cid": "Q10924-building",
+  "name": "Orvieto Cathedral begun",
+  "year": 1290,
+  "date": "1290-11",
+  "kind": "building",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Orvieto",
+   "qid": "Q541",
+   "lat": 42.717,
+   "lon": 12.1133
+  },
+  "people": [
+   "Q103625"
+  ],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "facts": [
+   "It was built to house a blood-stained altar cloth from a miracle said to have happened in nearby Bolsena.",
+   "The pope himself laid the first stone; the chief mason was a friar from Perugia, Fra Bevignate.",
+   "Lorenzo Maitani of Siena later redesigned it and gave it its golden, three-gabled facade."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Orvieto Cathedral (revision 1384631617)",
+    "url": "https://en.wikipedia.org/wiki/Orvieto_Cathedral?oldid=1384631617"
+   },
+   {
+    "title": "Umbria Tourism: Cathedral of Saint Mary of the Assumption",
+    "url": "https://www.umbriatourism.it/en/w/duomo-di-santa-maria-assunta-in-cielo"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale d'Orvieto",
+   "de": "Dom von Orvieto"
+  },
+  "note": "Wikipedia gives 13 November, Umbria Tourism 14 November; date kept to the month."
+ },
+ {
+  "id": "valencia-cathedral-begun",
+  "qid": "Q1466926",
+  "cid": "Q1466926-building",
+  "name": "Valencia Cathedral begun",
+  "year": 1262,
+  "date": "1262-06-22",
+  "kind": "building",
+  "region": "Aragon",
+  "country": "Spain",
+  "realm": "Kingdom of Valencia",
+  "place": {
+   "name": "Valencia",
+   "qid": "Q8818",
+   "lat": 39.4756,
+   "lon": -0.3751
+  },
+  "people": [],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "facts": [
+   "For decades after the Christian conquest the old mosque served as the cathedral, Quranic inscriptions still on its walls.",
+   "Bishop Andreu d'Albalat had it pulled down and a new church raised to plans by Arnau Vidal; the old Visigothic cathedral had stood on the same spot.",
+   "A chapel inside keeps a chalice many believe to be the Holy Grail."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Valencia Cathedral (revision 1387139739)",
+    "url": "https://en.wikipedia.org/wiki/Valencia_Cathedral?oldid=1387139739"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Valencia",
+    "url": "https://www.newadvent.org/cathen/15251b.htm"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale Sainte-Marie de Valence",
+   "de": "Kathedrale von Valencia"
+  }
+ },
+ {
+  "id": "livonian-order",
+  "qid": "Q29140",
+  "cid": "Q29140-founding",
+  "name": "Founding of the Livonian Order",
+  "year": 1237,
+  "kind": "founding",
+  "region": "Livonia",
+  "country": "Latvia",
+  "realm": "Terra Mariana",
+  "place": {
+   "name": "Riga",
+   "qid": "Q1773",
+   "lat": 56.9489,
+   "lon": 24.1064
+  },
+  "people": [
+   "Q77672"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "It grew out of the Sword Brothers, a crusading order shattered by the Samogitians the year before.",
+   "The survivors joined the Teutonic Order as its branch in Livonia, and Hermann Balk rode into Riga to install castle commanders.",
+   "Over the following half-century it conquered Courland, Livonia and Semigallia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Livonian Order (revision 1384912754)",
+    "url": "https://en.wikipedia.org/wiki/Livonian_Order?oldid=1384912754"
+   },
+   {
+    "title": "Britannica: Teutonic Order",
+    "url": "https://britannica.com/topic/Teutonic-Order"
+   }
+  ],
+  "names": {
+   "fr": "ordre livonien",
+   "de": "Livländischer Orden"
+  },
+  "note": "Place is Riga, where Hermann Balk installed the order's officers."
+ },
+ {
+  "id": "albi-cathedral-begun",
+  "qid": "Q94744",
+  "cid": "Q94744-building",
+  "name": "Albi Cathedral begun",
+  "year": 1282,
+  "date": "1282-08-15",
+  "kind": "building",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Albi",
+   "qid": "Q132801",
+   "lat": 43.9285,
+   "lon": 2.1426
+  },
+  "people": [
+   "Q361855"
+  ],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "facts": [
+   "Its builder, Bishop Bernard de Castanet, had been an inquisitor, and the church's fortress-like outside was meant to show resistance to heresy.",
+   "He saved money by building in brick, and it is claimed to be the largest brick building in the world.",
+   "Behind the plain walls the interior is painted in bright blues and golds, with a very ornate choir screen."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Albi Cathedral (revision 1375990912)",
+    "url": "https://en.wikipedia.org/wiki/Albi_Cathedral?oldid=1375990912"
+   },
+   {
+    "title": "Columbia University, Mapping Gothic France: Albi, Cathédrale Sainte-Cécile",
+    "url": "https://mcid.mcah.columbia.edu/mapping-gothic/albi-cathedrale-sainte-cecile"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale Sainte-Cécile d'Albi",
+   "de": "Kathedrale von Albi"
+  },
+  "note": "15 August 1282 from Mapping Gothic France."
+ },
+ {
+  "id": "heimskringla",
+  "qid": "Q215806",
+  "cid": "Q215806-culture",
+  "name": "Snorri Sturluson's Heimskringla",
+  "year": 1230,
+  "circa": true,
+  "slack": 5,
+  "kind": "culture",
+  "region": "Iceland",
+  "country": "Iceland",
+  "realm": "Icelandic Commonwealth",
+  "place": {
+   "name": "Reykholt",
+   "qid": "Q360343",
+   "lat": 64.665,
+   "lon": -21.292
+  },
+  "people": [
+   "Q102323"
+  ],
+  "themes": [
+   "learning",
+   "art"
+  ],
+  "facts": [
+   "Its name, 'the circle of the world', comes from the opening words of one manuscript and was given only centuries later.",
+   "It runs from the legendary Yngling dynasty through the Norwegian kings, with Harald Hardrada's adventures in Constantinople and Sicily along the way.",
+   "No manuscript names its author, but tradition credits the Icelandic chieftain and poet Snorri Sturluson."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Heimskringla (revision 1382053914)",
+    "url": "https://en.wikipedia.org/wiki/Heimskringla?oldid=1382053914"
+   },
+   {
+    "title": "EBSCO Research Starters: Heimskringla by Snorri Sturluson",
+    "url": "https://www.ebsco.com/research-starters/literature-and-writing/heimskringla-snorri-sturluson"
+   }
+  ],
+  "names": {
+   "fr": "Heimskringla",
+   "de": "Heimskringla"
+  },
+  "note": "Wikipedia says c. 1230 and EBSCO 1230-1235; Britannica gives c. 1220. Place is Snorri's home at Reykholt, where he wrote most of his works."
+ },
+ {
+  "id": "edict-of-expulsion",
+  "qid": "Q29662",
+  "cid": "Q29662-other",
+  "name": "Edict of Expulsion",
+  "year": 1290,
+  "date": "1290-07-18",
+  "kind": "law",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Westminster",
+   "qid": "Q189960",
+   "lat": 51.4995,
+   "lon": -0.1333
+  },
+  "people": [
+   "Q57798"
+  ],
+  "themes": [
+   "law",
+   "society",
+   "monarchy"
+  ],
+  "facts": [
+   "The day it was issued was probably chosen because it was Tisha B'Av, a Jewish day of mourning.",
+   "Those forced out could take cash and belongings, but debts owed to them, their homes and synagogues went to the Crown; some drowned crossing the Channel in autumn storms.",
+   "Edward I's decree, bought by Parliament with a huge tax, was the first permanent ban on Jews by a European state; it held until Cromwell's day."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edict of Expulsion (revision 1387021645)",
+    "url": "https://en.wikipedia.org/wiki/Edict_of_Expulsion?oldid=1387021645"
+   },
+   {
+    "title": "The National Archives: Jews in England in 1290",
+    "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/jews-in-england-in-1290/"
+   }
+  ],
+  "names": {
+   "fr": "Édit d'Expulsion",
+   "de": "Edikt der Vertreibung von 1290"
+  },
+  "note": "Place: Westminster, seat of the parliament that granted the tax in return."
+ },
+ {
+  "id": "liber-abaci",
+  "qid": "Q2044496",
+  "cid": "Q2044496-culture",
+  "name": "Fibonacci's Liber Abaci",
+  "year": 1202,
+  "kind": "culture",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Republic of Pisa",
+  "place": {
+   "name": "Pisa",
+   "qid": "Q13375",
+   "lat": 43.7167,
+   "lon": 10.4
+  },
+  "people": [
+   "Q8763"
+  ],
+  "themes": [
+   "science",
+   "trade",
+   "learning"
+  ],
+  "facts": [
+   "Its title means 'book of calculation', and it was written as much for merchants as for mathematicians.",
+   "It showed Europe how to reckon with Hindu-Arabic numerals and place value, starting a long rivalry with users of the abacus.",
+   "A puzzle about breeding rabbits in it gave its author's nickname to a famous number sequence."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Liber Abaci (revision 1388050307)",
+    "url": "https://en.wikipedia.org/wiki/Liber_Abaci?oldid=1388050307"
+   },
+   {
+    "title": "Britannica: Fibonacci",
+    "url": "https://www.britannica.com/biography/Fibonacci"
+   }
+  ],
+  "names": {
+   "fr": "Liber abaci",
+   "de": "Liber abbaci"
+  },
+  "note": "The original manuscript is lost; the surviving text is a later revision."
+ },
+ {
+  "id": "partitio-romaniae",
+  "qid": "Q3544805",
+  "cid": "Q3544805-treaty",
+  "name": "Partition of the Byzantine Empire among the crusaders",
+  "year": 1204,
+  "kind": "treaty",
+  "region": "Byzantium",
+  "country": "Turkey",
+  "realm": "Latin Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "people": [
+   "Q205688",
+   "Q298896",
+   "Q312369"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The new emperor was to get a quarter of the lands and the two great palaces; Venice and the other crusaders would split the rest equally.",
+   "Whichever side lost the election for emperor would get Hagia Sophia and the right to name the patriarch.",
+   "Much of the division stayed on paper, as Greek nobles set up rival states at Nicaea, Trebizond and in Epirus."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Partitio terrarum imperii Romaniae (revision 1355972114)",
+    "url": "https://en.wikipedia.org/wiki/Partitio_terrarum_imperii_Romaniae?oldid=1355972114"
+   },
+   {
+    "title": "A. A. Vasiliev, History of the Byzantine Empire: The Fourth Crusade (ellopos.net)",
+    "url": "https://www.ellopos.net/elpenor/vasilief/fourth-crusade.asp?pg=13"
+   }
+  ],
+  "names": {
+   "fr": "Partitio terrarum imperii Romaniae",
+   "de": "Partitio terrarum imperii Romaniae"
+  },
+  "note": "A preliminary pact was made in March 1204; the treaty itself is dated to late September or 1 October 1204."
+ },
+ {
+  "id": "treaty-of-paris-1259",
+  "qid": "Q394387",
+  "cid": "Q394387-treaty",
+  "name": "Treaty of Paris between Henry III and Louis IX",
+  "year": 1259,
+  "date": "1259-12-04",
+  "kind": "treaty",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3522
+  },
+  "people": [
+   "Q346",
+   "Q160311"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "facts": [
+   "It is also known as the Treaty of Abbeville.",
+   "Henry III gave up his claims to Normandy, Maine, Anjou, Touraine and Poitou, and in return Louis dropped his support for English rebels.",
+   "Henry kept Aquitaine only as Louis's vassal, an awkward homage one historian placed at the very root of the Hundred Years' War."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Paris (1259) (revision 1379569773)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_%281259%29?oldid=1379569773"
+   },
+   {
+    "title": "Britannica: Treaty of Paris (1259)",
+    "url": "https://www.britannica.com/event/Treaty-of-Paris-1259"
+   }
+  ],
+  "names": {
+   "fr": "traité de Paris",
+   "de": "Vertrag von Paris"
+  }
+ },
+ {
+  "id": "miracle-of-bolsena",
+  "qid": "Q5172383",
+  "cid": "Q5172383-other",
+  "name": "Eucharistic miracle of Bolsena",
+  "year": 1263,
+  "circa": true,
+  "slack": 1,
+  "kind": "religion",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Bolsena",
+   "qid": "Q159685",
+   "lat": 42.6448,
+   "lon": 11.9858
+  },
+  "people": [
+   "Q169305"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "A travelling priest who doubted that bread became Christ's body found the host bleeding onto the altar cloth as he said Mass.",
+   "The stained cloth, said to show the profile of a face, is kept in a rich reliquary in a nearby cathedral built for it.",
+   "Partisans claim it moved Pope Urban IV to create the feast of Corpus Christi, though his bull never mentions it."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Corporal of Bolsena (revision 1371065886)",
+    "url": "https://en.wikipedia.org/wiki/Corporal_of_Bolsena?oldid=1371065886"
+   },
+   {
+    "title": "The Eucharistic Miracles of the World: Bolsena",
+    "url": "https://www.miracolieucaristici.org/en/italia/bolsena.html"
+   }
+  ],
+  "names": {
+   "fr": "Miracle eucharistique de Bolsena"
+  },
+  "note": "Wikipedia and Wikidata say 1263; the Eucharistic Miracles site heads its page 1264. The tradition is late and devotional."
+ },
+ {
+  "id": "disputation-of-barcelona",
+  "qid": "Q2890108",
+  "cid": "Q2890108-other",
+  "name": "Disputation of Barcelona",
+  "year": 1263,
+  "date": "1263-07-20",
+  "kind": "religion",
+  "region": "Aragon",
+  "country": "Spain",
+  "realm": "Crown of Aragon",
+  "place": {
+   "name": "Barcelona",
+   "qid": "Q1492",
+   "lat": 41.3825,
+   "lon": 2.1769
+  },
+  "people": [
+   "Q355455",
+   "Q523610",
+   "Q212052",
+   "Q318980"
+  ],
+  "themes": [
+   "church",
+   "society",
+   "learning"
+  ],
+  "facts": [
+   "A Dominican friar who had converted from Judaism claimed he could prove Christianity from the Talmud.",
+   "The Jewish scholar Nachmanides agreed to debate him at the royal palace only if he was given complete freedom of speech.",
+   "Both sides claimed victory; under Dominican pressure King James I later made Nachmanides leave Aragon, and he settled in the Holy Land."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Disputation of Barcelona (revision 1381310160)",
+    "url": "https://en.wikipedia.org/wiki/Disputation_of_Barcelona?oldid=1381310160"
+   },
+   {
+    "title": "University of Texas, Bodian: Disputation of Barcelona, 1263",
+    "url": "https://laits.utexas.edu/bodian/me-disputationBarcelona.html"
+   }
+  ],
+  "names": {
+   "fr": "Disputation de Barcelone",
+   "de": "Disputation von Barcelona"
+  }
+ },
+ {
+  "id": "st-lucias-flood",
+  "qid": "Q493534",
+  "cid": "Q493534-disaster",
+  "name": "St. Lucia's flood",
+  "year": 1287,
+  "date": "1287-12-13",
+  "kind": "disaster",
+  "region": "Low Countries",
+  "country": "Netherlands",
+  "realm": "County of Holland",
+  "place": {
+   "name": "Zuiderzee",
+   "qid": "Q228655",
+   "lat": 52.6,
+   "lon": 5.4
+  },
+  "people": [],
+  "themes": [
+   "disaster"
+  ],
+  "facts": [
+   "A storm coinciding with a high tide drove the North Sea over the dykes on a saint's day just before Christmas.",
+   "It broke through the last natural barriers and turned a lake into the salty Zuiderzee, giving the village of Amsterdam direct access to the sea.",
+   "Somewhere between fifty and eighty thousand people are thought to have died, one of the worst floods in recorded history."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: St. Lucia's flood (revision 1379275334)",
+    "url": "https://en.wikipedia.org/wiki/St._Lucia%27s_flood?oldid=1379275334"
+   },
+   {
+    "title": "Britannica: St. Lucia flood",
+    "url": "https://www.britannica.com/event/St-Lucia-flood"
+   }
+  ],
+  "names": {
+   "fr": "Inondation de la Sainte-Lucie en 1287",
+   "de": "Luciaflut"
+  }
+ },
+ {
+  "id": "knights-red-star",
+  "qid": "Q1788299",
+  "cid": "Q1788299-founding",
+  "name": "Founding of the Knights of the Cross with the Red Star",
+  "year": 1237,
+  "kind": "founding",
+  "region": "Bohemia",
+  "country": "Czech Republic",
+  "realm": "Kingdom of Bohemia",
+  "place": {
+   "name": "Prague",
+   "qid": "Q1085",
+   "lat": 50.0875,
+   "lon": 14.4214
+  },
+  "people": [
+   "Q394727",
+   "Q124831"
+  ],
+  "themes": [
+   "church",
+   "society"
+  ],
+  "facts": [
+   "It began as a hospital brotherhood caring for the old, the sick and the needy at a Prague monastery.",
+   "The queen of Bohemia endowed the hospital with lands that had belonged to the Teutonic Knights.",
+   "It is the only male religious order in the world founded by a woman, the princess Agnes of Bohemia; Pope Gregory IX made it an order under the Rule of St Augustine."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Knights of the Cross with the Red Star (revision 1378509366)",
+    "url": "https://en.wikipedia.org/wiki/Knights_of_the_Cross_with_the_Red_Star?oldid=1378509366"
+   },
+   {
+    "title": "Charles Bridge Museum: Order of the Cross with the Red Star",
+    "url": "https://www.muzeumkarlovamostu.cz/en/saint-agnes-of-bohemia/order-of-the-cross-with-the-red-star"
+   }
+  ],
+  "names": {
+   "fr": "Chanoines réguliers de la Très Sainte-Croix de l'Étoile Rouge",
+   "de": "Kreuzherren mit dem Roten Stern"
+  },
+  "note": "The fraternity dates from 1233; the order was constituted by the pope in 1237 (some say 1238)."
+ },
+ {
+  "id": "humiliati-approved",
+  "qid": "Q1484704",
+  "cid": "Q1484704-founding",
+  "name": "Pope Innocent III approves the Humiliati",
+  "year": 1201,
+  "kind": "religion",
+  "region": "Lombardy",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q128076"
+  ],
+  "themes": [
+   "church",
+   "trade",
+   "society"
+  ],
+  "facts": [
+   "They were often nicknamed 'Barettini' after their beret-shaped caps.",
+   "Once condemned for preaching without licence, they were brought back into the Church and given a rule; some refused and joined the Waldensians.",
+   "Their links with German cloth-makers helped them bring better methods to the wool industry of the north Italian cities."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Humiliati (revision 1372373351)",
+    "url": "https://en.wikipedia.org/wiki/Humiliati?oldid=1372373351"
+   },
+   {
+    "title": "Historical Dictionary of Switzerland: Humiliati",
+    "url": "https://hls-dhs-dss.ch/articles/011717"
+   }
+  ],
+  "names": {
+   "fr": "frères Umiliati d’Ognissanti",
+   "de": "Humiliaten"
+  },
+  "note": "Place: Rome, where the pope approved them; the movement was centred on Milan. Some sources say about 1200."
+ },
+ {
+  "id": "golden-bull-sicily",
+  "qid": "Q2363601",
+  "cid": "Q2363601-other",
+  "name": "Golden Bull of Sicily",
+  "year": 1212,
+  "date": "1212-09-26",
+  "kind": "law",
+  "region": "Bohemia",
+  "country": "Switzerland",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Basel",
+   "qid": "Q78",
+   "lat": 47.5581,
+   "lon": 7.5878
+  },
+  "people": [
+   "Q130221",
+   "Q312938"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "facts": [
+   "It was issued in a Rhineland city by a young king of Sicily on his way north to be crowned in Germany.",
+   "It made the royal title of Ottokar I hereditary, so that his heirs would be kings of Bohemia and no longer named by the emperor.",
+   "In return the Bohemian king owed future emperors a bodyguard of knights for their coronation journeys to Rome."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Golden Bull of Sicily (revision 1350917084)",
+    "url": "https://en.wikipedia.org/wiki/Golden_Bull_of_Sicily?oldid=1350917084"
+   },
+   {
+    "title": "Masaryk University: Wihoda, The Golden Bull of Sicily (publication record)",
+    "url": "https://www.muni.cz/en/research/publications/2287381"
+   }
+  ],
+  "names": {
+   "fr": "Bulle d'or de Sicile",
+   "de": "Sizilische Goldene Bulle"
+  },
+  "note": "The place is Basel (modern Switzerland); the event concerns Bohemia."
+ },
+ {
+  "id": "treaty-of-paris-1229",
+  "qid": "Q644346",
+  "cid": "Q644346-treaty",
+  "name": "Treaty of Paris ends the Albigensian Crusade",
+  "year": 1229,
+  "date": "1229-04-12",
+  "kind": "treaty",
+  "region": "Languedoc",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Meaux",
+   "qid": "Q207620",
+   "lat": 48.9603,
+   "lon": 2.8883
+  },
+  "people": [
+   "Q180073",
+   "Q353",
+   "Q346"
+  ],
+  "themes": [
+   "war",
+   "monarchy",
+   "church"
+  ],
+  "facts": [
+   "It is also called the Treaty of Meaux, after the town near Paris where it was signed.",
+   "The king was still a boy, and his mother Blanche of Castile, as regent, drove the deal.",
+   "Raymond VII of Toulouse gave up more than half his lands, tore down his city walls and promised his daughter to the king's brother, leaving the Cathars unprotected."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Paris (1229) (revision 1336774744)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_%281229%29?oldid=1336774744"
+   },
+   {
+    "title": "Britannica: Treaty of Paris (1229)",
+    "url": "https://www.britannica.com/event/Treaty-of-Paris-1229"
+   }
+  ],
+  "names": {
+   "fr": "traité de Paris",
+   "de": "Vertrag von Paris"
+  }
+ },
+ {
+  "id": "treaty-of-montgomery",
+  "qid": "Q7837154",
+  "cid": "Q7837154-treaty",
+  "name": "Treaty of Montgomery",
+  "year": 1267,
+  "date": "1267-09-29",
+  "kind": "treaty",
+  "region": "Wales",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Montgomery",
+   "qid": "Q1311946",
+   "lat": 52.5628,
+   "lon": -3.1493
+  },
+  "people": [
+   "Q369651",
+   "Q160311"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "facts": [
+   "Llywelyn did homage and swore fealty to the English king at a ford on the border.",
+   "He gained Builth, Brecon and other lands, and a promise that no castle would be built at Hawarden for years to come.",
+   "It was the only time an English king recognised a ruler of Gwynedd as Prince of Wales."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Montgomery (revision 1385273426)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Montgomery?oldid=1385273426"
+   },
+   {
+    "title": "Britannica: Treaty of Montgomery",
+    "url": "https://www.britannica.com/topic/Treaty-of-Montgomery"
+   }
+  ],
+  "names": {
+   "fr": "traité de Montgomery",
+   "de": "Vertrag von Montgomery"
+  }
+ },
+ {
+  "id": "treaty-of-nymphaeum",
+  "qid": "Q2476810",
+  "cid": "Q2476810-treaty",
+  "name": "Treaty of Nymphaeum",
+  "year": 1261,
+  "date": "1261-03-13",
+  "kind": "treaty",
+  "region": "Byzantium",
+  "country": "Turkey",
+  "realm": "Empire of Nicaea",
+  "place": {
+   "name": "Nymphaion (Kemalpaşa)",
+   "qid": "Q1014125",
+   "lat": 38.4294,
+   "lon": 27.4155
+  },
+  "people": [
+   "Q200033"
+  ],
+  "themes": [
+   "trade",
+   "war"
+  ],
+  "facts": [
+   "Short of ships, the Nicaean emperor turned to Venice's great commercial rival for a fleet.",
+   "Genoa promised up to fifty galleys and got tax breaks and its own trading quarter at Pera, across the Golden Horn.",
+   "Months later Constantinople was retaken by surprise without any Genoese help, but the deal shaped Genoese trade in the Black Sea for centuries."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Nymphaeum (1261) (revision 1277219045)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Nymphaeum_%281261%29?oldid=1277219045"
+   },
+   {
+    "title": "Britannica: Treaty of Nymphaeum",
+    "url": "https://britannica.com/topic/Treaty-of-Nymphaeum"
+   }
+  ],
+  "names": {
+   "fr": "traité de Nymphaeon",
+   "de": "Abkommen von Nymphaion"
+  }
+ },
+ {
+  "id": "university-of-palencia",
+  "qid": "Q509909",
+  "cid": "Q509909-founding",
+  "name": "Founding of the University of Palencia",
+  "year": 1212,
+  "circa": true,
+  "slack": 4,
+  "kind": "founding",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Palencia",
+   "qid": "Q8378",
+   "lat": 42.0142,
+   "lon": -4.5363
+  },
+  "people": [
+   "Q295268",
+   "Q9085623"
+  ],
+  "themes": [
+   "learning"
+  ],
+  "facts": [
+   "It is counted as the first university in Spain.",
+   "The king, urged by Bishop Tello Téllez de Meneses, hired teachers from France and Italy on large salaries.",
+   "It soon faded, but it served as the model for the University of Salamanca."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: University of Palencia (revision 1378707352)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Palencia?oldid=1378707352"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Diocese of Palencia",
+    "url": "https://www.newadvent.org/cathen/11417c.htm"
+   }
+  ],
+  "names": {
+   "fr": "Université de Palencia",
+   "de": "Universität Palencia"
+  },
+  "note": "About 1212, after Las Navas de Tolosa; others say 1208. Recent work doubts the king's role."
+ },
+ {
+  "id": "council-of-toulouse-1229",
+  "qid": "Q2992027",
+  "cid": "Q2992027-council",
+  "name": "Council of Toulouse bans lay Bibles",
+  "year": 1229,
+  "kind": "council",
+  "region": "Languedoc",
+  "country": "France",
+  "realm": "County of Toulouse",
+  "place": {
+   "name": "Toulouse",
+   "qid": "Q7880",
+   "lat": 43.6044,
+   "lon": 1.4433
+  },
+  "people": [
+   "Q5254"
+  ],
+  "themes": [
+   "church",
+   "law"
+  ],
+  "facts": [
+   "It was called by the local bishop, Folquet de Marselha, to meet the rapid growth of the Cathar movement.",
+   "Every parish was to be searched for heretics, and houses where they were found were to be destroyed.",
+   "It forbade lay people to read the Bible in their own language and ordered unauthorised translations destroyed."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Council of Toulouse (revision 1363280628)",
+    "url": "https://en.wikipedia.org/wiki/Council_of_Toulouse?oldid=1363280628"
+   },
+   {
+    "title": "University of Wisconsin-Milwaukee (Carlin): The Development of the Inquisition",
+    "url": "https://sites.uwm.edu/carlin/?p=857"
+   }
+  ],
+  "names": {
+   "fr": "concile de Toulouse de 1229"
+  },
+  "note": "A local council, not an ecumenical one; the exact wording of the Bible canon varies between translations."
+ },
+ {
+  "id": "vinodol-law-code",
+  "qid": "Q2759584",
+  "cid": "Q2759584-culture",
+  "name": "Law Code of Vinodol",
+  "year": 1288,
+  "date": "1288-01-06",
+  "kind": "law",
+  "region": "Croatia",
+  "country": "Croatia",
+  "realm": "Kingdom of Croatia",
+  "place": {
+   "name": "Novi Vinodolski",
+   "qid": "Q397927",
+   "lat": 45.1283,
+   "lon": 14.7894
+  },
+  "people": [],
+  "themes": [
+   "law",
+   "society"
+  ],
+  "facts": [
+   "It was written in the Glagolitic alphabet, in the Chakavian dialect of Croatian, and survives only in a much later copy now in Zagreb.",
+   "Representatives of the local towns met at a castle on the Adriatic coast to write down their old customs.",
+   "It set out relations between the people of Vinodol and their new lords, the Frankopan counts of Krk, and holds the oldest public-health rules of western Croatia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Law code of Vinodol (revision 1322846722)",
+    "url": "https://en.wikipedia.org/wiki/Law_code_of_Vinodol?oldid=1322846722"
+   },
+   {
+    "title": "University of Zagreb, Faculty of Humanities: The Vinodol Law",
+    "url": "https://hit.ffzg.unizg.hr/en/other-activities/they-wrote-in-glagolitic-script/virtual-exhibition/the-vinodol-law/"
+   }
+  ],
+  "names": {
+   "de": "Codex von Vinodol"
+  }
+ },
+ {
+  "id": "treaty-of-almizra",
+  "qid": "Q2984671",
+  "cid": "Q2984671-treaty",
+  "name": "Treaty of Almizra",
+  "year": 1244,
+  "date": "1244-03-26",
+  "kind": "treaty",
+  "region": "Aragon",
+  "country": "Spain",
+  "realm": "Crown of Aragon",
+  "place": {
+   "name": "Campo de Mirra",
+   "qid": "Q1553410",
+   "lat": 38.6867,
+   "lon": -0.7803
+  },
+  "people": [
+   "Q212052",
+   "Q47595"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "facts": [
+   "It was the last of three pacts by which two Christian crowns tried to share out the Muslim lands of the south without quarrelling.",
+   "Everything south of a line from Biar to Villajoyosa was kept for Castile.",
+   "It fixed the southern border of the Kingdom of Valencia and ended most of Aragon's expansion within the peninsula."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Almizra (revision 1351967423)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Almizra?oldid=1351967423"
+   },
+   {
+    "title": "Gran Enciclopèdia Catalana: tractat d'Almirra",
+    "url": "https://www.enciclopedia.cat/EC-GEC-0002837"
+   }
+  ],
+  "names": {
+   "fr": "traité d'Almizra"
+  },
+  "note": "James I signed on 26 March 1244; the Castilian side (the infante Alfonso) affirmed it later."
+ },
+ {
+  "id": "condemnation-of-1277",
+  "qid": "Q783192",
+  "cid": "Q783192-other",
+  "name": "Bishop Tempier condemns Aristotelian teachings at Paris",
+  "year": 1277,
+  "date": "1277-03-07",
+  "kind": "religion",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "University of Paris",
+   "qid": "Q209842",
+   "lat": 48.8486,
+   "lon": 2.3436
+  },
+  "people": [
+   "Q543373",
+   "Q172916"
+  ],
+  "themes": [
+   "learning",
+   "church",
+   "science"
+  ],
+  "facts": [
+   "The pope had only asked the bishop to look into rumours of false teaching at the university.",
+   "Bishop Étienne Tempier banned the teaching of a long list of philosophical and theological theses, many drawn from Aristotle and Averroes.",
+   "Some historians argue it freed scholars to question Aristotle's physics, and even see in it a beginning of modern science."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Condemnations of 1210–1277 (revision 1365865222)",
+    "url": "https://en.wikipedia.org/wiki/Condemnations_of_1210%E2%80%931277?oldid=1365865222"
+   },
+   {
+    "title": "Stanford Encyclopedia of Philosophy: Condemnation of 1277",
+    "url": "https://plato.stanford.edu/entries/condemnation/"
+   }
+  ],
+  "names": {
+   "de": "Pariser Verurteilungen"
+  },
+  "check": {
+   "skip": "the item covers the whole series of condemnations from 1210; Wikidata's date is the first one"
+  },
+  "note": "The article covers condemnations from 1210 to 1277; this entry is the 7 March 1277 list."
+ },
+ {
+  "id": "apostolic-brethren",
+  "qid": "Q619856",
+  "cid": "Q619856-other",
+  "name": "Gerard Segarelli founds the Apostolic Brethren",
+  "year": 1260,
+  "circa": true,
+  "slack": 2,
+  "kind": "religion",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Commune of Parma",
+  "place": {
+   "name": "Parma",
+   "qid": "Q2683",
+   "lat": 44.8015,
+   "lon": 10.328
+  },
+  "people": [
+   "Q1010173"
+  ],
+  "themes": [
+   "church",
+   "society"
+  ],
+  "facts": [
+   "Its founder, a man of low birth, had been turned away by the Franciscans.",
+   "He dressed like the apostles in paintings, sold his house, scattered the money in the market-place and went out to preach repentance.",
+   "Later condemned by the popes, he was burned at the stake, and his follower Dolcino led the sect in a mountain guerrilla war."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Apostolic Brethren (revision 1381576486)",
+    "url": "https://en.wikipedia.org/wiki/Apostolic_Brethren?oldid=1381576486"
+   },
+   {
+    "title": "Catholic Encyclopedia (Catholic Answers): Apostolici",
+    "url": "https://www.catholic.com/encyclopedia/apostolici"
+   }
+  ],
+  "names": {
+   "fr": "Apostoliques",
+   "de": "Apostelbrüder"
+  },
+  "note": "Wikipedia says 'roughly 1260'; the Catholic Encyclopedia says 1260."
+ },
+ {
+  "id": "augustinian-grand-union",
+  "qid": "Q29075",
+  "cid": "Q29075-founding",
+  "name": "Grand Union of the Augustinian friars",
+  "year": 1256,
+  "date": "1256-03-01",
+  "kind": "founding",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q169915"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "Hermit groups in Tuscany had asked the pope to unite them under the Rule of St Augustine.",
+   "A papal bull summoned several groups, among them the Williamites and the Bonites, to merge into one order; their delegates met in Rome and chose Lanfranc Septala of Milan as first prior general.",
+   "Threatened with suppression later on, the friars claimed a direct line back to Augustine of Hippo himself, which historians reject."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Order of Saint Augustine (revision 1381854381)",
+    "url": "https://en.wikipedia.org/wiki/Order_of_Saint_Augustine?oldid=1381854381"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Hermits of St. Augustine",
+    "url": "https://www.newadvent.org/cathen/07281a.htm"
+   }
+  ],
+  "names": {
+   "fr": "ordre de Saint-Augustin",
+   "de": "Augustinerorden"
+  },
+  "check": {
+   "skip": "Wikidata's 1244 is the Little Union; this entry is the Grand Union of 1256"
+  },
+  "note": "The bull Licet ecclesiae catholicae is dated 9 April or 4 May 1256; the delegates met on 1 March."
+ },
+ {
+  "id": "clermont-ferrand-cathedral-begun",
+  "qid": "Q1032205",
+  "cid": "Q1032205-building",
+  "name": "Clermont-Ferrand Cathedral begun",
+  "year": 1248,
+  "kind": "building",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Clermont-Ferrand",
+   "qid": "Q42168",
+   "lat": 45.7787,
+   "lon": 3.0858
+  },
+  "people": [],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "facts": [
+   "The bishop was inspired by a visit to the Sainte-Chapelle in Paris and wanted a northern Gothic church to assert his power over the city.",
+   "It is built entirely of black volcanic stone from Volvic, strong enough for very slender pillars.",
+   "Louis IX married his son to Isabella of Aragon in its new choir, and may have paid for some of its stained glass."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Clermont-Ferrand Cathedral (revision 1363752996)",
+    "url": "https://en.wikipedia.org/wiki/Clermont-Ferrand_Cathedral?oldid=1363752996"
+   },
+   {
+    "title": "Clermont Auvergne Volcans: Notre-Dame de l'Assomption Cathedral",
+    "url": "https://clermontauvergnevolcans.com/fiches/cathedrale-notre-dame-de-lassomption"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale Notre-Dame-de-l'Assomption de Clermont-Ferrand",
+   "de": "Kathedrale von Clermont-Ferrand"
+  }
+ },
+ {
+  "id": "st-gudula-gothic-begun",
+  "qid": "Q269654",
+  "cid": "Q269654-building",
+  "name": "Gothic rebuilding of St. Gudula, Brussels, begun",
+  "year": 1226,
+  "kind": "building",
+  "region": "Brabant",
+  "country": "Belgium",
+  "realm": "Duchy of Brabant",
+  "place": {
+   "name": "Brussels",
+   "qid": "Q240",
+   "lat": 50.8478,
+   "lon": 4.3603
+  },
+  "people": [
+   "Q533353"
+  ],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "facts": [
+   "The Romanesque church it replaced had been given two round towers by the previous duke.",
+   "The choir of the new Brabantine Gothic church came first; the nave and transept followed over the next two centuries.",
+   "It took about three centuries to finish and is now the cathedral of the patron saints of Brussels."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cathedral of St. Michael and St. Gudula (revision 1387150637)",
+    "url": "https://en.wikipedia.org/wiki/Cathedral_of_St._Michael_and_St._Gudula?oldid=1387150637"
+   },
+   {
+    "title": "Cathedralis Bruxellensis: The Gothic church",
+    "url": "https://cathedralisbruxellensis.be/en/oeuvres/the-gothic-church/"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale Saints-Michel-et-Gudule",
+   "de": "Kathedrale St. Michael und St. Gudula"
+  },
+  "note": "Wikipedia credits Duke Henry II; the cathedral's own site says Henry I. Kept Henry II."
+ }
+]

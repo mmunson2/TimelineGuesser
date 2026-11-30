@@ -1,0 +1,2285 @@
+[
+  {
+    "id": "death-william-conqueror",
+    "qid": "Q37594",
+    "cid": "Q37594-death",
+    "name": "Death of William the Conqueror",
+    "year": 1087,
+    "date": "1087-09-09",
+    "kind": "death",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Priory of Saint Gervase, Rouen",
+      "qid": "Q30974",
+      "lat": 49.4431,
+      "lon": 1.1025
+    },
+    "people": [
+      "Q37594"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He fell ill or was hurt by the pommel of his saddle while seizing the town of Mantes on campaign in northern France.",
+      "At his burial in his own abbey at Caen, the swollen corpse burst as it was forced into a tomb too small for it.",
+      "His lands were split: Normandy went to his eldest son Robert Curthose, England to William Rufus.",
+      "Only the year before, he had ordered the great survey of English landholding later called the Domesday Book."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: William the Conqueror (revision 1386685703)",
+        "url": "https://en.wikipedia.org/wiki/William_the_Conqueror?oldid=1386685703"
+      },
+      {
+        "title": "Britannica: William I, Death",
+        "url": "https://www.britannica.com/biography/William-I-king-of-England/Death"
+      }
+    ],
+    "names": {
+      "fr": "Guillaume le Conquérant",
+      "de": "Wilhelm I."
+    }
+  },
+  {
+    "id": "death-harold-godwinson",
+    "qid": "Q159597",
+    "cid": "Q159597-death",
+    "name": "Death of Harold Godwinson",
+    "year": 1066,
+    "date": "1066-10-14",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Battle, near Hastings",
+      "qid": "Q737593",
+      "lat": 50.9167,
+      "lon": 0.4833
+    },
+    "people": [
+      "Q159597",
+      "Q37594"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "A Norman poem says he was lanced and dismembered by four knights, probably including the duke himself.",
+      "Waltham Abbey, which he had founded, later claimed his body had been secretly buried there.",
+      "Weeks earlier he had beaten the Norwegian king Harald Hardrada at Stamford Bridge near York.",
+      "Later stories, and perhaps the Bayeux Tapestry, have him killed by an arrow in the eye."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Harold Godwinson (revision 1386981657)",
+        "url": "https://en.wikipedia.org/wiki/Harold_Godwinson?oldid=1386981657"
+      },
+      {
+        "title": "Britannica: Harold II",
+        "url": "https://www.britannica.com/biography/Harold-II"
+      }
+    ],
+    "names": {
+      "fr": "Harold Godwinson",
+      "de": "Harald II."
+    }
+  },
+  {
+    "id": "death-edward-confessor",
+    "qid": "Q130005",
+    "cid": "Q130005-death",
+    "name": "Death of Edward the Confessor",
+    "year": 1066,
+    "date": "1066-01-05",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Westminster",
+      "qid": "Q189960",
+      "lat": 51.4995,
+      "lon": -0.1333
+    },
+    "people": [
+      "Q130005"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He was too weak to attend the consecration of his new Romanesque church just days before.",
+      "He died childless, and the throne passed to his brother-in-law Harold Godwinson, crowned the day after.",
+      "He was the last reigning king of the House of Wessex, son of Æthelred the Unready and Emma of Normandy.",
+      "His death set off the succession fight that ended with the Norman conquest of England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edward the Confessor (revision 1386589829)",
+        "url": "https://en.wikipedia.org/wiki/Edward_the_Confessor?oldid=1386589829"
+      },
+      {
+        "title": "Britannica: Edward (king of England, 1002-1066)",
+        "url": "https://www.britannica.com/biography/Edward-king-of-England-1002-1066"
+      }
+    ],
+    "names": {
+      "fr": "Édouard le Confesseur",
+      "de": "Eduard der Bekenner"
+    }
+  },
+  {
+    "id": "death-aethelred-unready",
+    "qid": "Q183499",
+    "cid": "Q183499-death",
+    "name": "Death of Æthelred the Unready",
+    "year": 1016,
+    "date": "1016-04-23",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "London",
+      "qid": "Q84",
+      "lat": 51.5072,
+      "lon": -0.1275
+    },
+    "people": [
+      "Q183499"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was buried in the choir of Old St Paul's Cathedral, later lost in the Great Fire.",
+      "His nickname is a pun on his name: 'noble counsel' turned into 'no counsel'.",
+      "He died in London while Cnut's Danish army was fighting for the kingdom.",
+      "His son Edmund Ironside took up the war against Cnut, but survived him by only months."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Æthelred the Unready (revision 1386030854)",
+        "url": "https://en.wikipedia.org/wiki/%C3%86thelred_the_Unready?oldid=1386030854"
+      },
+      {
+        "title": "Britannica: Ethelred the Unready",
+        "url": "https://www.britannica.com/biography/Ethelred-the-Unready"
+      }
+    ],
+    "names": {
+      "fr": "Æthelred le Malavisé",
+      "de": "Æthelred"
+    }
+  },
+  {
+    "id": "death-edmund-ironside",
+    "qid": "Q188684",
+    "cid": "Q188684-death",
+    "name": "Death of Edmund Ironside",
+    "year": 1016,
+    "date": "1016-11-30",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "London (or Oxford)",
+      "qid": "Q84",
+      "lat": 51.5072,
+      "lon": -0.1275
+    },
+    "people": [
+      "Q188684",
+      "Q134128"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "Contemporary accounts do not suggest murder, but Adam of Bremen later wrote that he had been poisoned.",
+      "He was buried near his grandfather Edgar at Glastonbury Abbey.",
+      "He had reigned for only a matter of months, fighting Cnut in battle after battle.",
+      "After defeat at Assandun he had agreed to split the kingdom, keeping only Wessex; his death left Cnut king of all England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edmund Ironside (revision 1375601409)",
+        "url": "https://en.wikipedia.org/wiki/Edmund_Ironside?oldid=1375601409"
+      },
+      {
+        "title": "Britannica: Edmund II",
+        "url": "https://www.britannica.com/biography/Edmund-II"
+      }
+    ],
+    "names": {
+      "fr": "Edmond Côte-de-Fer",
+      "de": "Edmund II."
+    },
+    "note": "Wikipedia: died possibly at London or Oxford; London used for the map."
+  },
+  {
+    "id": "death-stephen-i-hungary",
+    "qid": "Q177903",
+    "cid": "Q177903-death",
+    "name": "Death of Stephen I of Hungary",
+    "year": 1038,
+    "date": "1038-08-15",
+    "kind": "death",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Kingdom of Hungary",
+    "place": {
+      "name": "Esztergom",
+      "qid": "Q171353",
+      "lat": 47.7856,
+      "lon": 18.7403
+    },
+    "people": [
+      "Q177903"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "His intact right hand, the Holy Dexter, became the object of a cult that survives today.",
+      "He outlived all his children; his heir Emeric had been killed in a hunting accident.",
+      "Crowned with a crown sent by Pope Sylvester II, he was the first king of the Hungarians.",
+      "His death on the feast of the Assumption was followed by decades of civil war."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Stephen I of Hungary (revision 1386533643)",
+        "url": "https://en.wikipedia.org/wiki/Stephen_I_of_Hungary?oldid=1386533643"
+      },
+      {
+        "title": "Britannica: Stephen I (king of Hungary)",
+        "url": "https://britannica.com/biography/Stephen-I-king-of-Hungary"
+      }
+    ],
+    "names": {
+      "fr": "Étienne Ier de Hongrie",
+      "de": "Stephan I."
+    },
+    "note": "Wikipedia gives Esztergom or Székesfehérvár as place of death; Britannica says Esztergom."
+  },
+  {
+    "id": "death-emma-normandy",
+    "qid": "Q40061",
+    "cid": "Q40061-death",
+    "name": "Death of Emma of Normandy",
+    "year": 1052,
+    "date": "1052-03-06",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q40061"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She commissioned the Encomium Emmae Reginae, a book in praise of herself and her family.",
+      "She was buried in the Old Minster at Winchester beside Cnut and their son Harthacnut.",
+      "Married in turn to Æthelred the Unready and to Cnut, she was queen of England twice over.",
+      "She was the mother of two kings of England: Harthacnut and Edward the Confessor."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Emma of Normandy (revision 1384692944)",
+        "url": "https://en.wikipedia.org/wiki/Emma_of_Normandy?oldid=1384692944"
+      },
+      {
+        "title": "Encyclopedia.com: Emma of Normandy (c. 985–1052)",
+        "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/emma-normandy-c-985-1052"
+      }
+    ],
+    "names": {
+      "fr": "Emma de Normandie",
+      "de": "Emma von der Normandie"
+    },
+    "note": "Some sources give 7 or 14 March; the year is agreed."
+  },
+  {
+    "id": "death-macbeth",
+    "qid": "Q244403",
+    "cid": "Q244403-death",
+    "name": "Death of Macbeth",
+    "year": 1057,
+    "date": "1057-08-15",
+    "kind": "death",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Alba",
+    "place": {
+      "name": "Lumphanan, Aberdeenshire",
+      "qid": "Q4567587",
+      "lat": 57.1281,
+      "lon": -2.6867
+    },
+    "people": [
+      "Q244403",
+      "Q68508"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He was nicknamed the Red King, and his reign of some seventeen years was mostly peaceful.",
+      "He was buried on Iona, the traditional resting place of Scottish kings.",
+      "His stepson Lulach succeeded him but was killed within months by the same rival.",
+      "He fell in battle to forces loyal to the future Malcolm III, long before Shakespeare made him a villain."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Macbeth, King of Scotland (revision 1378648979)",
+        "url": "https://en.wikipedia.org/wiki/Macbeth,_King_of_Scotland?oldid=1378648979"
+      },
+      {
+        "title": "Britannica: Macbeth (king of Scots)",
+        "url": "https://britannica.com/biography/Macbeth-king-of-Scots"
+      }
+    ],
+    "names": {
+      "fr": "Macbeth Ier d'Écosse",
+      "de": "Macbeth"
+    }
+  },
+  {
+    "id": "death-matilda-flanders",
+    "qid": "Q391944",
+    "cid": "Q391944-death",
+    "name": "Death of Matilda of Flanders",
+    "year": 1083,
+    "date": "1083-11-02",
+    "kind": "death",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Caen",
+      "qid": "Q41185",
+      "lat": 49.1814,
+      "lon": -0.3636
+    },
+    "people": [
+      "Q391944",
+      "Q37594"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "When her skeleton was examined in modern times, she turned out to have been of ordinary height, not the tiny woman of legend.",
+      "She was buried in the Abbaye aux Dames, the nunnery she founded as penance for a marriage the Church had banned.",
+      "A daughter of the Count of Flanders, she governed Normandy while her husband campaigned in England.",
+      "She was the wife of William the Conqueror and mother of two kings of England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Matilda of Flanders (revision 1384350444)",
+        "url": "https://en.wikipedia.org/wiki/Matilda_of_Flanders?oldid=1384350444"
+      },
+      {
+        "title": "Encyclopedia.com: Matilda of Flanders (c. 1031–1083)",
+        "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/matilda-flanders-c-1031-1083"
+      }
+    ],
+    "names": {
+      "fr": "Mathilde de Flandre",
+      "de": "Mathilde von Flandern"
+    },
+    "note": "Some sources give 3 November."
+  },
+  {
+    "id": "death-robert-ii-france",
+    "qid": "Q178918",
+    "cid": "Q178918-death",
+    "name": "Death of Robert the Pious",
+    "year": 1031,
+    "date": "1031-07-20",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Melun",
+      "qid": "Q41139",
+      "lat": 48.5397,
+      "lon": 2.6592
+    },
+    "people": [
+      "Q178918"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the first French king said to heal by touch, a 'miracle worker' who cured lepers.",
+      "He married three times and tried to annul the third marriage too, but the pope refused.",
+      "Tutored by the future Pope Sylvester II, he was the second king of the Capetian line.",
+      "His last years were troubled by revolts of his wife Constance and of his own sons."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Robert II of France (revision 1387773945)",
+        "url": "https://en.wikipedia.org/wiki/Robert_II_of_France?oldid=1387773945"
+      },
+      {
+        "title": "Britannica: Robert II (king of France)",
+        "url": "https://www.britannica.com/facts/Robert-II-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Robert II de France",
+      "de": "Robert II."
+    }
+  },
+  {
+    "id": "death-malcolm-iii-scotland",
+    "qid": "Q68508",
+    "cid": "Q68508-death",
+    "name": "Death of Malcolm III of Scotland",
+    "year": 1093,
+    "date": "1093-11-13",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Alnmouth, near Alnwick",
+      "qid": "Q1424908",
+      "lat": 55.388,
+      "lon": -1.615
+    },
+    "people": [
+      "Q68508"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He was killed by Morel of Bamburgh, steward of the Earl of Northumbria, and his body taken to Tynemouth Priory.",
+      "His eldest son and heir Edward was killed in the same encounter.",
+      "Nicknamed 'Canmore', 'big head' or 'great chief', he had invaded England at least five times.",
+      "Within days his wife Margaret, later a saint, died too."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Malcolm III of Scotland (revision 1385483734)",
+        "url": "https://en.wikipedia.org/wiki/Malcolm_III_of_Scotland?oldid=1385483734"
+      },
+      {
+        "title": "Britannica: Malcolm III Canmore",
+        "url": "https://www.britannica.com/biography/Malcolm-III-Canmore"
+      }
+    ],
+    "names": {
+      "fr": "Malcolm III",
+      "de": "Malcolm III."
+    },
+    "note": "Contemporary sources say Alnmouth; later tradition (and Britannica) moved it inland to Alnwick."
+  },
+  {
+    "id": "death-henry-iii-hre",
+    "qid": "Q153023",
+    "cid": "Q153023-death",
+    "name": "Death of Emperor Henry III",
+    "year": 1056,
+    "date": "1056-10-05",
+    "kind": "death",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Bodfeld, in the Harz",
+      "qid": "Q889822",
+      "lat": 51.7885,
+      "lon": 10.8386
+    },
+    "people": [
+      "Q153023",
+      "Q60094"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He died, not yet forty, at an imperial hunting lodge in the Harz mountains.",
+      "His heart was buried at Goslar, whose great palace is his best-known monument; his body went to Speyer.",
+      "Called the Pious, he had ended a papal schism and set reforming popes on the throne.",
+      "He left a small boy as heir, the future Henry IV of the Walk to Canossa."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry III, Holy Roman Emperor (revision 1376712270)",
+        "url": "https://en.wikipedia.org/wiki/Henry_III,_Holy_Roman_Emperor?oldid=1376712270"
+      },
+      {
+        "title": "Britannica: Henry III (Holy Roman emperor)",
+        "url": "https://www.britannica.com/biography/Henry-III-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Henri III",
+      "de": "Heinrich III."
+    }
+  },
+  {
+    "id": "death-boleslaw-i-brave",
+    "qid": "Q53436",
+    "cid": "Q53436-death",
+    "name": "Death of Bolesław the Brave",
+    "year": 1025,
+    "date": "1025-06-17",
+    "kind": "death",
+    "region": "Poland",
+    "country": "Poland",
+    "realm": "Kingdom of Poland",
+    "place": {
+      "name": "Gniezno",
+      "qid": "Q51432",
+      "lat": 52.5333,
+      "lon": 17.6
+    },
+    "people": [
+      "Q53436"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His tombstone epitaph is one of the first sources to call him 'Chrobry', the Brave.",
+      "Legend says he chipped his sword on the Golden Gate of Kiev, the origin of the Polish coronation sword.",
+      "He ransomed the martyred bishop Adalbert's body for its weight in gold.",
+      "He died only weeks after being crowned the first king of Poland."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bolesław I the Brave (revision 1386650864)",
+        "url": "https://en.wikipedia.org/wiki/Boles%C5%82aw_I_the_Brave?oldid=1386650864"
+      },
+      {
+        "title": "Britannica: Bolesław I",
+        "url": "https://www.britannica.com/biography/Boleslaw-I"
+      }
+    ],
+    "names": {
+      "fr": "Boleslas Ier",
+      "de": "Bolesław I."
+    },
+    "note": "Wikipedia does not name the place of death; Gniezno (Wikidata/Commons) used. He is buried in Poznań Cathedral."
+  },
+  {
+    "id": "death-margaret-scotland",
+    "qid": "Q230507",
+    "cid": "Q230507-death",
+    "name": "Death of Saint Margaret of Scotland",
+    "year": 1093,
+    "date": "1093-11-16",
+    "kind": "death",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Alba",
+    "place": {
+      "name": "Edinburgh Castle",
+      "qid": "Q23436",
+      "lat": 55.9486,
+      "lon": -3.1999
+    },
+    "people": [
+      "Q230507",
+      "Q68508"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Mary, Queen of Scots once owned her head, which was later lost in the French Revolution.",
+      "Her ferry for pilgrims across the Firth of Forth gave North and South Queensferry their names.",
+      "Born in Hungary to an exiled English prince, she was the sister of Edgar Ætheling.",
+      "She died days after hearing that her husband Malcolm III and their son had been killed in England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Saint Margaret of Scotland (revision 1387441377)",
+        "url": "https://en.wikipedia.org/wiki/Saint_Margaret_of_Scotland?oldid=1387441377"
+      },
+      {
+        "title": "Encyclopedia.com: Margaret, St. (c. 1046–1093)",
+        "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/margaret-st-c-1046-1093"
+      }
+    ],
+    "names": {
+      "fr": "Marguerite d'Écosse",
+      "de": "Margareta von Schottland"
+    }
+  },
+  {
+    "id": "death-sylvester-ii",
+    "qid": "Q172383",
+    "cid": "Q172383-death",
+    "name": "Death of Pope Sylvester II",
+    "year": 1003,
+    "date": "1003-05-12",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8933,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q172383"
+    ],
+    "themes": [
+      "church",
+      "science"
+    ],
+    "facts": [
+      "Later legend made him a sorcerer who had learned the dark arts and built a talking brass head.",
+      "As the scholar Gerbert of Aurillac he brought the abacus, the armillary sphere and Hindu-Arabic digits back into Latin Europe.",
+      "He died soon after returning to a Rome still held by its rebellious nobles, a year after his patron Otto III.",
+      "He was the first Frenchman to become pope."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Sylvester II (revision 1385559518)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Sylvester_II?oldid=1385559518"
+      },
+      {
+        "title": "Britannica: Sylvester II",
+        "url": "https://www.britannica.com/biography/Sylvester-II"
+      }
+    ],
+    "names": {
+      "fr": "Sylvestre II",
+      "de": "Silvester II."
+    }
+  },
+  {
+    "id": "death-olaf-tryggvason",
+    "qid": "Q213801",
+    "cid": "Q213801-death",
+    "name": "Death of Olaf Tryggvason",
+    "year": 1000,
+    "date": "1000-09-09",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "Scandinavia",
+    "country": "Denmark",
+    "realm": "Kingdom of Norway",
+    "place": {
+      "name": "Svolder (site disputed)",
+      "qid": "Q1163186",
+      "lat": 55.75,
+      "lon": 12.75
+    },
+    "people": [
+      "Q213801"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "A memorial poem by his skald already hinted at rumours that he had escaped alive.",
+      "Surrounded on his flagship, the Long Serpent, he is said to have leapt into the sea in full armour.",
+      "He fell to a combined fleet of Danes, Swedes and the Jarls of Lade.",
+      "He had forced Christianity on Norway and is said to have founded Trondheim."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Olaf Tryggvason (revision 1379238544)",
+        "url": "https://en.wikipedia.org/wiki/Olaf_Tryggvason?oldid=1379238544"
+      },
+      {
+        "title": "Britannica: Battle of Svolder",
+        "url": "https://www.britannica.com/topic/Battle-of-Svolder"
+      }
+    ],
+    "names": {
+      "fr": "Olaf Tryggvason",
+      "de": "Olav I. Tryggvason"
+    },
+    "note": "Britannica: c. 1000; some sources give 999 or 1000. Battle site unknown (Øresund or off Rügen)."
+  },
+  {
+    "id": "death-ibn-hazm",
+    "qid": "Q317787",
+    "cid": "Q317787-death",
+    "name": "Death of Ibn Hazm",
+    "year": 1064,
+    "date": "1064-08-15",
+    "kind": "death",
+    "region": "Al-Andalus",
+    "country": "Spain",
+    "realm": "Taifa of Seville",
+    "place": {
+      "name": "Manta Līsham, near Huelva",
+      "qid": "Q12246",
+      "lat": 37.25,
+      "lon": -6.95
+    },
+    "people": [
+      "Q317787"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "When the king of Seville had his books burned, he answered in verse: you may burn the paper, not what it contains.",
+      "As a young man he wrote The Ring of the Dove, a famous treatise on love.",
+      "A strict Zahiri jurist, he is said to have produced some four hundred works.",
+      "Banned from teaching, he died on his family's estate near Huelva, in the taifa kingdom of Seville."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ibn Hazm (revision 1387481803)",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Hazm?oldid=1387481803"
+      },
+      {
+        "title": "Britannica: Ibn Hazm",
+        "url": "https://www.britannica.com/biography/Ibn-Hazm"
+      }
+    ],
+    "names": {
+      "fr": "Ibn Hazm",
+      "de": "Ibn Hazm"
+    }
+  },
+  {
+    "id": "birth-peter-abelard",
+    "qid": "Q4295",
+    "cid": "Q4295-birth",
+    "name": "Birth of Peter Abelard",
+    "year": 1079,
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Brittany",
+    "country": "France",
+    "realm": "Duchy of Brittany",
+    "place": {
+      "name": "Le Pallet, near Nantes",
+      "qid": "Q606296",
+      "lat": 47.1383,
+      "lon": -1.3358
+    },
+    "people": [
+      "Q4295"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "He was the eldest son of a knight named Berenger, who encouraged him to study the liberal arts.",
+      "He would write The History of My Calamities, an early autobiography.",
+      "He became the most famous lecturer in Paris and a master of dialectic.",
+      "His love affair with his student Héloïse is what history remembers him for best."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Peter Abelard (revision 1377313470)",
+        "url": "https://en.wikipedia.org/wiki/Peter_Abelard?oldid=1377313470"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy: Peter Abelard",
+        "url": "https://plato.stanford.edu/entries/abelard/"
+      }
+    ],
+    "names": {
+      "fr": "Pierre Abélard",
+      "de": "Petrus Abaelardus"
+    },
+    "note": "Wikipedia lead gives 12 February 1079, the body c. 1079; SEP 'about 1079'."
+  },
+  {
+    "id": "birth-henry-iv-hre",
+    "qid": "Q60094",
+    "cid": "Q60094-birth",
+    "name": "Birth of Emperor Henry IV",
+    "year": 1050,
+    "date": "1050-11-11",
+    "kind": "birth",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Imperial Palace of Goslar",
+      "qid": "Q632379",
+      "lat": 51.9028,
+      "lon": 10.4258
+    },
+    "people": [
+      "Q60094",
+      "Q153023"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was first named Conrad, after his grandfather; his godfather Abbot Hugh of Cluny had it changed.",
+      "As a boy king he was kidnapped by Archbishop Anno of Cologne.",
+      "He was the son of Emperor Henry III and Agnes of Poitou.",
+      "He grew up to clash with Pope Gregory VII and made the penitent Walk to Canossa."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry IV, Holy Roman Emperor (revision 1380676146)",
+        "url": "https://en.wikipedia.org/wiki/Henry_IV,_Holy_Roman_Emperor?oldid=1380676146"
+      },
+      {
+        "title": "Britannica: Henry IV (Holy Roman emperor)",
+        "url": "https://www.britannica.com/biography/Henry-IV-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Henri IV du Saint-Empire",
+      "de": "Heinrich IV."
+    },
+    "note": "Goslar is 'most likely' (Wikipedia), 'Goslar?' (Britannica)."
+  },
+  {
+    "id": "death-tostig-godwinson",
+    "qid": "Q345420",
+    "cid": "Q345420-death",
+    "name": "Death of Tostig Godwinson",
+    "year": 1066,
+    "date": "1066-09-25",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Stamford Bridge, near York",
+      "qid": "Q2270867",
+      "lat": 53.989,
+      "lon": -0.9125
+    },
+    "people": [
+      "Q345420",
+      "Q159597"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Once on close terms with Edward the Confessor, he had visited the pope in Rome with the archbishop of York.",
+      "The thegns of Yorkshire rose against him and drove him out as earl of Northumbria.",
+      "Exiled with his brother's consent, he joined the Norwegian king Harald Hardrada's invasion.",
+      "He fell in battle against his own brother, King Harold, weeks before Hastings."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Tostig Godwinson (revision 1378709543)",
+        "url": "https://en.wikipedia.org/wiki/Tostig_Godwinson?oldid=1378709543"
+      },
+      {
+        "title": "Britannica: Tostig, earl of Northumbria",
+        "url": "https://britannica.com/biography/Tostig-Earl-of-Northumbria"
+      }
+    ],
+    "names": {
+      "fr": "Tostig Godwinson",
+      "de": "Toste Godwinson"
+    }
+  },
+  {
+    "id": "birth-louis-vi-france",
+    "qid": "Q165883",
+    "cid": "Q165883-birth",
+    "name": "Birth of Louis the Fat",
+    "year": 1081,
+    "date": "1081-12-01",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Paris",
+      "qid": "Q90",
+      "lat": 48.8567,
+      "lon": 2.3522
+    },
+    "people": [
+      "Q165883",
+      "Q58907"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His life was written up in praise by his loyal adviser Suger, abbot of Saint-Denis.",
+      "He spent his reign fighting the robber barons around Paris and Henry I of England over Normandy.",
+      "He was the son of Philip I of France and Bertha of Holland.",
+      "He grew so heavy in his forties that he could hardly lead his armies, hence his nickname."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis VI of France (revision 1377728175)",
+        "url": "https://en.wikipedia.org/wiki/Louis_VI_of_France?oldid=1377728175"
+      },
+      {
+        "title": "Britannica: Louis VI",
+        "url": "https://www.britannica.com/biography/Louis-VI"
+      }
+    ],
+    "names": {
+      "fr": "Louis VI",
+      "de": "Ludwig VI."
+    },
+    "note": "Wikipedia lead: 1 December 1081; body: 'around 1081'. Some give 1080."
+  },
+  {
+    "id": "birth-philip-i-france",
+    "qid": "Q58907",
+    "cid": "Q58907-birth",
+    "name": "Birth of Philip I of France",
+    "year": 1052,
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Champagne-et-Fontaine",
+      "qid": "Q1011912",
+      "lat": 45.4217,
+      "lon": 0.3172
+    },
+    "people": [
+      "Q58907"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Unusually for the West, his Greek name was chosen by his mother, Anne of Kiev.",
+      "He was crowned at Reims at the age of seven, while his father Henry I still lived.",
+      "Called the Amorous, he reigned for almost half a century.",
+      "As king he faced both William the Conqueror and William Rufus."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Philip I of France (revision 1377227698)",
+        "url": "https://en.wikipedia.org/wiki/Philip_I_of_France?oldid=1377227698"
+      },
+      {
+        "title": "Britannica: Philip I (king of France)",
+        "url": "https://www.britannica.com/facts/Philip-I-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Philippe Ier de France",
+      "de": "Philipp I."
+    },
+    "note": "Wikipedia c. 1052; Britannica 1052. The 23 May date is unsourced in the article."
+  },
+  {
+    "id": "death-basil-ii",
+    "qid": "Q41833",
+    "cid": "Q41833-death",
+    "name": "Death of Basil II",
+    "year": 1025,
+    "date": "1025-12-15",
+    "kind": "death",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41833"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "His reign of almost fifty years was the longest of any Roman emperor.",
+      "After crushing the Bulgarians he is said to have blinded ninety-nine of every hundred prisoners.",
+      "Marrying his sister Anna to Vladimir of Kiev brought him the Varangian Guard and Christianised the Rus'.",
+      "Called the Bulgar-Slayer, he left the empire at its greatest extent in four centuries."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Basil II (revision 1383835629)",
+        "url": "https://en.wikipedia.org/wiki/Basil_II?oldid=1383835629"
+      },
+      {
+        "title": "Britannica: Basil II",
+        "url": "https://www.britannica.com/biography/Basil-II"
+      }
+    ],
+    "names": {
+      "fr": "Basile II",
+      "de": "Basileios II."
+    }
+  },
+  {
+    "id": "death-malcolm-ii-scotland",
+    "qid": "Q332136",
+    "cid": "Q332136-death",
+    "name": "Death of Malcolm II of Scotland",
+    "year": 1034,
+    "date": "1034-11-25",
+    "kind": "death",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Alba",
+    "place": {
+      "name": "Glamis",
+      "qid": "Q1026782",
+      "lat": 56.6083,
+      "lon": -3.0036
+    },
+    "people": [
+      "Q332136"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "A prophecy-poem calls him Forranach, 'the Destroyer'.",
+      "With no surviving sons, he married his daughters into rival dynasties, and may have been Macbeth's grandfather.",
+      "He led the Scots to victory over the Northumbrians at Carham on the Tweed.",
+      "He was succeeded by his grandson Duncan I."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Malcolm II of Scotland (revision 1363700455)",
+        "url": "https://en.wikipedia.org/wiki/Malcolm_II_of_Scotland?oldid=1363700455"
+      },
+      {
+        "title": "The Royal Family: Malcolm II (r. 1005-1034)",
+        "url": "https://www.royal.uk/malcolm-ii-r-1005-1034"
+      }
+    ],
+    "names": {
+      "fr": "Malcolm II",
+      "de": "Malcolm II."
+    },
+    "note": "The article does not name the place; king lists say Glamis. Later chroniclers say he was murdered there, which earlier sources do not support."
+  },
+  {
+    "id": "death-sweyn-ii-denmark",
+    "qid": "Q246812",
+    "cid": "Q246812-death",
+    "name": "Death of Sweyn Estridsson",
+    "year": 1076,
+    "date": "1076-04-28",
+    "kind": "death",
+    "region": "Denmark",
+    "country": "Denmark",
+    "realm": "Kingdom of Denmark",
+    "place": {
+      "name": "Søderup, near Aabenraa",
+      "qid": "Q154897",
+      "lat": 55.04,
+      "lon": 9.27
+    },
+    "people": [
+      "Q246812"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His skeleton shows a tall, powerfully built man who walked with a limp.",
+      "He was buried in a pillar of Roskilde Cathedral beside his friend Bishop Vilhelm.",
+      "He fathered some twenty children, five of whom became kings of Denmark.",
+      "Born in England, he was a nephew of Cnut the Great and a grandson of Sweyn Forkbeard."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sweyn II of Denmark (revision 1388392167)",
+        "url": "https://en.wikipedia.org/wiki/Sweyn_II_of_Denmark?oldid=1388392167"
+      },
+      {
+        "title": "Britannica: Sweyn II Estridsen",
+        "url": "https://www.britannica.com/biography/Sweyn-II-Estridsen"
+      }
+    ],
+    "names": {
+      "fr": "Sven II de Danemark",
+      "de": "Sven Estridsson"
+    },
+    "note": "Danish chronicles (and Britannica's 1074–76) give 1074, but he answered letters in 1075; Wikipedia gives 1076. Worklist place was a Søderup on Zealand; the article puts it 10 km west of Aabenraa, so Aabenraa's QID and approximate coordinates are used."
+  },
+  {
+    "id": "death-yaroslav-wise",
+    "qid": "Q188943",
+    "cid": "Q188943-death",
+    "name": "Death of Yaroslav the Wise",
+    "year": 1054,
+    "date": "1054-02-20",
+    "kind": "death",
+    "region": "Kievan Rus'",
+    "country": "Ukraine",
+    "realm": "Kievan Rus'",
+    "place": {
+      "name": "Vyshhorod, near Kiev",
+      "qid": "Q1004257",
+      "lat": 50.5833,
+      "lon": 30.4853
+    },
+    "people": [
+      "Q188943"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "The Norse sagas call him Jarisleif the Lame, and his bones confirm the limp.",
+      "His sarcophagus in Saint Sophia's Cathedral in Kiev, which he built, was later found emptied.",
+      "His daughters married Harald Hardrada, the future Andrew I of Hungary and Henry I of France.",
+      "He built Saint Sophia's Cathedral in Kiev and fought his half-brother Sviatopolk for the throne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Yaroslav the Wise (revision 1384285590)",
+        "url": "https://en.wikipedia.org/wiki/Yaroslav_the_Wise?oldid=1384285590"
+      },
+      {
+        "title": "Britannica: Yaroslav the Wise",
+        "url": "https://britannica.com/biography/Yaroslav-the-Wise"
+      }
+    ],
+    "names": {
+      "fr": "Iaroslav le Sage",
+      "de": "Jaroslaw der Weise"
+    },
+    "note": "Britannica gives 2 February 1054; the year is agreed."
+  },
+  {
+    "id": "birth-hildegard-bingen",
+    "qid": "Q70991",
+    "cid": "Q70991-birth",
+    "name": "Birth of Hildegard of Bingen",
+    "year": 1098,
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Rhineland",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Bermersheim vor der Höhe",
+      "qid": "Q551617",
+      "lat": 49.7792,
+      "lon": 8.0981
+    },
+    "people": [
+      "Q70991"
+    ],
+    "themes": [
+      "church",
+      "learning",
+      "art"
+    ],
+    "facts": [
+      "Sickly from birth, she was traditionally counted the tenth child of her family and given to the Church.",
+      "She said she had seen visions from a very young age.",
+      "She would invent a language of her own, the Lingua Ignota.",
+      "More of her chants survive than of any other composer of the Middle Ages; she became known as the Sibyl of the Rhine."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Hildegard of Bingen (revision 1388224435)",
+        "url": "https://en.wikipedia.org/wiki/Hildegard_of_Bingen?oldid=1388224435"
+      },
+      {
+        "title": "Deutsche Biographie: Hildegard von Bingen",
+        "url": "https://www.deutsche-biographie.de/pnd118550993.html"
+      }
+    ],
+    "names": {
+      "fr": "Hildegarde de Bingen",
+      "de": "Hildegard von Bingen"
+    },
+    "note": "Britannica gives Böckelheim as birthplace; Bermersheim is the usual scholarly choice."
+  },
+  {
+    "id": "death-stephen-ix",
+    "qid": "Q58568",
+    "cid": "Q58568-death",
+    "name": "Death of Pope Stephen IX",
+    "year": 1058,
+    "date": "1058-03-29",
+    "kind": "death",
+    "region": "Tuscany",
+    "country": "Italy",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Florence",
+      "qid": "Q2044",
+      "lat": 43.7714,
+      "lon": 11.2542
+    },
+    "people": [
+      "Q58568"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He remains the most recent pope to take the name Stephen.",
+      "As a legate to Constantinople he took part in the failed talks that led to the East–West Schism.",
+      "He kept his post as abbot of Montecassino while pope.",
+      "He died after only months in office, apparently poisoned, while planning to make his brother Godfrey the Bearded emperor."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Stephen IX (revision 1357286626)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Stephen_IX?oldid=1357286626"
+      },
+      {
+        "title": "Britannica: Stephen IX (or X)",
+        "url": "https://britannica.com/biography/Stephen-IX-or-X"
+      }
+    ],
+    "names": {
+      "fr": "Étienne IX",
+      "de": "Stephan IX."
+    }
+  },
+  {
+    "id": "birth-henry-i-england",
+    "qid": "Q101384",
+    "cid": "Q101384-birth",
+    "name": "Birth of Henry I of England",
+    "year": 1068,
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Selby, Yorkshire (probably)",
+      "qid": "Q527846",
+      "lat": 53.7818,
+      "lon": -1.0703
+    },
+    "people": [
+      "Q101384",
+      "Q37594"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Unlike his elder brothers, he was born to a reigning king and queen, a point he later used to press his claim.",
+      "He was educated in Latin and the liberal arts, earning the nickname Beauclerc.",
+      "He was the fourth son of William the Conqueror and Matilda of Flanders.",
+      "His only legitimate son would drown in the White Ship disaster."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry I of England (revision 1382486195)",
+        "url": "https://en.wikipedia.org/wiki/Henry_I_of_England?oldid=1382486195"
+      },
+      {
+        "title": "Britannica: Henry I (king of England)",
+        "url": "https://www.britannica.com/biography/Henry-I-king-of-England"
+      }
+    ],
+    "names": {
+      "fr": "Henri Ier Beauclerc",
+      "de": "Heinrich I."
+    },
+    "note": "Wikipedia: probably 1068, possibly at Selby. Britannica gives 1069; slack covers it."
+  },
+  {
+    "id": "death-victor-ii",
+    "qid": "Q58563",
+    "cid": "Q58563-death",
+    "name": "Death of Pope Victor II",
+    "year": 1057,
+    "date": "1057-07-28",
+    "kind": "death",
+    "region": "Tuscany",
+    "country": "Italy",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Arezzo",
+      "qid": "Q13378",
+      "lat": 43.4631,
+      "lon": 11.8781
+    },
+    "people": [
+      "Q58563",
+      "Q153023"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "On the way home, his body was seized by citizens of Ravenna and buried in the tomb-church of Theodoric the Great.",
+      "Shortly before, he had settled a parish dispute between the bishops of Siena and Arezzo.",
+      "He had been at the deathbed of Emperor Henry III, who had made him pope.",
+      "Born Gebhard, he was one of a run of German popes who led the Gregorian Reform."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Victor II (revision 1359690533)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Victor_II?oldid=1359690533"
+      },
+      {
+        "title": "Britannica: Victor II",
+        "url": "https://www.britannica.com/biography/Victor-II"
+      }
+    ],
+    "names": {
+      "fr": "Victor II",
+      "de": "Viktor II."
+    }
+  },
+  {
+    "id": "death-edith-wessex",
+    "qid": "Q259564",
+    "cid": "Q259564-death",
+    "name": "Death of Queen Edith",
+    "year": 1075,
+    "date": "1075-12-18",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q259564",
+      "Q130005"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Raised at Wilton Abbey, she spoke English, Danish, French, Irish and Latin.",
+      "She commissioned the Life of King Edward, the main and partial source for her own life.",
+      "Unusually for an English queen of her day, she had been crowned.",
+      "Widow of Edward the Confessor, she had lost four brothers, including King Harold, in a few weeks of fighting."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edith of Wessex (revision 1379905755)",
+        "url": "https://en.wikipedia.org/wiki/Edith_of_Wessex?oldid=1379905755"
+      },
+      {
+        "title": "Encyclopedia.com: Edith (c. 1025–1075)",
+        "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/edith-c-1025-1075"
+      }
+    ],
+    "names": {
+      "fr": "Édith de Wessex",
+      "de": "Edith von Wessex"
+    }
+  },
+  {
+    "id": "death-mieszko-ii",
+    "qid": "Q28468",
+    "cid": "Q28468-death",
+    "name": "Death of Mieszko II Lambert",
+    "year": 1034,
+    "date": "1034-05",
+    "kind": "death",
+    "region": "Poland",
+    "country": "Poland",
+    "realm": "Duchy of Poland",
+    "place": {
+      "name": "Poznań (probably)",
+      "qid": "Q268",
+      "lat": 52.4083,
+      "lon": 16.9336
+    },
+    "people": [
+      "Q28468"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "A prayer book sent to him by Matilda of Swabia holds the earliest musical notation from the Polish kingdom.",
+      "He could read and write and knew Greek and Latin, yet is remembered unfairly as 'the Lazy'.",
+      "Driven out, he was imprisoned and castrated in Bohemia in revenge for a blinding by his father.",
+      "The son and successor of Bolesław the Brave, he died suddenly and his realm fell into revolt."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Mieszko II Lambert (revision 1368748614)",
+        "url": "https://en.wikipedia.org/wiki/Mieszko_II_Lambert?oldid=1368748614"
+      },
+      {
+        "title": "Britannica: Mieszko II Lambert",
+        "url": "https://www.britannica.com/biography/Mieszko-II-Lambert"
+      }
+    ],
+    "names": {
+      "fr": "Mieszko II de Pologne",
+      "de": "Mieszko II. Lambert"
+    },
+    "note": "Died 10 or 11 May; Britannica gives 10 May."
+  },
+  {
+    "id": "death-odo-bayeux",
+    "qid": "Q49961",
+    "cid": "Q49961-death",
+    "name": "Death of Odo of Bayeux",
+    "year": 1097,
+    "date": "1097",
+    "kind": "death",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "County of Sicily",
+    "place": {
+      "name": "Palermo",
+      "qid": "Q2656",
+      "lat": 38.1157,
+      "lon": 13.3613
+    },
+    "people": [
+      "Q49961",
+      "Q37594"
+    ],
+    "themes": [
+      "church",
+      "war"
+    ],
+    "facts": [
+      "Arrested by his half-brother, he protested that only the pope could try a bishop; he was told he was being arrested as an earl.",
+      "He was suspected of wanting to make himself pope.",
+      "He probably commissioned the Bayeux Tapestry and was one of the few proven companions of William at Hastings.",
+      "He died in Sicily on his way to the crusade."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Odo of Bayeux (revision 1381498937)",
+        "url": "https://en.wikipedia.org/wiki/Odo_of_Bayeux?oldid=1381498937"
+      },
+      {
+        "title": "Britannica: Odo of Bayeux",
+        "url": "https://britannica.com/biography/Odo-of-Bayeux"
+      }
+    ],
+    "names": {
+      "fr": "Odon de Bayeux",
+      "de": "Odo von Bayeux"
+    },
+    "note": "January or February; Britannica gives February."
+  },
+  {
+    "id": "death-romanos-iv",
+    "qid": "Q41834",
+    "cid": "Q41834-death",
+    "name": "Death of Romanos IV Diogenes",
+    "year": 1072,
+    "date": "1072-08-04",
+    "kind": "death",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Prote, Sea of Marmara",
+      "qid": "Q579117",
+      "lat": 40.9131,
+      "lon": 29.05
+    },
+    "people": [
+      "Q41834",
+      "Q200193"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He had become emperor by marrying the widowed empress Eudokia.",
+      "The Seljuk sultan who captured him first asked a ransom of ten million gold coins, then cut it sharply.",
+      "Promised his life by the Doukas family, he was blinded anyway and died of his wounds in an island monastery.",
+      "He is best known for losing the Battle of Manzikert to Alp Arslan."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Romanos IV Diogenes (revision 1377720002)",
+        "url": "https://en.wikipedia.org/wiki/Romanos_IV_Diogenes?oldid=1377720002"
+      },
+      {
+        "title": "Britannica: Romanus IV Diogenes",
+        "url": "https://www.britannica.com/biography/Romanus-IV-Diogenes"
+      }
+    ],
+    "names": {
+      "fr": "Romain IV Diogène",
+      "de": "Romanos IV."
+    }
+  },
+  {
+    "id": "death-samuel-bulgaria",
+    "qid": "Q270740",
+    "cid": "Q270740-death",
+    "name": "Death of Tsar Samuel of Bulgaria",
+    "year": 1014,
+    "date": "1014-10-06",
+    "kind": "death",
+    "region": "Bulgaria",
+    "country": "North Macedonia",
+    "realm": "First Bulgarian Empire",
+    "place": {
+      "name": "Prespa",
+      "qid": "Q3658051",
+      "lat": 40.78,
+      "lon": 21.09
+    },
+    "people": [
+      "Q270740",
+      "Q41833"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "A Constantinople poet punningly compared him to Halley's Comet.",
+      "He moved his capital to Ohrid and made it the seat of the Bulgarian patriarchate.",
+      "His remains spent years in a museum in Thessaloniki before going back to Bulgaria.",
+      "He died of a heart attack two months after his army was destroyed at Kleidion by Basil II."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Samuel of Bulgaria (revision 1386774897)",
+        "url": "https://en.wikipedia.org/wiki/Samuel_of_Bulgaria?oldid=1386774897"
+      },
+      {
+        "title": "Britannica: Samuel (tsar of western Bulgaria)",
+        "url": "https://britannica.com/facts/Samuel-tsar-of-western-Bulgaria"
+      }
+    ],
+    "names": {
+      "fr": "Samuel de Bulgarie",
+      "de": "Samuil"
+    },
+    "note": "Wikipedia gives Prespa, Britannica Prilep, as place of death."
+  },
+  {
+    "id": "death-theodora-porphyrogenita",
+    "qid": "Q41666",
+    "cid": "Q41666-death",
+    "name": "Death of Empress Theodora",
+    "year": 1056,
+    "date": "1056-08-31",
+    "kind": "death",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41666"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Her jealous sister Zoë had once shut her up in an island monastery.",
+      "On her deathbed her advisers chose the elderly official Michael Bringas to succeed her.",
+      "Over seventy, she had taken back the throne alone against fierce opposition and ruled for over a year.",
+      "She was the last ruler of the Macedonian dynasty, after almost two centuries."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Theodora Porphyrogenita (revision 1386247220)",
+        "url": "https://en.wikipedia.org/wiki/Theodora_Porphyrogenita?oldid=1386247220"
+      },
+      {
+        "title": "Britannica: Theodora (Byzantine empress, 981?–1056)",
+        "url": "https://www.britannica.com/print/article/590620"
+      }
+    ],
+    "names": {
+      "fr": "Théodora Porphyrogénète",
+      "de": "Theodora III."
+    }
+  },
+  {
+    "id": "death-andrew-i-hungary",
+    "qid": "Q299400",
+    "cid": "Q299400-death",
+    "name": "Death of Andrew I of Hungary",
+    "year": 1060,
+    "kind": "death",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Kingdom of Hungary",
+    "place": {
+      "name": "Zirc",
+      "qid": "Q205607",
+      "lat": 47.2633,
+      "lon": 17.8725
+    },
+    "people": [
+      "Q299400",
+      "Q311351"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "The charter of Tihany Abbey, which he founded, holds the earliest surviving written Hungarian.",
+      "He had come to the throne after years of exile, carried by a pagan revolt against King Peter Orseolo.",
+      "Mortally wounded, he was taken to Zirc, where the chronicle says he was 'treated with neglect'.",
+      "He fell fighting his own brother Béla, who objected to Andrew's son Solomon being made heir."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Andrew I of Hungary (revision 1362876841)",
+        "url": "https://en.wikipedia.org/wiki/Andrew_I_of_Hungary?oldid=1362876841"
+      },
+      {
+        "title": "Zirc tourism: History of the town",
+        "url": "https://turizmus.zirc.hu/en/HISTORY_OF_THE_TOWN"
+      }
+    ],
+    "names": {
+      "fr": "André Ier de Hongrie",
+      "de": "Andreas I."
+    },
+    "note": "Wikipedia: before 6 December 1060."
+  },
+  {
+    "id": "accession-gregory-vii",
+    "qid": "Q133063",
+    "cid": "Q133063-accession-Q19546",
+    "name": "Hildebrand becomes Pope Gregory VII",
+    "year": 1073,
+    "date": "1073-04-22",
+    "kind": "accession",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome (Lateran Basilica)",
+      "qid": "Q220",
+      "lat": 41.8859,
+      "lon": 12.5057
+    },
+    "people": [
+      "Q133063"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was the son of a blacksmith from Sovana in Tuscany.",
+      "He was acclaimed by the crowd during his predecessor's funeral, and fled and hid to show he refused so irregular an election.",
+      "For years he had been the power behind the popes as papal administrator and archdeacon.",
+      "He would excommunicate Henry IV and bring him to Canossa."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Gregory VII (revision 1386446445)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Gregory_VII?oldid=1386446445"
+      },
+      {
+        "title": "Britannica: Pontificate of St. Gregory VII",
+        "url": "https://www.britannica.com/biography/Saint-Gregory-VII/Pontificate"
+      }
+    ],
+    "names": {
+      "fr": "Grégoire VII",
+      "de": "Gregor VII."
+    },
+    "note": "Acclaimed 22 April at Alexander II's funeral (Wikipedia: funeral on the 21st), elected by the cardinals at San Pietro in Vincoli, consecrated 29 June."
+  },
+  {
+    "id": "birth-william-conqueror",
+    "qid": "Q37594",
+    "cid": "Q37594-birth",
+    "name": "Birth of William the Conqueror",
+    "year": 1028,
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Falaise",
+      "qid": "Q193306",
+      "lat": 48.8972,
+      "lon": -0.1975
+    },
+    "people": [
+      "Q37594",
+      "Q41380"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His maternal grandfather Fulbert of Falaise may have been a tanner or an embalmer.",
+      "His parents never married, which earned him the name William the Bastard.",
+      "His father was Duke Robert I of Normandy, his mother Herleva.",
+      "He would become the first Norman king of England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: William the Conqueror (revision 1386685703)",
+        "url": "https://en.wikipedia.org/wiki/William_the_Conqueror?oldid=1386685703"
+      },
+      {
+        "title": "Britannica: William I (king of England)",
+        "url": "https://britannica.com/facts/William-I-king-of-England"
+      }
+    ],
+    "names": {
+      "fr": "Guillaume le Conquérant",
+      "de": "Wilhelm I."
+    },
+    "note": "Wikipedia: 1027 or 1028, most likely late 1028; Britannica c. 1028."
+  },
+  {
+    "id": "death-robert-i-normandy",
+    "qid": "Q41380",
+    "cid": "Q41380-death",
+    "name": "Death of Robert the Magnificent",
+    "year": 1035,
+    "date": "1035-07-02",
+    "kind": "death",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Nicaea",
+      "qid": "Q739037",
+      "lat": 40.429,
+      "lon": 29.7195
+    },
+    "people": [
+      "Q41380",
+      "Q37594"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "Decades later his son sent a mission east to bring his body home to Normandy.",
+      "He is also called Robert the Devil, a name that seems to come from a separate legendary figure.",
+      "He once tried to invade England for his cousins, Emma's sons, but winds scattered his fleet.",
+      "He fell ill and died on the way home from a pilgrimage to Jerusalem, leaving his young illegitimate son William as duke."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Robert I, Duke of Normandy (revision 1365575215)",
+        "url": "https://en.wikipedia.org/wiki/Robert_I_of_Normandy?oldid=1365575215"
+      },
+      {
+        "title": "Britannica: Robert I (duke of Normandy)",
+        "url": "https://britannica.com/biography/Robert-I-duke-of-Normandy"
+      }
+    ],
+    "names": {
+      "fr": "Robert Ier de Normandie",
+      "de": "Robert I."
+    },
+    "note": "Britannica: between 1 and 3 July."
+  },
+  {
+    "id": "birth-anna-komnene",
+    "qid": "Q179284",
+    "cid": "Q179284-birth",
+    "name": "Birth of Anna Komnene",
+    "year": 1083,
+    "date": "1083-12-01",
+    "kind": "birth",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Porphyra Chamber, Great Palace of Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q179284"
+    ],
+    "themes": [
+      "learning",
+      "monarchy"
+    ],
+    "facts": [
+      "She later wrote that her mother asked her to wait to be born until her father came home from war.",
+      "At birth she was betrothed to Constantine Doukas, then heir to the throne.",
+      "Born 'in the purple', she was the daughter of Emperor Alexios I Komnenos.",
+      "Her history of her father's reign, the Alexiad, is a key source for the early Crusades."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Anna Komnene (revision 1387323267)",
+        "url": "https://en.wikipedia.org/wiki/Anna_Komnene?oldid=1387323267"
+      },
+      {
+        "title": "Britannica: Anna Comnena",
+        "url": "https://www.britannica.com/biography/Anna-Comnena"
+      }
+    ],
+    "names": {
+      "fr": "Anne Comnène",
+      "de": "Anna Komnena"
+    },
+    "note": "Britannica gives 2 December."
+  },
+  {
+    "id": "death-romanos-iii",
+    "qid": "Q41657",
+    "cid": "Q41657-death",
+    "name": "Death of Romanos III Argyros",
+    "year": 1034,
+    "date": "1034-04-11",
+    "kind": "death",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41657",
+      "Q41654"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "The dying Constantine VIII had forced him to divorce his wife and marry the princess Zoë.",
+      "He led a disastrous expedition against Aleppo in person.",
+      "He was said to have been poisoned, or drowned in his bath, on his wife's orders.",
+      "That same day Zoë married her young lover, who became Michael IV."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Romanos III Argyros (revision 1384055372)",
+        "url": "https://en.wikipedia.org/wiki/Romanos_III_Argyros?oldid=1384055372"
+      },
+      {
+        "title": "Britannica: Romanus III Argyrus",
+        "url": "https://www.britannica.com/biography/Romanus-III-Argyrus"
+      }
+    ],
+    "names": {
+      "fr": "Romain III Argyre",
+      "de": "Romanos III."
+    },
+    "note": "Britannica gives 11 or 12 April."
+  },
+  {
+    "id": "death-hermann-reichenau",
+    "qid": "Q68490",
+    "cid": "Q68490-death",
+    "name": "Death of Hermann of Reichenau",
+    "year": 1054,
+    "date": "1054-09-24",
+    "kind": "death",
+    "region": "Swabia",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Reichenau Abbey, Lake Constance",
+      "qid": "Q679114",
+      "lat": 47.6987,
+      "lon": 9.0621
+    },
+    "people": [
+      "Q68490"
+    ],
+    "themes": [
+      "learning",
+      "church",
+      "science"
+    ],
+    "facts": [
+      "Placed in a monastery at seven, he could hardly move or speak because of his disability: he was 'Herman the Cripple'.",
+      "His instructions for building an astrolabe led some to credit him with inventing it.",
+      "His world chronicle ran from the birth of Christ to his own day, dated by the Christian era.",
+      "The hymn Salve Regina has traditionally been credited to him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Hermann of Reichenau (revision 1385559887)",
+        "url": "https://en.wikipedia.org/wiki/Hermann_of_Reichenau?oldid=1385559887"
+      },
+      {
+        "title": "Britannica: Hermann von Reichenau",
+        "url": "https://britannica.com/biography/Hermann-von-Reichenau"
+      }
+    ],
+    "names": {
+      "fr": "Hermann Contract",
+      "de": "Hermann von Reichenau"
+    }
+  },
+  {
+    "id": "death-clement-ii",
+    "qid": "Q58573",
+    "cid": "Q58573-death",
+    "name": "Death of Pope Clement II",
+    "year": 1047,
+    "date": "1047-10-09",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "near Pesaro",
+      "qid": "Q13134",
+      "lat": 43.9102,
+      "lon": 12.9133
+    },
+    "people": [
+      "Q58573",
+      "Q153023"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "His body was carried back to Bamberg, making him the only pope buried north of the Alps.",
+      "He kept his old see of Bamberg while pope, ruling both at once.",
+      "He died suddenly on the road back to Rome, less than a year after his election.",
+      "He was the first of the German reforming popes, chosen by Henry III, whom he crowned emperor."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Clement II (revision 1366642738)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Clement_II?oldid=1366642738"
+      },
+      {
+        "title": "Britannica: Clement II",
+        "url": "https://www.britannica.com/biography/Clement-II"
+      }
+    ],
+    "names": {
+      "fr": "Clément II",
+      "de": "Clemens II."
+    }
+  },
+  {
+    "id": "death-sancho-iii-pamplona",
+    "qid": "Q296652",
+    "cid": "Q296652-death",
+    "name": "Death of Sancho the Great",
+    "year": 1035,
+    "date": "1035-10-18",
+    "kind": "death",
+    "region": "Navarre",
+    "country": "Spain",
+    "realm": "Kingdom of Pamplona",
+    "place": {
+      "name": "La Bureba",
+      "qid": "Q2726433",
+      "lat": 42.6025,
+      "lon": -3.3592
+    },
+    "people": [
+      "Q296652"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His tomb at Oña calls him 'by the grace of God, king of the Spains'.",
+      "He had taken the city of León itself the year before.",
+      "King of Pamplona, he also held Aragon and, through his wife, Castile.",
+      "Before he died he divided his many lands among his sons."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sancho III of Pamplona (revision 1340524184)",
+        "url": "https://en.wikipedia.org/wiki/Sancho_III_of_Pamplona?oldid=1340524184"
+      },
+      {
+        "title": "Britannica: Sancho III Garcés",
+        "url": "https://www.britannica.com/biography/Sancho-III-Garces"
+      }
+    ],
+    "names": {
+      "fr": "Sanche III de Navarre",
+      "de": "Sancho III."
+    },
+    "note": "The article gives no place of death; La Bureba is from Wikidata. Buried at San Salvador de Oña."
+  },
+  {
+    "id": "accession-edgar-scotland",
+    "qid": "Q332140",
+    "cid": "Q332140-accession-Q12716207",
+    "name": "Edgar becomes King of Scots",
+    "year": 1097,
+    "date": "1097",
+    "kind": "accession",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Alba",
+    "place": {
+      "name": "Scone",
+      "qid": "Q852883",
+      "lat": 56.4179,
+      "lon": -3.404
+    },
+    "people": [
+      "Q332140",
+      "Q68508"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He seems to have recognised the Norwegian king Magnus Barefoot's claim to the Hebrides and Kintyre.",
+      "He won the throne from his uncle Donald III and his own brother Edmund in a hard campaign.",
+      "The army that won it for him was led by his uncle Edgar Ætheling, with support from William Rufus.",
+      "A son of Malcolm III and Saint Margaret, he was nicknamed Probus, 'the Valiant'."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edgar, King of Scotland (revision 1378906702)",
+        "url": "https://en.wikipedia.org/wiki/Edgar,_King_of_Scotland?oldid=1378906702"
+      },
+      {
+        "title": "The Royal Family: Edgar (r. 1097-1107)",
+        "url": "https://www.royal.uk/edgar-r-1097-1107"
+      }
+    ],
+    "names": {
+      "fr": "Edgar Ier d'Écosse",
+      "de": "Edgar"
+    },
+    "note": "No coronation is recorded; Scone, the traditional inauguration site of Scottish kings, is used. Wikidata's month (October) is not in the article."
+  },
+  {
+    "id": "accession-romanos-iv",
+    "qid": "Q41834",
+    "cid": "Q41834-accession-Q18577504",
+    "name": "Romanos IV Diogenes becomes Byzantine emperor",
+    "year": 1068,
+    "date": "1068-01-01",
+    "kind": "accession",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41834"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had been awaiting sentence for plotting when the regent pardoned him and chose him as her husband.",
+      "The empress had sworn to her dying husband never to remarry; the patriarch set the oath aside.",
+      "A general of the Cappadocian military aristocracy, he was meant to stop the Turkish advance.",
+      "He married the widowed empress Eudokia Makrembolitissa and was crowned on New Year's Day."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Romanos IV Diogenes (revision 1377720002)",
+        "url": "https://en.wikipedia.org/wiki/Romanos_IV_Diogenes?oldid=1377720002"
+      },
+      {
+        "title": "Britannica: Romanus IV Diogenes",
+        "url": "https://www.britannica.com/biography/Romanus-IV-Diogenes"
+      }
+    ],
+    "names": {
+      "fr": "Romain IV Diogène",
+      "de": "Romanos IV."
+    }
+  },
+  {
+    "id": "accession-theodora-zoe",
+    "qid": "Q41666",
+    "cid": "Q41666-accession-Q18577504",
+    "name": "Theodora becomes co-empress with Zoë",
+    "year": 1042,
+    "date": "1042-04-21",
+    "kind": "accession",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Hagia Sophia, Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0086,
+      "lon": 28.98
+    },
+    "people": [
+      "Q41666"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "A delegation had to fetch her, furious, from the monastery of Petrion where she had been confined.",
+      "The people of Constantinople rose against Michael V for exiling her sister Zoë.",
+      "She was proclaimed in Hagia Sophia and crowned at dawn, then reigned beside her sister.",
+      "The sisters were the last of the Macedonian dynasty; within weeks Zoë married Constantine IX."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Theodora Porphyrogenita (revision 1386247220)",
+        "url": "https://en.wikipedia.org/wiki/Theodora_Porphyrogenita?oldid=1386247220"
+      },
+      {
+        "title": "Britannica: Theodora (Byzantine empress, 981–1056)",
+        "url": "https://www.britannica.com/biography/Theodora-Byzantine-empress-981-1056"
+      }
+    ],
+    "names": {
+      "fr": "Théodora Porphyrogénète",
+      "de": "Theodora III."
+    }
+  },
+  {
+    "id": "birth-peter-damian",
+    "qid": "Q258369",
+    "cid": "Q258369-birth",
+    "name": "Birth of Peter Damian",
+    "year": 1007,
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Kingdom of Italy",
+    "place": {
+      "name": "Ravenna",
+      "qid": "Q13364",
+      "lat": 44.4161,
+      "lon": 12.2017
+    },
+    "people": [
+      "Q258369"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "Orphaned, he was made a swineherd and underfed by one elder brother.",
+      "Another brother, Damianus, rescued and educated him, and Peter added his name to his own.",
+      "He became a famous teacher before entering the hermitage of Fonte Avellana.",
+      "A reforming cardinal, he was placed by Dante high in Paradise and named a Doctor of the Church."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Peter Damian (revision 1385559743)",
+        "url": "https://en.wikipedia.org/wiki/Peter_Damian?oldid=1385559743"
+      },
+      {
+        "title": "Britannica: St. Peter Damian",
+        "url": "https://www.britannica.com/biography/Saint-Peter-Damian"
+      }
+    ],
+    "names": {
+      "fr": "Pierre Damien",
+      "de": "Petrus Damiani"
+    },
+    "note": "Wikipedia: around 1007; Britannica: 1007."
+  },
+  {
+    "id": "accession-nikephoros-iii",
+    "qid": "Q41689",
+    "cid": "Q41689-accession-Q18577504",
+    "name": "Nikephoros III Botaneiates becomes Byzantine emperor",
+    "year": 1078,
+    "date": "1078",
+    "kind": "accession",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41689"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Years before, he had been a candidate for the widowed empress Eudokia's hand, and lost out to Romanos Diogenes.",
+      "An old general from Anatolia, he rebelled after angering Michael VII with blunt pleas for help against the Seljuks.",
+      "He won the throne with the approval of the Senate and people of Constantinople, and married his predecessor's wife, Maria of Alania.",
+      "Within a few years Alexios Komnenos took the city and sent him to a monastery."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Nikephoros III Botaneiates (revision 1377254575)",
+        "url": "https://en.wikipedia.org/wiki/Nikephoros_III_Botaneiates?oldid=1377254575"
+      },
+      {
+        "title": "Britannica: Nicephorus III Botaneiates",
+        "url": "https://www.britannica.com/biography/Nicephorus-III-Botaneiates"
+      }
+    ],
+    "names": {
+      "fr": "Nicéphore III Botaniatès",
+      "de": "Nikephoros III."
+    },
+    "note": "Proclaimed 7 January (Wikipedia's reign start); entered Constantinople about three months later (Britannica); Wikidata's 31 March and a 3 April coronation are also given. Year only."
+  }
+]

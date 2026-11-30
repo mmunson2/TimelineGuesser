@@ -1,0 +1,2398 @@
+[
+  {
+    "id": "battle-hastings",
+    "qid": "Q83224",
+    "cid": "Q83224-battle",
+    "name": "Battle of Hastings",
+    "year": 1066,
+    "date": "1066-10-14",
+    "kind": "battle",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Battle, East Sussex",
+      "qid": "Q737593",
+      "lat": 50.9144,
+      "lon": 0.4878
+    },
+    "people": [
+      "Q37594",
+      "Q159597"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The fighting lasted from morning until dusk, an unusually long time for a battle of the period.",
+      "The invaders may have pretended to flee, then turned on the English who broke ranks to chase them.",
+      "Harold Godwinson died near the end of the day, and William of Normandy was crowned king that Christmas."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Hastings (revision 1388108376)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings?oldid=1388108376"
+      },
+      {
+        "title": "Britannica: Battle of Hastings",
+        "url": "https://www.britannica.com/event/Battle-of-Hastings"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Hastings",
+      "de": "Schlacht bei Hastings"
+    }
+  },
+  {
+    "id": "battle-stamford-bridge",
+    "qid": "Q203225",
+    "cid": "Q203225-battle",
+    "name": "Battle of Stamford Bridge",
+    "year": 1066,
+    "date": "1066-09-25",
+    "kind": "battle",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Stamford Bridge, East Riding of Yorkshire",
+      "qid": "Q2270867",
+      "lat": 53.9925,
+      "lon": -0.9125
+    },
+    "people": [
+      "Q159597",
+      "Q203647",
+      "Q345420"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The English king's own exiled brother fought on the invaders' side and was killed.",
+      "It is often said to mark the end of the Viking Age, although Scandinavian raids on Britain went on for decades.",
+      "Harold Godwinson routed Harald Hardrada of Norway east of York, then had to march south to face the Normans."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Stamford Bridge (revision 1388299670)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge?oldid=1388299670"
+      },
+      {
+        "title": "Historic England: Battlefield report, Stamford Bridge",
+        "url": "https://historicengland.org.uk/content/docs/listing/battlefields/stamford-bridge"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Stamford Bridge",
+      "de": "Schlacht von Stamford Bridge"
+    }
+  },
+  {
+    "id": "first-crusade",
+    "qid": "Q51649",
+    "cid": "Q51649-war",
+    "name": "First Crusade",
+    "year": 1096,
+    "date": "1096",
+    "kind": "war",
+    "region": "Holy Land",
+    "country": "Israel",
+    "realm": "Fatimid Caliphate",
+    "end": "1099",
+    "place": {
+      "name": "Jerusalem",
+      "qid": "Q1218",
+      "lat": 31.7789,
+      "lon": 35.2256
+    },
+    "people": [
+      "Q30578",
+      "Q76721",
+      "Q299612",
+      "Q220806",
+      "Q41600"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "A Byzantine emperor's appeal for help against the Turks set it in motion.",
+      "No king took part: the armies were led by great nobles such as Godfrey of Bouillon, Raymond of Toulouse and Bohemond.",
+      "It answered Pope Urban II's call at Clermont, and ended with Jerusalem in Western hands."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: First Crusade (revision 1386464478)",
+        "url": "https://en.wikipedia.org/wiki/First_Crusade?oldid=1386464478"
+      },
+      {
+        "title": "Britannica: First Crusade",
+        "url": "https://www.britannica.com/event/First-Crusade"
+      }
+    ],
+    "names": {
+      "fr": "première croisade",
+      "de": "Erster Kreuzzug"
+    }
+  },
+  {
+    "id": "battle-manzikert",
+    "qid": "Q200032",
+    "cid": "Q200032-battle",
+    "name": "Battle of Manzikert",
+    "year": 1071,
+    "date": "1071-08-26",
+    "kind": "battle",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Manzikert (Malazgirt)",
+      "qid": "Q746811",
+      "lat": 39.1,
+      "lon": 42.59
+    },
+    "people": [
+      "Q41834",
+      "Q200193"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Many of the mercenaries and provincial levies fled early, leaving the professional regiments to bear the brunt.",
+      "It was the only time a Byzantine emperor became the prisoner of a Muslim commander.",
+      "Alp Arslan's Seljuks beat Romanos IV Diogenes, opening Anatolia to Turkish settlement."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Manzikert (revision 1371431660)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Manzikert?oldid=1371431660"
+      },
+      {
+        "title": "Britannica: Battle of Manzikert",
+        "url": "https://www.britannica.com/event/Battle-of-Manzikert"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Manzikert",
+      "de": "Schlacht bei Manzikert"
+    }
+  },
+  {
+    "id": "battle-sagrajas",
+    "qid": "Q392538",
+    "cid": "Q392538-battle",
+    "name": "Battle of Sagrajas",
+    "year": 1086,
+    "date": "1086-10-23",
+    "kind": "battle",
+    "region": "Spain",
+    "country": "Spain",
+    "realm": "Taifa of Badajoz",
+    "place": {
+      "name": "Sagrajas, near Badajoz",
+      "qid": "Q15679",
+      "lat": 38.9231,
+      "lon": -6.9014
+    },
+    "people": [
+      "Q369981",
+      "Q235080"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Its Arabic name, az-Zallaqah, means 'slippery ground', from the blood that soaked the field.",
+      "The quarrelling Muslim taifa kings had called in help from North Africa against the advancing Christians.",
+      "Yusuf ibn Tashfin's Almoravids defeated Alfonso VI of Castile, not long after Alfonso had taken Toledo."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Sagrajas (revision 1388142542)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sagrajas?oldid=1388142542"
+      },
+      {
+        "title": "Britannica: Battle of al-Zallāqah",
+        "url": "https://www.britannica.com/topic/Battle-of-al-Zallaqah"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Sagrajas",
+      "de": "Schlacht bei Zallaqa"
+    }
+  },
+  {
+    "id": "peoples-crusade",
+    "qid": "Q51650",
+    "cid": "Q51650-war",
+    "name": "People's Crusade",
+    "year": 1096,
+    "date": "1096-04",
+    "kind": "war",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Sultanate of Rum",
+    "end": "1096-10",
+    "place": {
+      "name": "Civetot, near Nicaea",
+      "qid": "Q217125",
+      "lat": 40.4317,
+      "lon": 29.1561
+    },
+    "people": [
+      "Q311845",
+      "Q353911",
+      "Q345544"
+    ],
+    "themes": [
+      "war",
+      "church",
+      "society"
+    ],
+    "facts": [
+      "Bands on the march carried out massacres of Jewish communities in the Rhineland.",
+      "It is also called the Peasants' or Paupers' Crusade, after the mostly untrained commoners who joined it.",
+      "Peter the Hermit's followers set out ahead of the princes' armies and were destroyed by the Turks at Civetot."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: People's Crusade (revision 1385595595)",
+        "url": "https://en.wikipedia.org/wiki/People%27s_Crusade?oldid=1385595595"
+      },
+      {
+        "title": "Britannica: Peter the Hermit",
+        "url": "https://www.britannica.com/biography/Peter-the-Hermit"
+      }
+    ],
+    "names": {
+      "fr": "Croisade populaire",
+      "de": "Volkskreuzzug"
+    }
+  },
+  {
+    "id": "battle-fulford",
+    "qid": "Q1113659",
+    "cid": "Q1113659-battle",
+    "name": "Battle of Fulford",
+    "year": 1066,
+    "date": "1066-09-20",
+    "kind": "battle",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Fulford, near York",
+      "qid": "Q2702269",
+      "lat": 53.9325,
+      "lon": -1.0708
+    },
+    "people": [
+      "Q203647",
+      "Q345420",
+      "Q1249648",
+      "Q971752"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The invaders had sailed up the Ouse and made their base at Riccall.",
+      "The northern earls Edwin and Morcar were beaten but survived, and York gave the victors hostages and supplies.",
+      "Harald Hardrada and Tostig won it just days before Harold Godwinson caught them at Stamford Bridge."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Fulford (revision 1388299639)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Fulford?oldid=1388299639"
+      },
+      {
+        "title": "City of York HER: Battle of Fulford 1066",
+        "url": "https://her.york.gov.uk/Monument/MYO4465"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Fulford",
+      "de": "Schlacht bei Fulford"
+    }
+  },
+  {
+    "id": "siege-antioch",
+    "qid": "Q741098",
+    "cid": "Q741098-siege",
+    "name": "Siege of Antioch",
+    "year": 1097,
+    "date": "1097-10-20",
+    "kind": "siege",
+    "region": "Syria",
+    "country": "Turkey",
+    "realm": "Seljuk Empire",
+    "end": "1098-06-28",
+    "place": {
+      "name": "Antioch (Antakya)",
+      "qid": "Q200441",
+      "lat": 36.2022,
+      "lon": 36.1614
+    },
+    "people": [
+      "Q220806",
+      "Q943749",
+      "Q365543"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "Starvation grew so bad that at one point one besieger in seven was dying.",
+      "Having taken the city, the besiegers were themselves besieged by a relief army under Kerbogha.",
+      "Crusaders on the road to Jerusalem won the city, and Bohemond of Taranto made it his principality."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Antioch (revision 1384380390)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Antioch?oldid=1384380390"
+      },
+      {
+        "title": "Britannica: Siege of Antioch",
+        "url": "https://www.britannica.com/event/Siege-of-Antioch-1097-1098"
+      }
+    ],
+    "names": {
+      "fr": "siège d'Antioche",
+      "de": "Belagerung von Antiochia"
+    },
+    "note": "Wikipedia: first siege 20 October 1097 to 3 June 1098, then Kerbogha's counter-siege; end set to Britannica's 28 June 1098."
+  },
+  {
+    "id": "battle-clontarf",
+    "qid": "Q868027",
+    "cid": "Q868027-battle",
+    "name": "Battle of Clontarf",
+    "year": 1014,
+    "date": "1014-04-23",
+    "kind": "battle",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Kingdom of Dublin",
+    "place": {
+      "name": "Clontarf, near Dublin",
+      "qid": "Q2328356",
+      "lat": 53.365,
+      "lon": -6.1975
+    },
+    "people": [
+      "Q272498",
+      "Q2535985",
+      "Q3140134",
+      "Q614802"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The fighting is said to have lasted from sunrise to sunset, and most of the leaders on both sides died.",
+      "Viking leaders from Orkney and Mann fought alongside the king of Leinster and the Norse of Dublin.",
+      "Brian Boru's army won, but the High King himself was killed, along with his son and grandson."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Clontarf (revision 1387427106)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Clontarf?oldid=1387427106"
+      },
+      {
+        "title": "Britannica: Battle of Clontarf",
+        "url": "https://www.britannica.com/topic/Battle-of-Clontarf"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Clontarf",
+      "de": "Schlacht von Clontarf"
+    }
+  },
+  {
+    "id": "battle-kleidion",
+    "qid": "Q584047",
+    "cid": "Q584047-battle",
+    "name": "Battle of Kleidion",
+    "year": 1014,
+    "date": "1014-07-29",
+    "kind": "battle",
+    "region": "Bulgaria",
+    "country": "Bulgaria",
+    "realm": "First Bulgarian Empire",
+    "place": {
+      "name": "Belasitsa mountains",
+      "qid": "Q587149",
+      "lat": 41.3667,
+      "lon": 23.0167
+    },
+    "people": [
+      "Q41833",
+      "Q270740",
+      "Q2029043"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "A Byzantine force under Nikephoros Xiphias slipped round the defended pass and attacked from the rear.",
+      "Tsar Samuel is said to have died of a heart attack at the sight of his returning soldiers.",
+      "Basil II had thousands of captured Bulgarians blinded, earning the name 'Bulgar-Slayer'."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Kleidion (revision 1386368500)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Kleidion?oldid=1386368500"
+      },
+      {
+        "title": "War History: The Battle of Kleidion, 1014",
+        "url": "https://warhistory.org/2018/07/04/the-battle-of-kleidion-1014/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de la Passe de Kleidion",
+      "de": "Schlacht von Kleidion"
+    }
+  },
+  {
+    "id": "siege-nicaea",
+    "qid": "Q642117",
+    "cid": "Q642117-siege",
+    "name": "Siege of Nicaea",
+    "year": 1097,
+    "date": "1097-05-14",
+    "kind": "siege",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Sultanate of Rum",
+    "end": "1097-06-19",
+    "place": {
+      "name": "Nicaea (İznik)",
+      "qid": "Q217125",
+      "lat": 40.4289,
+      "lon": 29.7194
+    },
+    "people": [
+      "Q76721",
+      "Q220806",
+      "Q299612",
+      "Q345544",
+      "Q41600"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "The sultan had left his family and treasury in the city while he campaigned far to the east.",
+      "Rather than face a storming, the Turkish garrison quietly surrendered to the Byzantines instead.",
+      "It was the first major action of the First Crusade, at the capital of the Sultanate of Rum."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Nicaea (revision 1372939221)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Nicaea?oldid=1372939221"
+      },
+      {
+        "title": "HistoryOfWar: Siege of Nicaea, 14 May-19 June 1097",
+        "url": "https://www.historyofwar.org/articles/battles_nicaea.html"
+      }
+    ],
+    "names": {
+      "fr": "siège de Nicée",
+      "de": "Belagerung von Nicäa"
+    }
+  },
+  {
+    "id": "battle-dorylaeum",
+    "qid": "Q12428",
+    "cid": "Q12428-battle",
+    "name": "Battle of Dorylaeum",
+    "year": 1097,
+    "date": "1097-07-01",
+    "kind": "battle",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Sultanate of Rum",
+    "place": {
+      "name": "Dorylaeum, near Eskişehir",
+      "qid": "Q1250866",
+      "lat": 39.7767,
+      "lon": 30.5206
+    },
+    "people": [
+      "Q345544",
+      "Q220806",
+      "Q76721"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "One column, under Bohemond of Taranto, was nearly wiped out before the rest of the army arrived.",
+      "Kilij Arslan's mounted archers struck the crusaders in the open, soon after losing his capital to them.",
+      "This crusader victory in Anatolia opened the road towards Antioch and the Holy Land."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Dorylaeum (1097) (revision 1384921676)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Dorylaeum_(1097)?oldid=1384921676"
+      },
+      {
+        "title": "Britannica: Battle of Dorylaeum",
+        "url": "https://www.britannica.com/topic/Battle-of-Dorylaeum"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Dorylée",
+      "de": "Schlacht von Doryläum"
+    }
+  },
+  {
+    "id": "battle-dyrrhachium-normans",
+    "qid": "Q1987213",
+    "cid": "Q1987213-battle",
+    "name": "Battle of Dyrrhachium",
+    "year": 1081,
+    "date": "1081-10-18",
+    "kind": "battle",
+    "region": "Albania",
+    "country": "Albania",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Dyrrhachium (Durrës)",
+      "qid": "Q83285",
+      "lat": 41.3,
+      "lon": 19.5
+    },
+    "people": [
+      "Q41600",
+      "Q203792"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The Varangian Guard chased the fleeing Normans too far, became cut off and was massacred.",
+      "The invaders' fleet had already been beaten at sea by the Venetians, allies of the emperor.",
+      "Robert Guiscard's Normans defeated the new emperor Alexios Komnenos outside the great Adriatic port."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Dyrrhachium (1081) (revision 1380918330)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Dyrrhachium_(1081)?oldid=1380918330"
+      },
+      {
+        "title": "History Today: An Adriatic Hastings, 1081",
+        "url": "https://www.historytoday.com/node/51250"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Dyrrachium",
+      "de": ""
+    }
+  },
+  {
+    "id": "battle-stiklestad",
+    "qid": "Q830878",
+    "cid": "Q830878-battle",
+    "name": "Battle of Stiklestad",
+    "year": 1030,
+    "date": "1030-07-29",
+    "kind": "battle",
+    "region": "Norway",
+    "country": "Norway",
+    "realm": "Kingdom of Norway",
+    "place": {
+      "name": "Stiklestad",
+      "qid": "Q369100",
+      "lat": 63.7967,
+      "lon": 11.5667
+    },
+    "people": [
+      "Q208331",
+      "Q203647"
+    ],
+    "themes": [
+      "war",
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "The future Harald Hardrada, then a teenager, fought here and survived.",
+      "The returning king had raised troops in Sweden with the help of King Anund Jacob.",
+      "Olaf Haraldsson was killed trying to win back Norway, and was soon venerated as a saint."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Stiklestad (revision 1388299883)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Stiklestad?oldid=1388299883"
+      },
+      {
+        "title": "Britannica: Battle of Stiklestad",
+        "url": "https://www.britannica.com/event/Battle-of-Stiklestad"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Stiklestad",
+      "de": "Schlacht von Stiklestad"
+    },
+    "note": "Sagas give 29 July; an eclipse calculation once suggested 31 August. Kept 29 July."
+  },
+  {
+    "id": "battle-assandun",
+    "qid": "Q1704268",
+    "cid": "Q1704268-battle",
+    "name": "Battle of Assandun",
+    "year": 1016,
+    "date": "1016-10-18",
+    "kind": "battle",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Ashingdon, Essex",
+      "qid": "Q2331153",
+      "lat": 51.6028,
+      "lon": 0.6948
+    },
+    "people": [
+      "Q134128",
+      "Q188684"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Historians still argue whether it was fought at Ashingdon or at Ashdon, both in Essex.",
+      "A treaty afterwards split England between the two kings, but one of them died within weeks.",
+      "Cnut's Danes defeated Edmund Ironside, clearing Cnut's way to the English throne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Assandun (revision 1381802098)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Assandun?oldid=1381802098"
+      },
+      {
+        "title": "History Hit: What was the significance of King Cnut's victory at Assandun?",
+        "url": "https://www.historyhit.com/day-cnut-crushes-edmund-ironside-assandun/"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Assandun",
+      "de": "Schlacht von Assandun"
+    }
+  },
+  {
+    "id": "siege-maarra",
+    "qid": "Q2503775",
+    "cid": "Q2503775-siege",
+    "name": "Siege of Ma'arra",
+    "year": 1098,
+    "date": "1098-11",
+    "kind": "siege",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "Emirate of Aleppo",
+    "end": "1098-12",
+    "place": {
+      "name": "Ma'arrat al-Nu'man",
+      "qid": "Q728226",
+      "lat": 35.6433,
+      "lon": 36.6683
+    },
+    "people": [
+      "Q299612",
+      "Q220806"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Some chroniclers blamed the worst of it on the Tafurs, crusaders sworn to strict poverty.",
+      "Even an Arab source mentions the episode, explaining it by hunger.",
+      "This Syrian town is infamous for the cannibalism of the starving crusaders who took it."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Ma'arra (revision 1384921933)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Ma%27arra?oldid=1384921933"
+      },
+      {
+        "title": "Foreign Exchanges: Today in Middle Eastern history, the Crusaders capture Maʿarrat al-Nuʿman (1098)",
+        "url": "https://www.foreignexchanges.news/p/today-in-middle-eastern-history-the-ed1"
+      }
+    ],
+    "names": {
+      "fr": "siège de Ma'arra",
+      "de": "Massaker von Maarat an-Numan"
+    }
+  },
+  {
+    "id": "battle-civitate",
+    "qid": "Q61100",
+    "cid": "Q61100-battle",
+    "name": "Battle of Civitate",
+    "year": 1053,
+    "date": "1053-06-18",
+    "kind": "battle",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Principality of Benevento",
+    "place": {
+      "name": "Civitate, near San Paolo di Civitate",
+      "qid": "Q51956",
+      "lat": 41.7333,
+      "lon": 15.2667
+    },
+    "people": [
+      "Q982697",
+      "Q58559",
+      "Q203792"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "The losing army had been raised by a pope, and included Swabian infantry sent from Germany.",
+      "The victors captured the pope and held him at Benevento for months, while treating him with respect.",
+      "Humphrey of Hauteville's Normans crushed Leo IX's army, and within a few years the papacy accepted their conquests."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Civitate (revision 1383139930)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Civitate?oldid=1383139930"
+      },
+      {
+        "title": "World History Encyclopedia: Battle of Civitate",
+        "url": "https://www.worldhistory.org/article/2246/battle-of-civitate/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Civitate",
+      "de": "Schlacht von Civitate"
+    },
+    "note": "Wikipedia gives 18 June; Britannica 16 June and World History Encyclopedia 17 June. Kept 18 June."
+  },
+  {
+    "id": "battle-cerami",
+    "qid": "Q85859789",
+    "cid": "Q85859789-battle",
+    "name": "Battle of Cerami",
+    "year": 1063,
+    "date": "1063-06",
+    "kind": "battle",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "Emirate of Sicily",
+    "place": {
+      "name": "Cerami",
+      "qid": "Q56203",
+      "lat": 37.78,
+      "lon": 14.5
+    },
+    "people": [
+      "Q315297"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The best surviving account was written by the chronicler Geoffrey Malaterra, who may have exaggerated.",
+      "The defeated side included Zirid reinforcements from North Africa under two princes.",
+      "Roger de Hauteville's small Norman force routed a Muslim army, paving the way for the fall of Palermo."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Cerami (revision 1376416720)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Cerami?oldid=1376416720"
+      },
+      {
+        "title": "The Past: The Battle of Cerami and the Norman conquest of Sicily",
+        "url": "https://the-past.com/feature/the-battle-of-cerami-and-the-norman-conquest-of-sicily/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Cerami",
+      "de": ""
+    }
+  },
+  {
+    "id": "siege-toledo",
+    "qid": "Q18008716",
+    "cid": "Q18008716-siege",
+    "name": "Fall of Toledo",
+    "year": 1085,
+    "date": "1085-05",
+    "kind": "siege",
+    "region": "Spain",
+    "country": "Spain",
+    "realm": "Taifa of Toledo",
+    "place": {
+      "name": "Toledo",
+      "qid": "Q5836",
+      "lat": 39.8581,
+      "lon": -4.0206
+    },
+    "people": [
+      "Q235080",
+      "Q3391914"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The city was worn down by years of attrition, a method its conquerors had long practised.",
+      "Its ruler, Yahya al-Qadir of the Dhulnunid dynasty, handed it over after a long campaign.",
+      "Alfonso VI took the old Visigothic capital, a turning point in the Reconquista."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Toledo (1085) (revision 1370745860)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Toledo_(1085)?oldid=1370745860"
+      },
+      {
+        "title": "Britannica: Siege of Toledo",
+        "url": "https://www.britannica.com/event/Siege-of-Toledo"
+      }
+    ],
+    "names": {
+      "fr": "prise de Tolède",
+      "de": ""
+    },
+    "check": {
+      "prop": "P582"
+    },
+    "note": "Wikidata starts the campaign in 1081; the city fell in May 1085, which the event is about, so the year is checked against the end date."
+  },
+  {
+    "id": "battle-levounion",
+    "qid": "Q952260",
+    "cid": "Q952260-battle",
+    "name": "Battle of Levounion",
+    "year": 1091,
+    "date": "1091-04-29",
+    "kind": "battle",
+    "region": "Thrace",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Levounion, near Enez",
+      "qid": "Q610751",
+      "lat": 40.7247,
+      "lon": 26.0825
+    },
+    "people": [
+      "Q41600"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The emperor feared his paid nomad allies might change sides, but they stayed loyal.",
+      "The invaders' camp was overrun and the people in it almost wiped out.",
+      "Alexios Komnenos and his Cuman allies crushed the Pechenegs in Thrace."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Levounion (revision 1370447553)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Levounion?oldid=1370447553"
+      },
+      {
+        "title": "War History Online: Battle of Levounion",
+        "url": "https://www.warhistoryonline.com/instant-articles/battle-of-levounion-byzantine.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille de la colline de Lebounion",
+      "de": "Schlacht von Levounion"
+    }
+  },
+  {
+    "id": "fitna-al-andalus",
+    "qid": "Q3104848",
+    "cid": "Q3104848-war",
+    "name": "Fitna of al-Andalus",
+    "year": 1009,
+    "date": "1009",
+    "kind": "war",
+    "region": "Al-Andalus",
+    "country": "Spain",
+    "realm": "Caliphate of Córdoba",
+    "end": "1031",
+    "place": {
+      "name": "Córdoba",
+      "qid": "Q5818",
+      "lat": 37.89,
+      "lon": -4.78
+    },
+    "people": [
+      "Q169640",
+      "Q919257",
+      "Q919199",
+      "Q962721"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Córdoba was looted again and again, and the palace-city of Medina Azahara was destroyed.",
+      "It began with a coup against the sons of the all-powerful chamberlain Almanzor.",
+      "This civil war ended the Caliphate of Córdoba and broke Muslim Spain into rival taifa kingdoms."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Fitna of al-Andalus (revision 1377783392)",
+        "url": "https://en.wikipedia.org/wiki/Fitna_of_al-Andalus?oldid=1377783392"
+      },
+      {
+        "title": "Britannica: Caliphate of Córdoba",
+        "url": "https://www.britannica.com/place/Caliphate-of-Cordoba"
+      }
+    ],
+    "names": {
+      "fr": "Guerre civile en al-Andalus",
+      "de": ""
+    }
+  },
+  {
+    "id": "battle-helgea",
+    "qid": "Q499768",
+    "cid": "Q499768-battle",
+    "name": "Battle of Helgeå",
+    "year": 1026,
+    "date": "1026",
+    "circa": true,
+    "slack": 1,
+    "kind": "battle",
+    "region": "Scandinavia",
+    "country": "Sweden",
+    "realm": "Kingdom of Denmark",
+    "place": {
+      "name": "Helge River, Scania",
+      "qid": "Q326204",
+      "lat": 55.8583,
+      "lon": 14.2361
+    },
+    "people": [
+      "Q134128",
+      "Q208331",
+      "Q352133",
+      "Q1710670"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "According to the sagas, a dam of peat and timber was burst to drown the enemy ships sailing up the river.",
+      "The Norwegian and Swedish kings struck at Denmark while its king was busy in England.",
+      "Cnut's fleet faced Olaf II of Norway and Anund Jacob of Sweden, and Cnut came out the dominant power in Scandinavia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Helgeå (revision 1381867268)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Helge%C3%A5?oldid=1381867268"
+      },
+      {
+        "title": "War History Online: Clash of the three Viking kingdoms, the Battle of Helgeå",
+        "url": "https://www.warhistoryonline.com/history/viking-battle-of-helgea.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille de l'Helgeå",
+      "de": "Schlacht am Helgeå"
+    },
+    "note": "The Anglo-Saxon Chronicle has it under 1025, usually taken as an error for 1026. Opinion is split between the Helge River in Scania and a Helgeå in Uppland; Scania chosen."
+  },
+  {
+    "id": "battle-alnwick-1093",
+    "qid": "Q3195891",
+    "cid": "Q3195891-battle",
+    "name": "Battle of Alnwick",
+    "year": 1093,
+    "date": "1093-11-13",
+    "kind": "battle",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Alnwick",
+      "qid": "Q1002826",
+      "lat": 55.4262,
+      "lon": -1.7005
+    },
+    "people": [
+      "Q68508",
+      "Q2380029",
+      "Q102005"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The spring where the invading king fell became known as Malcolm's Well.",
+      "His queen, Margaret, died only days after hearing the news.",
+      "Robert de Mowbray's knights surprised a Scottish army besieging the town, killing Malcolm III and his son Edward."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Alnwick (1093) (revision 1381891964)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Alnwick_(1093)?oldid=1381891964"
+      },
+      {
+        "title": "HistoryOfWar: Battle of Alnwick, 13 November 1093",
+        "url": "https://www.historyofwar.org/articles/battles_alnwick1093.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Alnwick",
+      "de": ""
+    }
+  },
+  {
+    "id": "battle-val-es-dunes",
+    "qid": "Q1422925",
+    "cid": "Q1422925-battle",
+    "name": "Battle of Val-ès-Dunes",
+    "year": 1047,
+    "date": "1047",
+    "kind": "battle",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Val-ès-Dunes, near Caen",
+      "qid": "Q232069",
+      "lat": 49.0833,
+      "lon": -0.25
+    },
+    "people": [
+      "Q37594",
+      "Q178908",
+      "Q3119316"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "One rebel lord changed sides during the fighting and attacked his former allies from the rear.",
+      "The young duke had to ride to the French king's court to beg for help against his own barons.",
+      "William of Normandy and King Henry I crushed rebels led by William's cousin Guy of Brionne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Val-ès-Dunes (revision 1388108434)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Val-%C3%A8s-Dunes?oldid=1388108434"
+      },
+      {
+        "title": "History Atlas: The Battle of Val-ès-Dunes (1047)",
+        "url": "https://www.historyatlas.com/events/king-henrys-army-joins-duke-williams-much-s/"
+      }
+    ],
+    "names": {
+      "fr": "bataille du Val-ès-Dunes",
+      "de": "Schlacht von Val-ès-Dunes"
+    }
+  },
+  {
+    "id": "siege-bari",
+    "qid": "Q815120",
+    "cid": "Q815120-siege",
+    "name": "Siege of Bari",
+    "year": 1068,
+    "date": "1068-08-05",
+    "kind": "siege",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "end": "1071-04-16",
+    "place": {
+      "name": "Bari",
+      "qid": "Q3519",
+      "lat": 41.1253,
+      "lon": 16.8667
+    },
+    "people": [
+      "Q203792",
+      "Q315297"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The city was the capital of the Catepanate of Italy.",
+      "The deadlock was broken at sea, when the besiegers defeated a relief fleet.",
+      "Robert Guiscard's capture of the city ended centuries of Byzantine rule in southern Italy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Bari (revision 1370739282)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Bari?oldid=1370739282"
+      },
+      {
+        "title": "Britannica: Siege of Bari",
+        "url": "https://www.britannica.com/event/Siege-of-Bari"
+      }
+    ],
+    "names": {
+      "fr": "siège de Bari",
+      "de": "Belagerung von Bari"
+    }
+  },
+  {
+    "id": "siege-barbastro",
+    "qid": "Q1187521",
+    "cid": "Q1187521-siege",
+    "name": "Crusade of Barbastro",
+    "year": 1064,
+    "date": "1064",
+    "kind": "siege",
+    "region": "Aragon",
+    "country": "Spain",
+    "realm": "Taifa of Lleida",
+    "place": {
+      "name": "Barbastro",
+      "qid": "Q502975",
+      "lat": 42.0333,
+      "lon": 0.1167
+    },
+    "people": [
+      "Q171112",
+      "Q344802"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "Local Catalans and Aragonese were said to be disgusted by the crimes the Normans committed once the city fell.",
+      "The town surrendered after forty days, and the promise to spare its people was quickly broken.",
+      "Knights from across western Europe, blessed by Pope Alexander II, took this Muslim town in Aragon: 'a crusade before the crusades'."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Crusade of Barbastro (revision 1381642823)",
+        "url": "https://en.wikipedia.org/wiki/Crusade_of_Barbastro?oldid=1381642823"
+      },
+      {
+        "title": "Transcultural Medieval History: 'Amatus of Montecassino on the Christian Conquest of Barbastro' (1064)",
+        "url": "https://ojs.ub.uni-konstanz.de/transmed/index.php/tmh/article/view/89"
+      }
+    ],
+    "names": {
+      "fr": "Croisade de Barbastro",
+      "de": ""
+    },
+    "note": "Worklist longitude -0.1167 was wrong; Barbastro is at 0.1167 E."
+  },
+  {
+    "id": "battle-lumphanan",
+    "qid": "Q4871616",
+    "cid": "Q4871616-battle",
+    "name": "Battle of Lumphanan",
+    "year": 1057,
+    "date": "1057-08-15",
+    "kind": "battle",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Alba",
+    "place": {
+      "name": "Lumphanan, Aberdeenshire",
+      "qid": "Q4567587",
+      "lat": 57.1197,
+      "lon": -2.7037
+    },
+    "people": [
+      "Q244403",
+      "Q68508"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "A large boulder near the site is said to mark where the king was struck down.",
+      "His stepson Lulach was crowned after him, but was killed within months.",
+      "Macbeth, King of Scots, was mortally wounded fighting the future Malcolm III."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Lumphanan (revision 1373377174)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Lumphanan?oldid=1373377174"
+      },
+      {
+        "title": "History.com: Malcolm slays Macbeth",
+        "url": "https://www.history.com/this-day-in-history/august-15/malcolm-slays-macbeth"
+      }
+    ]
+  },
+  {
+    "id": "rebellion-1088",
+    "qid": "Q592971",
+    "cid": "Q592971-revolt",
+    "name": "Rebellion against William Rufus",
+    "year": 1088,
+    "date": "1088",
+    "kind": "revolt",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Rochester Castle",
+      "qid": "Q1125527",
+      "lat": 51.3899,
+      "lon": 0.5014
+    },
+    "people": [
+      "Q102005",
+      "Q220994",
+      "Q49961"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The king won the English to his side by promising them 'the best law that had ever been in this land'.",
+      "Barons who held land on both sides of the Channel wanted England and Normandy under one ruler again.",
+      "Bishop Odo of Bayeux led a rising for Robert Curthose against his brother William Rufus, soon after the Conqueror's death."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Rebellion of 1088 (revision 1366175040)",
+        "url": "https://en.wikipedia.org/wiki/Rebellion_of_1088?oldid=1366175040"
+      },
+      {
+        "title": "Sussex Castles: The 1088 rebellion against William II",
+        "url": "https://sussexcastles.com/all-events/1088-rebellion-against-william-ii.html"
+      }
+    ],
+    "names": {
+      "fr": "rébellion de 1088",
+      "de": ""
+    }
+  },
+  {
+    "id": "rus-byzantine-war-1043",
+    "qid": "Q47985",
+    "cid": "Q47985-war",
+    "name": "Rus' raid on Constantinople",
+    "year": 1043,
+    "date": "1043",
+    "kind": "war",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q188943",
+      "Q58355",
+      "Q30594"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The Byzantine eyewitness Michael Psellus credits Greek fire, while the Slavonic chronicles blame a storm.",
+      "Hundreds of captured raiders were blinded, and the peace was sealed by a marriage to an emperor's daughter.",
+      "Yaroslav the Wise sent his son Vladimir of Novgorod by sea against the Byzantine capital, the last such Rus' attack."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Rus'–Byzantine War (1043) (revision 1370729061)",
+        "url": "https://en.wikipedia.org/wiki/Rus%27%E2%80%93Byzantine_War_(1043)?oldid=1370729061"
+      },
+      {
+        "title": "History Atlas: Rus'–Byzantine War of 1043",
+        "url": "https://www.historyatlas.com/topics/rus-byzantine-war-of-1043/"
+      }
+    ],
+    "names": {
+      "fr": "guerre entre Rus' et Byzantins",
+      "de": ""
+    }
+  },
+  {
+    "id": "siege-valencia-cid",
+    "qid": "Q16173740",
+    "cid": "Q16173740-siege",
+    "name": "El Cid takes Valencia",
+    "year": 1092,
+    "date": "1092",
+    "kind": "siege",
+    "region": "Spain",
+    "country": "Spain",
+    "realm": "Taifa of Valencia",
+    "end": "1094-06",
+    "place": {
+      "name": "Valencia",
+      "qid": "Q8818",
+      "lat": 39.4667,
+      "lon": -0.3667
+    },
+    "people": [
+      "Q43958",
+      "Q16126400"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The city's judge, Ibn Jahhaf, had overthrown its unpopular puppet ruler and called in the Almoravids.",
+      "The besieger had broken with his own king and was fighting for himself, protecting the tribute he collected.",
+      "Rodrigo Díaz starved the city into surrender and ruled it as his own lordship until his death."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Valencia (1092–1094) (revision 1388035796)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Valencia_(1092%E2%80%931094)?oldid=1388035796"
+      },
+      {
+        "title": "Britannica: Battle of Valencia",
+        "url": "https://www.britannica.com/event/Battle-of-Valencia"
+      }
+    ],
+    "names": {
+      "fr": "siège de Balansiya",
+      "de": ""
+    },
+    "note": "Britannica gives 15 June 1094 for the fall, Wikipedia 17 June; end left at month precision."
+  },
+  {
+    "id": "sack-rome-normans",
+    "qid": "Q2259892",
+    "cid": "Q2259892-battle",
+    "name": "Norman sack of Rome",
+    "year": 1084,
+    "date": "1084-05",
+    "kind": "battle",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8933,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q203792",
+      "Q133063",
+      "Q60094"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "Much of the city between the Colosseum and the Lateran was burnt out.",
+      "The pope who called for help had been shut up in Castel Sant'Angelo by a German emperor.",
+      "Robert Guiscard's Normans came to rescue Gregory VII from Henry IV, then plundered Rome for days."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sack of Rome (1084) (revision 1370729662)",
+        "url": "https://en.wikipedia.org/wiki/Sack_of_Rome_(1084)?oldid=1370729662"
+      },
+      {
+        "title": "Britannica: Sack of Rome",
+        "url": "https://www.britannica.com/event/Sack-of-Rome-Europe-1084"
+      }
+    ],
+    "names": {
+      "fr": "sac de Rome",
+      "de": ""
+    }
+  },
+  {
+    "id": "battle-nesjar",
+    "qid": "Q1288012",
+    "cid": "Q1288012-battle",
+    "name": "Battle of Nesjar",
+    "year": 1016,
+    "date": "1016-03-25",
+    "kind": "battle",
+    "region": "Norway",
+    "country": "Norway",
+    "realm": "Kingdom of Norway",
+    "place": {
+      "name": "Nesjar, near Larvik",
+      "qid": "Q667456",
+      "lat": 58.9916,
+      "lon": 9.8272
+    },
+    "people": [
+      "Q208331",
+      "Q31709"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The court poet Sigvat, who fought in it, made a poem about it that is almost the only contemporary record.",
+      "The fleets clashed on Palm Sunday; the defeated earl fled to Sweden and died before he could return.",
+      "Olaf Haraldsson beat Earl Sveinn Hákonarson at sea and won the rule of Norway."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Nesjar (revision 1380644698)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Nesjar?oldid=1380644698"
+      },
+      {
+        "title": "Store norske leksikon: Nesjar",
+        "url": "https://snl.no/Nesjar"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Nesjar",
+      "de": ""
+    }
+  },
+  {
+    "id": "vata-uprising",
+    "qid": "Q1187684",
+    "cid": "Q1187684-revolt",
+    "name": "Vata pagan uprising",
+    "year": 1046,
+    "date": "1046",
+    "kind": "revolt",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Kingdom of Hungary",
+    "place": {
+      "name": "Gellért Hill, Buda",
+      "qid": "Q577122",
+      "lat": 47.4867,
+      "lon": 19.0466
+    },
+    "people": [
+      "Q314218",
+      "Q117759",
+      "Q299400"
+    ],
+    "themes": [
+      "war",
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Its leader shaved his head and left three pigtails, after the old custom.",
+      "A missionary bishop was killed by the rebels, and the hill where he died in Budapest still bears his name.",
+      "A Hungarian revolt to restore paganism overthrew King Peter Orseolo and brought Andrew I to the throne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Vata pagan uprising (revision 1370836685)",
+        "url": "https://en.wikipedia.org/wiki/Vata_pagan_uprising?oldid=1370836685"
+      },
+      {
+        "title": "Britannica: St. Gerard",
+        "url": "https://www.britannica.com/biography/Saint-Gerard"
+      }
+    ],
+    "names": {
+      "fr": "Révolte païenne de Vata",
+      "de": ""
+    }
+  },
+  {
+    "id": "polish-german-war",
+    "qid": "Q597533",
+    "cid": "Q597533-war",
+    "name": "Polish–German War",
+    "year": 1003,
+    "date": "1003",
+    "kind": "war",
+    "region": "Poland",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "end": "1018-01-30",
+    "place": {
+      "name": "Lusatia",
+      "qid": "Q32530",
+      "lat": 51.5,
+      "lon": 14.3
+    },
+    "people": [
+      "Q53436",
+      "Q103556"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "It started when the Polish ruler seized Bohemia and refused to do homage for it.",
+      "A truce at Merseburg broke down and fighting began again.",
+      "Bolesław the Brave fought the German king Henry II until the Peace of Bautzen left him Lusatia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Polish–German Wars (1003–1018) (revision 1372722086)",
+        "url": "https://en.wikipedia.org/wiki/Polish%E2%80%93German_Wars_(1003%E2%80%931018)?oldid=1372722086"
+      },
+      {
+        "title": "Britannica: Bolesław I",
+        "url": "https://www.britannica.com/biography/Boleslaw-I"
+      }
+    ],
+    "names": {
+      "fr": "guerre germano-polonaise",
+      "de": "Deutsch-Polnischer Krieg"
+    }
+  },
+  {
+    "id": "battle-vlaardingen",
+    "qid": "Q2119849",
+    "cid": "Q2119849-battle",
+    "name": "Battle of Vlaardingen",
+    "year": 1018,
+    "date": "1018-07-29",
+    "kind": "battle",
+    "region": "Holland",
+    "country": "Netherlands",
+    "realm": "West Frisia",
+    "place": {
+      "name": "Vlaardingen",
+      "qid": "Q210007",
+      "lat": 51.9167,
+      "lon": 4.35
+    },
+    "people": [
+      "Q103556",
+      "Q471758"
+    ],
+    "themes": [
+      "war",
+      "trade"
+    ],
+    "facts": [
+      "One bishop sailing with the expedition fell ill on the way and died on the very day of the fighting.",
+      "The quarrel began with heavy tolls on merchant ships passing down the Merwede towards England.",
+      "Emperor Henry II's army, sent against the rebellious Count Dirk III, was routed and fled in panic."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Vlaardingen (revision 1370592671)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Vlaardingen?oldid=1370592671"
+      },
+      {
+        "title": "Medievalists.net: 1018, the year in review",
+        "url": "https://www.medievalists.net/2018/12/1018-the-year-in-review/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Flardingue",
+      "de": "Schlacht von Vlaardingen"
+    }
+  },
+  {
+    "id": "battle-kalavrye",
+    "qid": "Q2888888",
+    "cid": "Q2888888-battle",
+    "name": "Battle of Kalavrye",
+    "year": 1078,
+    "date": "1078",
+    "kind": "battle",
+    "region": "Thrace",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Kalavrye, on the Halmyros river",
+      "qid": "Q21959495",
+      "lat": 41.111,
+      "lon": 28.098
+    },
+    "people": [
+      "Q41600",
+      "Q1246496"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The rebels seemed to have won until their own Pecheneg allies turned and plundered their camp.",
+      "The two detailed accounts come from Anna Komnene and her husband, the rebel commander's grandson.",
+      "The young general Alexios Komnenos defeated and captured the rebel Nikephoros Bryennios."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Kalavrye (revision 1370444561)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Kalavrye?oldid=1370444561"
+      },
+      {
+        "title": "Medievalists.net: The tactics and strategy of Alexius Comnenus at Calavrytae, 1078",
+        "url": "https://www.medievalists.net/2009/03/the-tactics-and-strategy-of-alexius-comnenus-at-calavrytae-1078/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Kalavrya",
+      "de": ""
+    }
+  },
+  {
+    "id": "battle-menfo",
+    "qid": "Q938980",
+    "cid": "Q938980-battle",
+    "name": "Battle of Ménfő",
+    "year": 1044,
+    "date": "1044",
+    "kind": "battle",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Kingdom of Hungary",
+    "place": {
+      "name": "Ménfő, near Győr",
+      "qid": "Q104455001",
+      "lat": 47.6842,
+      "lon": 17.6344
+    },
+    "people": [
+      "Q153023",
+      "Q314218",
+      "Q312775"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The defending army was much larger, but discontent in its ranks made it fall apart before the German cavalry.",
+      "Afterwards the restored king did homage for his kingdom, briefly making Hungary a vassal of the Empire.",
+      "Emperor Henry III beat Samuel Aba and put Peter Orseolo back on the Hungarian throne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Ménfő (revision 1376349883)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_M%C3%A9nf%C5%91?oldid=1376349883"
+      },
+      {
+        "title": "History of the Germans: Battle of Ménfő, June 5th 1044",
+        "url": "https://historyofthegermans.com/2021/08/battle-of-menfo-june-5th-1044/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Ménfő",
+      "de": "Schlacht bei Menfö"
+    },
+    "note": "Sources give 5 June or 5 July; date left at year precision."
+  },
+  {
+    "id": "battle-golpejera",
+    "qid": "Q1243260",
+    "cid": "Q1243260-battle",
+    "name": "Battle of Golpejera",
+    "year": 1072,
+    "date": "1072-01",
+    "kind": "battle",
+    "region": "León",
+    "country": "Spain",
+    "realm": "Kingdom of León",
+    "place": {
+      "name": "Golpejera, on the Carrión river",
+      "qid": "Q922250",
+      "lat": 42.237,
+      "lon": -4.6598
+    },
+    "people": [
+      "Q317905",
+      "Q235080",
+      "Q43958"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The winners had been driven from the field on the first day, and came back to attack the next morning.",
+      "The beaten king was captured, then let go into exile among the Moors of Toledo.",
+      "Sancho II of Castile, helped by El Cid, defeated his brother Alfonso VI of León."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Golpejera (revision 1379523783)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Golpejera?oldid=1379523783"
+      },
+      {
+        "title": "Britannica: Battle of Golpejera",
+        "url": "https://www.britannica.com/topic/Battle-of-Golpejera"
+      }
+    ]
+  },
+  {
+    "id": "battle-varaville",
+    "qid": "Q117298",
+    "cid": "Q117298-battle",
+    "name": "Battle of Varaville",
+    "year": 1057,
+    "date": "1057-08",
+    "kind": "battle",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Varaville",
+      "qid": "Q862233",
+      "lat": 49.2847,
+      "lon": -0.1544
+    },
+    "people": [
+      "Q37594",
+      "Q178908",
+      "Q526815"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The rising tide caught the invaders halfway across a ford on the Dives estuary, splitting their army in two.",
+      "Contemporary writers barely noticed it; later chroniclers turned it into a massacre.",
+      "Duke William of Normandy beat King Henry I of France and Geoffrey Martel of Anjou."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Varaville (revision 1388108473)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Varaville?oldid=1388108473"
+      },
+      {
+        "title": "Mondes normands (Université de Caen): William, Duke of Normandy",
+        "url": "https://mondes-normands.caen.fr/angleterre/histoires/3/histoireNorm3_5.htm"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Varaville",
+      "de": "Schlacht von Varaville"
+    }
+  },
+  {
+    "id": "war-three-sanchos",
+    "qid": "Q1218354",
+    "cid": "Q1218354-war",
+    "name": "War of the Three Sanchos",
+    "year": 1065,
+    "date": "1065",
+    "kind": "war",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of Castile",
+    "end": "1067",
+    "place": {
+      "name": "Burgos and La Rioja",
+      "qid": "Q55271",
+      "lat": 42.3833,
+      "lon": -3.6667
+    },
+    "people": [
+      "Q317905",
+      "Q457299",
+      "Q344802"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "One chronicle says the Castilian king fled the field on a horse wearing nothing but its halter.",
+      "It was fought over the border lands of Bureba and Alta Rioja.",
+      "The kings of Castile, Navarre and Aragon, all grandsons of Sancho the Great and all with the same name, went to war."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: War of the Three Sanchos (revision 1370750240)",
+        "url": "https://en.wikipedia.org/wiki/War_of_the_Three_Sanchos?oldid=1370750240"
+      },
+      {
+        "title": "Real Academia de la Historia: Sancho II",
+        "url": "https://dbe.rah.es/biografias/7425/sancho-ii"
+      }
+    ],
+    "names": {
+      "fr": "guerre des Trois Sanchos",
+      "de": ""
+    }
+  },
+  {
+    "id": "battle-elster",
+    "qid": "Q541564",
+    "cid": "Q541564-battle",
+    "name": "Battle on the Elster",
+    "year": 1080,
+    "date": "1080-10-14",
+    "kind": "battle",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Hohenmölsen, on the White Elster",
+      "qid": "Q522390",
+      "lat": 51.1669,
+      "lon": 12.1522
+    },
+    "people": [
+      "Q60094",
+      "Q438435"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The winner's severed right hand, the one that had sworn loyalty to his enemy, is still kept in Merseburg Cathedral.",
+      "Tired knights were ordered to dismount and attack on foot across a swampy valley.",
+      "The anti-king Rudolf of Rheinfelden beat Henry IV but died of his wounds the next day."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle on the Elster (revision 1388376637)",
+        "url": "https://en.wikipedia.org/wiki/Battle_on_the_Elster?oldid=1388376637"
+      },
+      {
+        "title": "Britannica: Rudolf, antiking of Germany",
+        "url": "https://britannica.com/biography/Rudolf-antiking-of-Germany"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Hohenmölsen",
+      "de": "Schlacht bei Hohenmölsen"
+    },
+    "note": "Wikipedia gives 14 October, Britannica 15 October; kept 14 October."
+  },
+  {
+    "id": "battle-atapuerca",
+    "qid": "Q1219645",
+    "cid": "Q1219645-battle",
+    "name": "Battle of Atapuerca",
+    "year": 1054,
+    "date": "1054-09-01",
+    "kind": "battle",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of Castile",
+    "place": {
+      "name": "Atapuerca, near Burgos",
+      "qid": "Q753459",
+      "lat": 42.35,
+      "lon": -3.5167
+    },
+    "people": [
+      "Q296863",
+      "Q359043"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The fallen king's tomb was recently found in a village church near the battlefield.",
+      "One chronicle claims he was killed by one of his own knights, whose wife he had offended.",
+      "Ferdinand I of Castile defeated and killed his brother García of Navarre."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Atapuerca (revision 1375875488)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Atapuerca?oldid=1375875488"
+      },
+      {
+        "title": "Britannica: García III",
+        "url": "https://www.britannica.com/biography/Garcia-III-or-IV"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Atapuerca",
+      "de": ""
+    },
+    "note": "Britannica gives 15 September 1054; most sources 1 September."
+  },
+  {
+    "id": "siege-jerusalem-1099",
+    "qid": "Q456993",
+    "name": "Siege of Jerusalem",
+    "year": 1099,
+    "date": "1099-06-07",
+    "kind": "siege",
+    "region": "Holy Land",
+    "country": "Israel",
+    "realm": "Fatimid Caliphate",
+    "end": "1099-07-15",
+    "place": {
+      "name": "Jerusalem",
+      "qid": "Q1218",
+      "lat": 31.7789,
+      "lon": 35.2256
+    },
+    "people": [
+      "Q76721",
+      "Q299612",
+      "Q2604029"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "The attackers struggled to find timber for their siege towers and rams.",
+      "The pope who had launched the expedition died within weeks, without hearing the news.",
+      "Crusaders under Godfrey of Bouillon broke into the holy city held by the Fatimids and massacred many of its people."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Jerusalem (1099) (revision 1387066456)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)?oldid=1387066456"
+      },
+      {
+        "title": "World History Encyclopedia: The Capture of Jerusalem, 1099 CE",
+        "url": "https://www.worldhistory.org/article/1254/the-capture-of-jerusalem-1099-ce/"
+      }
+    ]
+  },
+  {
+    "id": "battle-ascalon-1099",
+    "qid": "Q827472",
+    "name": "Battle of Ascalon",
+    "year": 1099,
+    "date": "1099-08-12",
+    "kind": "battle",
+    "region": "Holy Land",
+    "country": "Israel",
+    "realm": "Fatimid Caliphate",
+    "place": {
+      "name": "Ascalon (Ashkelon)",
+      "qid": "Q60956",
+      "lat": 31.6667,
+      "lon": 34.5667
+    },
+    "people": [
+      "Q76721",
+      "Q551601",
+      "Q299612"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "The Christian army marched barefoot, carrying a relic of the True Cross.",
+      "They caught the Egyptian army asleep in its camp outside the city walls at dawn.",
+      "Godfrey of Bouillon routed the Fatimid vizier al-Afdal soon after the crusaders took Jerusalem."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Ascalon (revision 1384922386)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Ascalon?oldid=1384922386"
+      },
+      {
+        "title": "HistoryOfWar: Battle of Ascalon, 12 August 1099",
+        "url": "https://www.historyofwar.org/articles/battles_ascalon.html"
+      }
+    ]
+  },
+  {
+    "id": "battle-tamaron",
+    "qid": "Q3544388",
+    "cid": "Q3544388-battle",
+    "name": "Battle of Tamarón",
+    "year": 1037,
+    "date": "1037-09-04",
+    "kind": "battle",
+    "region": "León",
+    "country": "Spain",
+    "realm": "Kingdom of León",
+    "place": {
+      "name": "Tamarón",
+      "qid": "Q1641219",
+      "lat": 42.2103,
+      "lon": -4.3952
+    },
+    "people": [
+      "Q296863",
+      "Q345392"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The two rivals were brothers-in-law: the winner had married the loser's sister.",
+      "They fought over the Tierra de Campos, the land between the Cea and Pisuerga rivers.",
+      "Ferdinand of Castile killed Bermudo III of León in battle and took his throne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Tamarón (revision 1366173629)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Tamar%C3%B3n?oldid=1366173629"
+      },
+      {
+        "title": "Britannica: Bermudo III",
+        "url": "https://www.britannica.com/biography/Bermudo-III"
+      }
+    ]
+  },
+  {
+    "id": "battle-cabra",
+    "qid": "Q2237394",
+    "cid": "Q2237394-battle",
+    "name": "Battle of Cabra",
+    "year": 1079,
+    "date": "1079",
+    "kind": "battle",
+    "region": "Andalusia",
+    "country": "Spain",
+    "realm": "Taifa of Seville",
+    "place": {
+      "name": "Cabra",
+      "qid": "Q927931",
+      "lat": 37.4667,
+      "lon": -4.4333
+    },
+    "people": [
+      "Q43958",
+      "Q545470"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Both Muslim kingdoms in the fight had Castilian knights on their side.",
+      "The victor held a powerful count prisoner for three days, an insult that soured his standing at court.",
+      "Rodrigo Díaz, El Cid, defending Seville, routed the army of the emir of Granada and his ally García Ordóñez."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Cabra (revision 1382458809)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Cabra?oldid=1382458809"
+      },
+      {
+        "title": "Britannica: the Cid",
+        "url": "https://www.britannica.com/biography/the-Cid"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Cabra",
+      "de": "Schlacht von Cabra"
+    }
+  },
+  {
+    "id": "battle-langensalza-1075",
+    "qid": "Q2226033",
+    "cid": "Q2226033-battle",
+    "name": "Battle of Langensalza",
+    "year": 1075,
+    "date": "1075-06-09",
+    "kind": "battle",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Homburg on the Unstrut, near Bad Langensalza",
+      "qid": "Q518368",
+      "lat": 51.1081,
+      "lon": 10.6467
+    },
+    "people": [
+      "Q60094"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "In Germany it is named after a nearby imperial palace and monastery, Homburg on the Unstrut.",
+      "The rebels charged out on horseback in such haste that they seem to have left their foot soldiers behind.",
+      "Henry IV crushed the rebellious Saxon nobles, just before his clash with Pope Gregory VII began."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Langensalza (1075) (revision 1370447124)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Langensalza_(1075)?oldid=1370447124"
+      },
+      {
+        "title": "Britannica: Battle of Homburg",
+        "url": "https://www.britannica.com/topic/Battle-of-Homburg"
+      }
+    ]
+  },
+  {
+    "id": "battle-azaz-1030",
+    "qid": "Q2887924",
+    "cid": "Q2887924-battle",
+    "name": "Battle of Azaz",
+    "year": 1030,
+    "date": "1030-08",
+    "kind": "battle",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "Emirate of Aleppo",
+    "place": {
+      "name": "Azaz",
+      "qid": "Q277674",
+      "lat": 36.5667,
+      "lon": 37.0
+    },
+    "people": [
+      "Q41657",
+      "Q7496060"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Byzantine chroniclers suspected the emperor wanted military glory more than anything else.",
+      "Bedouin horsemen surrounded the camp and cut the much larger army off from food and water.",
+      "Emperor Romanos III led his army in person against Aleppo and was beaten by the Mirdasids."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Azaz (1030) (revision 1370107267)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Azaz_(1030)?oldid=1370107267"
+      },
+      {
+        "title": "The Syrian campaign of Romanos III Argyros in 1030 CE (journal article)",
+        "url": "https://libmast.utm.my/Record/doaj.art-303e9aba39b04443a809991c93339dec"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Azâz",
+      "de": "Schlacht von Azaz"
+    }
+  },
+  {
+    "id": "battle-nisa",
+    "qid": "Q3353388",
+    "cid": "Q3353388-battle",
+    "name": "Battle of Niså",
+    "year": 1062,
+    "date": "1062-08-09",
+    "kind": "battle",
+    "region": "Scandinavia",
+    "country": "Sweden",
+    "realm": "Kingdom of Denmark",
+    "place": {
+      "name": "Nissan estuary, Halland",
+      "qid": "Q958359",
+      "lat": 56.6833,
+      "lon": 12.8667
+    },
+    "people": [
+      "Q203647",
+      "Q246812"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "According to Snorri, the Danish king failed to turn up at the agreed time, then attacked once half the Norwegian fleet had been sent home.",
+      "Both sides lashed their ships together into a line, and the fighting went on through the night.",
+      "Harald Hardrada beat Sweyn II at sea, but Sweyn escaped and Harald never won Denmark."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Niså (revision 1388299963)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Nis%C3%A5?oldid=1388299963"
+      },
+      {
+        "title": "Medievalists.net: The Battle of Nisa, 1062",
+        "url": "https://www.medievalists.net/2024/01/the-battle-of-nisa-1062/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de la Nissa",
+      "de": "Seeschlacht bei der Mündung des Flusses Nissan"
+    }
+  },
+  {
+    "id": "battle-kapetron",
+    "qid": "Q2628015",
+    "cid": "Q2628015-battle",
+    "name": "Battle of Kapetron",
+    "year": 1048,
+    "date": "1048-09-18",
+    "kind": "battle",
+    "region": "Armenia",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Kapetron (Pasinler)",
+      "qid": "Q1027156",
+      "lat": 39.9797,
+      "lon": 41.6756
+    },
+    "people": [
+      "Q30594"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Ordered by the emperor to wait for Georgian help, the Byzantine generals stood by while the raiders sacked and burned the market town of Artze.",
+      "The Georgian prince Liparit refused to fight at first because it was a Saturday, which he thought unlucky.",
+      "The Byzantine flanks routed the Seljuq Turks in a night battle, but Ibrahim Inal captured Liparit in the centre and escaped with his plunder."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Kapetron (revision 1379451211)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Kapetron?oldid=1379451211"
+      },
+      {
+        "title": "Byzantine Military: First Contact - Seljuqs vs Byzantines at the Battle of Kapetron",
+        "url": "http://byzantinemilitary.blogspot.com/2015/05/first-contact-seljuqs-vs-byzantines-at.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Kapetrou"
+    },
+    "note": "Wikipedia gives Saturday 18 September 1048 (some date the raid to 1049); the Byzantine Military blog gives 10 September 1048."
+  },
+  {
+    "id": "battle-montemaggiore",
+    "qid": "Q3636537",
+    "cid": "Q3636537-battle",
+    "name": "Battle of Montemaggiore",
+    "year": 1041,
+    "date": "1041-05-04",
+    "kind": "battle",
+    "region": "Apulia",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "River Ofanto, near Cannae",
+      "qid": "Q568611",
+      "lat": 41.35,
+      "lon": 16.2167
+    },
+    "people": [],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "William Iron Arm, sick with fever, watched from a hill before joining the charge.",
+      "Many Byzantine soldiers, two bishops among them, drowned in the river as they fled.",
+      "Harald Hardrada's Varangians fought for the catepan Michael Dokeianos, who lost to the Lombard-Norman rebels and was moved to Sicily."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Montemaggiore (revision 1388299979)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Montemaggiore?oldid=1388299979"
+      },
+      {
+        "title": "History Atlas: Montemaggiore, Battle of",
+        "url": "https://www.historyatlas.com/topics/montemaggiore-battle-of/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Montemaggiore"
+    }
+  },
+  {
+    "id": "battle-mellrichstadt",
+    "qid": "Q178219",
+    "cid": "Q178219-battle",
+    "name": "Battle of Mellrichstadt",
+    "year": 1078,
+    "date": "1078-08-07",
+    "kind": "battle",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Mellrichstadt",
+      "qid": "Q552523",
+      "lat": 50.4278,
+      "lon": 10.3027
+    },
+    "people": [
+      "Q60094",
+      "Q438435"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The king's army caught the Saxons before they could join up with the Swabians.",
+      "One Saxon wing, with two bishops named Werner, fled at once and was harried by the locals on the way home.",
+      "Otto of Nordheim chased his opponents towards Würzburg, then mistook a Saxon force on the field for the enemy and went home."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Mellrichstadt (revision 1370449504)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Mellrichstadt?oldid=1370449504"
+      },
+      {
+        "title": "Regesta Imperii: RI III,2,3 n. R33, Rudolf von Rheinfelden, Mellrichstadt",
+        "url": "http://www.regesta-imperii.de/id/dcc7c153-fc5f-4d93-aa71-331c21015294"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Mellrichstadt",
+      "de": "Schlacht bei Mellrichstadt"
+    },
+    "note": "Henry IV against the anti-king Rudolf of Swabia; the result was indecisive."
+  },
+  {
+    "id": "battle-mogyorod",
+    "qid": "Q305149",
+    "cid": "Q305149-battle",
+    "name": "Battle of Mogyoród",
+    "year": 1074,
+    "date": "1074-03-14",
+    "kind": "battle",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Kingdom of Hungary",
+    "place": {
+      "name": "Mogyoród",
+      "qid": "Q649514",
+      "lat": 47.6,
+      "lon": 19.25
+    },
+    "people": [
+      "Q26486"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The king had grown jealous of his cousins' victories against Byzantium, and had plotted to kill them.",
+      "Otto of Brno, married to the dukes' sister, brought his forces to their side.",
+      "Dukes Géza and Ladislaus defeated their cousin King Solomon, who fled to Germany for help."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Mogyoród (revision 1382142351)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Mogyor%C3%B3d?oldid=1382142351"
+      },
+      {
+        "title": "About History: The Medieval Kingdom of Hungary, Pt. 1 The Early Kingdom",
+        "url": "https://about-history.com/the-medieval-kingdom-of-hungary-pt-1-the-early-kingdom/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Mogyoród"
+    }
+  }
+]

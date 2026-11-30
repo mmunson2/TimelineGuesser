@@ -1,0 +1,844 @@
+[
+ {
+  "id": "third-council-constantinople",
+  "qid": "Q208037",
+  "cid": "Q208037-council",
+  "name": "Third Council of Constantinople",
+  "year": 680,
+  "date": "0680-11-07",
+  "kind": "council",
+  "region": "Constantinople",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Great Palace of Constantinople",
+   "qid": "Q475338",
+   "lat": 41.0058,
+   "lon": 28.9772
+  },
+  "people": [
+   "Q41605",
+   "Q104467"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "A Monothelite priest tried to prove his faith by raising a corpse before the bishops, whispering prayers into its ears, and failed.",
+   "Bishops met in a domed hall of the imperial palace, with the emperor Constantine IV presiding over many sessions.",
+   "It ruled that Christ had two wills, divine and human, and condemned among others the late Pope Honorius I."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Third Council of Constantinople (revision 1386254419)",
+    "url": "https://en.wikipedia.org/wiki/Third_Council_of_Constantinople?oldid=1386254419"
+   },
+   {
+    "title": "Britannica: Third Council of Constantinople",
+    "url": "https://britannica.com/event/Council-of-Constantinople-AD-680-681"
+   }
+  ],
+  "names": {
+   "fr": "troisième concile de Constantinople",
+   "de": "Drittes Konzil von Konstantinopel"
+  },
+  "note": "Opened 7 November 680; closing session 16 September 681."
+ },
+ {
+  "id": "quinisext-council",
+  "qid": "Q862495",
+  "cid": "Q862495-council",
+  "name": "Quinisext Council (Council in Trullo)",
+  "year": 692,
+  "date": "0692",
+  "kind": "council",
+  "region": "Constantinople",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Great Palace of Constantinople",
+   "qid": "Q475338",
+   "lat": 41.0058,
+   "lon": 28.9772
+  },
+  "people": [
+   "Q42021",
+   "Q173086"
+  ],
+  "themes": [
+   "church",
+   "law"
+  ],
+  "facts": [
+   "It forbade clergy and laity alike to gamble with dice, go to the theatre or consult soothsayers.",
+   "Its canons condemned the Latin rule that married priests must live apart from their wives.",
+   "Called by Justinian II to add disciplinary rules to two earlier councils, its decrees were refused by Pope Sergius I."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Quinisext Council (revision 1383605624)",
+    "url": "https://en.wikipedia.org/wiki/Quinisext_Council?oldid=1383605624"
+   },
+   {
+    "title": "Britannica: Quinisext Council",
+    "url": "https://www.britannica.com/event/Quinisext-Council"
+   }
+  ],
+  "names": {
+   "fr": "concile in Trullo",
+   "de": "Trullanische Synode"
+  },
+  "note": "Wikipedia and Britannica give 692; Wikidata 691-692 (the worklist had 691). Written 692.",
+  "check": {
+   "prop": "P582"
+  }
+ },
+ {
+  "id": "synod-whitby",
+  "qid": "Q1265740",
+  "cid": "Q1265740-council",
+  "name": "Synod of Whitby",
+  "year": 664,
+  "date": "0664",
+  "kind": "council",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Northumbria",
+  "place": {
+   "name": "Whitby Abbey",
+   "qid": "Q1469493",
+   "lat": 54.489,
+   "lon": -0.608
+  },
+  "people": [
+   "Q468847",
+   "Q257500",
+   "Q719721",
+   "Q1110134"
+  ],
+  "themes": [
+   "church",
+   "monarchy"
+  ],
+  "facts": [
+   "It met at the double monastery of men and women ruled by the abbess Hilda.",
+   "Wilfrid argued for Rome's customs, while Bishop Colmán of Lindisfarne defended those of the Irish monks of Iona.",
+   "King Oswiu ruled that Northumbria would reckon the date of Easter the Roman way rather than the Irish way."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Synod of Whitby (revision 1378293270)",
+    "url": "https://en.wikipedia.org/wiki/Synod_of_Whitby?oldid=1378293270"
+   },
+   {
+    "title": "English Heritage: The Synod of Whitby",
+    "url": "https://www.english-heritage.org.uk/visit/places/whitby-abbey/history-and-stories/synod-of-whitby/"
+   }
+  ],
+  "names": {
+   "fr": "concile de Whitby",
+   "de": "Synode von Whitby"
+  }
+ },
+ {
+  "id": "lateran-council-649",
+  "qid": "Q2642234",
+  "cid": "Q2642234-council",
+  "name": "Lateran Council against Monothelitism",
+  "year": 649,
+  "date": "0649-10-05",
+  "kind": "council",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Archbasilica of St. John Lateran, Rome",
+   "qid": "Q84090",
+   "lat": 41.8859,
+   "lon": 12.5062
+  },
+  "people": [
+   "Q172390",
+   "Q206842"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "Within a few years the pope who led it and the monk who scripted it were both arrested and tried in Constantinople.",
+   "Greek monks who had fled the East, led by Maximus the Confessor, did the planning and drafting.",
+   "Pope Martin I, consecrated without the emperor's approval, defied Constans II's Typos, which banned debate on Christ's wills."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lateran Council of 649 (revision 1388106135)",
+    "url": "https://en.wikipedia.org/wiki/Lateran_Council_of_649?oldid=1388106135"
+   },
+   {
+    "title": "OrthodoxWiki: Lateran Council",
+    "url": "https://orthodoxwiki.org/Lateran_Council"
+   }
+  ],
+  "names": {
+   "fr": "Synode du Latran",
+   "de": "Lateransynode von 649"
+  },
+  "note": "Sessions 5-31 October 649. Placed at the Lateran basilica (worklist: Lateran Palace)."
+ },
+ {
+  "id": "plague-664",
+  "qid": "Q25345777",
+  "cid": "Q25345777-disaster",
+  "name": "Yellow Plague strikes Britain and Ireland",
+  "year": 664,
+  "date": "0664",
+  "kind": "disaster",
+  "region": "Britain and Ireland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Kent",
+  "place": {
+   "name": "Kent",
+   "qid": "Q23298",
+   "lat": 51.2,
+   "lon": 0.7
+  },
+  "people": [],
+  "themes": [
+   "disaster",
+   "church"
+  ],
+  "facts": [
+   "Its memory inspired Geoffrey of Monmouth's tale of Julius Caesar's cursed sword, Crocea Mors.",
+   "In Essex it led kings and people to abandon Christianity and return to paganism.",
+   "Coming soon after a solar eclipse, it struck Kent first, probably killing the Archbishop of Canterbury and the King of Kent."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Plague of 664 (revision 1360728744)",
+    "url": "https://en.wikipedia.org/wiki/Plague_of_664?oldid=1360728744"
+   },
+   {
+    "title": "RTÉ Brainstorm: Ireland's plague of 664 AD",
+    "url": "https://rte.ie/brainstorm/2020/0513/1138201-ireland-664-ad-plague-history/"
+   }
+  ],
+  "names": {
+   "fr": "peste de 664 dans les îles Britanniques"
+  },
+  "note": "Placed in Kent, where Bede says it struck first; it reached Ireland on 1 August."
+ },
+ {
+  "id": "lex-ripuaria",
+  "qid": "Q2384304",
+  "cid": "Q2384304-other",
+  "name": "Lex Ripuaria",
+  "year": 630,
+  "date": "0630",
+  "circa": true,
+  "slack": 5,
+  "kind": "law",
+  "region": "Rhineland",
+  "country": "Germany",
+  "realm": "Kingdom of Austrasia",
+  "place": {
+   "name": "Cologne",
+   "qid": "Q365",
+   "lat": 50.9364,
+   "lon": 6.9528
+  },
+  "people": [
+   "Q109860"
+  ],
+  "themes": [
+   "law"
+  ],
+  "facts": [
+   "It is one of the first Frankish codes to mention trial by combat.",
+   "A priest's wergild was set at six hundred solidi and a bishop's at nine hundred.",
+   "The law of the Franks around Cologne, it borrowed heavily from the Salic Law and dates from the reign of Dagobert I."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lex Ripuaria (revision 1237395726)",
+    "url": "https://en.wikipedia.org/wiki/Lex_Ripuaria?oldid=1237395726"
+   },
+   {
+    "title": "Mapping Medieval Peoples (ÖAW): Lex Ribvaria",
+    "url": "https://mmp.acdh-dev.oeaw.ac.at/archiv/text/detail/753"
+   }
+  ],
+  "names": {
+   "fr": "Loi ripuaire",
+   "de": "Lex Ripuaria"
+  },
+  "note": "Wikipedia: 'about 630', reign of Dagobert I (629-639); the ÖAW record gives 608-639."
+ },
+ {
+  "id": "sutton-hoo-ship-burial",
+  "qid": "Q503256",
+  "name": "Sutton Hoo ship burial",
+  "year": 625,
+  "date": "0625",
+  "circa": true,
+  "slack": 5,
+  "kind": "other",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of East Anglia",
+  "place": {
+   "name": "Sutton Hoo, near Woodbridge",
+   "qid": "Q503256",
+   "lat": 52.0897,
+   "lon": 1.3389
+  },
+  "people": [
+   "Q468836"
+  ],
+  "themes": [
+   "monarchy",
+   "art"
+  ],
+  "facts": [
+   "A self-taught excavator, Basil Brown, found it untouched beneath a mound on Edith Pretty's land.",
+   "The grave goods included a masked ceremonial helmet, a lyre and silver plate from the Eastern Roman Empire.",
+   "Frankish coins in the chamber point to the East Anglian king Rædwald as the man buried in the ship."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sutton Hoo (revision 1387054649)",
+    "url": "https://en.wikipedia.org/wiki/Sutton_Hoo?oldid=1387054649"
+   },
+   {
+    "title": "Britannica: Sutton Hoo",
+    "url": "https://www.britannica.com/place/Sutton-Hoo"
+   }
+  ],
+  "names": {
+   "fr": "Sutton Hoo",
+   "de": "Sutton Hoo"
+  },
+  "check": {
+   "skip": "Wikidata item is the site, undated"
+  },
+  "note": "Coins date the burial to 610-635; Rædwald died c. 624/625."
+ },
+ {
+  "id": "law-aethelberht",
+  "qid": "Q4184958",
+  "name": "Laws of Æthelberht of Kent",
+  "year": 602,
+  "date": "0602",
+  "circa": true,
+  "slack": 5,
+  "kind": "law",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Kent",
+  "place": {
+   "name": "Canterbury",
+   "qid": "Q29303",
+   "lat": 51.28,
+   "lon": 1.08
+  },
+  "people": [
+   "Q272173"
+  ],
+  "themes": [
+   "law",
+   "monarchy"
+  ],
+  "facts": [
+   "Its only copy survives in a manuscript compiled at Rochester half a millennium later.",
+   "It sets out compensation for injuries according to rank, from king down to slave, and begins by protecting the Church.",
+   "It is the first law code in any Germanic language and perhaps the earliest surviving document in English."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Law of Æthelberht (revision 1351554643)",
+    "url": "https://en.wikipedia.org/wiki/Law_of_%C3%86thelberht?oldid=1351554643"
+   },
+   {
+    "title": "Rochester Cathedral: Textus Roffensis origins",
+    "url": "https://www.rochestercathedral.org/research/textus/origins"
+   }
+  ],
+  "names": {
+   "fr": "Loi d'Æthelberht"
+  },
+  "check": {
+   "skip": "Wikidata has no date"
+  },
+  "note": "Dated only to Æthelberht's reign after the coming of Christianity (c. 597-616); c. 602 is the usual estimate."
+ },
+ {
+  "id": "baptism-edwin-northumbria",
+  "qid": "Q348955",
+  "name": "Edwin of Northumbria is baptised",
+  "year": 627,
+  "date": "0627-04-12",
+  "kind": "religion",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Northumbria",
+  "place": {
+   "name": "York (church of St Peter, later York Minster)",
+   "qid": "Q252575",
+   "lat": 53.9619,
+   "lon": -1.0819
+  },
+  "people": [
+   "Q348955",
+   "Q506645",
+   "Q2266026"
+  ],
+  "themes": [
+   "church",
+   "monarchy"
+  ],
+  "group": "Q348955",
+  "facts": [
+   "According to Bede, the king's own pagan priest Coifi rode out and hurled a spear at his old temple.",
+   "The rite took place at Easter in a wooden church hastily built for it.",
+   "The king's Kentish wife Æthelburh and the missionary Paulinus, who became the first Bishop of York, brought him to the faith."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edwin of Northumbria (revision 1386534150)",
+    "url": "https://en.wikipedia.org/wiki/Edwin_of_Northumbria?oldid=1386534150"
+   },
+   {
+    "title": "Bede, Ecclesiastical History II.14 (Sacred Texts)",
+    "url": "https://sacred-texts.com/chr/bede/hist050.htm"
+   }
+  ],
+  "check": {
+   "skip": "Wikidata item is the person"
+  }
+ },
+ {
+  "id": "founding-lindisfarne",
+  "qid": "Q213804",
+  "name": "Aidan founds the monastery of Lindisfarne",
+  "year": 635,
+  "date": "0635",
+  "circa": true,
+  "slack": 1,
+  "kind": "founding",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Northumbria",
+  "place": {
+   "name": "Lindisfarne (Holy Island)",
+   "qid": "Q213804",
+   "lat": 55.68,
+   "lon": -1.8025
+  },
+  "people": [
+   "Q132148",
+   "Q336016"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "For nearly thirty years it was the only bishop's seat in its kingdom.",
+   "The tidal island lay just up the coast from the royal fortress at Bamburgh.",
+   "King Oswald gave the island to the Irish monk Aidan, sent from Iona to convert Northumbria."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lindisfarne (revision 1383501675)",
+    "url": "https://en.wikipedia.org/wiki/Lindisfarne?oldid=1383501675"
+   },
+   {
+    "title": "English Heritage: History of Lindisfarne Priory",
+    "url": "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/"
+   }
+  ],
+  "names": {
+   "fr": "Lindisfarne",
+   "de": "Lindisfarne"
+  },
+  "check": {
+   "skip": "Wikidata item is the island"
+  },
+  "note": "Wikipedia: founded before the end of 634; English Heritage and Britannica: 635."
+ },
+ {
+  "id": "theodore-arrives-canterbury",
+  "qid": "Q504529",
+  "name": "Theodore of Tarsus arrives in Canterbury",
+  "year": 669,
+  "date": "0669-05-27",
+  "kind": "religion",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Kent",
+  "place": {
+   "name": "Canterbury",
+   "qid": "Q29303",
+   "lat": 51.28,
+   "lon": 1.08
+  },
+  "people": [
+   "Q504529",
+   "Q1274084",
+   "Q199612"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "group": "Q504529",
+  "facts": [
+   "He was a Greek, already in his sixties, who had fled his birthplace when the Muslims conquered it.",
+   "With the African-born Hadrian he set up a school teaching both Greek and Latin.",
+   "Pope Vitalian chose him for the see of Canterbury after the man sent to Rome for the post died there."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Theodore of Tarsus (revision 1385558339)",
+    "url": "https://en.wikipedia.org/wiki/Theodore_of_Tarsus?oldid=1385558339"
+   },
+   {
+    "title": "Britannica: Saint Theodore of Canterbury",
+    "url": "https://www.britannica.com/biography/Saint-Theodore-of-Canterbury"
+   }
+  ],
+  "check": {
+   "skip": "Wikidata item is the person"
+  },
+  "note": "Consecrated in Rome 26 March 668; arrived 27 May 669."
+ },
+ {
+  "id": "council-hertford",
+  "qid": "Q5176418",
+  "name": "Council of Hertford",
+  "year": 672,
+  "date": "0672-09-24",
+  "kind": "council",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Anglo-Saxon England",
+  "place": {
+   "name": "Hertford",
+   "qid": "Q9681",
+   "lat": 51.7966,
+   "lon": -0.0774
+  },
+  "people": [
+   "Q504529",
+   "Q453676"
+  ],
+  "themes": [
+   "church",
+   "law"
+  ],
+  "facts": [
+   "A notary named Titill wrote down its decisions, which Bede copied into his history.",
+   "Bishops agreed not to meddle in one another's dioceses and to meet regularly at a place called Clofesho.",
+   "Theodore of Tarsus called it: the first general council of the whole English Church."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Council of Hertford (revision 1352668483)",
+    "url": "https://en.wikipedia.org/wiki/Council_of_Hertford?oldid=1352668483"
+   },
+   {
+    "title": "Encyclopedia.com: Hertford, Council of",
+    "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hertford-council"
+   }
+  ],
+  "names": {
+   "fr": "Concile de Hertford"
+  },
+  "check": {
+   "skip": "Wikidata follows Bede's 673"
+  },
+  "note": "Bede says 673, but the synod text's 24 September in the first indiction is 672, the consensus date."
+ },
+ {
+  "id": "founding-monkwearmouth",
+  "qid": "Q2101170",
+  "name": "Benedict Biscop founds Monkwearmouth",
+  "year": 674,
+  "date": "0674",
+  "kind": "founding",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Northumbria",
+  "place": {
+   "name": "St Peter's Church, Monkwearmouth",
+   "qid": "Q7595266",
+   "lat": 54.913,
+   "lon": -1.3752
+  },
+  "people": [
+   "Q552201",
+   "Q453676"
+  ],
+  "themes": [
+   "church",
+   "architecture",
+   "learning"
+  ],
+  "facts": [
+   "Its twin house later produced the oldest surviving complete Vulgate Bible, now in Florence.",
+   "England had no masons or glaziers, so the founder brought both from Francia to build in stone and glass.",
+   "King Ecgfrith gave the land on the River Wear for the monastery where Bede would grow up."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Monkwearmouth–Jarrow Abbey (revision 1375842154)",
+    "url": "https://en.wikipedia.org/wiki/Monkwearmouth%E2%80%93Jarrow_Abbey?oldid=1375842154"
+   },
+   {
+    "title": "Historic England: Monkwearmouth Anglo-Saxon monastery and medieval priory",
+    "url": "https://www.historicengland.org.uk/listing/the-list/list-entry/1017222"
+   }
+  ],
+  "names": {
+   "fr": "abbaye de Wearmouth-Jarrow",
+   "de": "Kloster Monkwearmouth-Jarrow"
+  },
+  "check": {
+   "skip": "Wikidata has only the century"
+  },
+  "note": "Wikipedia: founded 674 (674-5). Jarrow followed in the 680s."
+ },
+ {
+  "id": "cain-adomnain",
+  "qid": "Q1149769",
+  "name": "Cáin Adomnáin (Law of Innocents)",
+  "year": 697,
+  "date": "0697",
+  "kind": "law",
+  "region": "Ireland",
+  "country": "Ireland",
+  "realm": "Gaelic Ireland",
+  "place": {
+   "name": "Birr",
+   "qid": "Q865849",
+   "lat": 53.0914,
+   "lon": -7.9133
+  },
+  "people": [
+   "Q120132"
+  ],
+  "themes": [
+   "law",
+   "church",
+   "war"
+  ],
+  "facts": [
+   "Ninety-one kings and churchmen from Ireland, Dál Riata and Pictland stood as its guarantors.",
+   "Its author is said to have acted after a vision in which his mother scolded him for failing to protect women and children.",
+   "Promulgated at the Synod of Birr by Adomnán, abbot of Iona, it shielded women, children and clergy in war."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cáin Adomnáin (revision 1352143476)",
+    "url": "https://en.wikipedia.org/wiki/C%C3%A1in_Adomn%C3%A1in?oldid=1352143476"
+   },
+   {
+    "title": "History Ireland: Cáin Adomnáin, 697: the Irish 'Geneva Convention'",
+    "url": "https://historyireland.com/cain-adomnain-697-irish-geneva-convention/"
+   }
+  ],
+  "names": {
+   "fr": "Cáin Adomnáin",
+   "de": "Cáin Adomnáin"
+  }
+ },
+ {
+  "id": "edict-paris-614",
+  "qid": "Q1270404",
+  "name": "Edict of Paris",
+  "year": 614,
+  "date": "0614-10-18",
+  "kind": "law",
+  "region": "Francia",
+  "country": "France",
+  "realm": "Kingdom of the Franks",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3522
+  },
+  "people": [
+   "Q209118"
+  ],
+  "themes": [
+   "law",
+   "monarchy",
+   "church"
+  ],
+  "facts": [
+   "A German historian once compared it to Magna Carta.",
+   "Its best-known article said judges could only be appointed in the region where they held property.",
+   "Chlothar II issued it after reuniting the Frankish kingdoms, drawing many clauses from a church council held just before."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edict of Paris (revision 1251905803)",
+    "url": "https://en.wikipedia.org/wiki/Edict_of_Paris?oldid=1251905803"
+   },
+   {
+    "title": "Britannica: Council of Paris",
+    "url": "https://www.britannica.com/topic/Council-of-Paris"
+   }
+  ],
+  "names": {
+   "fr": "Édit de Clotaire II",
+   "de": "Edictum Chlotharii"
+  },
+  "check": {
+   "skip": "Wikidata has no date"
+  },
+  "note": "Sometimes misdated 615 by not counting Chlothar's regnal years inclusively."
+ },
+ {
+  "id": "founding-bobbio",
+  "qid": "Q333844",
+  "name": "Columbanus founds Bobbio Abbey",
+  "year": 614,
+  "date": "0614",
+  "kind": "founding",
+  "region": "Lombardy",
+  "country": "Italy",
+  "realm": "Lombard Kingdom",
+  "place": {
+   "name": "Bobbio Abbey",
+   "qid": "Q333844",
+   "lat": 44.7667,
+   "lon": 9.387
+  },
+  "people": [
+   "Q319653",
+   "Q315276"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "facts": [
+   "It grew into one of the greatest libraries of the Middle Ages.",
+   "It became a base for converting Arian Lombards to Catholic Christianity.",
+   "The Lombard king Agilulf gave the Irish missionary Columbanus a ruined church and land in the Apennines."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bobbio Abbey (revision 1382235266)",
+    "url": "https://en.wikipedia.org/wiki/Bobbio_Abbey?oldid=1382235266"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Bobbio",
+    "url": "https://www.newadvent.org/cathen/02605b.htm"
+   }
+  ],
+  "names": {
+   "fr": "abbaye de Bobbio",
+   "de": "Abtei Bobbio"
+  },
+  "check": {
+   "skip": "Wikidata has only the century"
+  },
+  "note": "Wikipedia: 614; World History Encyclopedia c. 612-614. Columbanus died there in 615."
+ },
+ {
+  "id": "founding-whitby-abbey",
+  "qid": "Q1469493",
+  "name": "Hilda founds the monastery at Whitby",
+  "year": 657,
+  "date": "0657",
+  "circa": true,
+  "slack": 1,
+  "kind": "founding",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Northumbria",
+  "place": {
+   "name": "Whitby Abbey",
+   "qid": "Q1469493",
+   "lat": 54.489,
+   "lon": -0.608
+  },
+  "people": [
+   "Q257500",
+   "Q468847"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "The cowherd Cædmon, the first named poet in English, lived there.",
+   "Its first abbess was a grand-niece of Edwin, the first Christian king of her people.",
+   "King Oswiu gave the land on a cliff above the North Sea for a double house of monks and nuns."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Whitby Abbey (revision 1381737799)",
+    "url": "https://en.wikipedia.org/wiki/Whitby_Abbey?oldid=1381737799"
+   },
+   {
+    "title": "English Heritage: History of Whitby Abbey",
+    "url": "https://www.english-heritage.org.uk/visit/places/whitby-abbey/history-and-stories/history"
+   }
+  ],
+  "names": {
+   "fr": "abbaye de Whitby",
+   "de": "Whitby Abbey"
+  },
+  "note": "English Heritage: 'in about 657'."
+ },
+ {
+  "id": "founding-st-pauls-london",
+  "qid": "Q173882",
+  "name": "First St Paul's Cathedral founded in London",
+  "year": 604,
+  "date": "0604",
+  "kind": "founding",
+  "region": "London",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Essex",
+  "place": {
+   "name": "St Paul's Cathedral, Ludgate Hill",
+   "qid": "Q173882",
+   "lat": 51.5138,
+   "lon": -0.0983
+  },
+  "people": [
+   "Q366198",
+   "Q272173",
+   "Q558536"
+  ],
+  "themes": [
+   "church",
+   "architecture"
+  ],
+  "facts": [
+   "Within about a dozen years the bishop was driven out by the pagan sons of the East Saxon king.",
+   "The Kentish king Æthelberht built the church for the new bishop of the East Saxons.",
+   "Augustine of Canterbury consecrated Mellitus as its first bishop."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: St Paul's Cathedral (revision 1387180368)",
+    "url": "https://en.wikipedia.org/wiki/St_Paul%27s_Cathedral?oldid=1387180368"
+   },
+   {
+    "title": "British History Online: Secular canons, Cathedral of St Paul",
+    "url": "https://www.british-history.ac.uk/node/28460"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale Saint-Paul de Londres",
+   "de": "St Paul’s Cathedral"
+  },
+  "check": {
+   "skip": "Wikidata dates the present building (1675)"
+  },
+  "note": "Bede: 604. That the first church stood on today's site is assumed, not proved."
+ }
+]

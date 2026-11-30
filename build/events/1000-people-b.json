@@ -1,0 +1,2206 @@
+[
+  {
+    "id": "death-cnut-the-great",
+    "qid": "Q134128",
+    "cid": "Q134128-death",
+    "name": "Death of Cnut the Great",
+    "year": 1035,
+    "date": "1035-11-12",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Shaftesbury",
+      "qid": "Q631444",
+      "lat": 51.0066,
+      "lon": -2.198
+    },
+    "people": [
+      "Q134128"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was later remembered for a legend in which he sat on the shore and commanded the tide to stop.",
+      "On a visit to Rome he attended the coronation of a Holy Roman Emperor.",
+      "He died at Shaftesbury in Dorset, ruling England, Denmark and Norway together in a so-called North Sea Empire.",
+      "His death left England disputed between his sons Harold Harefoot and Harthacnut."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cnut (revision 1381414256)",
+        "url": "https://en.wikipedia.org/wiki/Cnut?oldid=1381414256"
+      },
+      {
+        "title": "EBSCO Research Starters: Canute the Great",
+        "url": "https://ebsco.com/research-starters/biography/canute-great"
+      }
+    ],
+    "names": {
+      "fr": "Knut le Grand",
+      "de": "Knut der Große"
+    }
+  },
+  {
+    "id": "death-el-cid",
+    "qid": "Q43958",
+    "cid": "Q43958-death",
+    "name": "Death of El Cid",
+    "year": 1099,
+    "date": "1099-07-10",
+    "kind": "death",
+    "region": "Valencia",
+    "country": "Spain",
+    "realm": "Principality of Valencia",
+    "place": {
+      "name": "City of Valencia",
+      "qid": "Q24017120",
+      "lat": 39.4561,
+      "lon": -0.3546
+    },
+    "people": [
+      "Q43958"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "His honorific came from the Arabic as-Sayyid, 'the Lord', earned while fighting for both Christian and Muslim rulers.",
+      "His daughter's son became King of Navarre.",
+      "He became the hero of the greatest medieval Spanish epic poem, the Cantar de mio Cid.",
+      "He died as ruler of Valencia, which he had taken from the Moors; his widow Jimena held it for a few more years."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: El Cid (revision 1379714824)",
+        "url": "https://en.wikipedia.org/wiki/El_Cid?oldid=1379714824"
+      },
+      {
+        "title": "Britannica: The Cid",
+        "url": "https://www.britannica.com/biography/the-Cid"
+      }
+    ],
+    "names": {
+      "fr": "Rodrigo Díaz de Vivar",
+      "de": "El Cid"
+    },
+    "note": "Wikidata gives only the year; Wikipedia and Britannica give 10 July 1099."
+  },
+  {
+    "id": "death-harald-hardrada",
+    "qid": "Q203647",
+    "cid": "Q203647-death",
+    "name": "Death of Harald Hardrada",
+    "year": 1066,
+    "date": "1066-09-25",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Stamford Bridge",
+      "qid": "Q2270867",
+      "lat": 53.989,
+      "lon": -0.9125
+    },
+    "people": [
+      "Q203647"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Before he was king he spent years in exile as a mercenary, rising to command the Varangian Guard in Constantinople.",
+      "Adam of Bremen called him the 'Thunderbolt of the North'.",
+      "He was killed by an arrow in the throat while invading England, invited by Tostig, the English king's own brother.",
+      "Historians often treat his death in a surprise attack at Stamford Bridge as the end of the Viking Age."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Harald Hardrada (revision 1387010245)",
+        "url": "https://en.wikipedia.org/wiki/Harald_Hardrada?oldid=1387010245"
+      },
+      {
+        "title": "Britannica: Battle of Stamford Bridge",
+        "url": "https://www.britannica.com/event/Battle-of-Stamford-Bridge"
+      }
+    ],
+    "names": {
+      "fr": "Harald III",
+      "de": "Harald III."
+    }
+  },
+  {
+    "id": "death-pope-urban-ii",
+    "qid": "Q30578",
+    "cid": "Q30578-death",
+    "name": "Death of Pope Urban II",
+    "year": 1099,
+    "date": "1099-07-29",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q30578"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Before becoming pope he was grand prior of the great abbey of Cluny.",
+      "He set up the papal Curia on the model of a royal court.",
+      "At the Council of Clermont he preached the expedition that became the First Crusade.",
+      "He died before he could learn the outcome of the crusade he had launched."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Urban II (revision 1385953456)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Urban_II?oldid=1385953456"
+      },
+      {
+        "title": "Britannica: Urban II",
+        "url": "https://www.britannica.com/biography/Urban-II"
+      }
+    ],
+    "names": {
+      "fr": "Urbain II",
+      "de": "Urban II."
+    }
+  },
+  {
+    "id": "death-harthacnut",
+    "qid": "Q190091",
+    "cid": "Q190091-death",
+    "name": "Death of Harthacnut",
+    "year": 1042,
+    "date": "1042-06-08",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Lambeth",
+      "qid": "Q148349",
+      "lat": 51.4903,
+      "lon": -0.1193
+    },
+    "people": [
+      "Q190091"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the son of Cnut the Great and Emma of Normandy.",
+      "He collapsed with convulsions while drinking at a wedding feast in Lambeth.",
+      "He was the last Dane to rule England.",
+      "His half-brother Edward the Confessor succeeded him on the English throne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Harthacnut (revision 1385002949)",
+        "url": "https://en.wikipedia.org/wiki/Harthacnut?oldid=1385002949"
+      },
+      {
+        "title": "Vauxhall History: Harthacnut (c. 1018-1042)",
+        "url": "https://vauxhallhistory.org/harthacnut-c-1018-1042/"
+      }
+    ],
+    "names": {
+      "fr": "Hardeknut",
+      "de": "Hardiknut"
+    }
+  },
+  {
+    "id": "death-swein-forkbeard",
+    "qid": "Q181896",
+    "cid": "Q181896-death",
+    "name": "Death of Swein Forkbeard",
+    "year": 1014,
+    "date": "1014-02-03",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Gainsborough",
+      "qid": "Q288082",
+      "lat": 53.4016,
+      "lon": -0.7732
+    },
+    "people": [
+      "Q181896"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He had seized the Danish throne by rebelling against his own father, Harald Bluetooth.",
+      "He ruled England for only about five weeks, from his base at Gainsborough in Lincolnshire.",
+      "One account says he died after falling from his horse.",
+      "His conquest drove Æthelred the Unready into exile in Normandy, and his son Cnut later took England for good."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Swein Forkbeard (revision 1387246666)",
+        "url": "https://en.wikipedia.org/wiki/Swein_Forkbeard?oldid=1387246666"
+      },
+      {
+        "title": "Britannica: Sweyn I",
+        "url": "https://www.britannica.com/biography/Sweyn-I"
+      }
+    ],
+    "names": {
+      "fr": "Sven à la Barbe Fourchue",
+      "de": "Sven Gabelbart"
+    }
+  },
+  {
+    "id": "death-pope-gregory-vii",
+    "qid": "Q133063",
+    "cid": "Q133063-death",
+    "name": "Death of Pope Gregory VII",
+    "year": 1085,
+    "date": "1085-05-25",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Principality of Salerno",
+    "place": {
+      "name": "Salerno",
+      "qid": "Q1083",
+      "lat": 40.6806,
+      "lon": 14.7594
+    },
+    "people": [
+      "Q133063"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Born Hildebrand, he gave his name to a sweeping reform of the Church.",
+      "He was the first pope to strictly enforce celibacy on the clergy.",
+      "He excommunicated Emperor Henry IV three times in the Investiture Controversy.",
+      "Rescued from Rome by Robert Guiscard's Normans, he died in exile at Salerno."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Gregory VII (revision 1386446445)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Gregory_VII?oldid=1386446445"
+      },
+      {
+        "title": "Britannica: St. Gregory VII",
+        "url": "https://www.britannica.com/biography/Saint-Gregory-VII"
+      }
+    ],
+    "names": {
+      "fr": "Grégoire VII",
+      "de": "Gregor VII."
+    }
+  },
+  {
+    "id": "death-pope-benedict-ix",
+    "qid": "Q178799",
+    "cid": "Q178799-death",
+    "name": "Death of Pope Benedict IX",
+    "year": 1055,
+    "date": "1055",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Grottaferrata",
+      "qid": "Q242703",
+      "lat": 41.8,
+      "lon": 12.6667
+    },
+    "people": [
+      "Q178799"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Elected through his father's bribery when only about twenty, he may have been the youngest pope ever.",
+      "He is the only man to have been pope more than once, holding the office three separate times.",
+      "He is also the only pope accused of selling the papacy, to his own godfather Gregory VI.",
+      "Tradition says he ended his days as a penitent in the abbey of Grottaferrata, outside Rome."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Benedict IX (revision 1386323785)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Benedict_IX?oldid=1386323785"
+      },
+      {
+        "title": "Britannica: Benedict IX",
+        "url": "https://www.britannica.com/EBchecked/topic/60501/Benedict-IX"
+      }
+    ],
+    "names": {
+      "fr": "Benoît IX",
+      "de": "Benedikt IX."
+    },
+    "note": "Wikipedia gives c. December 1055 or January 1056; Britannica 1055/56. Kept 1055 (Wikidata) with slack 1."
+  },
+  {
+    "id": "death-henry-i-of-france",
+    "qid": "Q178908",
+    "cid": "Q178908-death",
+    "name": "Death of Henry I of France",
+    "year": 1060,
+    "date": "1060-08-04",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Vitry-aux-Loges",
+      "qid": "Q506947",
+      "lat": 47.94,
+      "lon": 2.2661
+    },
+    "people": [
+      "Q178908"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Under him the royal demesne of France shrank to its smallest size, making him a byword for weak early Capetian kingship.",
+      "He first helped the young Duke William of Normandy put down his rebellious barons, then turned on him and lost at Mortemer and Varaville.",
+      "He was married to Anne of Kiev, who ruled as regent for their son Philip after his death.",
+      "He died while besieging a castle held by the Normans and was buried at Saint-Denis."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry I of France (revision 1359278155)",
+        "url": "https://en.wikipedia.org/wiki/Henry_I_of_France?oldid=1359278155"
+      },
+      {
+        "title": "Britannica: Henry I, king of France",
+        "url": "https://www.britannica.com/biography/Henry-I-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Henri Ier de France",
+      "de": "Heinrich I."
+    },
+    "note": "Britannica gives 2 or 4 August at Vitry-aux-Loges; Wikipedia says Vitry-en-Brie. Kept Vitry-aux-Loges."
+  },
+  {
+    "id": "death-harold-harefoot",
+    "qid": "Q188627",
+    "cid": "Q188627-death",
+    "name": "Death of Harold Harefoot",
+    "year": 1040,
+    "date": "1040-03-17",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Oxford",
+      "qid": "Q34217",
+      "lat": 51.7519,
+      "lon": -1.2578
+    },
+    "people": [
+      "Q188627"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His nickname was later read as meaning he was 'fleet of foot'.",
+      "The Archbishop of Canterbury reportedly refused to crown him, so leading nobles had him proclaimed king instead.",
+      "He was the son of Cnut and Ælfgifu of Northampton, and ruled in place of his absent half-brother Harthacnut.",
+      "After his death at Oxford, Harthacnut had his body dug up and thrown into a fen by the Thames."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Harold Harefoot (revision 1386271786)",
+        "url": "https://en.wikipedia.org/wiki/Harold_Harefoot?oldid=1386271786"
+      },
+      {
+        "title": "Britannica: Harold I",
+        "url": "https://www.britannica.com/biography/Harold-I"
+      }
+    ],
+    "names": {
+      "fr": "Harold Pied-de-Lièvre",
+      "de": "Harald I."
+    }
+  },
+  {
+    "id": "death-emperor-henry-ii",
+    "qid": "Q103556",
+    "cid": "Q103556-death",
+    "name": "Death of Emperor Henry II",
+    "year": 1024,
+    "date": "1024-07-13",
+    "kind": "death",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Grone palace, near Göttingen",
+      "qid": "Q1547315",
+      "lat": 51.5346,
+      "lon": 9.9007
+    },
+    "people": [
+      "Q103556"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He and his wife Cunigunde were both later canonised as saints.",
+      "Educated for a career in the Church, he greatly expanded the use of bishops as counterweights to the nobles.",
+      "He was crowned emperor in Rome by Pope Benedict VIII and was buried in the cathedral of Bamberg, which he had founded.",
+      "He died childless, the last of the Ottonian line, and the princes elected Conrad II to succeed him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry II, Holy Roman Emperor (revision 1386614468)",
+        "url": "https://en.wikipedia.org/wiki/Henry_II%2C_Holy_Roman_Emperor?oldid=1386614468"
+      },
+      {
+        "title": "Britannica: Henry II, Holy Roman emperor",
+        "url": "https://www.britannica.com/EBchecked/topic/261530/Henry-II"
+      }
+    ],
+    "names": {
+      "fr": "Henri II",
+      "de": "Heinrich II."
+    }
+  },
+  {
+    "id": "death-otto-iii",
+    "qid": "Q151090",
+    "cid": "Q151090-death",
+    "name": "Death of Otto III",
+    "year": 1002,
+    "date": "1002-01-24",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Castle Paterno, near Civita Castellana",
+      "qid": "Q160954",
+      "lat": 42.2961,
+      "lon": 12.41
+    },
+    "people": [
+      "Q151090"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was crowned King of Germany at the age of three, under the regency of his Byzantine mother Theophanu.",
+      "He installed his cousin as Gregory V, the first pope of German descent, and later his tutor as Sylvester II.",
+      "He died of a sudden fever while marching to retake a rebellious Rome, aged only twenty-one.",
+      "With no heir, his death threw the empire into crisis until his cousin Henry of Bavaria took the crown."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Otto III, Holy Roman Emperor (revision 1378830918)",
+        "url": "https://en.wikipedia.org/wiki/Otto_III%2C_Holy_Roman_Emperor?oldid=1378830918"
+      },
+      {
+        "title": "Britannica: Otto III",
+        "url": "https://www.britannica.com/biography/Otto-III"
+      }
+    ],
+    "names": {
+      "fr": "Otton III du Saint-Empire",
+      "de": "Otto III."
+    }
+  },
+  {
+    "id": "death-magnus-the-good",
+    "qid": "Q310999",
+    "cid": "Q310999-death",
+    "name": "Death of Magnus the Good",
+    "year": 1047,
+    "date": "1047-10-25",
+    "kind": "death",
+    "region": "Denmark",
+    "country": "Denmark",
+    "realm": "Kingdom of Denmark",
+    "place": {
+      "name": "Zealand",
+      "qid": "Q25535",
+      "lat": 55.57,
+      "lon": 11.89
+    },
+    "people": [
+      "Q310999"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "An illegitimate son of Saint Olaf, he was crowned King of Norway at about eleven.",
+      "A pact with Harthacnut, that whoever died first would be succeeded by the other, made him King of Denmark too.",
+      "He wielded his father's axe Hel when he crushed a Wendish invasion at Lyrskov Heath.",
+      "On his death his realms were split between his uncle Harald Hardrada in Norway and Sweyn Estridsson in Denmark."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Magnus the Good (revision 1378709039)",
+        "url": "https://en.wikipedia.org/wiki/Magnus_the_Good?oldid=1378709039"
+      },
+      {
+        "title": "Britannica: Magnus I Olafsson",
+        "url": "https://www.britannica.com/biography/Magnus-I-Olafsson"
+      }
+    ],
+    "names": {
+      "fr": "Magnus Ier de Norvège",
+      "de": "Magnus I."
+    }
+  },
+  {
+    "id": "death-brian-boru",
+    "qid": "Q272498",
+    "cid": "Q272498-death",
+    "name": "Death of Brian Boru",
+    "year": 1014,
+    "date": "1014-04-23",
+    "kind": "death",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Kingdom of Munster",
+    "place": {
+      "name": "Clontarf",
+      "qid": "Q2328356",
+      "lat": 53.365,
+      "lon": -6.21
+    },
+    "people": [
+      "Q272498"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "The annals called him 'Augustus of all north-western Europe', a title no other Irish king received.",
+      "He broke the long hold of the Uí Néill dynasty on the High Kingship of Ireland.",
+      "He founded the O'Brien dynasty.",
+      "While his son Murchad led his army to victory at Clontarf, fleeing Norsemen found the old king's tent and killed him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Brian Boru (revision 1387426528)",
+        "url": "https://en.wikipedia.org/wiki/Brian_Boru?oldid=1387426528"
+      },
+      {
+        "title": "Britannica: Brian",
+        "url": "https://www.britannica.com/biography/Brian"
+      }
+    ],
+    "names": {
+      "fr": "Brian Boru",
+      "de": "Brian Boru"
+    }
+  },
+  {
+    "id": "death-conrad-ii",
+    "qid": "Q152256",
+    "cid": "Q152256-death",
+    "name": "Death of Conrad II",
+    "year": 1039,
+    "date": "1039-06-04",
+    "kind": "death",
+    "region": "Netherlands",
+    "country": "Netherlands",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Utrecht",
+      "qid": "Q803",
+      "lat": 52.0908,
+      "lon": 5.1217
+    },
+    "people": [
+      "Q152256"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "The princes chose him as king after the Ottonian line died out, and he founded the Salian dynasty.",
+      "To mark his election he began building Speyer Cathedral near his family home of Worms.",
+      "He added the Kingdom of Burgundy to those of Germany and Italy.",
+      "He died of gout at Utrecht and was succeeded by his son Henry III."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Conrad II, Holy Roman Emperor (revision 1386788080)",
+        "url": "https://en.wikipedia.org/wiki/Conrad_II%2C_Holy_Roman_Emperor?oldid=1386788080"
+      },
+      {
+        "title": "Britannica: Conrad II",
+        "url": "https://www.britannica.com/biography/Conrad-II"
+      }
+    ],
+    "names": {
+      "fr": "Conrad II le Salique",
+      "de": "Konrad II."
+    }
+  },
+  {
+    "id": "death-pope-leo-ix",
+    "qid": "Q58559",
+    "cid": "Q58559-death",
+    "name": "Death of Pope Leo IX",
+    "year": 1054,
+    "date": "1054-04-19",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q58559"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Born Bruno of Egisheim in Alsace, he was a kinsman of the German emperor.",
+      "He travelled widely, holding reforming councils against simony and married clergy at Reims and Mainz.",
+      "He died in Rome soon after release from captivity by the Normans who had beaten his army in southern Italy.",
+      "His legates in Constantinople went on to excommunicate the Patriarch, a break remembered as the Great Schism."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Leo IX (revision 1383953364)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Leo_IX?oldid=1383953364"
+      },
+      {
+        "title": "Britannica: Saint Leo IX",
+        "url": "https://www.britannica.com/biography/Saint-Leo-IX"
+      }
+    ],
+    "names": {
+      "fr": "Léon IX",
+      "de": "Leo IX."
+    }
+  },
+  {
+    "id": "birth-bernard-of-clairvaux",
+    "qid": "Q188411",
+    "cid": "Q188411-birth",
+    "name": "Birth of Bernard of Clairvaux",
+    "year": 1090,
+    "date": "1090",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Burgundy",
+    "country": "France",
+    "realm": "Duchy of Burgundy",
+    "place": {
+      "name": "Fontaine-lès-Dijon",
+      "qid": "Q46712",
+      "lat": 47.3433,
+      "lon": 5.0192
+    },
+    "people": [
+      "Q188411"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was born into a noble family near Dijon.",
+      "He drew up the outline of the Rule of the Knights Templar.",
+      "As abbot of Clairvaux he led the growth of the reforming Cistercian order.",
+      "His sermon at Vézelay rallied crowds to the ill-fated Second Crusade."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bernard of Clairvaux (revision 1386533287)",
+        "url": "https://en.wikipedia.org/wiki/Bernard_of_Clairvaux?oldid=1386533287"
+      },
+      {
+        "title": "Britannica: St. Bernard of Clairvaux",
+        "url": "https://www.britannica.com/biography/Saint-Bernard-of-Clairvaux"
+      }
+    ],
+    "names": {
+      "fr": "Bernard de Clairvaux",
+      "de": "Bernhard von Clairvaux"
+    },
+    "note": "Britannica and Wikipedia give 1090; the Britannica ninth edition 1091; Wikidata has both. Chose 1090, slack 1."
+  },
+  {
+    "id": "death-godwin-earl-of-wessex",
+    "qid": "Q318142",
+    "cid": "Q318142-death",
+    "name": "Death of Godwin, Earl of Wessex",
+    "year": 1053,
+    "date": "1053-04-15",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q318142"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He rose under the Danish king Cnut, who made him the first Earl of Wessex.",
+      "He was suspected in the blinding and death of the ætheling Alfred, Edward the Confessor's brother.",
+      "He collapsed speechless at the king's Easter table in Winchester and died a few days later.",
+      "His son Harold took his earldom and later the English crown."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Godwin, Earl of Wessex (revision 1383495080)",
+        "url": "https://en.wikipedia.org/wiki/Godwin%2C_Earl_of_Wessex?oldid=1383495080"
+      },
+      {
+        "title": "Britannica: Godwine, earl of Wessex",
+        "url": "https://www.britannica.com/biography/Godwine"
+      }
+    ],
+    "names": {
+      "fr": "Godwin de Wessex",
+      "de": "Godwin von Wessex"
+    }
+  },
+  {
+    "id": "death-duncan-i-of-scotland",
+    "qid": "Q26326",
+    "cid": "Q26326-death",
+    "name": "Death of Duncan I of Scotland",
+    "year": 1040,
+    "date": "1040-08-14",
+    "kind": "death",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Alba",
+    "place": {
+      "name": "Elgin",
+      "qid": "Q841074",
+      "lat": 57.6464,
+      "lon": -3.3153
+    },
+    "people": [
+      "Q26326"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "His Gaelic nickname meant 'the Sick' or 'the Diseased'.",
+      "The year before, his army had come to grief besieging Durham.",
+      "He was killed in battle near Elgin by the men of Moray, not murdered in his bed.",
+      "He is the historical King Duncan of Shakespeare's Macbeth."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Duncan I of Scotland (revision 1381022739)",
+        "url": "https://en.wikipedia.org/wiki/Duncan_I_of_Scotland?oldid=1381022739"
+      },
+      {
+        "title": "Britannica: Macbeth, king of Scots",
+        "url": "https://www.britannica.com/biography/Macbeth-king-of-Scots"
+      }
+    ],
+    "names": {
+      "fr": "Duncan Ier d'Écosse",
+      "de": "Duncan I."
+    }
+  },
+  {
+    "id": "death-pope-alexander-ii",
+    "qid": "Q171112",
+    "cid": "Q171112-death",
+    "name": "Death of Pope Alexander II",
+    "year": 1073,
+    "date": "1073-04-21",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q171112"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Born Anselm of Baggio near Milan, he backed the Pataria movement against simony there.",
+      "His was the first papal election made by the cardinals alone, and the German court set up a rival pope against him.",
+      "He worked closely with Hildebrand, who succeeded him as Gregory VII.",
+      "He gave his blessing to William of Normandy's invasion of England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Alexander II (revision 1382087107)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Alexander_II?oldid=1382087107"
+      },
+      {
+        "title": "Britannica: Alexander II",
+        "url": "https://www.britannica.com/biography/Alexander-II-pope"
+      }
+    ],
+    "names": {
+      "fr": "Alexandre II",
+      "de": "Alexander II."
+    }
+  },
+  {
+    "id": "death-ladislaus-i-of-hungary",
+    "qid": "Q26486",
+    "cid": "Q26486-death",
+    "name": "Death of Ladislaus I of Hungary",
+    "year": 1095,
+    "date": "1095-07-29",
+    "kind": "death",
+    "region": "Hungary",
+    "country": "Slovakia",
+    "realm": "Kingdom of Hungary",
+    "place": {
+      "name": "Nitra",
+      "qid": "Q26397",
+      "lat": 48.3147,
+      "lon": 18.0875
+    },
+    "people": [
+      "Q26486"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "A popular legend tells of him fighting a Cuman raider to rescue an abducted girl.",
+      "He had Hungary's first saints canonised, including King Stephen.",
+      "He also took the crown of Croatia.",
+      "He died suddenly at Nitra while preparing to join the First Crusade."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ladislaus I of Hungary (revision 1386534220)",
+        "url": "https://en.wikipedia.org/wiki/Ladislaus_I_of_Hungary?oldid=1386534220"
+      },
+      {
+        "title": "Britannica: Ladislas I",
+        "url": "https://www.britannica.com/biography/Ladislas-I"
+      }
+    ],
+    "names": {
+      "fr": "Ladislas Ier de Hongrie",
+      "de": "Ladislaus I."
+    }
+  },
+  {
+    "id": "death-vladimir-the-great",
+    "qid": "Q14974",
+    "cid": "Q14974-death",
+    "name": "Death of Vladimir the Great",
+    "year": 1015,
+    "date": "1015-07-15",
+    "kind": "death",
+    "region": "Kievan Rus'",
+    "country": "Ukraine",
+    "realm": "Kievan Rus'",
+    "place": {
+      "name": "Berestove",
+      "qid": "Q2657223",
+      "lat": 50.4403,
+      "lon": 30.5508
+    },
+    "people": [
+      "Q14974"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He took Kiev after his brother Yaropolk murdered another brother.",
+      "His conversion brought Christianity to the Rus'.",
+      "He died of illness while gathering troops against his own son Yaroslav, who had stopped paying tribute.",
+      "His body was divided among the churches he had founded, to be venerated as relics."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Vladimir the Great (revision 1387217459)",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_the_Great?oldid=1387217459"
+      },
+      {
+        "title": "Britannica: Vladimir I",
+        "url": "https://www.britannica.com/biography/Vladimir-I"
+      }
+    ],
+    "names": {
+      "fr": "Vladimir Ier",
+      "de": "Wladimir I."
+    }
+  },
+  {
+    "id": "death-lulach",
+    "qid": "Q117633",
+    "cid": "Q117633-death",
+    "name": "Death of Lulach",
+    "year": 1058,
+    "date": "1058-03-17",
+    "kind": "death",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Alba",
+    "place": {
+      "name": "Aberdeenshire",
+      "qid": "Q3290674",
+      "lat": 57.1667,
+      "lon": -2.6667
+    },
+    "people": [
+      "Q117633"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His nicknames meant 'the Unfortunate' and 'the Simple-minded', perhaps the work of his enemies.",
+      "He was the stepson of Macbeth, whose followers put him on the throne.",
+      "His inauguration at Scone is the first of a Scottish king with details recorded.",
+      "After a few months as king he was killed by Malcolm Canmore at Essie."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Lulach (revision 1359169303)",
+        "url": "https://en.wikipedia.org/wiki/Lulach?oldid=1359169303"
+      },
+      {
+        "title": "The Royal Family: Lulach (r. 1057-1058)",
+        "url": "https://www.royal.uk/lulach-r-1057-1058"
+      }
+    ],
+    "names": {
+      "fr": "Lulach Ier d'Écosse",
+      "de": "Lulach"
+    }
+  },
+  {
+    "id": "birth-henry-i-of-france",
+    "qid": "Q178908",
+    "cid": "Q178908-birth",
+    "name": "Birth of Henry I of France",
+    "year": 1008,
+    "date": "1008-05-04",
+    "kind": "birth",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Reims",
+      "qid": "Q41876",
+      "lat": 49.2653,
+      "lon": 4.0286
+    },
+    "people": [
+      "Q178908"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was born in Reims, the son of King Robert II and Constance of Arles.",
+      "As a young man he joined his younger brother in a revolt against their father.",
+      "He was crowned in Reims Cathedral while his father still lived, as was the early Capetian custom.",
+      "He later married Anne of Kiev, a princess of the Rus'."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry I of France (revision 1359278155)",
+        "url": "https://en.wikipedia.org/wiki/Henry_I_of_France?oldid=1359278155"
+      },
+      {
+        "title": "Britannica: Henry I, king of France",
+        "url": "https://www.britannica.com/biography/Henry-I-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Henri Ier de France",
+      "de": "Heinrich I."
+    }
+  },
+  {
+    "id": "birth-roger-ii-of-sicily",
+    "qid": "Q193901",
+    "cid": "Q193901-birth",
+    "name": "Birth of Roger II of Sicily",
+    "year": 1095,
+    "date": "1095-12-22",
+    "kind": "birth",
+    "region": "Calabria",
+    "country": "Italy",
+    "realm": "County of Sicily",
+    "place": {
+      "name": "Mileto",
+      "qid": "Q54720",
+      "lat": 38.6078,
+      "lon": 16.0675
+    },
+    "people": [
+      "Q193901"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the youngest son of the Norman count Roger I, born at Mileto in Calabria.",
+      "His mother Adelaide del Vasto ruled as regent after his elder brother died young.",
+      "An antipope rewarded his support with a crown, and he was crowned king in Palermo on Christmas Day.",
+      "He went on to rule Sicily, southern Italy and a stretch of North Africa."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Roger II of Sicily (revision 1380652304)",
+        "url": "https://en.wikipedia.org/wiki/Roger_II_of_Sicily?oldid=1380652304"
+      },
+      {
+        "title": "Britannica: Roger II",
+        "url": "https://www.britannica.com/biography/Roger-II"
+      }
+    ],
+    "names": {
+      "fr": "Roger II de Sicile",
+      "de": "Roger II."
+    }
+  },
+  {
+    "id": "death-canute-iv-of-denmark",
+    "qid": "Q212284",
+    "cid": "Q212284-death",
+    "name": "Death of Canute IV of Denmark",
+    "year": 1086,
+    "date": "1086-07-10",
+    "kind": "death",
+    "region": "Denmark",
+    "country": "Denmark",
+    "realm": "Kingdom of Denmark",
+    "place": {
+      "name": "Odense",
+      "qid": "Q25331",
+      "lat": 55.4,
+      "lon": 10.3833
+    },
+    "people": [
+      "Q212284"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He had raided England as a young man and later gathered a great fleet to claim its crown, but it never sailed.",
+      "His harsh demands for tithes and fines turned the magnates and peasants against him.",
+      "Rebels cut him down with his brother Benedict at the altar of St Alban's Church in Odense, which he had founded.",
+      "He was the first Danish king to be made a saint and became the patron saint of Denmark."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Canute IV of Denmark (revision 1388261079)",
+        "url": "https://en.wikipedia.org/wiki/Canute_IV_of_Denmark?oldid=1388261079"
+      },
+      {
+        "title": "Britannica: Canute IV",
+        "url": "https://www.britannica.com/biography/Canute-IV"
+      }
+    ],
+    "names": {
+      "fr": "Knut IV de Danemark",
+      "de": "Knut IV."
+    }
+  },
+  {
+    "id": "death-almanzor",
+    "qid": "Q334861",
+    "cid": "Q334861-death",
+    "name": "Death of Almanzor",
+    "year": 1002,
+    "date": "1002-08",
+    "kind": "death",
+    "region": "al-Andalus",
+    "country": "Spain",
+    "realm": "Caliphate of Córdoba",
+    "place": {
+      "name": "Medinaceli",
+      "qid": "Q484628",
+      "lat": 41.1722,
+      "lon": -2.4353
+    },
+    "people": [
+      "Q334861"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "His name al-Mansur means 'the Victorious'.",
+      "As chamberlain to the caliph Hisham II, he was the real ruler of Islamic Iberia.",
+      "His destructive raids on the Christian kingdoms briefly halted their advance south.",
+      "He fell ill returning from a campaign against Castile and died at Medinaceli."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Almanzor (revision 1384819433)",
+        "url": "https://en.wikipedia.org/wiki/Almanzor?oldid=1384819433"
+      },
+      {
+        "title": "Britannica: Abū ʿĀmir al-Manṣūr",
+        "url": "https://www.britannica.com/biography/Abu-Amir-al-Mansur"
+      }
+    ],
+    "names": {
+      "fr": "Almanzor",
+      "de": "Almansor"
+    },
+    "note": "Day given variously as 8 (Wikipedia), 9 (Wikidata), 10 (Britannica) or 11 August; kept the month only."
+  },
+  {
+    "id": "death-pope-nicholas-ii",
+    "qid": "Q117840",
+    "cid": "Q117840-death",
+    "name": "Death of Pope Nicholas II",
+    "year": 1061,
+    "date": "1061-07-27",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "March of Tuscany",
+    "place": {
+      "name": "Florence",
+      "qid": "Q2044",
+      "lat": 43.7714,
+      "lon": 11.2542
+    },
+    "people": [
+      "Q117840"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Born Gerard of Burgundy, he was bishop of Florence when chosen pope.",
+      "He was elected in opposition to the antipope Benedict X.",
+      "His decree on papal elections gave the choice of pope to the cardinal bishops.",
+      "He won the Normans of southern Italy as vassals of the papacy, and died in Florence less than three years into his reign."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Nicholas II (revision 1359689634)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Nicholas_II?oldid=1359689634"
+      },
+      {
+        "title": "Britannica: Nicholas II",
+        "url": "https://www.britannica.com/summary/Nicholas-II-pope"
+      }
+    ],
+    "names": {
+      "fr": "Nicolas II",
+      "de": "Nikolaus II."
+    }
+  },
+  {
+    "id": "death-bela-i-of-hungary",
+    "qid": "Q311351",
+    "cid": "Q311351-death",
+    "name": "Death of Béla I of Hungary",
+    "year": 1063,
+    "date": "1063-09-11",
+    "kind": "death",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Kingdom of Hungary",
+    "place": {
+      "name": "Dömös",
+      "qid": "Q946405",
+      "lat": 47.7648,
+      "lon": 18.9144
+    },
+    "people": [
+      "Q311351"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His nicknames were 'the Boxer' and 'the Wisent'.",
+      "He fled Hungary as a youth after his father Vazul was executed, and married a Polish princess.",
+      "He seized the throne from his own brother Andrew and crushed the last pagan uprising in Hungary.",
+      "He was fatally injured when his throne collapsed beneath him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Béla I of Hungary (revision 1372372576)",
+        "url": "https://en.wikipedia.org/wiki/B%C3%A9la_I_of_Hungary?oldid=1372372576"
+      },
+      {
+        "title": "Britannica: Bela I",
+        "url": "https://www.britannica.com/biography/Bela-I"
+      }
+    ],
+    "names": {
+      "fr": "Béla Ier de Hongrie",
+      "de": "Béla I."
+    },
+    "note": "The chronicle places the throne collapse at Dömös; Wikipedia says he died at the Kanizsa creek. Kept Dömös."
+  },
+  {
+    "id": "death-olaf-iii-of-norway",
+    "qid": "Q316042",
+    "cid": "Q316042-death",
+    "name": "Death of Olaf III of Norway",
+    "year": 1093,
+    "date": "1093-09-22",
+    "kind": "death",
+    "region": "Norway",
+    "country": "Sweden",
+    "realm": "Kingdom of Norway",
+    "place": {
+      "name": "Ranrike",
+      "qid": "Q2568218",
+      "lat": 58.9862,
+      "lon": 11.3
+    },
+    "people": [
+      "Q316042"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was known as Olaf the Peaceful, and his reign was a rare long peace for Norway.",
+      "He had been at Stamford Bridge when his father fell there.",
+      "He is traditionally credited with founding the city of Bergen.",
+      "He died in Ranrike, now in Sweden, and was succeeded by his son Magnus Barefoot."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Olaf III of Norway (revision 1379350208)",
+        "url": "https://en.wikipedia.org/wiki/Olaf_III_of_Norway?oldid=1379350208"
+      },
+      {
+        "title": "Britannica: Olaf III Haraldsson",
+        "url": "https://www.britannica.com/biography/Olaf-III-Haraldsson"
+      }
+    ],
+    "names": {
+      "fr": "Olaf III de Norvège",
+      "de": "Olav III."
+    }
+  },
+  {
+    "id": "death-ferdinand-i-of-leon",
+    "qid": "Q296863",
+    "cid": "Q296863-death",
+    "name": "Death of Ferdinand I of León",
+    "year": 1065,
+    "date": "1065-12",
+    "kind": "death",
+    "region": "León",
+    "country": "Spain",
+    "realm": "Kingdom of León",
+    "place": {
+      "name": "León",
+      "qid": "Q15699",
+      "lat": 42.5989,
+      "lon": -5.5669
+    },
+    "people": [
+      "Q296863"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was a younger son of Sancho III of Pamplona.",
+      "A count of Castile, he became King of León by defeating his brother-in-law Bermudo III in battle.",
+      "Tradition says he was the first to be crowned Emperor of Spain.",
+      "His campaigns forced Muslim taifa kingdoms such as Toledo and Zaragoza to pay him tribute."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ferdinand I of León (revision 1386250325)",
+        "url": "https://en.wikipedia.org/wiki/Ferdinand_I_of_Le%C3%B3n?oldid=1386250325"
+      },
+      {
+        "title": "Britannica: Ferdinand I",
+        "url": "https://www.britannica.com/biography/Ferdinand-I-king-of-Castile-and-Leon"
+      }
+    ],
+    "names": {
+      "fr": "Ferdinand Ier",
+      "de": "Ferdinand I."
+    },
+    "note": "Wikipedia gives 24 December, Britannica and Wikidata 27 December; kept the month only."
+  },
+  {
+    "id": "birth-pope-leo-ix",
+    "qid": "Q58559",
+    "cid": "Q58559-birth",
+    "name": "Birth of Pope Leo IX",
+    "year": 1002,
+    "date": "1002-06-21",
+    "kind": "birth",
+    "region": "Alsace",
+    "country": "France",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Eguisheim",
+      "qid": "Q272897",
+      "lat": 48.0431,
+      "lon": 7.3058
+    },
+    "people": [
+      "Q58559"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was born Bruno, youngest son of the Count of Nordgau, at Egisheim in Alsace.",
+      "His father was a first cousin of the future emperor Conrad II.",
+      "He was sent as a small boy to the cathedral school of Toul, where he later became bishop.",
+      "As pope he would set off the break with Constantinople known as the Great Schism."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Leo IX (revision 1383953364)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Leo_IX?oldid=1383953364"
+      },
+      {
+        "title": "Britannica: Saint Leo IX",
+        "url": "https://www.britannica.com/biography/Saint-Leo-IX"
+      }
+    ],
+    "names": {
+      "fr": "Léon IX",
+      "de": "Leo IX."
+    }
+  },
+  {
+    "id": "death-robert-guiscard",
+    "qid": "Q203792",
+    "cid": "Q203792-death",
+    "name": "Death of Robert Guiscard",
+    "year": 1085,
+    "date": "1085-07-17",
+    "kind": "death",
+    "region": "Greece",
+    "country": "Greece",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Cephalonia",
+      "qid": "Q178488",
+      "lat": 38.265,
+      "lon": 20.5525
+    },
+    "people": [
+      "Q203792"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "His nickname Guiscard is usually rendered 'the Cunning' or 'the Weasel'.",
+      "The sixth son of a minor Norman knight, he conquered southern Italy and Sicily.",
+      "A pope made him Duke of Apulia and Calabria, and he later rescued Gregory VII from the emperor's siege of Rome.",
+      "He died of a fever while campaigning against the Byzantine Empire off the island of Cephalonia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Robert Guiscard (revision 1387313194)",
+        "url": "https://en.wikipedia.org/wiki/Robert_Guiscard?oldid=1387313194"
+      },
+      {
+        "title": "Britannica: Robert, duke of Apulia",
+        "url": "https://www.britannica.com/EBchecked/topic/505335/Robert"
+      }
+    ],
+    "names": {
+      "fr": "Robert Guiscard",
+      "de": "Robert Guiskard"
+    }
+  },
+  {
+    "id": "birth-anselm-of-canterbury",
+    "qid": "Q43939",
+    "cid": "Q43939-birth",
+    "name": "Birth of Anselm of Canterbury",
+    "year": 1033,
+    "date": "1033",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Aosta",
+    "country": "Italy",
+    "realm": "Kingdom of Burgundy",
+    "place": {
+      "name": "Aosta",
+      "qid": "Q3367",
+      "lat": 45.7372,
+      "lon": 7.3206
+    },
+    "people": [
+      "Q43939"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "He was born in Aosta, in the Alps, and is also known as Anselm of Bec after the Norman monastery he joined.",
+      "He devised the ontological argument for the existence of God.",
+      "He is sometimes called the founder of Scholasticism.",
+      "As Archbishop of Canterbury he was twice exiled for defying William II and Henry I."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Anselm of Canterbury (revision 1385559628)",
+        "url": "https://en.wikipedia.org/wiki/Anselm_of_Canterbury?oldid=1385559628"
+      },
+      {
+        "title": "Britannica: St. Anselm of Canterbury",
+        "url": "https://www.britannica.com/biography/Saint-Anselm-of-Canterbury"
+      }
+    ],
+    "names": {
+      "fr": "Anselme de Cantorbéry",
+      "de": "Anselm von Canterbury"
+    },
+    "note": "Born between April 1033 and April 1034 (Wikipedia); Britannica 1033/34. Year 1033, slack 1."
+  },
+  {
+    "id": "death-al-ma-arri",
+    "qid": "Q277073",
+    "cid": "Q277073-death",
+    "name": "Death of al-Ma'arri",
+    "year": 1057,
+    "date": "1057-05",
+    "kind": "death",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "Emirate of Aleppo",
+    "place": {
+      "name": "Ma'arrat Nu'man",
+      "qid": "Q728226",
+      "lat": 35.6433,
+      "lon": 36.6683
+    },
+    "people": [
+      "Q277073"
+    ],
+    "themes": [
+      "learning",
+      "art"
+    ],
+    "facts": [
+      "He was blinded by smallpox as a child, yet became one of the great Arabic poets.",
+      "He refused to sell his poems, and lived as a secluded ascetic in his home town.",
+      "He ate no meat, eggs or milk, begging readers not to take the white milk meant for animals' young.",
+      "Critics called him one of the foremost freethinkers of his age for his attacks on superstition and dogma."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Al-Ma'arri (revision 1387961128)",
+        "url": "https://en.wikipedia.org/wiki/Al-Ma%27arri?oldid=1387961128"
+      },
+      {
+        "title": "Britannica: al-Maʿarrī",
+        "url": "https://www.britannica.com/biography/al-Maarri"
+      }
+    ],
+    "names": {
+      "fr": "Abou al-Alaa al-Maari",
+      "de": "Abū l-ʿAlāʾ al-Maʿarrī"
+    },
+    "note": "Wikidata gives 9 May; Wikipedia and Britannica give only May."
+  },
+  {
+    "id": "accession-edward-the-confessor",
+    "qid": "Q130005",
+    "cid": "Q130005-accession-Q18810062",
+    "name": "Edward the Confessor becomes King of England",
+    "year": 1042,
+    "date": "1042-06",
+    "kind": "accession",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "end": "1066-01-05",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q130005"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the son of Æthelred the Unready and Emma of Normandy, and had spent most of his life in exile in Normandy.",
+      "His half-brother, the Danish king of England, invited him home, probably as his heir.",
+      "Backed by Earl Godwin, he was chosen king by the people in London before his predecessor was even buried.",
+      "He was crowned at Winchester the next Easter, restoring the House of Wessex after Danish rule."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edward the Confessor (revision 1386589829)",
+        "url": "https://en.wikipedia.org/wiki/Edward_the_Confessor?oldid=1386589829"
+      },
+      {
+        "title": "World History Encyclopedia: Edward the Confessor",
+        "url": "https://www.worldhistory.org/Edward_the_Confessor/"
+      }
+    ],
+    "names": {
+      "fr": "Édouard le Confesseur",
+      "de": "Eduard der Bekenner"
+    },
+    "note": "Accession on Harthacnut's death, 8 June 1042; crowned at Winchester 3 April 1043."
+  },
+  {
+    "id": "death-pope-victor-iii",
+    "qid": "Q227724",
+    "cid": "Q227724-death",
+    "name": "Death of Pope Victor III",
+    "year": 1087,
+    "date": "1087-09-16",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Principality of Capua",
+    "place": {
+      "name": "Abbey of Monte Cassino",
+      "qid": "Q334051",
+      "lat": 41.49,
+      "lon": 13.814
+    },
+    "people": [
+      "Q227724"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "As Abbot Desiderius he rebuilt Monte Cassino and made its scriptorium famous.",
+      "He was so reluctant to be pope that he fell ill at his own coronation.",
+      "He succeeded Gregory VII, and is the last lawful pope to take the name Victor.",
+      "He fell ill at a synod and went back to his abbey to die."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Victor III (revision 1375220175)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Victor_III?oldid=1375220175"
+      },
+      {
+        "title": "Britannica: Blessed Victor III",
+        "url": "https://britannica.com/biography/Blessed-Victor-III"
+      }
+    ],
+    "names": {
+      "fr": "Victor III",
+      "de": "Viktor III."
+    }
+  },
+  {
+    "id": "death-edward-the-exile",
+    "qid": "Q117647",
+    "cid": "Q117647-death",
+    "name": "Death of Edward the Exile",
+    "year": 1057,
+    "date": "1057-04-19",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "London",
+      "qid": "Q84",
+      "lat": 51.5072,
+      "lon": -0.1275
+    },
+    "people": [
+      "Q117647"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was a son of Edmund Ironside, sent abroad as a baby after Cnut defeated his father.",
+      "He grew up far away, mostly in the Kingdom of Hungary.",
+      "Called home by Edward the Confessor as a possible heir, he died in London within days of arriving.",
+      "His son Edgar Ætheling and daughter Margaret, later Queen of Scots, were left as the last of the House of Wessex."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edward the Exile (revision 1360778114)",
+        "url": "https://en.wikipedia.org/wiki/Edward_the_Exile?oldid=1360778114"
+      },
+      {
+        "title": "Encyclopedia.com: Edward the Atheling",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/edward-atheling"
+      }
+    ],
+    "names": {
+      "fr": "Édouard l'Exilé",
+      "de": "Eduard Ætheling"
+    },
+    "note": "Wikipedia gives 19 April 1057; a scholarly source has him arriving in September. Kept the date from Wikidata/Wikipedia."
+  },
+  {
+    "id": "death-richard-ii-duke-of-normandy",
+    "qid": "Q312613",
+    "cid": "Q312613-death",
+    "name": "Death of Richard II, Duke of Normandy",
+    "year": 1026,
+    "date": "1026-08",
+    "kind": "death",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Fécamp",
+      "qid": "Q269732",
+      "lat": 49.7575,
+      "lon": 0.3792
+    },
+    "people": [
+      "Q312613"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was known as Richard the Good.",
+      "He welcomed Viking raiders returning from England to sell their plunder in Normandy.",
+      "His sister Emma married Æthelred of England, the link that later gave William the Conqueror his claim.",
+      "When Swein Forkbeard invaded England, Æthelred fled to Richard's court."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Richard II of Normandy (revision 1374801220)",
+        "url": "https://en.wikipedia.org/wiki/Richard_II_of_Normandy?oldid=1374801220"
+      },
+      {
+        "title": "Mondes normands (Université de Caen): Richard II",
+        "url": "https://mondes-normands.caen.fr/angleterre/ensavoirplus/biographie/Richard-II.htm"
+      }
+    ],
+    "names": {
+      "fr": "Richard II de Normandie",
+      "de": "Richard II."
+    },
+    "note": "Wikipedia gives 28 August, Wikidata 23 August; kept the month only. Britannica hedges 1026/27."
+  },
+  {
+    "id": "accession-macbeth",
+    "qid": "Q244403",
+    "cid": "Q244403-accession-Q12716207",
+    "name": "Macbeth becomes King of Scotland",
+    "year": 1040,
+    "date": "1040-08-14",
+    "kind": "accession",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Alba",
+    "end": "1057-08-15",
+    "place": {
+      "name": "Scone",
+      "qid": null,
+      "lat": 56.4167,
+      "lon": -3.4333
+    },
+    "people": [
+      "Q244403"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was nicknamed the Red King, and may have been a grandson of Malcolm II.",
+      "As Mormaer of Moray he married Gruoch, widow of the rival he had probably killed.",
+      "He took the throne after his cousin's army invaded Moray and the king was killed by his troops near Elgin.",
+      "He would rule for years in relative peace, unlike the tyrant of Shakespeare's play."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Macbeth, King of Scotland (revision 1378648979)",
+        "url": "https://en.wikipedia.org/wiki/Macbeth%2C_King_of_Scotland?oldid=1378648979"
+      },
+      {
+        "title": "World History Encyclopedia: Macbeth, King of Scotland",
+        "url": "https://www.worldhistory.org/Macbeth_King_of_Scotland/"
+      }
+    ],
+    "names": {
+      "fr": "Macbeth Ier d'Écosse",
+      "de": "Macbeth"
+    },
+    "note": "Dated to Duncan I's death on 14 August 1040. No inauguration is recorded; Scone, the traditional inauguration site (Biography.com says he was crowned there), is used as the place."
+  },
+  {
+    "id": "death-saint-olaf",
+    "qid": "Q208331",
+    "cid": "Q208331-death",
+    "name": "Death of Saint Olaf",
+    "year": 1030,
+    "date": "1030-07-29",
+    "kind": "death",
+    "region": "Norway",
+    "country": "Norway",
+    "realm": "Kingdom of Norway",
+    "place": {
+      "name": "Stiklestad",
+      "qid": "Q369100",
+      "lat": 63.7961,
+      "lon": 11.5606
+    },
+    "people": [
+      "Q208331"
+    ],
+    "themes": [
+      "monarchy",
+      "church",
+      "war"
+    ],
+    "facts": [
+      "He was also called Olaf the Stout.",
+      "His axe still appears in Norway's coat of arms.",
+      "Returning from exile to win back his kingdom from Cnut, he was killed fighting his own subjects.",
+      "Declared a saint a year after he fell at Stiklestad, he is remembered as Norway's eternal king."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Olaf Haraldsson (revision 1386534173)",
+        "url": "https://en.wikipedia.org/wiki/Olaf_Haraldsson?oldid=1386534173"
+      },
+      {
+        "title": "Britannica: Olaf II Haraldsson",
+        "url": "https://www.britannica.com/biography/Olaf-II-Haraldsson"
+      }
+    ],
+    "names": {
+      "fr": "Olaf II de Norvège",
+      "de": "Olav II. Haraldsson"
+    }
+  },
+  {
+    "id": "death-pope-benedict-viii",
+    "qid": "Q162102",
+    "cid": "Q162102-death",
+    "name": "Death of Pope Benedict VIII",
+    "year": 1024,
+    "date": "1024-04-09",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q162102"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Born Theophylact, he came from the powerful family of the counts of Tusculum.",
+      "He allied with the Normans and helped drive the Saracens out of Sardinia.",
+      "At a synod in Pavia he forbade clerical marriage and the sale of church offices.",
+      "He crowned Henry II emperor, and was succeeded by his own brother, John XIX."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Benedict VIII (revision 1357281650)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Benedict_VIII?oldid=1357281650"
+      },
+      {
+        "title": "Britannica: Benedict VIII",
+        "url": "https://www.britannica.com/EBchecked/topic/60497/Benedict-VIII"
+      }
+    ],
+    "names": {
+      "fr": "Benoît VIII",
+      "de": "Benedikt VIII."
+    },
+    "note": "Wikipedia and Britannica give 9 April; Wikidata 15 April."
+  },
+  {
+    "id": "death-casimir-i-the-restorer",
+    "qid": "Q53455",
+    "cid": "Q53455-death",
+    "name": "Death of Casimir I the Restorer",
+    "year": 1058,
+    "date": "1058",
+    "kind": "death",
+    "region": "Poland",
+    "country": "Poland",
+    "realm": "Duchy of Poland",
+    "place": {
+      "name": "Poznań",
+      "qid": "Q268",
+      "lat": 52.4083,
+      "lon": 16.9336
+    },
+    "people": [
+      "Q53455"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Britannica gives him a second byname, 'the Monk'.",
+      "He married Maria Dobroniega, sister of Yaroslav the Wise, and used Kievan help to retake his lands.",
+      "He reunited Masovia, Silesia and Pomerania with Poland after years of turmoil.",
+      "He moved the capital to Kraków and rebuilt the Wawel Cathedral, but never managed to be crowned king."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Casimir I the Restorer (revision 1368748881)",
+        "url": "https://en.wikipedia.org/wiki/Casimir_I_the_Restorer?oldid=1368748881"
+      },
+      {
+        "title": "Britannica: Casimir I",
+        "url": "https://www.britannica.com/biography/Casimir-I"
+      }
+    ],
+    "names": {
+      "fr": "Casimir Ier le Restaurateur",
+      "de": "Kasimir I."
+    },
+    "note": "Wikipedia gives 19 March, Britannica c. 28 November; kept the year only."
+  },
+  {
+    "id": "death-peter-damian",
+    "qid": "Q258369",
+    "cid": "Q258369-death",
+    "name": "Death of Peter Damian",
+    "year": 1072,
+    "date": "1072-02",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Faenza",
+      "qid": "Q52981",
+      "lat": 44.2856,
+      "lon": 11.8833
+    },
+    "people": [
+      "Q258369"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He gave up a brilliant teaching career to become a hermit at Fonte Avellana, punishing himself so hard it ruined his health.",
+      "He was a cardinal and a leading voice for church reform in the circle of Leo IX.",
+      "Dante placed him high in Paradise.",
+      "He fell ill with fever near Faenza on his way back from Ravenna."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Peter Damian (revision 1385559743)",
+        "url": "https://en.wikipedia.org/wiki/Peter_Damian?oldid=1385559743"
+      },
+      {
+        "title": "Britannica: Saint Peter Damian",
+        "url": "https://www.britannica.com/biography/Saint-Peter-Damian"
+      }
+    ],
+    "names": {
+      "fr": "Pierre Damien",
+      "de": "Petrus Damiani"
+    },
+    "note": "Britannica gives 22 February 1072; Wikipedia hedges 21 or 22 February 1072 or 1073. Year 1072, slack 1."
+  },
+  {
+    "id": "birth-rashi",
+    "qid": "Q26456",
+    "cid": "Q26456-birth",
+    "name": "Birth of Rashi",
+    "year": 1040,
+    "date": "1040",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Champagne",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Troyes",
+      "qid": "Q5489",
+      "lat": 48.2989,
+      "lon": 4.0781
+    },
+    "people": [
+      "Q26456"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "His name is an acronym of Rabbi Shlomo Yitzchaki.",
+      "He studied in Worms before returning to his home town to head its rabbinical court.",
+      "His commentary on the Talmud has been printed in every edition of it ever since the first.",
+      "He was born in Troyes in Champagne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Rashi (revision 1388214484)",
+        "url": "https://en.wikipedia.org/wiki/Rashi?oldid=1388214484"
+      },
+      {
+        "title": "Britannica: Rashi",
+        "url": "https://www.britannica.com/biography/Rashi"
+      }
+    ],
+    "names": {
+      "fr": "Rachi",
+      "de": "Raschi"
+    },
+    "note": "Some manuscripts give 1041 rather than 1040 (Cambridge); slack 1."
+  },
+  {
+    "id": "accession-alexios-i-komnenos",
+    "qid": "Q41600",
+    "cid": "Q41600-accession-Q18577504",
+    "name": "Alexios I Komnenos becomes Byzantine Emperor",
+    "year": 1081,
+    "date": "1081-04-04",
+    "kind": "accession",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "end": "1118-08-15",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41600"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was a nephew of an earlier emperor, Isaac Komnenos, and had served three emperors as a general.",
+      "He and his brother bribed the troops guarding Constantinople to let their rebel army in.",
+      "He at once faced a Norman invasion led by Robert Guiscard and his son Bohemond.",
+      "His later appeals to the West for help against the Seljuk Turks set off the First Crusade."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alexios I Komnenos (revision 1371797032)",
+        "url": "https://en.wikipedia.org/wiki/Alexios_I_Komnenos?oldid=1371797032"
+      },
+      {
+        "title": "Britannica: Alexius I Comnenus",
+        "url": "https://www.britannica.com/biography/Alexius-I-Comnenus"
+      }
+    ],
+    "names": {
+      "fr": "Alexis Ier Comnène",
+      "de": "Alexios I."
+    },
+    "note": "Crowned 4 April 1081, after taking the city on 1 April."
+  },
+  {
+    "id": "accession-yaroslav-the-wise",
+    "qid": "Q188943",
+    "cid": "Q188943-accession-Q26943762",
+    "name": "Yaroslav the Wise becomes Grand Prince of Kiev",
+    "year": 1019,
+    "date": "1019",
+    "kind": "accession",
+    "region": "Kievan Rus'",
+    "country": "Ukraine",
+    "realm": "Kievan Rus'",
+    "end": "1054-02-20",
+    "place": {
+      "name": "Kyiv",
+      "qid": "Q1899",
+      "lat": 50.45,
+      "lon": 30.5236
+    },
+    "people": [
+      "Q188943"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His baptismal name was George, after Saint George.",
+      "He had defied his father Vladimir by refusing to pay tribute from Novgorod.",
+      "With Novgorodian backing and Varangian mercenaries he finally beat his half-brother Sviatopolk.",
+      "He would issue the first law code of the East Slavs and marry his daughters to foreign kings."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Yaroslav the Wise (revision 1384285590)",
+        "url": "https://en.wikipedia.org/wiki/Yaroslav_the_Wise?oldid=1384285590"
+      },
+      {
+        "title": "Britannica: Yaroslav the Wise",
+        "url": "https://www.britannica.com/biography/Yaroslav-the-Wise"
+      }
+    ],
+    "names": {
+      "fr": "Iaroslav le Sage",
+      "de": "Jaroslaw der Weise"
+    }
+  },
+  {
+    "id": "death-empress-zoe",
+    "qid": "Q41659",
+    "cid": "Q41659-death",
+    "name": "Death of Empress Zoe",
+    "year": 1050,
+    "date": "1050-06",
+    "kind": "death",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41659"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "As a young woman she was meant to marry the German emperor Otto III, but he died first.",
+      "She ran a cosmetics laboratory in the palace and was said to look youthful into old age.",
+      "Her first husband was found dead in his bath, and she married her lover the same day.",
+      "She briefly ruled in her own right alongside her sister Theodora."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Zoe Porphyrogenita (revision 1374604294)",
+        "url": "https://en.wikipedia.org/wiki/Zoe_Porphyrogenita?oldid=1374604294"
+      },
+      {
+        "title": "Britannica: Zoe",
+        "url": "https://www.britannica.com/biography/Zoe-Byzantine-empress"
+      }
+    ],
+    "names": {
+      "fr": "Zoé Porphyrogénète",
+      "de": "Zoe"
+    }
+  },
+  {
+    "id": "death-constantine-ix-monomachos",
+    "qid": "Q30594",
+    "cid": "Q30594-death",
+    "name": "Death of Constantine IX Monomachos",
+    "year": 1055,
+    "date": "1055-01-11",
+    "kind": "death",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q30594"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He became emperor by marrying the empress Zoe, as her third husband.",
+      "He made the first permanent debasement of the Byzantine gold coinage.",
+      "His treatment of Leo IX's legates helped bring on the Great Schism.",
+      "He died of an infection linked to his chronic arthritis."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Constantine IX Monomachos (revision 1374606703)",
+        "url": "https://en.wikipedia.org/wiki/Constantine_IX_Monomachos?oldid=1374606703"
+      },
+      {
+        "title": "Britannica: Constantine IX Monomachus",
+        "url": "https://britannica.com/biography/Constantine-IX-Monomachus"
+      }
+    ],
+    "names": {
+      "fr": "Constantin IX",
+      "de": "Konstantin IX."
+    }
+  }
+]

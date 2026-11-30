@@ -1,0 +1,2025 @@
+[
+ {
+  "id": "charles-university-founded",
+  "qid": "Q31519",
+  "cid": "Q31519-founding",
+  "name": "Charles IV founds the University of Prague",
+  "year": 1348,
+  "date": "1348-04-07",
+  "kind": "founding",
+  "region": "Bohemia",
+  "country": "Czech Republic",
+  "realm": "Kingdom of Bohemia",
+  "place": {
+   "name": "Prague",
+   "qid": "Q1085",
+   "lat": 50.0875,
+   "lon": 14.4214
+  },
+  "people": [
+   "Q155669",
+   "Q170863"
+  ],
+  "themes": [
+   "learning"
+  ],
+  "facts": [
+   "Its students were sorted into four 'nations' - Bohemian, Bavarian, Polish and Saxon - each with a vote in running the school.",
+   "The king asked his friend and ally, the pope, to create it, and it was modelled on the University of Paris with all four faculties, theology included.",
+   "It was the first university in central Europe, founded by the Bohemian king who also ruled the Holy Roman Empire."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles University (revision 1388244552)",
+    "url": "https://en.wikipedia.org/wiki/Charles_University?oldid=1388244552"
+   },
+   {
+    "title": "Britannica: Charles University",
+    "url": "https://www.britannica.com/topic/Charles-University"
+   },
+   {
+    "title": "Charles University: Key dates in the history of Charles University",
+    "url": "https://cuni.cz/UKEN-115.html"
+   }
+  ],
+  "names": {
+   "fr": "Université Charles de Prague",
+   "de": "Karls-Universität Prag"
+  },
+  "note": "The papal bull is dated 26 January 1347; Charles's founding charter 7 April 1348, the date the university and most sources use."
+ },
+ {
+  "id": "university-vienna-founded",
+  "qid": "Q165980",
+  "cid": "Q165980-founding",
+  "name": "University of Vienna founded",
+  "year": 1365,
+  "date": "1365-03-12",
+  "kind": "founding",
+  "region": "Austria",
+  "country": "Austria",
+  "realm": "Duchy of Austria",
+  "place": {
+   "name": "Vienna",
+   "qid": "Q1741",
+   "lat": 48.2083,
+   "lon": 16.3731
+  },
+  "people": [
+   "Q156404",
+   "Q133046"
+  ],
+  "themes": [
+   "learning"
+  ],
+  "facts": [
+   "The pope would not approve a faculty of theology, probably under pressure from the emperor, who wanted no rival to his own university nearby.",
+   "The founding deed also provided for a library, to collect the books left by members who died.",
+   "It was founded by Duke Rudolf IV of Austria and is still called the Alma Mater Rudolphina after him; today it is the oldest university in the German-speaking world."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: University of Vienna (revision 1388392339)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Vienna?oldid=1388392339"
+   },
+   {
+    "title": "University of Vienna, 650 plus: The beginnings of the Alma Mater Rudolphina",
+    "url": "https://geschichte.univie.ac.at/en/topics/beginnings-alma-mater-rudolphina"
+   },
+   {
+    "title": "Britannica: University of Vienna",
+    "url": "https://www.britannica.com/topic/University-of-Vienna"
+   }
+  ],
+  "names": {
+   "fr": "université de Vienne",
+   "de": "Universität Wien"
+  }
+ },
+ {
+  "id": "sapienza-founded",
+  "qid": "Q209344",
+  "cid": "Q209344-founding",
+  "name": "Boniface VIII founds the University of Rome",
+  "year": 1303,
+  "date": "1303-04-20",
+  "kind": "founding",
+  "region": "Papal States",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8933,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q134646"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "facts": [
+   "It began as a Studium Urbis for church studies, meant to be more under papal control than the free-standing schools of Bologna and Padua.",
+   "Centuries later it took its nickname, 'Wisdom', from the building it was housed in, and it is now the largest university in Europe.",
+   "It was set up by a papal bull from Boniface VIII, making it the first pontifical university."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sapienza University of Rome (revision 1388100800)",
+    "url": "https://en.wikipedia.org/wiki/Sapienza_University_of_Rome?oldid=1388100800"
+   },
+   {
+    "title": "Sapienza University of Rome: Our History",
+    "url": "https://www.uniroma1.it/en/pagina/our-history"
+   },
+   {
+    "title": "Britannica: University of Rome",
+    "url": "https://www.britannica.com/topic/University-of-Rome"
+   }
+  ],
+  "names": {
+   "fr": "Université de Rome « La Sapienza »",
+   "de": "Universität La Sapienza"
+  },
+  "note": "Worklist place (Ariccia) is wrong; founded in Rome."
+ },
+ {
+  "id": "great-famine",
+  "qid": "Q1988505",
+  "cid": "Q1988505-disaster",
+  "name": "The Great Famine",
+  "year": 1315,
+  "end": "1317",
+  "kind": "disaster",
+  "region": "Northern Europe",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "St Albans",
+   "qid": "Q6226",
+   "lat": 51.755,
+   "lon": -0.336
+  },
+  "people": [
+   "Q5236"
+  ],
+  "themes": [
+   "disaster",
+   "society"
+  ],
+  "facts": [
+   "A cattle plague followed the crop failures, killing as many as four in five sheep and cattle.",
+   "Chroniclers reported cannibalism, and some see the famine behind folk tales of abandoned children such as Hansel and Gretel.",
+   "It began with relentless spring rain, and even the King of England, Edward II, struggled to find bread for his entourage."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Great Famine of 1315–1317 (revision 1385650874)",
+    "url": "https://en.wikipedia.org/wiki/Great_Famine_of_1315%E2%80%931317?oldid=1385650874"
+   },
+   {
+    "title": "Britannica: United Kingdom - Richard II (severe rains in 1315 and 1316)",
+    "url": "https://www.britannica.com/place/United-Kingdom/Richard-II-1377-99"
+   }
+  ],
+  "names": {
+   "fr": "Grande famine de 1315-1317",
+   "de": "Der große Hunger"
+  },
+  "note": "Europe-wide; placed at St Albans, where Edward II could not find bread in August 1315 (from the article).",
+  "span": true
+ },
+ {
+  "id": "golden-bull-1356",
+  "qid": "Q567601",
+  "cid": "Q567601-culture",
+  "name": "The Golden Bull fixes the imperial election",
+  "year": 1356,
+  "kind": "law",
+  "region": "Holy Roman Empire",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Nuremberg",
+   "qid": "Q2090",
+   "lat": 49.4539,
+   "lon": 11.0775
+  },
+  "people": [
+   "Q155669"
+  ],
+  "themes": [
+   "law",
+   "monarchy"
+  ],
+  "facts": [
+   "It said kings would be elected at Frankfurt and crowned at Aachen, and electors who failed to choose in time were to live on bread and water.",
+   "The Habsburgs were left out entirely, so Duke Rudolf IV of Austria had a privilege forged in Barbarossa's name in reply.",
+   "Named for its golden seal, Charles IV's decree fixed the seven prince-electors and let a simple majority choose the King of the Romans, with no say for the pope."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Golden Bull of 1356 (revision 1376328241)",
+    "url": "https://en.wikipedia.org/wiki/Golden_Bull_of_1356?oldid=1376328241"
+   },
+   {
+    "title": "Britannica: Germany - Constitutional conflicts in the 14th century",
+    "url": "https://www.britannica.com/place/Germany/Constitutional-conflicts-in-the-14th-century"
+   },
+   {
+    "title": "The Golden Bull of the Emperor Charles IV (Avalon Project text, Britannica mirror)",
+    "url": "https://cdn.britannica.com/primary_source/avalon/medieval/golden.asp"
+   }
+  ],
+  "names": {
+   "fr": "Bulle d'or de 1356",
+   "de": "Goldene Bulle"
+  },
+  "note": "Issued in two parts, at the diet of Nuremberg (January) and at Metz (25 December); placed at Nuremberg. Worklist place Stuttgart is where a copy is kept."
+ },
+ {
+  "id": "university-cologne-founded",
+  "qid": "Q54096",
+  "cid": "Q54096-founding",
+  "name": "University of Cologne founded",
+  "year": 1388,
+  "date": "1388-05-21",
+  "kind": "founding",
+  "region": "Holy Roman Empire",
+  "country": "Germany",
+  "realm": "Free Imperial City of Cologne",
+  "place": {
+   "name": "Cologne",
+   "qid": "Q365",
+   "lat": 50.9375,
+   "lon": 6.9603
+  },
+  "people": [],
+  "themes": [
+   "learning"
+  ],
+  "facts": [
+   "Unlike the earlier universities of the Empire, it was asked for not by a prince but by a city council.",
+   "It was closed under Napoleonic rule and refounded long after by the city's lord mayor Konrad Adenauer.",
+   "Pope Urban VI signed the charter, and teaching began the following January."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: University of Cologne (revision 1384665339)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Cologne?oldid=1384665339"
+   },
+   {
+    "title": "University of Cologne: A Brief History of Cologne University",
+    "url": "https://portal.uni-koeln.de/fr/university/uoc-at-a-glance/history/a-brief-history-of-cologne-university"
+   }
+  ],
+  "names": {
+   "fr": "université de Cologne",
+   "de": "Universität zu Köln"
+  },
+  "note": "Date of Urban VI's grant (21 May 1388) from the university's history page."
+ },
+ {
+  "id": "krakow-university-founded",
+  "qid": "Q189441",
+  "cid": "Q189441-founding",
+  "name": "Casimir the Great founds the University of Kraków",
+  "year": 1364,
+  "date": "1364-05-12",
+  "kind": "founding",
+  "region": "Poland",
+  "country": "Poland",
+  "realm": "Kingdom of Poland",
+  "place": {
+   "name": "Kraków",
+   "qid": "Q31487",
+   "lat": 50.0614,
+   "lon": 19.9372
+  },
+  "people": [
+   "Q53457",
+   "Q133046"
+  ],
+  "themes": [
+   "learning"
+  ],
+  "facts": [
+   "The king wanted educated lawyers to reform the country's laws and run its courts and offices.",
+   "After the founder died it stalled, with lectures held in professors' houses and churches, until Jadwiga and Jogaila refounded it.",
+   "Copernicus and Pope John Paul II both studied at the university, later named after the Jagiellonian dynasty."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Jagiellonian University (revision 1387942530)",
+    "url": "https://en.wikipedia.org/wiki/Jagiellonian_University?oldid=1387942530"
+   },
+   {
+    "title": "Jagiellonian University: About JU",
+    "url": "https://en.uj.edu.pl/en_GB/wyd2016/about"
+   },
+   {
+    "title": "Britannica: Jagiellonian University",
+    "url": "https://www.britannica.com/place/Jagiellonian-University"
+   }
+  ],
+  "names": {
+   "fr": "Université Jagellonne",
+   "de": "Jagiellonen-Universität"
+  }
+ },
+ {
+  "id": "antwerp-cathedral-begun",
+  "qid": "Q5901",
+  "cid": "Q5901-building",
+  "name": "Antwerp's Church of Our Lady begun",
+  "year": 1352,
+  "kind": "building",
+  "region": "Brabant",
+  "country": "Belgium",
+  "realm": "Duchy of Brabant",
+  "place": {
+   "name": "Antwerp",
+   "qid": "Q12892",
+   "lat": 51.2211,
+   "lon": 4.3997
+  },
+  "people": [],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "facts": [
+   "It was planned with two towers of equal height, but after a fire the second was abandoned at a stump.",
+   "It was only a parish church when work began; it became a cathedral two centuries later.",
+   "It became the largest Gothic church in the Low Countries, later hung with altarpieces by Rubens."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cathedral of Our Lady (Antwerp) (revision 1385543716)",
+    "url": "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_(Antwerp)?oldid=1385543716"
+   },
+   {
+    "title": "Britannica Kids: Antwerp (Cathedral of Our Lady begun in 1352)",
+    "url": "https://kids.britannica.com/students/article/Antwerp/272905"
+   },
+   {
+    "title": "Britannica: Cathedral of Our Lady",
+    "url": "https://www.britannica.com/place/Cathedral-of-Our-Lady"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale Notre-Dame d'Anvers",
+   "de": "Liebfrauenkathedrale"
+  },
+  "note": "Britannica's list of Belgian buildings gives 1353–1533; kept 1352 (Wikipedia and Britannica Kids)."
+ },
+ {
+  "id": "order-of-the-garter-founded",
+  "qid": "Q215248",
+  "cid": "Q215248-founding",
+  "name": "Edward III founds the Order of the Garter",
+  "year": 1348,
+  "circa": true,
+  "slack": 3,
+  "kind": "founding",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Windsor Castle",
+   "qid": "Q42646",
+   "lat": 51.4839,
+   "lon": -0.6044
+  },
+  "people": [
+   "Q129247"
+  ],
+  "themes": [
+   "monarchy",
+   "society"
+  ],
+  "facts": [
+   "Its motto, in Anglo-Norman, means 'shamed be he who thinks evil of it'.",
+   "Legend says the king picked up a lady's fallen garter at a ball, but the story is first written down more than a century later.",
+   "Dedicated to Saint George, it is still England's most senior order of knighthood, its knights' stalls in a chapel at Windsor."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Order of the Garter (revision 1388350397)",
+    "url": "https://en.wikipedia.org/wiki/Order_of_the_Garter?oldid=1388350397"
+   },
+   {
+    "title": "College of St George, Windsor: Research Guide 1, The Order of the Garter - Foundation and composition",
+    "url": "https://www.stgeorges-windsor.org/wp-content/uploads/2018/12/ResearchGuide1-The-Order-of-the-Garter.pdf"
+   },
+   {
+    "title": "Britannica: The Most Noble Order of the Garter",
+    "url": "https://www.britannica.com/topic/The-Most-Noble-Order-of-the-Garter"
+   }
+  ],
+  "names": {
+   "fr": "ordre de la Jarretière",
+   "de": "Hosenbandorden"
+  },
+  "note": "Traditional year 1348 (formal proclamation; garter robes issued autumn 1348); The Complete Peerage gives 23 April 1344 and dates up to 1351 are proposed, hence slack."
+ },
+ {
+  "id": "university-pavia-founded",
+  "qid": "Q219317",
+  "cid": "Q219317-founding",
+  "name": "Charles IV makes Pavia a university",
+  "year": 1361,
+  "date": "1361-04-13",
+  "kind": "founding",
+  "region": "Lombardy",
+  "country": "Italy",
+  "realm": "Lordship of Milan",
+  "place": {
+   "name": "Pavia",
+   "qid": "Q6259",
+   "lat": 45.1847,
+   "lon": 9.1582
+  },
+  "people": [
+   "Q155669"
+  ],
+  "themes": [
+   "learning"
+  ],
+  "facts": [
+   "A school of law and divinity is said to have existed in the town since an edict of the Frankish king Lothar.",
+   "The Visconti lord Gian Galeazzo later expanded it and won papal leave to teach theology.",
+   "The emperor gave it the same teaching privileges as Paris and Bologna, and it stayed the only university of the Duchy of Milan for centuries."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: University of Pavia (revision 1385832709)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Pavia?oldid=1385832709"
+   },
+   {
+    "title": "University of Pavia: History and future",
+    "url": "https://en.unipv.it/en/university/history-and-future"
+   }
+  ],
+  "names": {
+   "fr": "Université de Pavie",
+   "de": "Universität Pavia"
+  },
+  "note": "Date of the imperial diploma (13 April 1361, issued at Nuremberg) from the university's medical faculty history; placed at Pavia."
+ },
+ {
+  "id": "st-scholastica-day-riot",
+  "qid": "Q4366914",
+  "cid": "Q4366914-other",
+  "name": "St Scholastica Day riot",
+  "year": 1355,
+  "date": "1355-02-10",
+  "kind": "other",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Swindlestock Tavern, Carfax, Oxford",
+   "qid": "Q34217",
+   "lat": 51.7519,
+   "lon": -1.2578
+  },
+  "people": [
+   "Q129247"
+  ],
+  "themes": [
+   "learning",
+   "society"
+  ],
+  "facts": [
+   "It began when two students complained about the wine served to them in a tavern at the crossroads in the middle of town.",
+   "Armed gangs came in from the countryside to help the townspeople, and dozens of scholars were killed over three days.",
+   "The king sided with the university, and for centuries the mayor had to attend a yearly Mass for the dead students and pay a penny for each one."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: St Scholastica Day riot (revision 1383333593)",
+    "url": "https://en.wikipedia.org/wiki/St_Scholastica_Day_riot?oldid=1383333593"
+   },
+   {
+    "title": "Oxford History: St Scholastica's Day Riot, Oxford, 1354/5",
+    "url": "https://www.oxfordhistory.org.uk/mayors/government/scholastica.html"
+   },
+   {
+    "title": "University Church of St Mary the Virgin, Oxford: The St Scholastica Day Riot",
+    "url": "https://www.universitychurch.ox.ac.uk/content/st-scholastica-day-riot"
+   }
+  ],
+  "names": {
+   "fr": "émeute de la Sainte-Scholastique",
+   "de": "Aufruhr am Sankt-Scholastika-Tag"
+  },
+  "note": "Old-style year 1354/5; 10 February 1355 in modern reckoning."
+ },
+ {
+  "id": "bal-des-ardents",
+  "qid": "Q804566",
+  "cid": "Q804566-other",
+  "name": "Bal des Ardents",
+  "year": 1393,
+  "date": "1393-01-28",
+  "kind": "other",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Hôtel Saint-Pol, Paris",
+   "qid": "Q1476690",
+   "lat": 48.8529,
+   "lon": 2.3622
+  },
+  "people": [
+   "Q160349",
+   "Q337057"
+  ],
+  "themes": [
+   "monarchy",
+   "society"
+  ],
+  "facts": [
+   "The dancers' 'wild man' costumes were linen soaked in resin and covered in flax, sewn on to the wearers.",
+   "A teenage duchess saved the king by throwing her skirts over him; one dancer survived by leaping into a tub of wine-cooling water.",
+   "Charles VI of France danced as one of the masked wild men at this court ball, where his brother's torch set four of the dancers alight."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bal des Ardents (revision 1379138152)",
+    "url": "https://en.wikipedia.org/wiki/Bal_des_Ardents?oldid=1379138152"
+   },
+   {
+    "title": "World History Encyclopedia: Ball of the Burning Men - When Decadence Turned Deadly",
+    "url": "https://www.worldhistory.org/article/2797/ball-of-the-burning-men/"
+   }
+  ],
+  "names": {
+   "fr": "Bal des ardents",
+   "de": "Bal des Ardents"
+  },
+  "note": "Most sources give 28 January; one gives 29 January. Worklist place (Îlot de la Reine Blanche) replaced with the Hôtel Saint-Pol named in the article; coordinates approximate."
+ },
+ {
+  "id": "massacre-1391",
+  "qid": "Q2890987",
+  "cid": "Q2890987-other",
+  "name": "Anti-Jewish massacres sweep Spain",
+  "year": 1391,
+  "date": "1391-06-06",
+  "kind": "other",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Seville",
+   "qid": "Q8717",
+   "lat": 37.3844,
+   "lon": -5.9912
+  },
+  "people": [
+   "Q5445232"
+  ],
+  "themes": [
+   "society",
+   "church"
+  ],
+  "facts": [
+   "The archdeacon of Écija had preached against the Jews for years and ignored the king's orders to stop.",
+   "The violence began in the Andalusian capital and spread to Valencia, Barcelona and Mallorca within weeks.",
+   "Huge numbers of Jews were baptised under duress, creating the 'converso' population whose loyalty was later questioned by the Inquisition."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Massacre of 1391 (revision 1383354920)",
+    "url": "https://en.wikipedia.org/wiki/Massacre_of_1391?oldid=1383354920"
+   },
+   {
+    "title": "Jewish Virtual Library: Virtual Jewish World - Seville, Spain",
+    "url": "https://jewishvirtuallibrary.org/seville-spain-jewish-history-tour"
+   },
+   {
+    "title": "Jewish Virtual Library: Spain Virtual Jewish History Tour",
+    "url": "https://jewishvirtuallibrary.org/jsource/vjw/spain1.html"
+   }
+  ],
+  "names": {
+   "fr": "persécutions anti-juives de 1391",
+   "de": "Pogrom von 1391 in Spanien"
+  },
+  "note": "First riots in Seville in March 1391; the great massacre there on 6 June, the date used."
+ },
+ {
+  "id": "treaty-of-windsor-1386",
+  "qid": "Q717346",
+  "cid": "Q717346-treaty",
+  "name": "Treaty of Windsor between England and Portugal",
+  "year": 1386,
+  "date": "1386-05-09",
+  "kind": "treaty",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Windsor",
+   "qid": "Q464955",
+   "lat": 51.4833,
+   "lon": -0.6
+  },
+  "people": [
+   "Q81000",
+   "Q201575",
+   "Q236911",
+   "Q193752"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "facts": [
+   "English archers had helped the new Portuguese king win his throne at the battle of Aljubarrota.",
+   "It was sealed by the marriage of Portugal's king to Philippa, daughter of John of Gaunt.",
+   "Still in force, the alliance it created is called the oldest in the world; Churchill described it as 'without parallel in world history'."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Windsor (1386) (revision 1374111633)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Windsor_(1386)?oldid=1374111633"
+   },
+   {
+    "title": "The National Archives (History of Government blog): History's Unparalleled Alliance, the Anglo-Portuguese Treaty of Windsor, 9th May 1386",
+    "url": "https://history.blog.gov.uk/2016/05/09/historys-unparalleled-alliance-the-anglo-portuguese-treaty-of-windsor-9th-may-1386/"
+   },
+   {
+    "title": "Britannica: Treaty of Windsor",
+    "url": "https://www.britannica.com/topic/Treaty-of-Windsor"
+   }
+  ],
+  "names": {
+   "fr": "traité de Windsor",
+   "de": "Vertrag von Windsor"
+  },
+  "note": "The Wikipedia lead at this revision says 24 February 1387, which conflates the treaty with the royal marriage (February 1387); The National Archives and Britannica give 9 May 1386, used here."
+ },
+ {
+  "id": "declaration-of-arbroath",
+  "qid": "Q598496",
+  "cid": "Q598496-other",
+  "name": "Declaration of Arbroath",
+  "year": 1320,
+  "date": "1320-04-06",
+  "kind": "other",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Arbroath Abbey",
+   "qid": "Q630683",
+   "lat": 56.5617,
+   "lon": -2.5822
+  },
+  "people": [
+   "Q187312",
+   "Q165568",
+   "Q3296735"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "facts": [
+   "It was sealed, not signed - by dozens of nobles - and only the file copy kept at home survives.",
+   "It traced the Scots back to Scythia and asked the pope to lift Robert the Bruce's excommunication.",
+   "The barons' letter to Pope John XXII asserted Scotland's ancient independence from England, and was later hailed as a declaration of independence."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Declaration of Arbroath (revision 1364113867)",
+    "url": "https://en.wikipedia.org/wiki/Declaration_of_Arbroath?oldid=1364113867"
+   },
+   {
+    "title": "National Records of Scotland: The Declaration of Arbroath",
+    "url": "https://www.nrscotland.gov.uk/Declaration"
+   }
+  ],
+  "names": {
+   "fr": "Déclaration d'Arbroath",
+   "de": "Deklaration von Arbroath"
+  }
+ },
+ {
+  "id": "order-of-christ-founded",
+  "qid": "Q840941",
+  "cid": "Q840941-founding",
+  "name": "Portugal's Templars become the Order of Christ",
+  "year": 1319,
+  "date": "1319-03",
+  "circa": true,
+  "slack": 1,
+  "kind": "founding",
+  "region": "Portugal",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Castro Marim",
+   "qid": "Q986079",
+   "lat": 37.2167,
+   "lon": -7.4333
+  },
+  "people": [
+   "Q212890",
+   "Q165568"
+  ],
+  "themes": [
+   "church",
+   "war"
+  ],
+  "facts": [
+   "Its first headquarters was a castle church on the southern border, before it moved to the old Templar castle at Tomar.",
+   "King Denis refused to persecute the knights and kept their lands and castles for the new body.",
+   "Its red cross later flew on the sails of Portuguese caravels, after Prince Henry the Navigator became its governor."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Military Order of Christ (revision 1386773382)",
+    "url": "https://en.wikipedia.org/wiki/Military_Order_of_Christ?oldid=1386773382"
+   },
+   {
+    "title": "Convento de Cristo, Tomar: A Ordem de Cristo",
+    "url": "http://www.conventocristo.gov.pt/pt/index.php?s=white&pid=194"
+   },
+   {
+    "title": "Presidência da República: História da Ordem Militar de Cristo",
+    "url": "https://www.ordens.presidencia.pt/?idc=120"
+   }
+  ],
+  "names": {
+   "fr": "ordre du Christ",
+   "de": "Christusorden"
+  },
+  "note": "Denis created the order in 1318; Pope John XXII's bull Ad ea ex quibus (March 1319) established it, the year used here. The Tomar convent page gives 19 March, others 14 March."
+ },
+ {
+  "id": "treaty-edinburgh-northampton",
+  "qid": "Q321886",
+  "cid": "Q321886-treaty",
+  "name": "Treaty of Edinburgh–Northampton",
+  "year": 1328,
+  "date": "1328-03-17",
+  "kind": "treaty",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Edinburgh",
+   "qid": "Q23436",
+   "lat": 55.9533,
+   "lon": -3.1883
+  },
+  "people": [
+   "Q187312",
+   "Q129247",
+   "Q228642",
+   "Q312990"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "facts": [
+   "The Scots agreed to pay a large sum of silver for the peace, and the treaty was written in French.",
+   "Robert the Bruce's four-year-old son David was married to the English king's young sister Joan to seal it.",
+   "In the name of the boy Edward III, Isabella and Mortimer gave up all English claims to overlordship and recognised Scotland's independence."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Edinburgh–Northampton (revision 1381124028)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Edinburgh%E2%80%93Northampton?oldid=1381124028"
+   },
+   {
+    "title": "Britannica: Scotland - The Wars of Independence",
+    "url": "https://www.britannica.com/place/Scotland/The-Wars-of-Independence"
+   },
+   {
+    "title": "National Records of Scotland blog: What is the Declaration of Arbroath?",
+    "url": "https://blog.nrscotland.gov.uk/2020/04/02/what-is-the-declaration-of-arbroath/"
+   }
+  ],
+  "names": {
+   "fr": "traité d'Édimbourg-Northampton",
+   "de": "Abkommen von Edinburgh und Northampton"
+  },
+  "note": "Signed by Robert I at Edinburgh on 17 March 1328, ratified by the English Parliament at Northampton on 1 May; the date and place of signing are used."
+ },
+ {
+  "id": "university-perugia-founded",
+  "qid": "Q748085",
+  "cid": "Q748085-founding",
+  "name": "Perugia becomes a studium generale",
+  "year": 1308,
+  "date": "1308-09-08",
+  "kind": "founding",
+  "region": "Umbria",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Perugia",
+   "qid": "Q3437",
+   "lat": 43.1122,
+   "lon": 12.3889
+  },
+  "people": [
+   "Q131463"
+  ],
+  "themes": [
+   "learning"
+  ],
+  "facts": [
+   "Its seal pairs a patron saint with the city's crowned griffin, standing for the church and civic powers behind it.",
+   "A school of arts teaching medicine and law had already existed in the city for about a century.",
+   "Pope Clement V's bull Super specula raised the town's schools to a full university."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: University of Perugia (revision 1376851628)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Perugia?oldid=1376851628"
+   },
+   {
+    "title": "University of Perugia: History",
+    "url": "https://www.unipg.it/en/university/history"
+   }
+  ],
+  "names": {
+   "fr": "Université de Pérouse",
+   "de": "Universität Perugia"
+  },
+  "note": "The university dates itself from Clement V's bull of 8 September 1308 rather than the first record of teaching (1276); Britannica's 1200 is a different reckoning."
+ },
+ {
+  "id": "university-ferrara-founded",
+  "qid": "Q955609",
+  "cid": "Q955609-founding",
+  "name": "University of Ferrara founded",
+  "year": 1391,
+  "date": "1391-03-04",
+  "kind": "founding",
+  "region": "Emilia",
+  "country": "Italy",
+  "realm": "Marquisate of Ferrara",
+  "place": {
+   "name": "Ferrara",
+   "qid": "Q13362",
+   "lat": 44.8353,
+   "lon": 11.6199
+  },
+  "people": [
+   "Q2551650",
+   "Q165561"
+  ],
+  "themes": [
+   "learning"
+  ],
+  "facts": [
+   "Its studium was inaugurated on St Luke's Day that autumn with courses in law, arts and theology.",
+   "Its first historian falsely pushed its origins back to the time of Emperor Frederick II.",
+   "It was founded by Marquis Alberto V d'Este, with a bull from Pope Boniface IX."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: University of Ferrara (revision 1388195633)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Ferrara?oldid=1388195633"
+   },
+   {
+    "title": "University of Ferrara: Our history",
+    "url": "https://www.unife.it/en/unife-world/history"
+   },
+   {
+    "title": "Luigi Pepe, Storia dell'Università di Ferrara (University of Ferrara)",
+    "url": "http://dm.unife.it/comunicare-matematica/filemat/pdf/Storiaunife.pdf"
+   }
+  ],
+  "names": {
+   "fr": "Université de Ferrare",
+   "de": "Universität Ferrara"
+  },
+  "note": "Fact about the backdating is from the Pepe history, not Wikipedia."
+ },
+ {
+  "id": "union-of-krewo",
+  "qid": "Q1121044",
+  "cid": "Q1121044-treaty",
+  "name": "Union of Krewo",
+  "year": 1385,
+  "date": "1385-08-14",
+  "kind": "treaty",
+  "region": "Lithuania",
+  "country": "Belarus",
+  "realm": "Grand Duchy of Lithuania",
+  "place": {
+   "name": "Kreva Castle",
+   "qid": "Q2786026",
+   "lat": 54.3125,
+   "lon": 26.2878
+  },
+  "people": [
+   "Q54049",
+   "Q53449"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "facts": [
+   "Poland's nobles had rejected a sister queen and her fiancé, unwilling to stay tied to Hungary.",
+   "New converts were later baptised en masse and handed woollen shirts.",
+   "Lithuania's pagan grand duke Jogaila promised to become a Catholic and convert his people in return for marrying the young Queen Jadwiga of Poland."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Union of Krewo (revision 1366594051)",
+    "url": "https://en.wikipedia.org/wiki/Union_of_Krewo?oldid=1366594051"
+   },
+   {
+    "title": "Britannica: Union of Krewo",
+    "url": "https://www.britannica.com/topic/Union-of-Krewo"
+   },
+   {
+    "title": "Polish History: Union of Krewo (Act of Kreva)",
+    "url": "https://polishhistory.pl/union-of-krewo-act-of-kreva/"
+   }
+  ],
+  "names": {
+   "fr": "union de Krewo",
+   "de": "Union von Krewo"
+  }
+ },
+ {
+  "id": "treaty-of-noteborg",
+  "qid": "Q853685",
+  "cid": "Q853685-treaty",
+  "name": "Treaty of Nöteborg",
+  "year": 1323,
+  "date": "1323-08-12",
+  "kind": "treaty",
+  "region": "Karelia",
+  "country": "Russia",
+  "realm": "Novgorod Republic",
+  "place": {
+   "name": "Oreshek Fortress",
+   "qid": "Q14690",
+   "lat": 59.9536,
+   "lon": 31.0367
+  },
+  "people": [
+   "Q314457",
+   "Q297295"
+  ],
+  "themes": [
+   "war",
+   "trade"
+  ],
+  "facts": [
+   "The Swedish king who made it was a boy of seven, represented by his lords.",
+   "The line was carefully drawn near Viborg but only vaguely in the empty north, and historians still argue where it ran.",
+   "It was the first border agreed between Sweden and Novgorod, cutting the Karelian Isthmus in half and leaving Finland with Sweden."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Nöteborg (revision 1381268479)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_N%C3%B6teborg?oldid=1381268479"
+   },
+   {
+    "title": "Britannica: History of Finland",
+    "url": "https://www.britannica.com/topic/history-of-Finland"
+   },
+   {
+    "title": "Britannica: Treaty of Nöteborg",
+    "url": "https://www.britannica.com/topic/Treaty-of-Noteborg"
+   }
+  ],
+  "names": {
+   "fr": "traité de Nöteborg",
+   "de": "Vertrag von Nöteborg"
+  }
+ },
+ {
+  "id": "kalmar-union",
+  "qid": "Q62623",
+  "name": "Kalmar Union",
+  "year": 1397,
+  "date": "1397-06-17",
+  "kind": "treaty",
+  "region": "Scandinavia",
+  "country": "Sweden",
+  "realm": "Kingdom of Sweden",
+  "place": {
+   "name": "Kalmar",
+   "qid": "Q26345",
+   "lat": 56.6634,
+   "lon": 16.3568
+  },
+  "people": [
+   "Q202266",
+   "Q161958"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "One aim was to block the German merchant towns of the Hanse from pushing north into the Baltic.",
+   "The boy crowned king was the great-nephew whom the queen had adopted as her heir, but she kept the real power until her death.",
+   "Margaret I joined Denmark, Norway and Sweden under one monarch, a union that lasted until Gustav Vasa took Sweden out of it."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kalmar Union (revision 1383761091)",
+    "url": "https://en.wikipedia.org/wiki/Kalmar_Union?oldid=1383761091"
+   },
+   {
+    "title": "Britannica: Denmark - Margaret I and the Kalmar Union",
+    "url": "https://www.britannica.com/place/Denmark/Margaret-I-and-the-Kalmar-Union"
+   },
+   {
+    "title": "Britannica: Kalmar Union",
+    "url": "https://www.britannica.com/place/Kalmar-Union"
+   }
+  ],
+  "names": {
+   "fr": "Union de Kalmar",
+   "de": "Kalmarer Union"
+  },
+  "note": "Dated by Erik's joint coronation at Kalmar on Trinity Sunday, 17 June 1397 (Britannica); the union document itself may never have been ratified.",
+  "check": {
+   "prop": "P571"
+  }
+ },
+ {
+  "id": "peace-of-stralsund",
+  "qid": "Q524952",
+  "cid": "Q524952-treaty",
+  "name": "Peace of Stralsund",
+  "year": 1370,
+  "date": "1370-05-24",
+  "kind": "treaty",
+  "region": "Baltic",
+  "country": "Germany",
+  "realm": "Hanseatic League",
+  "place": {
+   "name": "Stralsund",
+   "qid": "Q4065",
+   "lat": 54.3091,
+   "lon": 13.0818
+  },
+  "people": [
+   "Q216630"
+  ],
+  "themes": [
+   "trade",
+   "war"
+  ],
+  "facts": [
+   "The war began when the Danish king seized the rich Hanseatic town of Visby on Gotland.",
+   "The towns won a monopoly of the Baltic fish trade and even a veto over candidates for the Danish throne.",
+   "It ended the Hanseatic League's war with Valdemar IV of Denmark and marked the peak of the League's power."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Stralsund (1370) (revision 1368355113)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Stralsund_(1370)?oldid=1368355113"
+   },
+   {
+    "title": "Britannica: Treaty of Stralsund",
+    "url": "https://www.britannica.com/topic/Treaty-of-Stralsund"
+   },
+   {
+    "title": "Britannica: Hanseatic League - The League at its outset",
+    "url": "https://www.britannica.com/topic/Hanseatic-League/The-League-at-its-outset"
+   }
+  ],
+  "names": {
+   "fr": "traité de Stralsund",
+   "de": "Friede von Stralsund"
+  }
+ },
+ {
+  "id": "heidelberg-university-founded",
+  "qid": "Q151510",
+  "cid": "Q151510-founding",
+  "name": "Heidelberg University founded",
+  "year": 1386,
+  "date": "1386-10-18",
+  "kind": "founding",
+  "region": "Holy Roman Empire",
+  "country": "Germany",
+  "realm": "Electoral Palatinate",
+  "place": {
+   "name": "Heidelberg",
+   "qid": "Q2966",
+   "lat": 49.4122,
+   "lon": 8.71
+  },
+  "people": [
+   "Q63749",
+   "Q704472",
+   "Q171626"
+  ],
+  "themes": [
+   "learning"
+  ],
+  "facts": [
+   "Its first rector was a Dutch scholar who came from Paris, and its seal motto said the book of learning is 'always open'.",
+   "A High Mass in the Church of the Holy Spirit established it, and the first lecture was given the next day.",
+   "Founded by Count Palatine Rupert I with Pope Urban VI's leave, it is the oldest university in modern Germany."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Heidelberg University (revision 1380695320)",
+    "url": "https://en.wikipedia.org/wiki/Heidelberg_University?oldid=1380695320"
+   },
+   {
+    "title": "Heidelberg University: History",
+    "url": "https://www.uni-heidelberg.de/en/university/history"
+   },
+   {
+    "title": "Britannica: University of Heidelberg",
+    "url": "https://www.britannica.com/topic/University-of-Heidelberg"
+   }
+  ],
+  "names": {
+   "fr": "Université de Heidelberg",
+   "de": "Ruprecht-Karls-Universität Heidelberg"
+  },
+  "note": "Papal permission 23 October 1385, founding decision 26 June 1386, opening Mass 18 October 1386 (date used)."
+ },
+ {
+  "id": "divine-comedy-completed",
+  "qid": "Q40185",
+  "cid": "Q40185-culture",
+  "name": "Dante completes the Divine Comedy",
+  "year": 1320,
+  "circa": true,
+  "slack": 1,
+  "kind": "culture",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Lordship of Ravenna",
+  "place": {
+   "name": "Ravenna",
+   "qid": "Q13364",
+   "lat": 44.4175,
+   "lon": 12.2011
+  },
+  "people": [
+   "Q1067"
+  ],
+  "themes": [
+   "art"
+  ],
+  "facts": [
+   "Its tercets follow a chain rhyme, and threes run all through the poem's structure.",
+   "The author called it simply a 'Comedy'; the word 'Divine' was added two centuries later.",
+   "Written in exile from Florence, the poem takes its author through Hell, Purgatory and Heaven, guided by Virgil and then Beatrice."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Divine Comedy (revision 1384221097)",
+    "url": "https://en.wikipedia.org/wiki/Divine_Comedy?oldid=1384221097"
+   },
+   {
+    "title": "Britannica: Dante - The Divine Comedy",
+    "url": "https://www.britannica.com/biography/Dante-Alighieri/The-Divine-Comedy"
+   },
+   {
+    "title": "Britannica: The Divine Comedy",
+    "url": "https://www.britannica.com/topic/The-Divine-Comedy"
+   }
+  ],
+  "names": {
+   "fr": "La Divine Comédie",
+   "de": "Göttliche Komödie"
+  },
+  "note": "Wikipedia: begun c. 1308, completed c. 1321; Britannica: finished just before Dante's death in Ravenna in 1321, exact dates uncertain. Year 1320 with slack 1 keeps it apart from his death (people-a).",
+  "check": {
+   "skip": "Wikidata dates the work, not its completion"
+  }
+ },
+ {
+  "id": "petrarch-crowned-laureate",
+  "qid": "Q1401",
+  "name": "Petrarch crowned poet laureate in Rome",
+  "year": 1341,
+  "date": "1341-04-08",
+  "kind": "culture",
+  "region": "Papal States",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Capitoline Hill, Rome",
+   "qid": "Q34925",
+   "lat": 41.8933,
+   "lon": 12.4831
+  },
+  "people": [
+   "Q1401"
+  ],
+  "themes": [
+   "art",
+   "learning"
+  ],
+  "facts": [
+   "He had been offered the honour by both Paris and Rome, and chose Rome.",
+   "He laid his laurel wreath afterwards on the tomb of Saint Peter.",
+   "His Latin epic Africa, about Scipio Africanus, had made the poet of Laura a European celebrity before this ceremony on the Capitoline Hill."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Petrarch (revision 1386833637)",
+    "url": "https://en.wikipedia.org/wiki/Petrarch?oldid=1386833637"
+   },
+   {
+    "title": "Britannica: Petrarch - Moral and literary evolution (1340-46)",
+    "url": "https://www.britannica.com/biography/Petrarch/Moral-and-literary-evolution-1340-46"
+   },
+   {
+    "title": "World History Encyclopedia: Petrarch",
+    "url": "https://www.worldhistory.org/Petrarch/"
+   }
+  ],
+  "group": "Q1401",
+  "check": {
+   "skip": "the qid is the poet; Wikidata has no item for the laureation"
+  },
+  "note": "Facts on Paris's offer and the wreath at St Peter's are from Britannica and World History Encyclopedia.",
+  "names": {
+   "fr": "Pétrarque",
+   "de": "Francesco Petrarca"
+  }
+ },
+ {
+  "id": "charles-bridge-begun",
+  "qid": "Q204871",
+  "name": "Charles IV lays the first stone of Prague's stone bridge",
+  "year": 1357,
+  "date": "1357-07-09",
+  "kind": "building",
+  "region": "Bohemia",
+  "country": "Czech Republic",
+  "realm": "Kingdom of Bohemia",
+  "place": {
+   "name": "Prague",
+   "qid": "Q1085",
+   "lat": 50.0865,
+   "lon": 14.4114
+  },
+  "people": [
+   "Q155669"
+  ],
+  "themes": [
+   "architecture",
+   "monarchy"
+  ],
+  "facts": [
+   "Legend says the hour was chosen by numerology, so that the date and time read as a palindrome of odd numbers.",
+   "It replaced an older bridge wrecked by a flood, and for centuries was the only way across the river Vltava.",
+   "It was simply called the Stone Bridge until it was renamed after the king and emperor who began it."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles Bridge (revision 1387182938)",
+    "url": "https://en.wikipedia.org/wiki/Charles_Bridge?oldid=1387182938"
+   },
+   {
+    "title": "Prague City Tourism: Charles Bridge",
+    "url": "https://prague.eu/en/objevujte/charles-bridge-karluv-most/"
+   },
+   {
+    "title": "Britannica: Charles Bridge",
+    "url": "https://www.britannica.com/place/Charles-Bridge"
+   }
+  ],
+  "note": "9 July 1357 at 5:31 is the traditional date (prague.eu; Wikipedia calls it legend); Britannica gives only the year.",
+  "names": {
+   "fr": "pont Charles",
+   "de": "Karlsbrücke"
+  }
+ },
+ {
+  "id": "scrovegni-chapel-consecrated",
+  "qid": "Q963954",
+  "name": "Giotto's Scrovegni Chapel consecrated",
+  "year": 1305,
+  "date": "1305-03-25",
+  "kind": "building",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Commune of Padua",
+  "place": {
+   "name": "Padua",
+   "qid": "Q617",
+   "lat": 45.4064,
+   "lon": 11.8778
+  },
+  "people": [
+   "Q7814",
+   "Q5379610"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "facts": [
+   "It was built beside its patron's palace, on the site of the town's Roman arena.",
+   "Its vault is a blue sky scattered with stars, and a Last Judgment fills the entrance wall.",
+   "A banker paid for the chapel, and Giotto's fresco cycle inside began a revolution in painting."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Scrovegni Chapel (revision 1368418246)",
+    "url": "https://en.wikipedia.org/wiki/Scrovegni_Chapel?oldid=1368418246"
+   },
+   {
+    "title": "Britannica: Arena Chapel",
+    "url": "https://www.britannica.com/topic/Arena-Chapel"
+   },
+   {
+    "title": "Cappella degli Scrovegni: The Scrovegni Chapel",
+    "url": "https://cappelladegliscrovegni.it/index.php/en/la-cappella-di-giotto"
+   }
+  ],
+  "note": "Dedicated on the feast of the Annunciation 1303, consecrated 25 March 1305 (Britannica); frescoes c. 1303-05.",
+  "names": {
+   "de": "Cappella degli Scrovegni",
+   "fr": "chapelle des Scrovegni"
+  }
+ },
+ {
+  "id": "maesta-installed",
+  "qid": "Q667202",
+  "name": "Duccio's Maestà carried into Siena Cathedral",
+  "year": 1311,
+  "date": "1311-06-09",
+  "kind": "culture",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Siena",
+  "place": {
+   "name": "Siena Cathedral",
+   "qid": "Q282554",
+   "lat": 43.3176,
+   "lon": 11.3289
+  },
+  "people": [
+   "Q15792"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "facts": [
+   "Its inscription asks the Mother of God to grant peace to the city and life to the painter.",
+   "It was painted on both sides, the back with dozens of small scenes from the lives of Christ and the Virgin.",
+   "The city closed its workshops and its citizens walked with candles as the great altarpiece was carried from the painter's studio."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Maestà (Duccio) (revision 1387408799)",
+    "url": "https://en.wikipedia.org/wiki/Maest%C3%A0_(Duccio)?oldid=1387408799"
+   },
+   {
+    "title": "The National Gallery: Maestà predella panels (Gordon catalogue, 2011)",
+    "url": "https://www.nationalgallery.org.uk/paintings/catalogues/gordon-2011/maesta-predella-panels"
+   },
+   {
+    "title": "Britannica: Duccio - Later commissions",
+    "url": "https://www.britannica.com/biography/Duccio/Later-commissions"
+   }
+  ],
+  "check": {
+   "skip": "Wikidata dates the commission, not the installation"
+  },
+  "names": {
+   "de": "Maestà",
+   "fr": "La Maestà"
+  }
+ },
+ {
+  "id": "black-death-messina",
+  "qid": "Q91702918",
+  "name": "The Black Death lands at Messina",
+  "year": 1347,
+  "date": "1347-10",
+  "kind": "disaster",
+  "region": "Sicily",
+  "country": "Italy",
+  "realm": "Kingdom of Sicily",
+  "place": {
+   "name": "Messina",
+   "qid": "Q13666",
+   "lat": 38.1936,
+   "lon": 15.5542
+  },
+  "people": [],
+  "themes": [
+   "disaster"
+  ],
+  "facts": [
+   "Within months it had reached Genoa, Pisa and Venice.",
+   "The townspeople drove the sailors out, but too late; refugees fled to Catania, which locked its gates to them.",
+   "Genoese ships from the Crimea brought the plague to Sicily, its first landfall in Catholic western Europe."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Black Death in Italy (revision 1384704841)",
+    "url": "https://en.wikipedia.org/wiki/Black_Death_in_Italy?oldid=1384704841"
+   },
+   {
+    "title": "Britannica: Italy - Famine, war, and plague (1340-80)",
+    "url": "https://www.britannica.com/place/Italy/Famine-war-and-plague-1340-80"
+   },
+   {
+    "title": "World History Encyclopedia: Black Death",
+    "url": "https://www.worldhistory.org/Black_Death/"
+   }
+  ],
+  "check": {
+   "skip": "Wikidata item has no point-in-time date for the Messina landing"
+  }
+ },
+ {
+  "id": "decameron",
+  "qid": "Q16438",
+  "name": "Boccaccio writes the Decameron",
+  "year": 1351,
+  "circa": true,
+  "slack": 2,
+  "kind": "culture",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "people": [
+   "Q1402"
+  ],
+  "themes": [
+   "art"
+  ],
+  "facts": [
+   "It was later nicknamed the 'Human Comedy', and its author was the one who first called Dante's poem 'Divine'.",
+   "Its frank anti-clerical tales put it among the books burned in Savonarola's Bonfire of the Vanities.",
+   "Ten young Florentines flee the plague to a villa near Fiesole and tell a hundred stories over ten days."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: The Decameron (revision 1384319072)",
+    "url": "https://en.wikipedia.org/wiki/The_Decameron?oldid=1384319072"
+   },
+   {
+    "title": "Britannica: Decameron",
+    "url": "https://www.britannica.com/topic/Decameron"
+   }
+  ],
+  "note": "Britannica: probably composed 1349-53 (some pages say 1348-53). Year set to the middle of that span with slack 2.",
+  "check": {
+   "skip": "written over several years; Wikidata publication date not meaningful"
+  },
+  "names": {
+   "de": "Decamerone",
+   "fr": "Décaméron"
+  }
+ },
+ {
+  "id": "vox-in-excelso",
+  "qid": "Q2064085",
+  "cid": "Q2064085-culture",
+  "name": "Clement V dissolves the Knights Templar",
+  "year": 1312,
+  "date": "1312-03-22",
+  "kind": "religion",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of Arles",
+  "place": {
+   "name": "Vienne",
+   "qid": "Q26849",
+   "lat": 45.5242,
+   "lon": 4.8781
+  },
+  "people": [
+   "Q131463",
+   "Q130969"
+  ],
+  "themes": [
+   "church"
+  ],
+  "check": {
+   "prop": "P577"
+  },
+  "facts": [
+   "The order was ended by an act of papal authority, not by a verdict, after confessions extracted under torture.",
+   "It came after five years of arrests and trials pushed by the King of France.",
+   "The bull, named from its opening words 'a voice on high', was issued while a church council sat at Vienne."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Vox in excelso (revision 1366406001)",
+    "url": "https://en.wikipedia.org/wiki/Vox_in_excelso?oldid=1366406001"
+   },
+   {
+    "title": "Britannica: Templar",
+    "url": "https://www.britannica.com/topic/Templars"
+   },
+   {
+    "title": "Papal Encyclicals Online: Council of Vienne 1311-1312",
+    "url": "https://www.papalencyclicals.net/councils/ecum15.htm"
+   }
+  ],
+  "note": "Britannica and Wikipedia give 22 March 1312; the council approved it on 3 April. Vienne then lay in the Empire's Kingdom of Arles.",
+  "names": {
+   "fr": "Vox nituit excelso",
+   "de": "Vox in excelso"
+  }
+ },
+ {
+  "id": "treaty-of-berwick-1357",
+  "qid": "Q3536756",
+  "cid": "Q3536756-treaty",
+  "name": "Treaty of Berwick frees David II",
+  "year": 1357,
+  "date": "1357-10-03",
+  "kind": "treaty",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Berwick-upon-Tweed",
+   "qid": "Q504678",
+   "lat": 55.7704,
+   "lon": -2.0054
+  },
+  "people": [
+   "Q239486",
+   "Q129247"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "facts": [
+   "Only the first instalments of the huge ransom were ever paid, and taxes in Scotland rose to meet them.",
+   "Unable to pay, the Scottish king offered to make the King of England or one of his sons his heir; his parliament refused.",
+   "The son of Robert the Bruce was released after more than a decade in English hands, ending the Second War of Scottish Independence."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Berwick (1357) (revision 1372205202)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Berwick_(1357)?oldid=1372205202"
+   },
+   {
+    "title": "Britannica: David II",
+    "url": "https://www.britannica.com/biography/David-II"
+   },
+   {
+    "title": "Britannica: Scotland - The Wars of Independence",
+    "url": "https://www.britannica.com/place/Scotland/The-Wars-of-Independence"
+   }
+  ],
+  "note": "Britannica: ransom payable in nine annual instalments; Wikipedia says ten.",
+  "names": {
+   "fr": "traité de Berwick",
+   "de": "Vertrag von Berwick (1357)"
+  }
+ },
+ {
+  "id": "congress-of-visegrad-1335",
+  "qid": "Q1415418",
+  "cid": "Q1415418-other",
+  "name": "Three kings meet at Visegrád",
+  "year": 1335,
+  "date": "1335-11",
+  "kind": "council",
+  "region": "Hungary",
+  "country": "Hungary",
+  "realm": "Kingdom of Hungary",
+  "place": {
+   "name": "Visegrád",
+   "qid": "Q548097",
+   "lat": 47.7856,
+   "lon": 18.9706
+  },
+  "people": [
+   "Q155167",
+   "Q213061",
+   "Q53457"
+  ],
+  "themes": [
+   "monarchy",
+   "trade"
+  ],
+  "facts": [
+   "Guests went home with chessboards, belts and saddles, and thousands of loaves were handed out.",
+   "The kings agreed new trade routes to bypass Vienna, whose staple right forced merchants to sell there first.",
+   "The kings of Bohemia, Hungary and Poland met to settle claims and ally against the Habsburgs, a meeting recalled by the modern Visegrád Group."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Congress of Visegrád (1335) (revision 1385017433)",
+    "url": "https://en.wikipedia.org/wiki/Congress_of_Visegr%C3%A1d_(1335)?oldid=1385017433"
+   },
+   {
+    "title": "Visegrad Group: György Rácz, The Congress of Visegrád in 1335",
+    "url": "https://www.visegradgroup.eu/congress-of-visegrad/gyorgy-racz-the-congress"
+   },
+   {
+    "title": "Visegrad Group: 19 November 1335 (charter)",
+    "url": "https://www.visegradgroup.eu/visegrad-1335/19-november-1335"
+   }
+  ],
+  "note": "The kings gathered around All Saints' Day; the alliance was sealed on 19 November and charters date to late November 1335.",
+  "names": {
+   "de": "Hoftag von Visegrád (1335)"
+  }
+ },
+ {
+  "id": "friuli-earthquake-1348",
+  "qid": "Q685849",
+  "cid": "Q685849-disaster",
+  "name": "Earthquake strikes Friuli and Carinthia",
+  "year": 1348,
+  "date": "1348-01-25",
+  "kind": "disaster",
+  "region": "Friuli",
+  "country": "Italy",
+  "realm": "Patriarchate of Aquileia",
+  "place": {
+   "name": "near Gemona and Venzone, Friuli",
+   "qid": "Q2790",
+   "lat": 46.254,
+   "lon": 12.883
+  },
+  "people": [],
+  "themes": [
+   "disaster"
+  ],
+  "facts": [
+   "Later accounts often mixed it up with the plague, which arrived in the same weeks.",
+   "Across the Alps a mountainside collapsed, damming the river Gail until the flood broke and swamped the town of Villach.",
+   "Houses and part of the patriarch's palace fell in Udine, and the shock was felt as far as Rome."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: 1348 Eastern Alps earthquake (revision 1387481512)",
+    "url": "https://en.wikipedia.org/wiki/1348_Eastern_Alps_earthquake?oldid=1387481512"
+   },
+   {
+    "title": "RHISE (INGV): Hammerl, The earthquake of January 25th, 1348",
+    "url": "https://emidius.mi.ingv.it/RHISE/ii_20ham/ii_20ham.html"
+   },
+   {
+    "title": "CEDIT catalogue, Natural Hazards and Earth System Sciences 14 (2014): Earthquake-induced ground failures in Italy",
+    "url": "https://nhess.copernicus.org/articles/14/799/2014/nhess-14-799-2014.pdf"
+   }
+  ],
+  "note": "Epicentre in Carnia/Friuli (Hammerl), not Villach as older studies held; coordinates from the CEDIT catalogue, place qid is Udine.",
+  "names": {
+   "de": "Erdbeben im Friaul 1348"
+  }
+ },
+ {
+  "id": "treaty-of-zadar",
+  "qid": "Q2345536",
+  "cid": "Q2345536-treaty",
+  "name": "Treaty of Zadar",
+  "year": 1358,
+  "date": "1358-02-18",
+  "kind": "treaty",
+  "region": "Dalmatia",
+  "country": "Croatia",
+  "realm": "Kingdom of Croatia",
+  "place": {
+   "name": "Monastery of St Francis, Zadar",
+   "qid": "Q3370",
+   "lat": 44.1194,
+   "lon": 15.2314
+  },
+  "people": [
+   "Q53998"
+  ],
+  "themes": [
+   "war",
+   "trade"
+  ],
+  "facts": [
+   "The doge had to drop his title of Duke of Dalmatia and Croatia.",
+   "It was signed in a Franciscan cloister, and marked the rise of Ragusa as an independent republic.",
+   "Venice gave up its Dalmatian towns to Louis I of Hungary after his armies besieged its mainland strongholds."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Zadar (revision 1381669850)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Zadar?oldid=1381669850"
+   },
+   {
+    "title": "Hrvatska enciklopedija: Zadarski mir",
+    "url": "https://enciklopedija.hr/clanak/zadarski-mir"
+   },
+   {
+    "title": "Britannica: Louis I (king of Hungary)",
+    "url": "https://www.britannica.com/biography/Louis-I-king-of-Hungary"
+   }
+  ],
+  "note": "Fact on the doge's title from Hrvatska enciklopedija.",
+  "names": {
+   "fr": "traité de Zadar",
+   "de": "Friede von Zadar"
+  }
+ },
+ {
+  "id": "magdalene-flood",
+  "qid": "Q1883854",
+  "cid": "Q1883854-disaster",
+  "name": "St Mary Magdalene's flood",
+  "year": 1342,
+  "date": "1342-07-22",
+  "kind": "disaster",
+  "region": "Holy Roman Empire",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Würzburg",
+   "qid": "Q2999",
+   "lat": 49.7944,
+   "lon": 9.9294
+  },
+  "people": [],
+  "themes": [
+   "disaster"
+  ],
+  "facts": [
+   "Days of rain after a long hot, dry spell ran straight off the baked ground, washing away fertile soil along with houses, mills and bridges.",
+   "Würzburg's famous stone bridge over the Main was swept away, and Cologne, Frankfurt, Regensburg and Vienna were badly damaged.",
+   "Named for the saint's feast day, it is still the largest flood on record in central Europe."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: St. Mary Magdalene's flood (revision 1311438553)",
+    "url": "https://en.wikipedia.org/wiki/St._Mary_Magdalene%27s_flood?oldid=1311438553"
+   },
+   {
+    "title": "Nature: Cascading continental-scale floods across Europe in 1342–1343",
+    "url": "https://www.nature.com/articles/s41586-026-10888-8"
+   },
+   {
+    "title": "Smithsonian Magazine: Centuries Ago, Europeans Were Plagued by Constant Flooding",
+    "url": "https://www.smithsonianmag.com/smart-news/centuries-ago-europeans-plagued-constant-flooding-16-major-events-killed-thousands-over-course-three-years-180989378/"
+   }
+  ],
+  "note": "Centred on the feast of 22 July; affected rivers across central Europe. Placed at Würzburg, whose bridge the article says was destroyed.",
+  "names": {
+   "fr": "inondations de la Sainte-Madeleine",
+   "de": "Magdalenenhochwasser"
+  }
+ },
+ {
+  "id": "count-lucanor",
+  "qid": "Q1324033",
+  "cid": "Q1324033-culture",
+  "name": "Don Juan Manuel finishes Count Lucanor",
+  "year": 1335,
+  "circa": true,
+  "slack": 3,
+  "kind": "culture",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Peñafiel",
+   "qid": "Q667682",
+   "lat": 41.5958,
+   "lon": -4.1131
+  },
+  "people": [
+   "Q373007"
+  ],
+  "themes": [
+   "art"
+  ],
+  "facts": [
+   "One of its tales is the story later made famous by Hans Christian Andersen as The Emperor's New Clothes.",
+   "Another has the bones of Shakespeare's The Taming of the Shrew.",
+   "A young count asks his wise counsellor Patronio for advice, and each answer is a story, in one of the first prose works in Castilian."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Tales of Count Lucanor (revision 1363586012)",
+    "url": "https://en.wikipedia.org/wiki/Tales_of_Count_Lucanor?oldid=1363586012"
+   },
+   {
+    "title": "Britannica: Count Lucanor, or The Fifty Pleasant Stories of Patronio",
+    "url": "https://www.britannica.com/topic/Count-Lucanor-or-The-Fifty-Pleasant-Stories-of-Patronio"
+   }
+  ],
+  "note": "Wikipedia gives 1335; Britannica 1328-35, so slack 3. Place is a guess: Juan Manuel's seat at Peñafiel (not in the article).",
+  "names": {
+   "fr": "Le Comte Lucanor",
+   "de": "El Conde Lucanor"
+  }
+ },
+ {
+  "id": "treaty-of-guerande-1365",
+  "qid": "Q2551619",
+  "cid": "Q2551619-treaty",
+  "name": "First Treaty of Guérande",
+  "year": 1365,
+  "date": "1365-04-12",
+  "kind": "treaty",
+  "region": "Brittany",
+  "country": "France",
+  "realm": "Duchy of Brittany",
+  "place": {
+   "name": "Guérande",
+   "qid": "Q501971",
+   "lat": 47.3283,
+   "lon": -2.4292
+  },
+  "people": [
+   "Q449008",
+   "Q257621",
+   "Q167782"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "The rival claimant's husband had been killed in the battle that decided the war the year before.",
+   "Though the English-backed side had won on the field, the settlement was seen as a diplomatic win for the King of France.",
+   "Joan of Penthièvre gave up her claim, ending the war over who should be Duke of Brittany."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Guérande (1365) (revision 1365260158)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Gu%C3%A9rande_(1365)?oldid=1365260158"
+   },
+   {
+    "title": "Britannica: War of the Breton Succession",
+    "url": "https://www.britannica.com/event/War-of-the-Breton-Succession"
+   },
+   {
+    "title": "Britannica: Treaty of Guérande",
+    "url": "https://www.britannica.com/topic/Treaty-of-Guerande"
+   }
+  ],
+  "note": "A BnF catalogue entry gives 12 April 1364; Britannica and Wikipedia give 1365.",
+  "names": {
+   "fr": "traité de Guérande"
+  }
+ },
+ {
+  "id": "treaty-of-paris-1303",
+  "qid": "Q1964075",
+  "cid": "Q1964075-treaty",
+  "name": "Treaty of Paris ends the Gascon War",
+  "year": 1303,
+  "date": "1303-05-20",
+  "kind": "treaty",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3508
+  },
+  "people": [
+   "Q57798",
+   "Q130969"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "facts": [
+   "The war had begun when the French king declared the English king's duchy in the south-west forfeit.",
+   "It largely put things back as they were, and kept the two realms at peace for two decades.",
+   "The peace was tied to the marriage of Philip IV's daughter Isabella to the son of Edward I."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Paris (1303) (revision 1345876609)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1303)?oldid=1345876609"
+   },
+   {
+    "title": "Britannica: What was the outcome of the war between Philip IV of France and England from 1294 to 1303?",
+    "url": "https://www.britannica.com/biography/What-was-the-outcome-of-the-war-between-Philip-IV-of-France-and-England-from-1294-to-1303"
+   }
+  ],
+  "note": "Britannica gives the year and the marriage term but does not name the treaty.",
+  "names": {
+   "fr": "traité de Paris de 1303",
+   "de": "Vertrag von Paris"
+  }
+ },
+ {
+  "id": "truce-of-calais",
+  "qid": "Q3998224",
+  "cid": "Q3998224-treaty",
+  "name": "Truce of Calais",
+  "year": 1347,
+  "date": "1347-09-28",
+  "kind": "treaty",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Calais",
+   "qid": "Q6454",
+   "lat": 50.9481,
+   "lon": 1.8564
+  },
+  "people": [
+   "Q129247",
+   "Q170586"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Two cardinals sent by the pope shuttled between the armies to arrange it.",
+   "It came after the English starved out a strongly fortified port surrounded by marshes.",
+   "The Black Death kept it renewed year after year, pausing the war between Edward III and Philip VI."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Truce of Calais (revision 1342493530)",
+    "url": "https://en.wikipedia.org/wiki/Truce_of_Calais?oldid=1342493530"
+   },
+   {
+    "title": "Britannica: Hundred Years' War",
+    "url": "https://www.britannica.com/event/Hundred-Years-War"
+   }
+  ],
+  "note": "Britannica gives September 1347 only; the day is from Wikipedia.",
+  "names": {
+   "fr": "trêve de Calais"
+  }
+ },
+ {
+  "id": "order-of-montesa-founded",
+  "qid": "Q631357",
+  "cid": "Q631357-founding",
+  "name": "Order of Montesa founded",
+  "year": 1317,
+  "date": "1317-06-10",
+  "kind": "founding",
+  "region": "Valencia",
+  "country": "Spain",
+  "realm": "Crown of Aragon",
+  "place": {
+   "name": "Montesa",
+   "qid": "Q979051",
+   "lat": 38.95,
+   "lon": -0.6531
+  },
+  "people": [
+   "Q312735",
+   "Q165568"
+  ],
+  "themes": [
+   "church",
+   "war"
+  ],
+  "facts": [
+   "Its first knights were drawn from the older Castilian Order of Calatrava.",
+   "It was charged with guarding the frontier of Valencia against the Moors and pirates.",
+   "James II of Aragon won the pope's leave to give the suppressed Templars' lands to this new order, named after its castle."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Order of Montesa (revision 1338701606)",
+    "url": "https://en.wikipedia.org/wiki/Order_of_Montesa?oldid=1338701606"
+   },
+   {
+    "title": "Britannica: Knight (Order of Montesa, 1317)",
+    "url": "https://www.britannica.com/topic/knight-cavalryman"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Military Order of Montesa",
+    "url": "https://www.newadvent.org/cathen/10534a.htm"
+   }
+  ],
+  "note": "Pope John XXII approved it on 10 June 1317; the Catholic Encyclopedia's Benedictine article says 1316.",
+  "names": {
+   "fr": "ordre de Montesa",
+   "de": "Orden von Montesa"
+  }
+ }
+]

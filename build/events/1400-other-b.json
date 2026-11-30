@@ -1,0 +1,2077 @@
+[
+  {
+    "id": "st-andrews-university-founded",
+    "qid": "Q216273",
+    "cid": "Q216273-founding",
+    "name": "The University of St Andrews receives its papal bulls",
+    "year": 1413,
+    "date": "1413-08-28",
+    "kind": "founding",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "St Andrews",
+      "qid": "Q207736",
+      "lat": 56.3389,
+      "lon": -2.7989
+    },
+    "people": [
+      "Q310371",
+      "Q12250157"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "Its first teachers were Augustinian clergy driven out of Paris by the papal schism and out of the English universities by war.",
+      "Bishop Henry Wardlaw gave the society of masters a charter, then asked a pope at Avignon to raise it to a university.",
+      "Scotland's oldest university, it is the third-oldest in the English-speaking world after Oxford and Cambridge."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of St Andrews (revision 1386076823)",
+        "url": "https://en.wikipedia.org/wiki/University_of_St_Andrews?oldid=1386076823"
+      },
+      {
+        "title": "University of St Andrews: A brief history of the University",
+        "url": "https://www.st-andrews.ac.uk/about/history/brief/"
+      }
+    ],
+    "names": {
+      "fr": "Université de St Andrews",
+      "de": "University of St Andrews"
+    },
+    "note": "Teaching began in 1410 and Wardlaw's charter is dated 1411/12; the six bulls of Benedict XIII (28 August 1413) made it a university. Place corrected from Fife to the town."
+  },
+  {
+    "id": "uppsala-university-founded",
+    "qid": "Q185246",
+    "cid": "Q185246-founding",
+    "name": "Founding of Uppsala University",
+    "year": 1477,
+    "date": "1477",
+    "kind": "founding",
+    "region": "Sweden",
+    "country": "Sweden",
+    "realm": "Kingdom of Sweden",
+    "place": {
+      "name": "Uppsala",
+      "qid": "Q25286",
+      "lat": 59.8575,
+      "lon": 17.6289
+    },
+    "people": [
+      "Q163514",
+      "Q368077"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "The pope's bull gave it the same freedoms and privileges as the University of Bologna.",
+      "The archbishop of Uppsala was named its chancellor, charged with guarding the rights of its members.",
+      "It is the oldest university in Sweden and in all the Nordic countries."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Uppsala University (revision 1388410888)",
+        "url": "https://en.wikipedia.org/wiki/Uppsala_University?oldid=1388410888"
+      },
+      {
+        "title": "Uppsala University: The history of Uppsala University - a brief summary",
+        "url": "https://uu.se/en/about-uu/history/summary/"
+      }
+    ],
+    "names": {
+      "fr": "université d’Uppsala",
+      "de": "Universität Uppsala"
+    },
+    "note": "Sixtus IV's bull is dated 27 February 1477; teaching began on 7 October 1477. Realm corrected from Sweden (Kalmar Union era)."
+  },
+  {
+    "id": "tubingen-university-founded",
+    "qid": "Q153978",
+    "cid": "Q153978-founding",
+    "name": "Count Eberhard founds the University of Tübingen",
+    "year": 1477,
+    "date": "1477",
+    "kind": "founding",
+    "region": "Württemberg",
+    "country": "Germany",
+    "realm": "County of Württemberg",
+    "place": {
+      "name": "Tübingen",
+      "qid": "Q3806",
+      "lat": 48.525,
+      "lon": 9.0589
+    },
+    "people": [
+      "Q62168"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "When plague struck the town a few years later, its staff and students fled from one town to the next before returning.",
+      "Its founder had been won over by the revival of learning on his travels in Italy, and later became the first Duke of Württemberg.",
+      "It was founded by Count Eberhard the Bearded, whose name the university still carries."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of Tübingen (revision 1388165863)",
+        "url": "https://en.wikipedia.org/wiki/University_of_T%C3%BCbingen?oldid=1388165863"
+      },
+      {
+        "title": "University of Tübingen: History of the university",
+        "url": "https://uni-tuebingen.de/en/university/profile/history-of-the-university/"
+      },
+      {
+        "title": "Britannica: University of Tübingen",
+        "url": "https://www.britannica.com/topic/University-of-Tubingen"
+      }
+    ],
+    "names": {
+      "fr": "Université Eberhard-Karl de Tübingen",
+      "de": "Eberhard Karls Universität Tübingen"
+    }
+  },
+  {
+    "id": "copenhagen-university-founded",
+    "qid": "Q186285",
+    "cid": "Q186285-founding",
+    "name": "Inauguration of the University of Copenhagen",
+    "year": 1479,
+    "date": "1479-06-01",
+    "kind": "founding",
+    "region": "Denmark",
+    "country": "Denmark",
+    "realm": "Kingdom of Denmark",
+    "place": {
+      "name": "Copenhagen",
+      "qid": "Q1748",
+      "lat": 55.6797,
+      "lon": 12.5725
+    },
+    "people": [
+      "Q153940",
+      "Q163514",
+      "Q61873"
+    ],
+    "themes": [
+      "learning",
+      "monarchy"
+    ],
+    "facts": [
+      "The pope's permission followed a visit to Rome by the Danish queen, Dorothea of Brandenburg.",
+      "The king's decree made it an autonomous body, not subject to the usual laws governing the Danish people.",
+      "Founded by Christian I, it is the oldest university in Denmark."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of Copenhagen (revision 1379043157)",
+        "url": "https://en.wikipedia.org/wiki/University_of_Copenhagen?oldid=1379043157"
+      },
+      {
+        "title": "University of Copenhagen: History of the University",
+        "url": "https://about.ku.dk/profile-history/history/history/"
+      }
+    ],
+    "names": {
+      "fr": "Université de Copenhague",
+      "de": "Universität Kopenhagen"
+    },
+    "note": "Papal bull 19 June 1475, royal decree 4 October 1478, inauguration 1 June 1479 (used)."
+  },
+  {
+    "id": "alhambra-decree",
+    "qid": "Q1061030",
+    "cid": "Q1061030-other",
+    "name": "The Alhambra Decree",
+    "year": 1492,
+    "date": "1492-03-31",
+    "kind": "law",
+    "region": "Spain",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Alhambra, Granada",
+      "qid": "Q47476",
+      "lat": 37.1763,
+      "lon": -3.5882
+    },
+    "people": [
+      "Q45859",
+      "Q12860"
+    ],
+    "themes": [
+      "law",
+      "church",
+      "society"
+    ],
+    "facts": [
+      "Its stated aim was to stop Jews from influencing the many converts whose families had been baptised after earlier waves of pogroms.",
+      "Many who left went to Portugal, only to face a forced conversion there a few years later.",
+      "Ferdinand and Isabella gave practising Jews four months to convert or leave their kingdoms."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alhambra Decree (revision 1384026751)",
+        "url": "https://en.wikipedia.org/wiki/Alhambra_Decree?oldid=1384026751"
+      },
+      {
+        "title": "PBS: Expelled from Spain, July 31, 1492",
+        "url": "https://www.pbs.org/wnet/exploring-hate/2022/07/26/expelled-from-spain-july-31-1492"
+      },
+      {
+        "title": "HISTORY: Spain announces it will expel all Jews",
+        "url": "https://www.history.com/this-day-in-history/march-31/spain-announces-it-will-expel-all-jews"
+      }
+    ],
+    "names": {
+      "fr": "décret de l'Alhambra",
+      "de": "Alhambra-Edikt"
+    },
+    "note": "Issued 31 March 1492; some sources date its publication or signing a month later. Realm: the decree covered both Castile and Aragon."
+  },
+  {
+    "id": "laetentur-caeli",
+    "qid": "Q20716502",
+    "cid": "Q20716502-other",
+    "name": "Union of the Latin and Greek Churches proclaimed at Florence",
+    "year": 1439,
+    "date": "1439-07-06",
+    "kind": "religion",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Republic of Florence",
+    "place": {
+      "name": "Florence",
+      "qid": "Q2044",
+      "lat": 43.7714,
+      "lon": 11.2542
+    },
+    "people": [
+      "Q167561",
+      "Q37062"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Its opening words, 'Let the heavens rejoice', come from a psalm.",
+      "The Byzantine emperor John VIII came west in person, hoping that reunion would bring help against the Ottomans.",
+      "Pope Eugene IV's bull declared the Catholic and Orthodox churches reunited, but most Eastern bishops soon repudiated it."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bull of Union with the Greeks (revision 1353532924)",
+        "url": "https://en.wikipedia.org/wiki/Bull_of_Union_with_the_Greeks?oldid=1353532924"
+      },
+      {
+        "title": "Britannica: Laetentur Caeli",
+        "url": "https://www.britannica.com/topic/Laetentur-Caeli"
+      },
+      {
+        "title": "Vatican: Bulla Laetentur caeli, 6 iulii 1439",
+        "url": "https://www.vatican.va/content/eugenius-iv/en/documents/bulla-laetentur-caeli-6-iulii-1439.html"
+      }
+    ],
+    "note": "Some sources date the signing to 5 July, the proclamation to 6 July (used). Written instead of the Council of Florence (Q321032), which ran 1431-1445 with no single year."
+  },
+  {
+    "id": "portugal-expulsion-jews-muslims",
+    "qid": "Q15138579",
+    "cid": "Q15138579-other",
+    "name": "Manuel I orders the Jews and Muslims out of Portugal",
+    "year": 1496,
+    "date": "1496-12-05",
+    "kind": "law",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "Kingdom of Portugal",
+    "place": {
+      "name": "Lisbon",
+      "qid": "Q597",
+      "lat": 38.708,
+      "lon": -9.139
+    },
+    "people": [
+      "Q191231"
+    ],
+    "themes": [
+      "law",
+      "church",
+      "society"
+    ],
+    "facts": [
+      "It was the price of a marriage: the king wanted the eldest daughter of the Catholic Monarchs of Spain as his bride.",
+      "Before the deadline came, the king stopped the Jews from leaving and had them forcibly baptised instead.",
+      "Many of the Jews affected had only recently fled to the kingdom from neighbouring Spain."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Persecution of Jews and Muslims by Manuel I of Portugal (revision 1368360113)",
+        "url": "https://en.wikipedia.org/wiki/Persecution_of_Jews_and_Muslims_by_Manuel_I_of_Portugal?oldid=1368360113"
+      },
+      {
+        "title": "Britannica: Manuel I",
+        "url": "https://www.britannica.com/biography/Manuel-I"
+      }
+    ],
+    "names": {
+      "fr": "Expulsion des Juifs et des Musulmans du Portugal"
+    },
+    "check": {
+      "skip": "Wikidata has no date for this item"
+    },
+    "note": "The article does not say where the decree was signed; Lisbon, the capital, is used."
+  },
+  {
+    "id": "freiburg-university-founded",
+    "qid": "Q153987",
+    "cid": "Q153987-founding",
+    "name": "Albert VI of Austria founds the University of Freiburg",
+    "year": 1457,
+    "date": "1457-09-21",
+    "kind": "founding",
+    "region": "Further Austria",
+    "country": "Germany",
+    "realm": "Further Austria (Habsburg lands)",
+    "place": {
+      "name": "Freiburg im Breisgau",
+      "qid": "Q2833",
+      "lat": 47.9942,
+      "lon": 7.8469
+    },
+    "people": [
+      "Q145606"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "The bishop of Basel served as its chancellor and the bishop of Constance as its patron.",
+      "It was the second university in the Habsburg lands, after Vienna.",
+      "It was first named after its founder, the brother of Emperor Frederick III, and still carries his name today."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of Freiburg (revision 1383409475)",
+        "url": "https://en.wikipedia.org/wiki/University_of_Freiburg?oldid=1383409475"
+      },
+      {
+        "title": "University of Freiburg: History",
+        "url": "https://uni-freiburg.de/en/university/portrait/history/"
+      },
+      {
+        "title": "Britannica: Albert Ludwig University of Freiburg",
+        "url": "https://britannica.com/topic/Albert-Ludwig-University-of-Freiburg"
+      }
+    ],
+    "names": {
+      "fr": "Université de Fribourg-en-Brisgau",
+      "de": "Albert-Ludwigs-Universität Freiburg"
+    },
+    "note": "Charter of 21 September 1457; lectures began in 1460. Realm corrected from Germany."
+  },
+  {
+    "id": "grand-bazaar-begun",
+    "qid": "Q505954",
+    "cid": "Q505954-other",
+    "name": "Mehmed II begins the Grand Bazaar in Istanbul",
+    "year": 1455,
+    "date": "1455",
+    "circa": true,
+    "slack": 1,
+    "kind": "building",
+    "region": "Ottoman Empire",
+    "country": "Turkey",
+    "realm": "Ottoman Empire",
+    "place": {
+      "name": "Istanbul",
+      "qid": "Q406",
+      "lat": 41.0106,
+      "lon": 28.9679
+    },
+    "people": [
+      "Q34503"
+    ],
+    "themes": [
+      "trade",
+      "architecture"
+    ],
+    "facts": [
+      "Its first hall was built for the trade in textiles and jewels, and its rents were endowed to the great mosque that had been Hagia Sophia.",
+      "Its oldest building still carries a Byzantine eagle over one of its gates.",
+      "The sultan built it near his new palace, soon after he had taken the city, to make it prosper again."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Grand Bazaar, Istanbul (revision 1362117203)",
+        "url": "https://en.wikipedia.org/wiki/Grand_Bazaar,_Istanbul?oldid=1362117203"
+      },
+      {
+        "title": "Archnet: Grand Bazaar, Istanbul",
+        "url": "https://archnet.org/sites/3472"
+      },
+      {
+        "title": "Istanbul Tarihi: Istanbul's Bedestens",
+        "url": "https://istanbultarihi.ist/561-istanbuls-bedestens"
+      }
+    ],
+    "names": {
+      "fr": "Grand bazar d'Istanbul",
+      "de": "Großer Basar"
+    },
+    "note": "Work on the Cevahir Bedesten began in the winter of 1455/56 and ended in 1460/61; some sources date the start to 1460/61. Year 1455, circa, slack 1."
+  },
+  {
+    "id": "greifswald-university-founded",
+    "qid": "Q165528",
+    "cid": "Q165528-founding",
+    "name": "Founding of the University of Greifswald",
+    "year": 1456,
+    "date": "1456-10-17",
+    "kind": "founding",
+    "region": "Pomerania",
+    "country": "Germany",
+    "realm": "Duchy of Pomerania",
+    "place": {
+      "name": "Greifswald",
+      "qid": "Q4098",
+      "lat": 54.0946,
+      "lon": 13.3746
+    },
+    "people": [
+      "Q71485",
+      "Q326198",
+      "Q160369"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "It was made possible when teaching was restricted at Rostock, and professors moved from there to continue their work.",
+      "The town's mayor, Heinrich Rubenow, drove the project and became its first rector.",
+      "Its many early Scandinavian students came along the trading routes of the Hanseatic League."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of Greifswald (revision 1382389236)",
+        "url": "https://en.wikipedia.org/wiki/University_of_Greifswald?oldid=1382389236"
+      },
+      {
+        "title": "University of Greifswald: History & Tradition",
+        "url": "https://www.uni-greifswald.de/en/universitaet/information/history-tradition/"
+      }
+    ],
+    "names": {
+      "fr": "Université de Greifswald",
+      "de": "Universität Greifswald"
+    },
+    "note": "Founded in St Nicholas' Cathedral, Greifswald. Realm corrected from Germany."
+  },
+  {
+    "id": "caxton-prints-morte-darthur",
+    "qid": "Q1136104",
+    "cid": "Q1136104-culture",
+    "name": "Caxton prints Malory's Le Morte d'Arthur",
+    "year": 1485,
+    "date": "1485-07-31",
+    "kind": "culture",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Westminster",
+      "qid": "Q189960",
+      "lat": 51.4995,
+      "lon": -0.1333
+    },
+    "people": [
+      "Q309907",
+      "Q94608"
+    ],
+    "themes": [
+      "art",
+      "learning"
+    ],
+    "facts": [
+      "Its author describes himself as a 'knight prisoner', and seems to have written much of it in jail.",
+      "The printer split the author's eight books into twenty-one and added a summary to every chapter.",
+      "It retells the whole story of King Arthur and his knights, from his conception to his death, including the quest for the Holy Grail."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Le Morte d'Arthur (revision 1384560279)",
+        "url": "https://en.wikipedia.org/wiki/Le_Morte_d%27Arthur?oldid=1384560279"
+      },
+      {
+        "title": "ISTC (CERL): Malory, Le morte darthur, Westminster: William Caxton, 31 July 1485",
+        "url": "https://data.cerl.org/istc/im00103000"
+      },
+      {
+        "title": "The Morgan Library: Le morte d'Arthur (Caxton, 1485)",
+        "url": "https://www.themorgan.org/incunables/134886"
+      }
+    ],
+    "names": {
+      "fr": "Le Morte d'Arthur",
+      "de": "Le Morte Darthur"
+    },
+    "note": "Malory finished the text in 1469/70; Caxton's printing is dated 31 July 1485 (used, the worklist year). Place added: Caxton's press at Westminster."
+  },
+  {
+    "id": "treaty-of-troyes",
+    "qid": "Q1134125",
+    "cid": "Q1134125-treaty",
+    "name": "Treaty of Troyes",
+    "year": 1420,
+    "date": "1420-05-21",
+    "kind": "treaty",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Troyes Cathedral",
+      "qid": "Q2443243",
+      "lat": 48.3003,
+      "lon": 4.0814
+    },
+    "people": [
+      "Q131581",
+      "Q160349",
+      "Q154064",
+      "Q239337",
+      "Q229192"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "The French king was too ill to attend; his queen Isabeau and the Duke of Burgundy acted in his place.",
+      "It disinherited the king's own son, the Dauphin, and English monarchs kept calling themselves kings of France for centuries afterwards.",
+      "Henry V was made heir to the French throne and married the king's daughter Catherine of Valois."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Troyes (revision 1378465909)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Troyes?oldid=1378465909"
+      },
+      {
+        "title": "Britannica: Treaty of Troyes",
+        "url": "https://www.britannica.com/topic/Treaty-of-Troyes"
+      },
+      {
+        "title": "The National Archives blog: The 600th anniversary of the Treaty of Troyes",
+        "url": "https://blog.nationalarchives.gov.uk/the-600th-anniversary-of-the-treaty-of-troyes/"
+      }
+    ],
+    "names": {
+      "fr": "traité de Troyes",
+      "de": "Vertrag von Troyes"
+    }
+  },
+  {
+    "id": "manchester-collegiate-church",
+    "qid": "Q971811",
+    "cid": "Q971811-building",
+    "name": "Manchester's parish church becomes a collegiate church",
+    "year": 1421,
+    "date": "1421",
+    "kind": "founding",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Manchester Cathedral",
+      "qid": "Q971811",
+      "lat": 53.4853,
+      "lon": -2.2447
+    },
+    "people": [
+      "Q7795508",
+      "Q131581",
+      "Q169612"
+    ],
+    "themes": [
+      "church",
+      "architecture"
+    ],
+    "facts": [
+      "Its founder was a priest of more than fifty years who had also inherited a barony.",
+      "St Denys, patron of France, was added to its dedication, perhaps to honour the king's claim to the French throne.",
+      "The priests' college buildings, on the site of the old manor house, survive today as Chetham's Library."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Manchester Cathedral (revision 1375243823)",
+        "url": "https://en.wikipedia.org/wiki/Manchester_Cathedral?oldid=1375243823"
+      },
+      {
+        "title": "Manchester Cathedral: Timeline",
+        "url": "https://manchestercathedral.org/about-us/timeline"
+      },
+      {
+        "title": "British History Online: Colleges - Manchester (VCH Lancashire)",
+        "url": "https://www.british-history.ac.uk/node/31463"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale de Manchester",
+      "de": "Kathedrale von Manchester"
+    },
+    "note": "Henry V's charter licensing the college is dated 22 May 1421 (cathedral timeline). The church became a cathedral only in 1847."
+  },
+  {
+    "id": "poitiers-university-founded",
+    "qid": "Q661056",
+    "cid": "Q661056-founding",
+    "name": "Founding of the University of Poitiers",
+    "year": 1431,
+    "date": "1431-05-28",
+    "kind": "founding",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Poitiers",
+      "qid": "Q6616",
+      "lat": 46.5811,
+      "lon": 0.3353
+    },
+    "people": [
+      "Q167561",
+      "Q133372"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "The pope gave it privileges like those of the University of Toulouse.",
+      "Its king had been driven from Paris, then held by the English, and kept his court in this town.",
+      "It began with five faculties: theology, canon law, civil law, medicine and arts."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of Poitiers (revision 1383625238)",
+        "url": "https://en.wikipedia.org/wiki/University_of_Poitiers?oldid=1383625238"
+      },
+      {
+        "title": "Britannica: University of Poitiers",
+        "url": "https://britannica.com/topic/University-of-Poitiers"
+      }
+    ],
+    "names": {
+      "fr": "université de Poitiers",
+      "de": "Universität Poitiers"
+    },
+    "note": "Eugene IV's bull is dated 28 May 1431 (Wikipedia, Archdiocese of Poitiers); Britannica has Charles VII's confirmation in 1432."
+  },
+  {
+    "id": "la-celestina-printed",
+    "qid": "Q583705",
+    "cid": "Q583705-culture",
+    "name": "La Celestina is first printed",
+    "year": 1499,
+    "date": "1499",
+    "circa": true,
+    "slack": 1,
+    "kind": "culture",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Burgos",
+      "qid": "Q9580",
+      "lat": 42.3408,
+      "lon": -3.6997
+    },
+    "people": [
+      "Q353841"
+    ],
+    "themes": [
+      "art"
+    ],
+    "facts": [
+      "The oldest surviving copy has lost its first page, so it carries neither title nor author.",
+      "A verse acrostic in a later edition names its author, a lawyer descended from converted Jews.",
+      "Its old go-between gave Spanish a word for a procuress, as she helps the young Calisto seduce Melibea."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: La Celestina (revision 1384233228)",
+        "url": "https://en.wikipedia.org/wiki/La_Celestina?oldid=1384233228"
+      },
+      {
+        "title": "ISTC (CERL): Comedia de Calisto y Melibea, Burgos, 1499 (?)",
+        "url": "https://data.cerl.org/istc/if00100000"
+      },
+      {
+        "title": "Gran Enciclopèdia Catalana: La Celestina",
+        "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/la-celestina"
+      }
+    ],
+    "names": {
+      "fr": "La Célestine",
+      "de": "La Celestina"
+    },
+    "note": "The undated Burgos edition (Fadrique de Basilea) is usually dated 1499; some scholars hold the Toledo edition of 1500 (the worklist year) to be first. Circa, slack 1."
+  },
+  {
+    "id": "hypnerotomachia-poliphili",
+    "qid": "Q914235",
+    "cid": "Q914235-culture",
+    "name": "Aldus Manutius prints the Hypnerotomachia Poliphili",
+    "year": 1499,
+    "date": "1499-12",
+    "kind": "culture",
+    "region": "Venice",
+    "country": "Italy",
+    "realm": "Republic of Venice",
+    "place": {
+      "name": "Venice",
+      "qid": "Q641",
+      "lat": 45.4397,
+      "lon": 12.3319
+    },
+    "people": [
+      "Q213220",
+      "Q765444"
+    ],
+    "themes": [
+      "art",
+      "learning"
+    ],
+    "facts": [
+      "Its text is a strange Latinate Italian, sprinkled with Greek, Arabic, Hebrew and invented hieroglyphs.",
+      "The first letters of its chapters spell out that 'Brother Francesco Colonna has dearly loved Polia'.",
+      "Its dreamlike love story is told through well over a hundred woodcuts, making it a celebrated early printed book."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Hypnerotomachia Poliphili (revision 1384745399)",
+        "url": "https://en.wikipedia.org/wiki/Hypnerotomachia_Poliphili?oldid=1384745399"
+      },
+      {
+        "title": "The Met: Hypnerotomachia Poliphili",
+        "url": "https://www.metmuseum.org/art/collection/search/365313"
+      },
+      {
+        "title": "Cambridge University Library: Aldus Manutius exhibition - Hypnerotomachia Poliphili",
+        "url": "https://exhibitions.lib.cam.ac.uk/manutius/?p=64"
+      }
+    ],
+    "names": {
+      "fr": "Hypnerotomachia Poliphili",
+      "de": "Hypnerotomachia Poliphili"
+    }
+  },
+  {
+    "id": "treaty-of-alcacovas",
+    "qid": "Q593355",
+    "cid": "Q593355-treaty",
+    "name": "Treaty of Alcáçovas",
+    "year": 1479,
+    "date": "1479-09-04",
+    "kind": "treaty",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "Kingdom of Portugal",
+    "place": {
+      "name": "Alcáçovas",
+      "qid": "Q422014",
+      "lat": 38.3953,
+      "lon": -8.157
+    },
+    "people": [
+      "Q45859",
+      "Q12860",
+      "Q299119",
+      "Q217637"
+    ],
+    "themes": [
+      "monarchy",
+      "exploration",
+      "trade"
+    ],
+    "facts": [
+      "Part of the settlement was a marriage between the Spanish monarchs' eldest daughter and the Portuguese heir's son, with a war indemnity paid as her dowry.",
+      "Castile kept the Canary Islands, while Portugal won the sole right to sail, trade and conquer in the Atlantic south of them.",
+      "It ended the War of the Castilian Succession, with Isabella recognised as Queen of Castile."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Alcáçovas (revision 1362673672)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Alc%C3%A1%C3%A7ovas?oldid=1362673672"
+      },
+      {
+        "title": "Britannica: Treaty of Alcáçovas",
+        "url": "https://www.britannica.com/topic/Treaty-of-Alcacovas"
+      },
+      {
+        "title": "Avalon Project (Yale): Treaty between Spain and Portugal concluded at Alcaçovas",
+        "url": "https://avalon.law.yale.edu/15th_century/sppo01.asp"
+      }
+    ],
+    "names": {
+      "fr": "traité d’Alcáçovas",
+      "de": "Vertrag von Alcáçovas"
+    },
+    "note": "Ratified by Castile in Toledo on 6 March 1480. Worklist people Q45 (Portugal) dropped."
+  },
+  {
+    "id": "tirant-lo-blanch-printed",
+    "qid": "Q559667",
+    "cid": "Q559667-culture",
+    "name": "Tirant lo Blanch is printed in Valencia",
+    "year": 1490,
+    "date": "1490-11-20",
+    "kind": "culture",
+    "region": "Valencia",
+    "country": "Spain",
+    "realm": "Kingdom of Valencia (Crown of Aragon)",
+    "place": {
+      "name": "Valencia",
+      "qid": "Q8818",
+      "lat": 39.47,
+      "lon": -0.3764
+    },
+    "people": [
+      "Q363836",
+      "Q1338820"
+    ],
+    "themes": [
+      "art"
+    ],
+    "facts": [
+      "Its author had pawned the manuscript to a friend to cover his debts, and the friend finished it after his death.",
+      "Cervantes was influenced by it, and its English hero Guy of Warwick appears among the characters.",
+      "Its knightly hero ends up saving the Byzantine Empire, which is why it has been called an early alternate history."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Tirant lo Blanch (revision 1384225286)",
+        "url": "https://en.wikipedia.org/wiki/Tirant_lo_Blanch?oldid=1384225286"
+      },
+      {
+        "title": "ISTC (CERL): Martorell, Tirant lo Blanch, Valencia: Nicolaus Spindeler, 20 Nov. 1490",
+        "url": "https://data.cerl.org/istc/it00380000"
+      },
+      {
+        "title": "Gran Enciclopèdia Catalana: Tirant lo Blanc",
+        "url": "https://www.enciclopedia.cat/EC-GEC-0066118"
+      }
+    ],
+    "names": {
+      "fr": "Tirant le Blanc",
+      "de": "Tirant lo Blanc"
+    },
+    "note": "Written c. 1460-1464 by Joanot Martorell; printed by Nicolaus Spindeler, colophon 20 November 1490."
+  },
+  {
+    "id": "catania-university-founded",
+    "qid": "Q1248821",
+    "cid": "Q1248821-founding",
+    "name": "Alfonso the Magnanimous founds the University of Catania",
+    "year": 1434,
+    "date": "1434-10-19",
+    "kind": "founding",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "Kingdom of Sicily (Crown of Aragon)",
+    "place": {
+      "name": "Catania",
+      "qid": "Q1903",
+      "lat": 37.5036,
+      "lon": 15.0867
+    },
+    "people": [
+      "Q312304"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "It was partly meant to make up to the city for losing its place as the island's capital to Palermo.",
+      "It only began working some years later, once a pope had issued the bull that recognised it.",
+      "It is the oldest university in Sicily."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of Catania (revision 1384746041)",
+        "url": "https://en.wikipedia.org/wiki/University_of_Catania?oldid=1384746041"
+      },
+      {
+        "title": "University of Catania, Department of Physics and Astronomy: Our history",
+        "url": "https://www.dfa.unict.it/en/node/803"
+      }
+    ],
+    "names": {
+      "fr": "Université de Catane",
+      "de": "Universität Catania"
+    },
+    "note": "Royal charter 19 October 1434; Eugene IV's bull of recognition 18 April 1444."
+  },
+  {
+    "id": "annunciation-cathedral-moscow",
+    "qid": "Q1160154",
+    "cid": "Q1160154-building",
+    "name": "Completion of the Cathedral of the Annunciation in the Moscow Kremlin",
+    "year": 1489,
+    "date": "1489-08",
+    "kind": "building",
+    "region": "Muscovy",
+    "country": "Russia",
+    "realm": "Grand Duchy of Moscow",
+    "place": {
+      "name": "Moscow Kremlin",
+      "qid": "Q1160154",
+      "lat": 55.75,
+      "lon": 37.6167
+    },
+    "people": [
+      "Q171185"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "Builders from Pskov raised it on the foundations of an older church, mixing Moscow and Pskov styles.",
+      "Its iconostasis holds icons by Andrei Rublev and Theophanes the Greek.",
+      "It was part of Ivan III's great rebuilding of the Kremlin, and became the private chapel of the tsars."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cathedral of the Annunciation, Moscow (revision 1362955504)",
+        "url": "https://en.wikipedia.org/wiki/Cathedral_of_the_Annunciation,_Moscow?oldid=1362955504"
+      },
+      {
+        "title": "Moscow Kremlin Museums: History of the Annunciation Cathedral",
+        "url": "https://annunciation-cathedral.kreml.ru/en-Us/history/view"
+      },
+      {
+        "title": "Britannica: Cathedral of the Annunciation",
+        "url": "https://www.britannica.com/place/Cathedral-of-the-Annunciation"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale de l'Annonciation de Moscou",
+      "de": "Mariä-Verkündigungs-Kathedrale"
+    },
+    "note": "Built 1484-1489, completed August 1489. Place corrected from Tverskoy District to the Kremlin."
+  },
+  {
+    "id": "cabral-reaches-brazil",
+    "qid": "Q3042917",
+    "cid": "Q3042917-other",
+    "name": "Cabral's fleet sights the coast of Brazil",
+    "year": 1500,
+    "date": "1500-04-22",
+    "kind": "exploration",
+    "region": "Brazil",
+    "country": "Brazil",
+    "realm": "Kingdom of Portugal",
+    "place": {
+      "name": "Monte Pascoal",
+      "qid": "Q1499212",
+      "lat": -16.9167,
+      "lon": -39.2667
+    },
+    "people": [
+      "Q174432",
+      "Q1361936"
+    ],
+    "themes": [
+      "exploration"
+    ],
+    "facts": [
+      "The local people were unimpressed by the captain's finery and walked past him as if he were any other sailor.",
+      "A letter by the scribe Pero Vaz de Caminha, sent home on one of the ships, describes the first meetings and the first Mass held there.",
+      "The fleet was actually on its way to India, and stayed only briefly before sailing on to Calicut."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Discovery of Brazil (revision 1378223653)",
+        "url": "https://en.wikipedia.org/wiki/Discovery_of_Brazil?oldid=1378223653"
+      },
+      {
+        "title": "History Today: Cabral Discovers Brazil",
+        "url": "https://www.historytoday.com/node/50122"
+      },
+      {
+        "title": "Encyclopedia.com: Cabral, Pedro Álvares",
+        "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cabral-pedro-alvares-1468-c-1520"
+      }
+    ],
+    "names": {
+      "fr": "découverte du Brésil"
+    },
+    "note": "Vicente Yáñez Pinzón reached the Brazilian coast for Spain on 26 January 1500; this entry is Cabral's landfall. Worklist realm 'France' was wrong."
+  },
+  {
+    "id": "treaty-of-granada",
+    "qid": "Q2467248",
+    "cid": "Q2467248-treaty",
+    "name": "Treaty of Granada",
+    "year": 1491,
+    "date": "1491-11-25",
+    "kind": "treaty",
+    "region": "Granada",
+    "country": "Spain",
+    "realm": "Emirate of Granada",
+    "place": {
+      "name": "Granada",
+      "qid": "Q8810",
+      "lat": 37.175,
+      "lon": -3.6
+    },
+    "people": [
+      "Q1377360",
+      "Q45859",
+      "Q12860"
+    ],
+    "themes": [
+      "war",
+      "church",
+      "law"
+    ],
+    "facts": [
+      "It was negotiated in secret for months, for fear the starving, crowded city would riot.",
+      "It promised the Muslims their mosques, their own laws and judges, and freedom from any muezzin being interrupted.",
+      "Boabdil, the last Nasrid sultan, agreed to hand over his city to Ferdinand and Isabella."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Granada (1491) (revision 1387752346)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Granada_(1491)?oldid=1387752346"
+      },
+      {
+        "title": "University of Wisconsin: A History of the Crusades, vol. III, ch. XII (Spanish and Portuguese Reconquest)",
+        "url": "https://search.library.wisc.edu/digital/ALYOXG7V45YSNF9D/text/A24ICS4GAFAS3G8X"
+      },
+      {
+        "title": "TheCollector: When did the Reconquista end?",
+        "url": "https://www.thecollector.com/end-of-reconquista-fall-of-granada-isabella-and-ferdinand/"
+      }
+    ],
+    "names": {
+      "de": "Vertrag von Granada"
+    },
+    "note": "The city was handed over on 2 January 1492. Worklist people were states (Catholic Monarchy, Emirate); replaced by the signatories."
+  },
+  {
+    "id": "leuven-university-founded",
+    "qid": "Q693380",
+    "cid": "Q693380-founding",
+    "name": "Martin V founds the University of Leuven",
+    "year": 1425,
+    "date": "1425-12-09",
+    "kind": "founding",
+    "region": "Brabant",
+    "country": "Belgium",
+    "realm": "Duchy of Brabant",
+    "place": {
+      "name": "Leuven",
+      "qid": "Q118958",
+      "lat": 50.8775,
+      "lon": 4.7044
+    },
+    "people": [
+      "Q169612",
+      "Q1335790"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "The town's council, backed by its duke, asked the pope for a university.",
+      "It was closed a week after the region was ceded to the French Republic, and the university there today is a later foundation.",
+      "Its theology faculty was among the first to condemn statements by Martin Luther."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Old University of Leuven (revision 1379747462)",
+        "url": "https://en.wikipedia.org/wiki/Old_University_of_Leuven?oldid=1379747462"
+      },
+      {
+        "title": "Britannica: Catholic University of Leuven",
+        "url": "https://www.britannica.com/topic/Catholic-University-of-Leuven"
+      },
+      {
+        "title": "Belga News Agency: KU Leuven celebrates its 600th anniversary",
+        "url": "https://belganewsagency.eu/ranked-among-the-best-in-the-world-ku-leuven-celebrates-its-600th-anniversary-in-2025"
+      }
+    ],
+    "names": {
+      "fr": "ancienne université de Louvain",
+      "de": "Alte Universität Löwen"
+    },
+    "note": "Bull Sapientie immarcessibilis of 9 December 1425 (Britannica); the Wikipedia revision says 1426, the year teaching began."
+  },
+  {
+    "id": "ship-of-fools-published",
+    "qid": "Q1169954",
+    "cid": "Q1169954-culture",
+    "name": "Sebastian Brant publishes the Ship of Fools",
+    "year": 1494,
+    "date": "1494-02-11",
+    "kind": "culture",
+    "region": "Basel",
+    "country": "Switzerland",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Basel",
+      "qid": "Q78",
+      "lat": 47.5581,
+      "lon": 7.5878
+    },
+    "people": [
+      "Q60351",
+      "Q5580"
+    ],
+    "themes": [
+      "art",
+      "church"
+    ],
+    "facts": [
+      "Writing in the voice of a fool let its author criticise the church and get away with it.",
+      "Two-thirds of its woodcuts are credited to a young Albrecht Dürer.",
+      "Its verse satires sail a boatload of fools towards 'Narragonia', mocking the vices of the day."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ship of Fools (satire) (revision 1377483139)",
+        "url": "https://en.wikipedia.org/wiki/Ship_of_Fools_(satire)?oldid=1377483139"
+      },
+      {
+        "title": "Library of Congress: Das Narrenschiff (Basel, Johann Bergmann, 1494)",
+        "url": "https://www.loc.gov/item/48031313"
+      },
+      {
+        "title": "Cambridge University Library: The Ship of Fools, an early printing sensation",
+        "url": "https://languagecollections-blog.lib.cam.ac.uk/2021/05/07/the-ship-of-fools-an-early-printing-sensation/"
+      }
+    ],
+    "names": {
+      "fr": "La Nef des fous",
+      "de": "Das Narrenschiff"
+    },
+    "note": "Printed for Johann Bergmann von Olpe, dated Fastnacht (11 February) 1494. Basel was then a free city of the Holy Roman Empire; it joined the Swiss Confederacy in 1501."
+  },
+  {
+    "id": "trier-university-founded",
+    "qid": "Q702486",
+    "cid": "Q702486-founding",
+    "name": "The University of Trier opens",
+    "year": 1473,
+    "date": "1473-03-16",
+    "kind": "founding",
+    "region": "Electorate of Trier",
+    "country": "Germany",
+    "realm": "Electorate of Trier",
+    "place": {
+      "name": "Trier",
+      "qid": "Q3138",
+      "lat": 49.7475,
+      "lon": 6.6878
+    },
+    "people": [
+      "Q134588"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "A pope had granted the archbishop the right to found it almost a generation before it opened.",
+      "Short of money for decades, it was taken over by the Jesuits, who put theology and philosophy ahead of medicine and law.",
+      "The French closed it after occupying the Rhineland, and it was refounded only in modern times."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of Trier (revision 1377926950)",
+        "url": "https://en.wikipedia.org/wiki/University_of_Trier?oldid=1377926950"
+      },
+      {
+        "title": "Trier University: The history of Trier University",
+        "url": "https://www.uni-trier.de/en/university/about-trier-university/the-history-of-trier-university"
+      },
+      {
+        "title": "Trier University: 550 Jahre alte Trierer Universität",
+        "url": "https://www.uni-trier.de/index.php?id=90825"
+      }
+    ],
+    "names": {
+      "fr": "université de Trèves",
+      "de": "Universität Trier"
+    },
+    "note": "Nicholas V's grant of 1455 to Archbishop Jakob von Sierck; the university opened on 16 March 1473 and closed on 6 April 1798."
+  },
+  {
+    "id": "worms-perpetual-public-peace",
+    "qid": "Q565476",
+    "cid": "Q565476-other",
+    "name": "The Diet of Worms proclaims the Perpetual Public Peace",
+    "year": 1495,
+    "date": "1495-08-07",
+    "kind": "law",
+    "region": "Holy Roman Empire",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Worms",
+      "qid": "Q3852",
+      "lat": 49.6303,
+      "lon": 8.3621
+    },
+    "people": [
+      "Q150726",
+      "Q85348"
+    ],
+    "themes": [
+      "law",
+      "monarchy"
+    ],
+    "facts": [
+      "The king wanted money and troops for wars against the Ottomans and the French; the princes, led by the Archbishop of Mainz, set conditions.",
+      "It created an imperial supreme court, first seated at Frankfurt, and a direct imperial tax called the Common Penny.",
+      "It banned private feuds for good, making the whole Empire a single body of law."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Imperial Reform (revision 1382107078)",
+        "url": "https://en.wikipedia.org/wiki/Imperial_Reform?oldid=1382107078"
+      },
+      {
+        "title": "German History in Documents and Images: Imperial Reform (1495)",
+        "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/imperial-reform-1495"
+      },
+      {
+        "title": "Britannica: Diet of Worms (1495)",
+        "url": "https://www.britannica.com/topic/Diet-of-Worms-Germany-1495"
+      }
+    ],
+    "names": {
+      "de": "Reichsreform"
+    },
+    "note": "The Imperial Reform was a long process (1430s-1520s); this entry is its central act, the Worms legislation of 7 August 1495."
+  },
+  {
+    "id": "peace-of-lodi",
+    "qid": "Q1456635",
+    "cid": "Q1456635-treaty",
+    "name": "Peace of Lodi",
+    "year": 1454,
+    "date": "1454-04-09",
+    "kind": "treaty",
+    "region": "Lombardy",
+    "country": "Italy",
+    "realm": "Duchy of Milan",
+    "place": {
+      "name": "Lodi",
+      "qid": "Q6244",
+      "lat": 45.3167,
+      "lon": 9.5
+    },
+    "people": [
+      "Q310536",
+      "Q48544"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The fall of Constantinople, which put Venice's Aegean possessions in danger, pushed it to make peace at home.",
+      "It confirmed a former mercenary captain, Francesco Sforza, as Duke of Milan, with the border drawn along the Adda.",
+      "It led to the Italic League and a balance of power that kept the peninsula in rough peace for decades, as the Renaissance flourished."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Lodi (revision 1362614480)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Lodi?oldid=1362614480"
+      },
+      {
+        "title": "Britannica: Peace of Lodi",
+        "url": "https://www.britannica.com/event/Peace-of-Lodi"
+      },
+      {
+        "title": "EBSCO Research Starters: Peace of Lodi",
+        "url": "https://ebsco.com/research-starters/history/peace-lodi"
+      }
+    ],
+    "names": {
+      "fr": "paix de Lodi",
+      "de": "Frieden von Lodi"
+    },
+    "note": "Signed at Sforza's residence in Lodi between Venice and Milan; the Italic League followed in August 1454."
+  },
+  {
+    "id": "st-elizabeths-flood-1421",
+    "qid": "Q524797",
+    "cid": "Q524797-disaster",
+    "name": "St Elizabeth's flood drowns the Grote Waard",
+    "year": 1421,
+    "date": "1421-11-19",
+    "kind": "disaster",
+    "region": "Holland",
+    "country": "Netherlands",
+    "realm": "County of Holland",
+    "place": {
+      "name": "Dordrecht",
+      "qid": "Q26421",
+      "lat": 51.7958,
+      "lon": 4.6783
+    },
+    "people": [],
+    "themes": [
+      "disaster"
+    ],
+    "facts": [
+      "A legend tells of a baby carried off in its cradle, kept afloat by a cat leaping from side to side.",
+      "Much of the drowned land was never recovered and is now the Biesbosch wetland.",
+      "A North Sea storm broke the dikes in the night, swallowing whole villages in Holland and Zeeland."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: St. Elizabeth's flood (1421) (revision 1360639976)",
+        "url": "https://en.wikipedia.org/wiki/St._Elizabeth%27s_flood_(1421)?oldid=1360639976"
+      },
+      {
+        "title": "Utrecht University: The 1421 St. Elisabeth flooding event and the loss of De Groote Waard",
+        "url": "https://research-portal.uu.nl/en/publications/the-1421-stelisabeth-flooding-event-and-the-loss-of-de-groote-waa/"
+      },
+      {
+        "title": "Tijdschrift voor Waterstaatsgeschiedenis (2021)",
+        "url": "https://www.waterstaatsgeschiedenis.nl/tijdschrift/2021-1/TWG2021-1_13-25.pdf"
+      }
+    ],
+    "names": {
+      "fr": "Inondation de la Sainte-Élisabeth en 1421",
+      "de": "Elisabethenflut 1421"
+    },
+    "note": "Night of 18-19 November 1421 (some sources 17-18). Place corrected from 'Netherlands' to Dordrecht, at the edge of the flooded Grote Waard."
+  },
+  {
+    "id": "caen-university-founded",
+    "qid": "Q568554",
+    "cid": "Q568554-founding",
+    "name": "The Duke of Bedford founds the University of Caen",
+    "year": 1432,
+    "date": "1432",
+    "kind": "founding",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Kingdom of France (English-held Normandy)",
+    "place": {
+      "name": "Caen",
+      "qid": "Q41185",
+      "lat": 49.1814,
+      "lon": -0.3636
+    },
+    "people": [
+      "Q348441",
+      "Q774154"
+    ],
+    "themes": [
+      "learning",
+      "monarchy"
+    ],
+    "facts": [
+      "Its first rector was a Cornishman who later became Archbishop of Dublin.",
+      "It began with just two faculties of law, but within a few years had five.",
+      "It was founded by an English regent in occupied Normandy, and the French king later confirmed it."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of Caen Normandy (revision 1377024264)",
+        "url": "https://en.wikipedia.org/wiki/University_of_Caen_Normandy?oldid=1377024264"
+      },
+      {
+        "title": "Université de Caen Normandie: Fondation 1432 brochure",
+        "url": "https://fondation1432.unicaen.fr/wp-content/uploads/sites/63/2025/04/UNICAEN_Plaquette-Fondation_web_EN.pdf"
+      }
+    ],
+    "names": {
+      "fr": "université de Caen-Normandie",
+      "de": "Universität Caen Normandie"
+    },
+    "note": "Founded under Henry VI's English rule by John, Duke of Bedford; confirmed by Charles VII (1452 in the Wikipedia revision; the university says re-founded 1450). Worklist place blank; Caen added."
+  },
+  {
+    "id": "treaty-of-arras-1482",
+    "qid": "Q700156",
+    "cid": "Q700156-treaty",
+    "name": "Treaty of Arras between Louis XI and Maximilian",
+    "year": 1482,
+    "date": "1482-12-23",
+    "kind": "treaty",
+    "region": "Artois",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Arras",
+      "qid": "Q131329",
+      "lat": 50.2892,
+      "lon": 2.78
+    },
+    "people": [
+      "Q8058",
+      "Q150726",
+      "Q157100",
+      "Q157098"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "The lands France had seized after the death of Charles the Bold were relabelled as a little girl's dowry, leaving them in French hands.",
+      "Maximilian had to make peace after his wife Mary of Burgundy died, leaving the inheritance to their young son.",
+      "His little daughter Margaret was betrothed to the Dauphin, the future Charles VIII."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Arras (1482) (revision 1373325407)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Arras_(1482)?oldid=1373325407"
+      },
+      {
+        "title": "Britannica: treaties of Arras",
+        "url": "https://www.britannica.com/topic/treaties-of-Arras"
+      }
+    ],
+    "names": {
+      "fr": "traité d'Arras",
+      "de": "Frieden von Arras"
+    }
+  },
+  {
+    "id": "treaty-of-senlis",
+    "qid": "Q693070",
+    "cid": "Q693070-treaty",
+    "name": "Treaty of Senlis",
+    "year": 1493,
+    "date": "1493-05-23",
+    "kind": "treaty",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Senlis",
+      "qid": "Q126668",
+      "lat": 49.2072,
+      "lon": 2.5867
+    },
+    "people": [
+      "Q134452",
+      "Q150726",
+      "Q157098",
+      "Q157100"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "The French king had jilted Maximilian's daughter to marry Anne of Brittany, a bride Maximilian had himself married by proxy.",
+      "Busy with plans against Naples, the French king gave most of the jilted girl's dowry lands back.",
+      "It returned Franche-Comté and Artois to the Habsburgs, ending the struggle over the Burgundian inheritance."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Senlis (revision 1373325455)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Senlis?oldid=1373325455"
+      },
+      {
+        "title": "Britannica: Treaty of Senlis",
+        "url": "https://www.britannica.com/topic/Treaty-of-Senlis"
+      }
+    ],
+    "names": {
+      "fr": "traité de Senlis",
+      "de": "Vertrag von Senlis"
+    },
+    "note": "Worklist place was Shenley (Hertfordshire), a wrong match; corrected to Senlis."
+  },
+  {
+    "id": "feast-of-the-pheasant",
+    "qid": "Q937328",
+    "cid": "Q937328-other",
+    "name": "The Feast of the Pheasant",
+    "year": 1454,
+    "date": "1454-02-17",
+    "kind": "other",
+    "region": "Flanders",
+    "country": "France",
+    "realm": "Burgundian State",
+    "place": {
+      "name": "Lille",
+      "qid": "Q648",
+      "lat": 50.6319,
+      "lon": 3.0575
+    },
+    "people": [
+      "Q239337"
+    ],
+    "themes": [
+      "society",
+      "church",
+      "art"
+    ],
+    "facts": [
+      "Twenty-four musicians are said to have played from inside an enormous pie.",
+      "An actor playing the Church of Constantinople rode in on an elephant to plead with the Knights of the Golden Fleece for help.",
+      "Philip the Good's lavish banquet called for a crusade against the Turks, who had just taken Constantinople; the crusade never happened."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Feast of the Pheasant (revision 1384180188)",
+        "url": "https://en.wikipedia.org/wiki/Feast_of_the_Pheasant?oldid=1384180188"
+      },
+      {
+        "title": "Britannica: Feast of the Pheasant",
+        "url": "https://www.britannica.com/topic/Feast-of-the-Pheasant"
+      },
+      {
+        "title": "Smarthistory: Art and power, the Dukes of Burgundy",
+        "url": "https://smarthistory.org/?p=20468"
+      }
+    ],
+    "names": {
+      "fr": "Vœu du faisan",
+      "de": "Fasanenfest"
+    },
+    "note": "Realm corrected from France: Lille belonged to the Duke of Burgundy (County of Flanders)."
+  },
+  {
+    "id": "treaty-of-basel-1499",
+    "qid": "Q685164",
+    "cid": "Q685164-treaty",
+    "name": "Treaty of Basel ends the Swabian War",
+    "year": 1499,
+    "date": "1499-09-22",
+    "kind": "treaty",
+    "region": "Switzerland",
+    "country": "Switzerland",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Basel",
+      "qid": "Q78",
+      "lat": 47.5581,
+      "lon": 7.5878
+    },
+    "people": [
+      "Q150726"
+    ],
+    "themes": [
+      "war",
+      "law"
+    ],
+    "facts": [
+      "It restored the old borders, but handed the Swiss jurisdiction over the Thurgau.",
+      "Basel itself, and Schaffhausen, joined the Confederacy soon afterwards.",
+      "The Swiss were freed from imperial taxes and courts, which later historians read as the Empire recognising their independence."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Basel (1499) (revision 1247046986)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Basel_(1499)?oldid=1247046986"
+      },
+      {
+        "title": "History Today: The Treaty of Basel",
+        "url": "https://www.historytoday.com/archive/months-past/treaty-basel"
+      },
+      {
+        "title": "Britannica: Swabian War",
+        "url": "https://www.britannica.com/topic/Swabian-War"
+      }
+    ],
+    "names": {
+      "fr": "traité de Bâle",
+      "de": "Frieden zu Basel"
+    },
+    "note": "Basel was then a free imperial city, not yet Swiss; realm corrected from Switzerland."
+  },
+  {
+    "id": "istropolitana-founded",
+    "qid": "Q481659",
+    "cid": "Q481659-founding",
+    "name": "Matthias Corvinus founds a university at Pressburg",
+    "year": 1465,
+    "date": "1465-05-29",
+    "kind": "founding",
+    "region": "Hungary",
+    "country": "Slovakia",
+    "realm": "Kingdom of Hungary",
+    "place": {
+      "name": "Bratislava (Pressburg)",
+      "qid": "Q1780",
+      "lat": 48.1517,
+      "lon": 17.1093
+    },
+    "people": [
+      "Q188634",
+      "Q102605",
+      "Q76365"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "Its name comes from an ancient Greek name for the town, meaning 'Danube City'.",
+      "The astronomer Regiomontanus held its chair of mathematics, alongside the king's court astrologer.",
+      "It barely outlived the king who asked the pope for it, closing soon after his death."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Universitas Istropolitana (revision 1382884045)",
+        "url": "https://en.wikipedia.org/wiki/Universitas_Istropolitana?oldid=1382884045"
+      },
+      {
+        "title": "The Slovak Spectator: First university on Slovak territory was 550 years ago",
+        "url": "https://spectator.sme.sk/culture-and-lifestyle/c/first-university-on-slovak-territory-was-550-years-ago"
+      },
+      {
+        "title": "Comenius University: History",
+        "url": "https://uniba.sk/en/about/history"
+      }
+    ],
+    "names": {
+      "fr": "Universitas Istropolitana",
+      "de": "Universitas Istropolitana"
+    },
+    "check": {
+      "skip": "Wikidata/worklist give 1467, the year it opened; the papal founding is 1465"
+    },
+    "note": "Paul II's bull of 29 May 1465 (some say 19 May); ceremonial opening 20 July 1467 and teaching from October 1467."
+  },
+  {
+    "id": "columbus-landfall",
+    "qid": "Q221474",
+    "cid": "Q221474-other",
+    "name": "Columbus makes landfall in the Americas",
+    "year": 1492,
+    "date": "1492-10-12",
+    "kind": "exploration",
+    "region": "Bahamas",
+    "country": "The Bahamas",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "San Salvador Island (Guanahani)",
+      "qid": "Q845540",
+      "lat": 24.035,
+      "lon": -74.4975
+    },
+    "people": [
+      "Q7322",
+      "Q552774",
+      "Q505653"
+    ],
+    "themes": [
+      "exploration"
+    ],
+    "facts": [
+      "Only two days earlier he had faced down a mutiny by sailors who wanted to turn back.",
+      "A lookout on the Pinta first sighted land, but the admiral claimed the reward for himself.",
+      "He named the island San Salvador; its Lucayan people called it Guanahani."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Voyages of Christopher Columbus (revision 1388294915)",
+        "url": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus?oldid=1388294915"
+      },
+      {
+        "title": "Britannica: Christopher Columbus - The first voyage",
+        "url": "https://www.britannica.com/biography/Christopher-Columbus/The-first-voyage"
+      },
+      {
+        "title": "National Geographic Education: Columbus makes landfall in the Caribbean",
+        "url": "https://education.nationalgeographic.org/resource/columbus-makes-landfall-caribbean"
+      }
+    ],
+    "names": {
+      "fr": "découverte et exploration de l'Amérique",
+      "de": "Entdeckung Amerikas"
+    },
+    "note": "The exact island is disputed; modern San Salvador (Watling Island) is the usual choice. Hand-added; replaces the worklist's 'European colonization of the Americas'."
+  },
+  {
+    "id": "da-gama-reaches-calicut",
+    "qid": "Q951383",
+    "cid": "Q951383-other",
+    "name": "Vasco da Gama reaches India by sea",
+    "year": 1498,
+    "date": "1498-05",
+    "kind": "exploration",
+    "region": "India",
+    "country": "India",
+    "realm": "Kingdom of Portugal (expedition to the Zamorin's Calicut)",
+    "place": {
+      "name": "Calicut (Kozhikode)",
+      "qid": "Q28729",
+      "lat": 11.2478,
+      "lon": 75.7803
+    },
+    "people": [
+      "Q7328",
+      "Q191231"
+    ],
+    "themes": [
+      "exploration",
+      "trade"
+    ],
+    "facts": [
+      "The local ruler's men mocked the Portuguese gifts as too poor, and Arab merchants already there resisted the newcomers.",
+      "Along the way the fleet set up stone pillars to claim the coast; the only one still standing is at Malindi.",
+      "His fleet had sailed from Lisbon round Africa, opening the sea route from Europe to India."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Portuguese discovery of the sea route to India (revision 1387821077)",
+        "url": "https://en.wikipedia.org/wiki/Portuguese_discovery_of_the_sea_route_to_India?oldid=1387821077"
+      },
+      {
+        "title": "Oxford University Press blog: Vasco da Gama reaches Calicut, India",
+        "url": "https://blog.oup.com/2012/05/vasco-da-gama-reaches-calicut-india/"
+      },
+      {
+        "title": "World History Encyclopedia: Vasco da Gama",
+        "url": "https://www.worldhistory.org/Vasco_da_Gama/"
+      }
+    ],
+    "names": {
+      "fr": "route des Indes",
+      "de": "Seeweg nach Indien"
+    },
+    "note": "Sources give 17, 18 or 20 May 1498 for the arrival near Calicut; month precision used. Hand-added from candidate Q951383-other."
+  },
+  {
+    "id": "gutenberg-bible",
+    "qid": "Q158075",
+    "name": "Gutenberg prints his Bible in Mainz",
+    "year": 1455,
+    "date": "1455",
+    "circa": true,
+    "slack": 1,
+    "kind": "invention",
+    "region": "Holy Roman Empire",
+    "country": "Germany",
+    "realm": "Electorate of Mainz",
+    "place": {
+      "name": "Mainz",
+      "qid": "Q1720",
+      "lat": 49.9994,
+      "lon": 8.2736
+    },
+    "people": [
+      "Q8958",
+      "Q101437"
+    ],
+    "themes": [
+      "learning",
+      "church",
+      "science"
+    ],
+    "facts": [
+      "Printers soon stopped printing the headings and left gaps for them to be added by hand in red, along with any decoration a buyer would pay for.",
+      "The future Pope Pius II wrote that he had seen its pages displayed at Frankfurt to drum up buyers.",
+      "It was the first major book printed in Europe with mass-produced metal movable type, a Latin Bible set in columns of forty-two lines."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Gutenberg Bible (revision 1384745387)",
+        "url": "https://en.wikipedia.org/wiki/Gutenberg_Bible?oldid=1384745387"
+      },
+      {
+        "title": "The Morgan Library & Museum: The Gutenberg Bible",
+        "url": "https://www.themorgan.org/node/170841"
+      },
+      {
+        "title": "Princeton University Library: The Gutenberg Bible",
+        "url": "https://dpul.princeton.edu/gutenberg/feature/the-gutenberg-bible"
+      }
+    ],
+    "names": {
+      "fr": "Bible de Gutenberg",
+      "de": "Gutenberg-Bibel"
+    },
+    "check": {
+      "skip": "Wikidata has no single publication date for the edition"
+    },
+    "note": "Hand-added. Printed c. 1454-1455; Piccolomini's letter of 12 March 1455 describes sheets shown at Frankfurt; the earliest dated copy is marked 15 August 1456."
+  },
+  {
+    "id": "dias-rounds-africa",
+    "qid": "Q130377",
+    "name": "Bartolomeu Dias rounds the southern tip of Africa",
+    "year": 1488,
+    "date": "1488-02",
+    "kind": "exploration",
+    "region": "Southern Africa",
+    "country": "South Africa",
+    "realm": "Kingdom of Portugal",
+    "place": {
+      "name": "Mossel Bay",
+      "qid": "Q995615",
+      "lat": -34.1833,
+      "lon": 22.1333
+    },
+    "people": [
+      "Q130377",
+      "Q217637"
+    ],
+    "themes": [
+      "exploration"
+    ],
+    "facts": [
+      "His crew, low on supplies and battered, voted to turn back, and he only saw the famous cape itself on the way home.",
+      "Swinging far out into the open ocean, his ships traced a wide arc and came back to the coast already past the cape.",
+      "Tradition says he called it the Cape of Storms, and his king renamed it the Cape of Good Hope."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bartolomeu Dias (revision 1385916670)",
+        "url": "https://en.wikipedia.org/wiki/Bartolomeu_Dias?oldid=1385916670"
+      },
+      {
+        "title": "South African History Online: Bartolomeu Dias",
+        "url": "https://www.sahistory.org.za/people/bartolomeu-dias"
+      },
+      {
+        "title": "The Mariners' Museum: Bartolomeu Dias",
+        "url": "https://exploration.marinersmuseum.org/subject/bartolomeu-dias/"
+      }
+    ],
+    "names": {
+      "fr": "Bartolomeu Dias",
+      "de": "Bartolomeu Dias"
+    },
+    "check": {
+      "skip": "qid is the explorer; Wikidata has no item for the voyage"
+    },
+    "note": "Hand-added. Landfall at Mossel Bay on 3 or 4 February 1488 (sources differ); the Cape of Good Hope was sighted on the return in May 1488."
+  },
+  {
+    "id": "florence-cathedral-consecrated",
+    "qid": "Q191739",
+    "cid": "Q191739-building",
+    "name": "Pope Eugene IV consecrates Florence Cathedral under Brunelleschi's dome",
+    "year": 1436,
+    "date": "1436-03-25",
+    "kind": "building",
+    "region": "Tuscany",
+    "country": "Italy",
+    "realm": "Republic of Florence",
+    "place": {
+      "name": "Florence Cathedral",
+      "qid": "Q191739",
+      "lat": 43.7731,
+      "lon": 11.2569
+    },
+    "people": [
+      "Q167561",
+      "Q174330",
+      "Q207717"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "Guillaume Dufay wrote a motet, 'Nuper rosarum flores', for the ceremony.",
+      "The dome's octagon was raised without a wooden frame to hold it up while building, using bricks laid in a herringbone pattern.",
+      "A goldsmith, Filippo Brunelleschi, had won the competition to build its dome against his lifelong rival Ghiberti."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Florence Cathedral (revision 1386789422)",
+        "url": "https://en.wikipedia.org/wiki/Florence_Cathedral?oldid=1386789422"
+      },
+      {
+        "title": "Archiseek: 1436 - Basilica di Santa Maria del Fiore, Florence",
+        "url": "https://www.archiseek.com/1436-basilica-di-santa-maria-del-fiore-florence-italy/"
+      },
+      {
+        "title": "Max Planck Institute for the History of Science: The Florence Duomo Project",
+        "url": "https://duomo.mpiwg-berlin.mpg.de/ENG/CA/CA200042S3.HTM"
+      }
+    ],
+    "names": {
+      "fr": "cathédrale Santa Maria del Fiore",
+      "de": "Kathedrale von Florenz"
+    },
+    "check": {
+      "skip": "Wikidata dates the cathedral to its foundation in 1296; this event is the consecration"
+    },
+    "note": "Hand-added. Consecrated 25 March 1436, the Florentine New Year; the lantern was finished only after Brunelleschi's death in 1446."
+  },
+  {
+    "id": "michelangelo-pieta",
+    "qid": "Q235242",
+    "name": "Michelangelo carves the Pietà",
+    "year": 1499,
+    "date": "1499",
+    "circa": true,
+    "slack": 1,
+    "kind": "culture",
+    "region": "Rome",
+    "country": "Vatican City",
+    "realm": "Papal States",
+    "place": {
+      "name": "Old St Peter's Basilica",
+      "qid": "Q810126",
+      "lat": 41.9022,
+      "lon": 12.4533
+    },
+    "people": [
+      "Q5592",
+      "Q1906960"
+    ],
+    "themes": [
+      "art",
+      "church"
+    ],
+    "facts": [
+      "It is the only work Michelangelo ever signed.",
+      "Mary is carved looking younger than her son, perhaps inspired by a line of Dante's addressed to the 'Virgin mother, daughter of your Son'.",
+      "A French cardinal commissioned it in marble for his funeral chapel in Old St Peter's."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pietà (Michelangelo) (revision 1386488871)",
+        "url": "https://en.wikipedia.org/wiki/Piet%C3%A0_(Michelangelo)?oldid=1386488871"
+      },
+      {
+        "title": "Vatican Museums: The three Pietàs fact sheet",
+        "url": "https://m.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/eventi/2023/139_scheda_opere_tre_pieta_en.pdf"
+      },
+      {
+        "title": "Fordham University: Michelangelo's Vatican Pietà - History",
+        "url": "https://michelangelo.ace.fordham.edu/exhibits/show/vatican-pieta/vatican-pieta-history"
+      }
+    ],
+    "names": {
+      "fr": "La Pietà",
+      "de": "Römische Pietà"
+    },
+    "check": {
+      "skip": "Wikidata gives the range 1498-1499"
+    },
+    "note": "Hand-added. Contract of 26/27 August 1498; finished 1499 (Wikipedia dates the work 1498-1499). Circa 1499, slack 1."
+  },
+  {
+    "id": "behaim-globe",
+    "qid": "Q1903450",
+    "name": "Martin Behaim makes the oldest surviving globe",
+    "year": 1492,
+    "date": "1492",
+    "circa": true,
+    "slack": 1,
+    "kind": "invention",
+    "region": "Franconia",
+    "country": "Germany",
+    "realm": "Free Imperial City of Nuremberg",
+    "place": {
+      "name": "Nuremberg",
+      "qid": "Q2090",
+      "lat": 49.4539,
+      "lon": 11.0775
+    },
+    "people": [
+      "Q44838",
+      "Q90675"
+    ],
+    "themes": [
+      "science",
+      "exploration"
+    ],
+    "facts": [
+      "Its German nickname means 'earth apple', perhaps after the imperial orb kept in the same city.",
+      "It shows an empty ocean between Europe and Asia, with the mythical island of St Brendan.",
+      "Made just before Columbus came home, it has no Americas on it."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Behaim Globe (revision 1352181113)",
+        "url": "https://en.wikipedia.org/wiki/Behaim_Globe?oldid=1352181113"
+      },
+      {
+        "title": "Museum of the History of Science, Oxford: Columbus's lucky mistake, the oldest surviving terrestrial globe, 1492",
+        "url": "https://www.cabinet.ox.ac.uk/node/4241"
+      },
+      {
+        "title": "UC Santa Barbara Geography: Behaim's Erdapfel, the oldest extant terrestrial globe",
+        "url": "https://legacy.geog.ucsb.edu/?p=12850"
+      }
+    ],
+    "names": {
+      "fr": "Erdapfel",
+      "de": "Behaim-Globus"
+    },
+    "check": {
+      "skip": "Wikidata gives a range (1490-1494)"
+    },
+    "note": "Hand-added. Made 1490-1492 (Wikipedia); others say 1492-94; 1492, circa, slack 1."
+  },
+  {
+    "id": "leonardo-last-supper",
+    "qid": "Q128910",
+    "name": "Leonardo finishes The Last Supper in Milan",
+    "year": 1498,
+    "date": "1498",
+    "circa": true,
+    "slack": 2,
+    "kind": "culture",
+    "region": "Milan",
+    "country": "Italy",
+    "realm": "Duchy of Milan",
+    "place": {
+      "name": "Santa Maria delle Grazie, Milan",
+      "qid": "Q244952",
+      "lat": 45.4658,
+      "lon": 9.1711
+    },
+    "people": [
+      "Q762",
+      "Q236853"
+    ],
+    "themes": [
+      "art",
+      "church"
+    ],
+    "facts": [
+      "Painted in tempera rather than true fresco so it could be reworked, it began to decay soon after, and little of the original paint survives.",
+      "The coats of arms of the duke who paid for it are painted in the lunettes above.",
+      "It shows the moment after Jesus tells the apostles that one of them will betray him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: The Last Supper (Leonardo) (revision 1384290754)",
+        "url": "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)?oldid=1384290754"
+      },
+      {
+        "title": "Britannica: Last Supper (fresco by Leonardo da Vinci)",
+        "url": "https://britannica.com/topic/Last-Supper-fresco-by-Leonardo-da-Vinci"
+      },
+      {
+        "title": "Royal Collection Trust: The Last Supper",
+        "url": "https://www.rct.uk/collection/themes/exhibitions/leonardo-da-vinci-a-life-in-drawing/the-queens-gallery-palace-of/the-last-supper"
+      }
+    ],
+    "names": {
+      "fr": "La Cène",
+      "de": "Das Abendmahl"
+    },
+    "check": {
+      "skip": "Wikidata gives the range c. 1495-1498"
+    },
+    "note": "Hand-added. Painted c. 1495-1498 (Britannica: probably 1495-98; some say finished 1497); 1498, circa, slack 2."
+  }
+]

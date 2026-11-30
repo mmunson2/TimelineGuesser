@@ -1,0 +1,1375 @@
+[
+  {
+    "id": "siege-constantinople-674",
+    "qid": "Q399482",
+    "cid": "Q399482-siege",
+    "name": "Arab siege of Constantinople",
+    "year": 674,
+    "kind": "siege",
+    "region": "Constantinople",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "end": "0678",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41605",
+      "Q181154"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Tang dynasty histories in China recorded news of a great siege of the city and the peace that followed.",
+      "Each winter the attacking fleets withdrew to the peninsula of Cyzicus, returning every spring to assault the walls.",
+      "Emperor Constantine IV's navy destroyed the caliph Mu'awiya's fleet with a new liquid incendiary, Greek fire."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Constantinople (674–678) (revision 1375961075)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(674–678)?oldid=1375961075"
+      },
+      {
+        "title": "World History Encyclopedia: Greek Fire",
+        "url": "https://www.worldhistory.org/Greek_Fire/"
+      }
+    ],
+    "names": {
+      "fr": "siège de Constantinople",
+      "de": "Belagerung von Konstantinopel"
+    },
+    "note": "Theophanes' dating (674–678) is followed; Howard-Johnston and Jankowiak question the dating and even the siege's existence. WHE dates the first use of Greek fire to 678."
+  },
+  {
+    "id": "siege-constantinople-626",
+    "qid": "Q312268",
+    "cid": "Q312268-siege",
+    "name": "Avar–Persian siege of Constantinople",
+    "year": 626,
+    "date": "0626-06",
+    "kind": "siege",
+    "region": "Constantinople",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "end": "0626-08",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41852",
+      "Q142983",
+      "Q1567976",
+      "Q347447",
+      "Q212732"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The defence was led by Patriarch Sergius and the patrician Bonus while the emperor himself was campaigning far to the east.",
+      "Byzantine ships destroyed the rafts that were meant to ferry a Persian army across the Bosphorus to join the besiegers.",
+      "Avars and Slavs attacked the land walls while the Persian general Shahrbaraz waited across the strait at Chalcedon, and Heraclius's capital held."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Constantinople (626) (revision 1381250704)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(626)?oldid=1381250704"
+      },
+      {
+        "title": "La Brújula Verde: When Constantinople resisted the siege of Persians, Avars and Slavs",
+        "url": "https://www.labrujulaverde.com/en/2025/10/when-constantinople-resisted-the-siege-of-a-coalition-formed-by-persians-avars-and-slavs/"
+      }
+    ],
+    "names": {
+      "fr": "siège de Constantinople",
+      "de": "Belagerung von Konstantinopel"
+    }
+  },
+  {
+    "id": "battle-dun-nechtain",
+    "qid": "Q961243",
+    "cid": "Q961243-battle",
+    "name": "Battle of Dun Nechtain",
+    "year": 685,
+    "date": "0685-05-20",
+    "kind": "battle",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Pictland",
+    "place": {
+      "name": "Dunnichen",
+      "qid": "Q1266199",
+      "lat": 56.63,
+      "lon": -2.8
+    },
+    "people": [
+      "Q2563177",
+      "Q453676"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "It is also known by the Old English name Nechtansmere, and in Welsh as the battle of Linn Garan.",
+      "A feigned retreat drew the invaders into an ambush beside a lake near Nechtan's fort.",
+      "The Pictish king Bridei killed King Ecgfrith of Northumbria and most of his army, ending Northumbrian rule in the north."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Dun Nechtain (revision 1386295225)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Dun_Nechtain?oldid=1386295225"
+      },
+      {
+        "title": "World History Encyclopedia: The Battle of Dun Nectain",
+        "url": "https://www.worldhistory.org/Battle_of_Dun_Nectain/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Nechtansmere",
+      "de": "Schlacht bei Dunnichen Mere"
+    },
+    "note": "Placed at Dunnichen, Angus, the traditional site; recent research suggests Dunachton by Loch Insh."
+  },
+  {
+    "id": "battle-carthage-698",
+    "qid": "Q1478970",
+    "cid": "Q1478970-battle",
+    "name": "Battle of Carthage",
+    "year": 698,
+    "kind": "battle",
+    "region": "Tunisia",
+    "country": "Tunisia",
+    "realm": "Exarchate of Africa",
+    "place": {
+      "name": "Carthage",
+      "qid": "Q6343",
+      "lat": 36.8528,
+      "lon": 10.3233
+    },
+    "people": [
+      "Q1767524",
+      "Q44386"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Many wealthy citizens fled across the sea to Iberia, Italy and Greece when the Arab army first appeared at the gates.",
+      "A Byzantine fleet under John the Patrician broke through the chain across the great harbour and briefly retook the city.",
+      "The Umayyad general Hassan ibn al-Nu'man drove out the relief force and razed the ancient city, ending Byzantine rule in Africa."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Carthage (698) (revision 1380475105)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Carthage_(698)?oldid=1380475105"
+      },
+      {
+        "title": "Greek History and Prehistory: The Byzantine Exarchate of Carthage and the Arab conquest of North Africa",
+        "url": "http://greekhistoryandprehistory.blogspot.com/2015/08/the-byzantine-exarthate-of-carthage-and.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Carthage",
+      "de": "Schlacht von Karthago"
+    }
+  },
+  {
+    "id": "battle-winwaed",
+    "qid": "Q1517749",
+    "cid": "Q1517749-battle",
+    "name": "Battle of the Winwaed",
+    "year": 655,
+    "date": "0655-11-15",
+    "kind": "battle",
+    "region": "Northumbria",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Bernicia",
+    "place": {
+      "name": "Cock Beck, near Leeds",
+      "qid": "Q5139494",
+      "lat": 53.833,
+      "lon": -1.431
+    },
+    "people": [
+      "Q468847",
+      "Q332123"
+    ],
+    "themes": [
+      "war",
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "The river it was fought beside has never been identified; one scholar argues for the Went, a tributary of the Don.",
+      "Bede says the small Northumbrian army had earlier offered great treasure to buy peace.",
+      "Oswiu killed the pagan king Penda of Mercia, and Bede saw it as the end of Anglo-Saxon paganism."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the Winwaed (revision 1370602747)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Winwaed?oldid=1370602747"
+      },
+      {
+        "title": "Encyclopedia.com (Oxford Companion to British History): Winwæd River, battle of",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/winwaed-river-battle"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Winwaed",
+      "de": "Schlacht von Winwaed"
+    },
+    "note": "Bede's 15 November is when Oswiu ended the campaign; it is traditionally taken as the battle date. Placed at Cock Beck by Whinmoor, as in the worklist."
+  },
+  {
+    "id": "battle-masts",
+    "qid": "Q1278576",
+    "cid": "Q1278576-battle",
+    "name": "Battle of the Masts",
+    "year": 655,
+    "kind": "battle",
+    "region": "Lycia",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Off Phoenix (Finike)",
+      "qid": "Q1012894",
+      "lat": 36.2958,
+      "lon": 30.1489
+    },
+    "people": [
+      "Q41613",
+      "Q22917037",
+      "Q181154"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The night before, the emperor dreamt he was in Thessalonica, which an interpreter read as a sign that victory would go to his foes.",
+      "In rough seas the ships were lashed together in lines so the crews could fight hand to hand.",
+      "Emperor Constans II escaped the first great Arab naval victory only by swapping uniforms with one of his officers."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the Masts (revision 1376133621)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Masts?oldid=1376133621"
+      },
+      {
+        "title": "La Brújula Verde: The Battle of the Masts, first major naval combat of Islam",
+        "url": "https://www.labrujulaverde.com/en/2024/12/the-victorious-battle-of-the-masts-against-the-byzantines-was-the-first-major-naval-combat-of-islam/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Phoenix de Lycie",
+      "de": "Schlacht von Phoinix"
+    },
+    "note": "Placed off Finike (ancient Phoenix) rather than the worklist's general Lycia point."
+  },
+  {
+    "id": "battle-maserfield",
+    "qid": "Q1818410",
+    "cid": "Q1818410-battle",
+    "name": "Battle of Maserfield",
+    "year": 642,
+    "circa": true,
+    "slack": 1,
+    "kind": "battle",
+    "region": "Mercia",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Mercia",
+    "place": {
+      "name": "Oswestry",
+      "qid": "Q1009221",
+      "lat": 52.86,
+      "lon": -3.054
+    },
+    "people": [
+      "Q336016",
+      "Q332123"
+    ],
+    "themes": [
+      "war",
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Welsh poetry suggests men of Pengwern fought as allies of the victors.",
+      "The defeated king's body was dismembered and his head and hands hung on stakes.",
+      "Penda of Mercia killed King Oswald of Northumbria, later venerated as a saint, at a place traditionally named Oswald's tree."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Maserfield (revision 1383649646)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Maserfield?oldid=1383649646"
+      },
+      {
+        "title": "Encyclopedia.com (Oxford Companion to British History): Maserfield, battle of",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/maserfield-battle"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Maserfield",
+      "de": "Schlacht von Maserfield"
+    },
+    "note": "Bede: 5 August 642 (641 by some reckonings); the Annales Cambriae give 644. Written as c. 642, slack 1. Site traditionally Oswestry, disputed."
+  },
+  {
+    "id": "battle-sebastopolis",
+    "qid": "Q2237769",
+    "cid": "Q2237769-battle",
+    "name": "Battle of Sebastopolis",
+    "year": 692,
+    "kind": "battle",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Sebastopolis (Sulusaray)",
+      "qid": "Q20191364",
+      "lat": 39.9974,
+      "lon": 36.0834
+    },
+    "people": [
+      "Q42021",
+      "Q44386",
+      "Q4897304"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The invaders carried copies of the broken peace treaty as their banner to show the justice of their cause.",
+      "Thousands of Slavs who had been resettled in Asia Minor deserted mid-battle under their commander Neboulos.",
+      "Justinian II's general Leontios lost to Muhammad ibn Marwan, ending a long peace with the Umayyads."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Sebastopolis (revision 1370588893)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sebastopolis?oldid=1370588893"
+      },
+      {
+        "title": "The Historian's Hut: The peculiar campaign of Justinian II at Sebastopolis",
+        "url": "https://thehistorianshut.com/2024/12/10/the-peculiar-campaign-of-justinian-ii-at-sebastopolis/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Sébastopolis",
+      "de": "Schlacht von Sebastopolis"
+    },
+    "note": "Theophanes' entry is dated 693; Wikipedia and most sources give 692."
+  },
+  {
+    "id": "battle-heavenfield",
+    "qid": "Q956923",
+    "cid": "Q956923-battle",
+    "name": "Battle of Heavenfield",
+    "year": 634,
+    "circa": true,
+    "slack": 1,
+    "kind": "battle",
+    "region": "Northumbria",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Bernicia",
+    "place": {
+      "name": "Heavenfield, near Hexham",
+      "qid": "Q947400",
+      "lat": 55.03,
+      "lon": -2.1
+    },
+    "people": [
+      "Q336016",
+      "Q962398"
+    ],
+    "themes": [
+      "war",
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "The night before, the victor is said to have had a vision of Saint Columba promising him the battle.",
+      "The defenders stood with their flanks shielded by Hadrian's Wall and a crag, so the larger army could not outflank them.",
+      "Oswald raised a wooden cross, prayed with his men and then defeated and killed Cadwallon of Gwynedd."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Heavenfield (revision 1370442747)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Heavenfield?oldid=1370442747"
+      },
+      {
+        "title": "Britain Express: Battle of Heavenfield, AD 634",
+        "url": "https://www.britainexpress.com/History/battles/Heavenfield.htm"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Heavenfield",
+      "de": "Schlacht von Heavenfield"
+    },
+    "note": "Wikipedia: 633 or 634; the Annales Cambriae 631. Written as c. 634, slack 1."
+  },
+  {
+    "id": "battle-hatfield-chase",
+    "qid": "Q1758473",
+    "cid": "Q1758473-battle",
+    "name": "Battle of Hatfield Chase",
+    "year": 633,
+    "date": "0633-10-12",
+    "kind": "battle",
+    "region": "Northumbria",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Northumbria",
+    "place": {
+      "name": "Hatfield Chase, near Doncaster",
+      "qid": "Q663350",
+      "lat": 53.585,
+      "lon": -0.99
+    },
+    "people": [
+      "Q348955",
+      "Q962398",
+      "Q332123"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The Welsh annals call it the battle of Meigen and credit only the British king with the victory.",
+      "It was fought in marshland on the south bank of the River Don.",
+      "Cadwallon of Gwynedd and the pagan Penda of Mercia killed King Edwin, and Northumbria briefly fell apart."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Hatfield Chase (revision 1370442685)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Hatfield_Chase?oldid=1370442685"
+      },
+      {
+        "title": "Early-Medieval-England.net: Timeline, 633",
+        "url": "https://anglo-saxons.net/hwaet/?do=get&id=633a&type=chron"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Hatfield Chase",
+      "de": "Schlacht von Hatfield Chase"
+    }
+  },
+  {
+    "id": "battle-chester-616",
+    "qid": "Q2575044",
+    "cid": "Q2575044-battle",
+    "name": "Battle of Chester",
+    "year": 616,
+    "circa": true,
+    "slack": 2,
+    "kind": "battle",
+    "region": "Cheshire",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Northumbria",
+    "place": {
+      "name": "Chester",
+      "qid": "Q170263",
+      "lat": 53.1675,
+      "lon": -2.8856
+    },
+    "people": [
+      "Q272196"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "Welsh tradition calls it Perllan Fangor, the Bangor Orchard.",
+      "The Anglo-Saxon Chronicle presents it as the fulfilment of a prophecy by Augustine that the Welsh would perish at Saxon hands.",
+      "Before the fighting, Æthelfrith of Northumbria had the monks of Bangor-on-Dee massacred because they were praying for his enemies."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Chester (revision 1370436999)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Chester?oldid=1370436999"
+      },
+      {
+        "title": "L. A. Smith: Battles of Anglo-Saxon England: Chester, AD 616",
+        "url": "https://lasmithwriter.com/battles-of-anglo-saxon-england-chester-ad-616/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Chester",
+      "de": ""
+    },
+    "note": "Plummer dated it 615 or 616, the Annales Cambriae 613, the Chronicle 605/606. Written as c. 616 with slack 2 (covers the worklist's 615)."
+  },
+  {
+    "id": "battle-sufetula",
+    "qid": "Q12244179",
+    "cid": "Q12244179-battle",
+    "name": "Battle of Sufetula",
+    "year": 647,
+    "kind": "battle",
+    "region": "Tunisia",
+    "country": "Tunisia",
+    "realm": "Exarchate of Africa",
+    "place": {
+      "name": "Sufetula (Sbeitla)",
+      "qid": "Q1536583",
+      "lat": 35.2404,
+      "lon": 9.1203
+    },
+    "people": [
+      "Q718985",
+      "Q423552"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Muslim historians call the campaign the Conquest of the Seven Abdallahs, after seven of its leaders.",
+      "The defeated commander had promised his daughter in marriage to whoever killed the enemy general.",
+      "Gregory the Patrician, the rebel exarch of Africa, fell against the army of Abdallah ibn Sa'd, and the town was sacked."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Sufetula (647) (revision 1379011549)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sufetula_(647)?oldid=1379011549"
+      },
+      {
+        "title": "Byzantium.gr: Battle of Sufetula",
+        "url": "https://byzantium.gr/battle.php?byzbat=b7_22a"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Sufétula",
+      "de": ""
+    }
+  },
+  {
+    "id": "battle-catraeth",
+    "qid": "Q3403266",
+    "cid": "Q3403266-battle",
+    "name": "Battle of Catraeth",
+    "year": 600,
+    "circa": true,
+    "slack": 5,
+    "kind": "battle",
+    "region": "Yorkshire",
+    "country": "United Kingdom",
+    "realm": "Deira",
+    "place": {
+      "name": "Catterick",
+      "qid": "Q5054071",
+      "lat": 54.3774,
+      "lon": -1.6301
+    },
+    "people": [],
+    "themes": [
+      "war",
+      "art"
+    ],
+    "facts": [
+      "Warriors are said to have come from as far as Gwynedd and Pictland to join the attack.",
+      "A king at Din Eidyn feasted about three hundred picked warriors for a year before sending them south.",
+      "The British force was almost wiped out, and its fallen are mourned in the early Welsh poem Y Gododdin attributed to Aneirin."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Catraeth (revision 1382153657)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Catraeth?oldid=1382153657"
+      },
+      {
+        "title": "EBSCO Research Starters: Battle of Catraeth",
+        "url": "https://www.ebsco.com/research-starters/military-history-and-science/battle-catraeth/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Catraeth",
+      "de": ""
+    },
+    "note": "Dated only 'around 600'; some put it c. 570. Catterick is the usual but not certain identification."
+  },
+  {
+    "id": "battle-iron-bridge",
+    "qid": "Q656787",
+    "cid": "Q656787-battle",
+    "name": "Battle of the Iron Bridge",
+    "year": 637,
+    "date": "0637-10",
+    "kind": "battle",
+    "region": "Syria",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Iron Bridge over the Orontes, near Antioch",
+      "qid": "Q200441",
+      "lat": 36.2483,
+      "lon": 36.3531
+    },
+    "people": [
+      "Q26918",
+      "Q747731"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The bridge that named it had nine arches and gates trimmed with iron blades.",
+      "Khalid ibn al-Walid's mobile guard played a leading part, as it had at the Yarmuk.",
+      "The Rashidun victory over Antioch's garrison led to the fall of the city and of almost all Byzantine Syria."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the Iron Bridge (revision 1380330698)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Iron_Bridge?oldid=1380330698"
+      },
+      {
+        "title": "Mansyur Alkatiri: The conquest of Antioch by Khalid ibn Walid, October 637",
+        "url": "https://mansyuralkatiri.com/english/today-in-history-october-30-637-ad-the-conquest-of-antioch-byzantium-by-khalid-ibn-walid/"
+      }
+    ],
+    "names": {
+      "fr": "",
+      "de": "Schlacht an der Eisernen Brücke"
+    }
+  },
+  {
+    "id": "battle-antioch-613",
+    "qid": "Q4870314",
+    "cid": "Q4870314-battle",
+    "name": "Battle of Antioch",
+    "year": 613,
+    "kind": "battle",
+    "region": "Syria",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Antioch",
+      "qid": "Q200441",
+      "lat": 36.2047,
+      "lon": 36.1817
+    },
+    "people": [
+      "Q41852",
+      "Q347447",
+      "Q2031268"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The Quran's sura of the Romans opens by mentioning a Roman defeat in a nearby land and promising their later victory.",
+      "Maronites came down from Lebanon to defend the city but arrived too late.",
+      "Persian generals Shahrbaraz and Shahin routed Emperor Heraclius's counter-attack, opening the way to Palestine and Egypt."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Antioch (613) (revision 1376779073)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Antioch_(613)?oldid=1376779073"
+      },
+      {
+        "title": "The History of the Crusades (cristoraul.org): The Battle of Antioch, 613",
+        "url": "https://www.cristoraul.org/ENGLISH/readinghall/THIRDMILLENNIUMLIBRARY/THE-CRUSADES/CHRONOLOGY/613_THE-BATTLE-OF-ANTIOCH.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Antioche",
+      "de": ""
+    }
+  },
+  {
+    "id": "battle-wogastisburg",
+    "qid": "Q115105",
+    "cid": "Q115105-battle",
+    "name": "Battle of Wogastisburg",
+    "year": 631,
+    "circa": true,
+    "slack": 1,
+    "kind": "battle",
+    "region": "Bohemia",
+    "country": "Czech Republic",
+    "realm": "Samo's realm",
+    "place": {
+      "name": "Úhošť near Kadaň (one proposed site)",
+      "qid": "Q102047552",
+      "lat": 50.3589,
+      "lon": 13.2383
+    },
+    "people": [
+      "Q295168",
+      "Q109860"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The only contemporary account, Fredegar's chronicle, gives no clue to where it was fought.",
+      "Alamannic and Lombard columns succeeded, but the main Austrasian army was beaten in a three-day siege.",
+      "Slavs led by Samo, a Frankish merchant turned ruler, defeated King Dagobert I's Franks."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Wogastisburg (revision 1370594400)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Wogastisburg?oldid=1370594400"
+      },
+      {
+        "title": "HistoryAtlas: The battle of Wogastisburg, 631",
+        "url": "https://www.historyatlas.com/events/the-battle-of-wogastisburg-occurred-in-631-be/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Vogastisburg",
+      "de": "Wogastisburg"
+    },
+    "note": "Fredegar: 631 or 632. Site unknown (proposals in Bohemia, Slovakia, Franconia, Austria), placed at Úhošť near Kadaň, one of the proposed sites."
+  },
+  {
+    "id": "battle-tertry",
+    "qid": "Q784296",
+    "cid": "Q784296-battle",
+    "name": "Battle of Tertry",
+    "year": 687,
+    "kind": "battle",
+    "region": "France",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Tertry",
+      "qid": "Q795337",
+      "lat": 49.8625,
+      "lon": 3.0697
+    },
+    "people": [
+      "Q91392",
+      "Q295175",
+      "Q818807"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The winner later married his son Drogo to the widow of the defeated mayor.",
+      "Afterwards the victor called himself dux et princeps Francorum, ruler of all Francia.",
+      "Pepin of Herstal's Austrasians routed King Theuderic III and the Neustrian mayor Berchar near the Somme."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Tertry (revision 1370275385)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Tertry?oldid=1370275385"
+      },
+      {
+        "title": "War History (MSW): Battle of Tertry, 687",
+        "url": "https://warhistory.org/@msw/article/battle-of-tertry-687"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Tertry",
+      "de": "Schlacht bei Tertry"
+    },
+    "note": "The worklist longitude (3.97) is wrong; Tertry, Somme is at 3.07 E."
+  },
+  {
+    "id": "battle-cirencester",
+    "qid": "Q4870750",
+    "cid": "Q4870750-battle",
+    "name": "Battle of Cirencester",
+    "year": 628,
+    "kind": "battle",
+    "region": "Gloucestershire",
+    "country": "United Kingdom",
+    "realm": "Hwicce",
+    "place": {
+      "name": "Cirencester",
+      "qid": "Q852772",
+      "lat": 51.719,
+      "lon": -1.968
+    },
+    "people": [
+      "Q332123",
+      "Q503057",
+      "Q744806"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "It was fought in the lands of the minor kingdom of the Hwicce.",
+      "The Anglo-Saxon Chronicle says only that the two sides fought and then came to an agreement.",
+      "Penda of Mercia met the West Saxon kings Cynegils and Cwichelm, and Mercia seems to have taken the region."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Cirencester (revision 1370437331)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Cirencester?oldid=1370437331"
+      },
+      {
+        "title": "HistoryAtlas: Cirencester, Battle of",
+        "url": "https://www.historyatlas.com/topics/cirencester-battle-of/"
+      }
+    ],
+    "names": {
+      "fr": "",
+      "de": ""
+    }
+  },
+  {
+    "id": "battle-yarmouk",
+    "qid": "Q194226",
+    "cid": "Q194226-battle",
+    "name": "Battle of the Yarmuk",
+    "year": 636,
+    "date": "0636-08",
+    "kind": "battle",
+    "region": "Syria",
+    "country": "Jordan",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Yarmuk river",
+      "qid": "Q849470",
+      "lat": 32.8142,
+      "lon": 35.9547
+    },
+    "people": [
+      "Q26918",
+      "Q41852",
+      "Q862177",
+      "Q747731"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Emperor Heraclius's army included Slavs, Franks, Georgians, Armenians, Lombards, Avars and Christian Arabs.",
+      "The invaders first pulled back out of Syria to regroup on a plain beside a steep-banked wadi south-east of the Sea of Galilee.",
+      "Khalid ibn al-Walid's greatest victory, after six days of fighting, effectively ended Byzantine rule in Syria."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the Yarmuk (revision 1386666105)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Yarmuk?oldid=1386666105"
+      },
+      {
+        "title": "Britannica: Battle of Yarmouk",
+        "url": "https://www.britannica.com/topic/Battle-of-Yarmouk-636"
+      }
+    ],
+    "names": {
+      "fr": "bataille du Yarmouk",
+      "de": "Schlacht am Jarmuk"
+    },
+    "note": "Hand-added (worklist filtered it out as outside Europe). Britannica gives 20 August as the start; WHE 15–20 August. Date kept to August."
+  },
+  {
+    "id": "siege-thessalonica-676",
+    "qid": "Q55633164",
+    "cid": "Q55633164-siege",
+    "name": "Slavic siege of Thessalonica",
+    "year": 676,
+    "circa": true,
+    "slack": 1,
+    "kind": "siege",
+    "region": "Macedonia",
+    "country": "Greece",
+    "realm": "Byzantine Empire",
+    "end": "0678",
+    "place": {
+      "name": "Thessaloniki",
+      "qid": "Q17151",
+      "lat": 40.6333,
+      "lon": 22.9528
+    },
+    "people": [
+      "Q12909736"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "The city's grain had been sold to foreign ships in the harbour just a day before the blockade began.",
+      "The Strymonitai, Rhynchinoi and Sagoudatai each blockaded the city from their own side, raiding by land and sea for two years.",
+      "Slavs rose after the arrest of Perboundos, a Greek-speaking king of the Rhynchinoi, and the city's survival was credited to Saint Demetrius."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Thessalonica (676–678) (revision 1370745784)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Thessalonica_(676–678)?oldid=1370745784"
+      },
+      {
+        "title": "Byzantium.gr: Siege of Thessalonica (IV)",
+        "url": "https://byzantium.gr/battle.php?byzbat=b7_24a"
+      }
+    ],
+    "names": {
+      "fr": "siège de Thessalonique",
+      "de": ""
+    },
+    "note": "The Miracles of Saint Demetrius give only an indiction; reconstructions range from 674/675 to 676 for the start. Written as c. 676, slack 1."
+  },
+  {
+    "id": "battle-trent",
+    "qid": "Q4873029",
+    "cid": "Q4873029-battle",
+    "name": "Battle of the Trent",
+    "year": 679,
+    "kind": "battle",
+    "region": "Lincolnshire",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Lindsey",
+    "place": {
+      "name": "River Trent near Gainsborough",
+      "qid": "Q19714",
+      "lat": 53.4,
+      "lon": -0.77
+    },
+    "people": [
+      "Q453676",
+      "Q272212",
+      "Q271386"
+    ],
+    "themes": [
+      "war",
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Bede tells of a captured thegn, Imma, who was sold to a Frisian merchant and later ransomed by a king of Kent.",
+      "Archbishop Theodore of Canterbury had to step in to stop the killing of a young sub-king starting a new war.",
+      "Æthelred of Mercia beat Ecgfrith of Northumbria, and Lindsey became a Mercian client."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the Trent (revision 1376030668)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Trent?oldid=1376030668"
+      },
+      {
+        "title": "Early-Medieval-England.net: Timeline, 676–688",
+        "url": "https://anglo-saxons.net/hwaet/?do=get&from=676&to=688&type=chron"
+      }
+    ],
+    "names": {
+      "fr": "bataille de la Trent",
+      "de": ""
+    },
+    "note": "Site unknown, only 'near the Trent in Lindsey'; the worklist point lay in the Peak District, so placed on the Trent at Gainsborough."
+  },
+  {
+    "id": "battle-river-idle",
+    "qid": "Q9172529",
+    "cid": "Q9172529-battle",
+    "name": "Battle of the River Idle",
+    "year": 616,
+    "kind": "battle",
+    "region": "Nottinghamshire",
+    "country": "United Kingdom",
+    "realm": "Kingdom of East Anglia",
+    "place": {
+      "name": "River Idle",
+      "qid": "Q3147880",
+      "lat": 53.45,
+      "lon": -0.8167
+    },
+    "people": [
+      "Q468836",
+      "Q272196",
+      "Q348955"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "It was long remembered in the saying that the river was foul with the blood of Englishmen.",
+      "The victor's son Rægenhere was killed, perhaps mistaken for the exile the war was fought over.",
+      "Rædwald of East Anglia killed Æthelfrith of Northumbria rather than hand over the exiled prince Edwin."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the River Idle (revision 1370602033)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_River_Idle?oldid=1370602033"
+      },
+      {
+        "title": "Early-Medieval-England.net: Timeline, 616",
+        "url": "http://www.anglo-saxons.net/hwaet/?do=get&type=chron&id=616b"
+      }
+    ],
+    "names": {
+      "fr": "",
+      "de": ""
+    },
+    "note": "The Anglo-Saxon Chronicle files it under 617; Bede's reckoning gives 616."
+  },
+  {
+    "id": "battle-degsastan",
+    "qid": "Q2712138",
+    "cid": "Q2712138-battle",
+    "name": "Battle of Degsastan",
+    "year": 603,
+    "circa": true,
+    "slack": 1,
+    "kind": "battle",
+    "region": "Scottish Borders",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Bernicia",
+    "place": {
+      "name": "Dawstane, Liddesdale (possible site)",
+      "qid": "Q3238140",
+      "lat": 55.23,
+      "lon": -2.73
+    },
+    "people": [
+      "Q272196",
+      "Q378755"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "An exiled Bernician prince, Hering son of Hussa, fought on the losing side.",
+      "Bede says that after it no Irish king in Britain dared make war on the English up to his own day.",
+      "Æthelfrith of Bernicia's smaller army destroyed the host of Áedán mac Gabráin, king of Dál Riata."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Degsastan (revision 1370438484)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Degsastan?oldid=1370438484"
+      },
+      {
+        "title": "Discover Scottish Borders: Degsastan AD 603 and the rise of Northumbria",
+        "url": "https://discoverscottishborders.com/stories/the-battle-that-created-northumbria-aethelfrith-the-britons-and-the-fight-for-the-north/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Degsastan",
+      "de": ""
+    },
+    "note": "'Around 603'. Site unknown; placed at Dawstane in Liddesdale, the usual suggestion (no worklist place)."
+  },
+  {
+    "id": "battle-nineveh-627",
+    "qid": "Q755966",
+    "cid": "Q755966-battle",
+    "name": "Battle of Nineveh",
+    "year": 627,
+    "date": "0627-12-12",
+    "kind": "battle",
+    "region": "Mesopotamia",
+    "country": "Iraq",
+    "realm": "Sasanian Empire",
+    "place": {
+      "name": "Near the ruins of Nineveh",
+      "qid": "Q5680",
+      "lat": 36.3594,
+      "lon": 43.1528
+    },
+    "people": [
+      "Q41852",
+      "Q717287",
+      "Q212732"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Fog blunted the defenders' archers and let the attackers close for hand-to-hand fighting.",
+      "Afterwards the victors plundered Khosrow II's palace at Dastagird and recovered hundreds of lost Roman standards.",
+      "Emperor Heraclius's winter invasion destroyed Rhahzadh's Persian army, deciding the last great Roman–Persian war."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Nineveh (627) (revision 1379512677)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627)?oldid=1379512677"
+      },
+      {
+        "title": "Echoes of Battle: The Battle of Nineveh, 627",
+        "url": "https://echoesofbattle.com/blog/battle-of-nineveh"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Ninive",
+      "de": "Schlacht bei Ninive"
+    }
+  },
+  {
+    "id": "battle-siffin",
+    "qid": "Q735876",
+    "cid": "Q735876-battle",
+    "name": "Battle of Siffin",
+    "year": 657,
+    "date": "0657-07-26",
+    "kind": "battle",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "Rashidun Caliphate",
+    "place": {
+      "name": "Siffin (Tell Abu Hureyra), on the Euphrates",
+      "qid": "Q1754526",
+      "lat": 35.95,
+      "lon": 39.0167
+    },
+    "people": [
+      "Q39619",
+      "Q181154",
+      "Q314781",
+      "Q335170"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "An elderly companion of the Prophet, Ammar ibn Yasir, was killed fighting for one side.",
+      "As one army began to win, soldiers of the other raised pages of the Quran on their lances and called for God's book to judge.",
+      "Caliph Ali agreed to arbitration with Mu'awiya, and the men who rejected it became the Kharijites."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Siffin (revision 1378650664)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Siffin?oldid=1378650664"
+      },
+      {
+        "title": "Britannica: Battle of Ṣiffīn",
+        "url": "https://www.britannica.com/event/Battle-of-Siffin"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Siffin",
+      "de": "Schlacht von Siffin"
+    },
+    "note": "Wikipedia: the battle began on 26 July 657 (the worklist has 21 July)."
+  },
+  {
+    "id": "siege-jerusalem-636",
+    "qid": "Q815154",
+    "cid": "Q815154-siege",
+    "name": "Muslim conquest of Jerusalem",
+    "year": 636,
+    "date": "0636-11",
+    "kind": "siege",
+    "region": "Palestine",
+    "country": "Israel",
+    "realm": "Byzantine Empire",
+    "end": "0637",
+    "place": {
+      "name": "Jerusalem",
+      "qid": "Q1218",
+      "lat": 31.7833,
+      "lon": 35.2167
+    },
+    "people": [
+      "Q317773",
+      "Q8467",
+      "Q747731"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "Invited to pray in the Church of the Holy Sepulchre, the conqueror declined lest his followers later claim it as a mosque.",
+      "The surrender pact let Jews live inside the city again after centuries of Roman exclusion.",
+      "Patriarch Sophronius would hand the city only to Caliph Umar in person, who came to receive it."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: First Muslim conquest of Jerusalem (revision 1384654121)",
+        "url": "https://en.wikipedia.org/wiki/First_Muslim_conquest_of_Jerusalem?oldid=1384654121"
+      },
+      {
+        "title": "IslamiCity: Capture of Jerusalem, the Treaty of Umar",
+        "url": "https://www.islamicity.org/11511/capture-of-jerusalem-the-treaty-of-umar/"
+      }
+    ],
+    "names": {
+      "fr": "siège de Jérusalem",
+      "de": "Belagerung von Jerusalem (637)"
+    },
+    "note": "Hand-added (outside the worklist's Europe filter). The siege began in November 636; the surrender to Umar is dated 637 or 638."
+  },
+  {
+    "id": "siege-alexandria-641",
+    "qid": "Q815105",
+    "cid": "Q815105-siege",
+    "name": "Arab capture of Alexandria",
+    "year": 641,
+    "date": "0641-03",
+    "kind": "siege",
+    "region": "Egypt",
+    "country": "Egypt",
+    "realm": "Byzantine Empire",
+    "end": "0641-11",
+    "place": {
+      "name": "Alexandria",
+      "qid": "Q87",
+      "lat": 31.2,
+      "lon": 29.9167
+    },
+    "people": [
+      "Q314781",
+      "Q2528423"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Cyrus, the emperor's patriarch and governor, was not recognised by most Egyptians, who rejected the Chalcedonian creed.",
+      "The surrender treaty gave the garrison an armistice of about eleven months to leave by sea.",
+      "Amr ibn al-As took Byzantine Egypt's capital, ending Roman control of the eastern Mediterranean trade."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Alexandria (641) (revision 1372602700)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Alexandria_(641)?oldid=1372602700"
+      },
+      {
+        "title": "Claremont Coptic Encyclopedia: Cyrus al-Muqawqas",
+        "url": "https://ccdl.claremont.edu/digital/api/collection/cce/id/560/download"
+      }
+    ],
+    "names": {
+      "fr": "siège d'Alexandrie",
+      "de": "Belagerung von Alexandria (641)"
+    },
+    "note": "Treaty signed 8 November 641; the Arabs entered the city when the armistice ran out in September 642."
+  },
+  {
+    "id": "siege-thessalonica-617",
+    "qid": "Q4337451",
+    "cid": "Q4337451-siege",
+    "name": "Avar siege of Thessalonica",
+    "year": 617,
+    "circa": true,
+    "slack": 1,
+    "kind": "siege",
+    "region": "Macedonia",
+    "country": "Greece",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Thessaloniki",
+      "qid": "Q17151",
+      "lat": 40.65,
+      "lon": 22.9
+    },
+    "people": [],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "Slavs who had failed to take the city alone sent envoys to the khagan, promising him great riches inside.",
+      "The khagan brought catapults, battering rams and siege towers, but gave up after about a month.",
+      "The Miracles of Saint Demetrius credit the city's patron saint with saving it from the Avars and Slavs."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Thessalonica (617) (revision 1370745782)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Thessalonica_(617)?oldid=1370745782"
+      },
+      {
+        "title": "Istanbul University Press: A joint attack, the attacks of the Slavs and Avars on Thessaloniki (617/618)",
+        "url": "https://iupress.istanbul.edu.tr/en/journal/jses/article/musterek-bir-hucum-slav-ve-avarlarin-selanik-kentine-saldirilari-617-618"
+      }
+    ],
+    "names": {
+      "fr": "siège de Thessalonique",
+      "de": ""
+    },
+    "note": "617 or 618; Panov argues 618. Written as c. 617, slack 1."
+  },
+  {
+    "id": "battle-sarus",
+    "qid": "Q2237733",
+    "cid": "Q2237733-battle",
+    "name": "Battle of Sarus",
+    "year": 625,
+    "date": "0625-04",
+    "kind": "battle",
+    "region": "Cilicia",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Sarus (Seyhan) river",
+      "qid": "Q910975",
+      "lat": 36.9883,
+      "lon": 35.3347
+    },
+    "people": [
+      "Q41852",
+      "Q347447"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The year before, the Roman army had invaded Persia itself.",
+      "The Persian general withdrew in good order and kept marching on the capital to join the Avars in besieging it.",
+      "Emperor Heraclius caught Shahrbaraz's army at a Cilician river and won only a nominal victory."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Sarus (revision 1370588727)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sarus?oldid=1370588727"
+      },
+      {
+        "title": "Historia Scripta: The last great war of Antiquity (Byzantine–Sassanid War of 602–628)",
+        "url": "https://www.historiascripta.org/the-middle-ages/the-last-great-war-of-antiquity-byzantine-sassanid-war-of-602-628/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Sarus",
+      "de": "Schlacht am Sarus"
+    }
+  },
+  {
+    "id": "battle-heliopolis-640",
+    "qid": "Q2237576",
+    "cid": "Q2237576-battle",
+    "name": "Battle of Heliopolis",
+    "year": 640,
+    "date": "0640-07",
+    "kind": "battle",
+    "region": "Egypt",
+    "country": "Egypt",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Heliopolis (Ayn Shams)",
+      "qid": "Q191687",
+      "lat": 30.1294,
+      "lon": 31.2889
+    },
+    "people": [
+      "Q314781"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The winner hid one detachment in nearby hills to fall on the enemy from behind.",
+      "Zubayr and handpicked men scaled the city wall at an unguarded point and opened the gates.",
+      "Amr ibn al-As's victory near today's Cairo decided the fate of Byzantine Egypt."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Heliopolis (revision 1384925990)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Heliopolis?oldid=1384925990"
+      },
+      {
+        "title": "Unaltered History: Battle of Heliopolis (640 AD)",
+        "url": "https://unalteredhistory.blogspot.com/2024/05/Battle-of-Heliopolis.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Héliopolis",
+      "de": "Schlacht bei Heliopolis"
+    },
+    "note": "Hand-added (outside the worklist's Europe filter). Wikipedia: early to mid July 640."
+  }
+]

@@ -1,0 +1,183 @@
+[
+ {
+  "id": "gold-florin-minted",
+  "qid": "Q650702",
+  "name": "Florence mints the gold florin",
+  "year": 1252,
+  "date": "1252",
+  "kind": "invention",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "people": [],
+  "themes": [
+   "trade"
+  ],
+  "facts": [
+   "It was set equal to the local lira of twenty soldi, but had become worth seven lire as the silver money depreciated.",
+   "John the Baptist stood on one side; Hungary's copies relabelled him as its own saint-king Ladislaus.",
+   "Some hundred and fifty European states struck imitations, and the Dutch guilder took its abbreviation from its name.",
+   "The coin of pure gold took its name from the lily emblem of the Tuscan city that struck it, unchanged, for nearly three centuries."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Florin (revision 1384954727)",
+    "url": "https://en.wikipedia.org/wiki/Florin?oldid=1384954727"
+   },
+   {
+    "title": "Deutsche Bundesbank: Gold florin of Florence",
+    "url": "https://www.bundesbank.de/en/bundesbank/numismatics/selected-objects/sign-of-the-lily-616530"
+   }
+  ],
+  "names": {
+   "fr": "florin",
+   "de": "Florin"
+  },
+  "check": {
+   "skip": "Wikidata item is the coin; no date property"
+  }
+ },
+ {
+  "id": "venetian-ducat-minted",
+  "qid": "Q202018",
+  "name": "Venice mints the gold ducat",
+  "year": 1284,
+  "date": "1284",
+  "kind": "invention",
+  "region": "Venice",
+  "country": "Italy",
+  "realm": "Republic of Venice",
+  "place": {
+   "name": "Venice",
+   "qid": "Q641",
+   "lat": 45.4375,
+   "lon": 12.3358
+  },
+  "people": [
+   "Q532733"
+  ],
+  "themes": [
+   "trade"
+  ],
+  "facts": [
+   "The Great Council acted after the Byzantine emperor, having backed the Sicilian Vespers, debased the gold hyperpyron Venetian merchants relied on.",
+   "It showed the doge kneeling before Saint Mark, and Christ among stars on the back; later it was nicknamed the zecchino, or sequin.",
+   "Genoese traders struck near-perfect copies at Chios, and the republic kept issuing it - undated - until Napoleon ended the state.",
+   "Modelled on Florence's florin, this Venetian gold coin was made at the highest purity medieval metallurgy could reach."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ducat (revision 1365835461)",
+    "url": "https://en.wikipedia.org/wiki/Ducat?oldid=1365835461"
+   },
+   {
+    "title": "Deutsche Bundesbank: The ducat of Venice",
+    "url": "https://www.bundesbank.de/en/bundesbank/numismatics/selected-objects/let-this-be-given-to-you-o-christ-616358"
+   }
+  ],
+  "names": {
+   "fr": "ducat",
+   "de": "Dukat"
+  },
+  "note": "Struck under Doge Giovanni Dandolo; one numismatic source gives 31 October 1284 as the first striking.",
+  "check": {
+   "skip": "Wikidata item is the coin; no date property"
+  }
+ },
+ {
+  "id": "fondaco-dei-tedeschi",
+  "qid": "Q1259067",
+  "name": "Venice builds the Fondaco dei Tedeschi",
+  "year": 1228,
+  "date": "1228",
+  "circa": true,
+  "slack": 5,
+  "kind": "building",
+  "region": "Venice",
+  "country": "Italy",
+  "realm": "Republic of Venice",
+  "place": {
+   "name": "Fondaco dei Tedeschi, Rialto, Venice",
+   "qid": "Q1259067",
+   "lat": 45.4386,
+   "lon": 12.3364
+  },
+  "people": [],
+  "themes": [
+   "trade",
+   "architecture"
+  ],
+  "facts": [
+   "Its name comes, through the Arabic funduq, from the caravanserai: warehouse, shop and inn in one.",
+   "Merchants from Nuremberg, Augsburg and other northern towns lodged and stored goods there, under one roof beside the Rialto.",
+   "After a fire it was rebuilt round a great courtyard in the new Renaissance style, and its German tenants stayed until Napoleon came.",
+   "Venice gave the Germans one trading house on the Grand Canal: hostel, warehouse and market together."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Fondaco dei Tedeschi (revision 1372183039)",
+    "url": "https://en.wikipedia.org/wiki/Fondaco_dei_Tedeschi?oldid=1372183039"
+   },
+   {
+    "title": "Finestre sull'Arte: The Fondaco dei Tedeschi, history and transformations of a symbol of Venice",
+    "url": "https://www.finestresullarte.info/en/works-and-artists/the-fondaco-dei-tedeschi-history-and-transformations-of-a-symbol-of-venice"
+   }
+  ],
+  "note": "Wikipedia: first built 1228; other sources say only 'first half of the thirteenth century'. Circa, slack 5."
+ },
+ {
+  "id": "statute-of-merchants",
+  "qid": "Q7604639",
+  "name": "Edward I's Statute of Merchants",
+  "year": 1285,
+  "date": "1285",
+  "slack": 2,
+  "kind": "law",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Westminster",
+   "qid": "Q189960",
+   "lat": 51.4995,
+   "lon": -0.1248
+  },
+  "people": [
+   "Q57798"
+  ],
+  "themes": [
+   "law",
+   "trade"
+  ],
+  "facts": [
+   "A creditor could seize a defaulting debtor's goods and hold his lands until paid - and the debtor could be jailed too.",
+   "Because payment was enforced so summarily, the bond it created was nicknamed a 'pocket judgment'.",
+   "It amplified an earlier act passed when Parliament met at Acton Burnell in Shropshire, spreading the registration of traders' debts to many more towns.",
+   "This English law gave merchants a sealed, registered security for commercial debts, later named after the statute itself."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Statute merchant (revision 1344472461)",
+    "url": "https://en.wikipedia.org/wiki/Statute_merchant?oldid=1344472461"
+   },
+   {
+    "title": "Encyclopedia.com (Oxford Companion to British History): Merchants, statute of",
+    "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/merchants-statute"
+   },
+   {
+    "title": "Internet Medieval Sourcebook: Statute of Merchants (Acton Burnell)",
+    "url": "https://sourcebooks.web.fordham.edu/source/1283stat-merchants.asp"
+   }
+  ],
+  "note": "The Statute of Acton Burnell (1283) first created the security; the Statute of Merchants of 1285 (13 Edw. I) amplified and superseded it. Year 1285, slack 2 so the 1283 act scores too.",
+  "check": {
+   "skip": "qid is the legal instrument; no date"
+  }
+ }
+]

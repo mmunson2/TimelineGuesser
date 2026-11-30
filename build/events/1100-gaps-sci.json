@@ -1,0 +1,104 @@
+[
+ {
+  "id": "gerard-translates-almagest",
+  "qid": "Q367240",
+  "group": "Q367240",
+  "name": "Gerard of Cremona translates the Almagest",
+  "year": 1175,
+  "date": "1175",
+  "circa": true,
+  "slack": 3,
+  "kind": "treatise",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Kingdom of Castile",
+  "place": {
+   "name": "Toledo",
+   "qid": "Q5836",
+   "lat": 39.8567,
+   "lon": -4.0244
+  },
+  "people": [
+   "Q367240"
+  ],
+  "themes": [
+   "science",
+   "learning"
+  ],
+  "facts": [
+   "Unknown to its translator, an earlier version had already been made in Sicily, straight from the Greek.",
+   "He had gone to the city in the first place to learn Arabic so that he could read this one book.",
+   "He worked among the libraries of a city Alfonso VI had taken from the Moors, which kept large Jewish and Muslim quarters.",
+   "This Latin version of Ptolemy's great astronomy, made from the Arabic in Toledo, was the best known in Western Europe before the Renaissance."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Gerard of Cremona (revision 1385560473)",
+    "url": "https://en.wikipedia.org/wiki/Gerard_of_Cremona?oldid=1385560473"
+   },
+   {
+    "title": "Britannica: Gerard of Cremona",
+    "url": "https://www.britannica.com/biography/Gerard-of-Cremona"
+   },
+   {
+    "title": "Encyclopedia.com: Gerard of Cremona",
+    "url": "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/gerard-cremona"
+   }
+  ],
+  "check": {
+   "skip": "the translation has no item; qid is the translator"
+  },
+  "note": "c. 1175 (Wikipedia; Britannica: finished 1175). Encyclopedia.com: 1175 is the date of a Toledo transcription by Thaddeus of Hungary, not necessarily completion; slack 3. Group = Gerard, never dealt with his death."
+ },
+ {
+  "id": "neckam-compass",
+  "qid": "Q1974885",
+  "name": "Alexander Neckam describes the magnetic compass",
+  "year": 1190,
+  "date": "1190",
+  "circa": true,
+  "slack": 5,
+  "kind": "treatise",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3522
+  },
+  "people": [
+   "Q1974885"
+  ],
+  "themes": [
+   "science",
+   "exploration",
+   "learning"
+  ],
+  "facts": [
+   "The passage comes in a work written as a preface to a commentary on Ecclesiastes, full of fanciful moralising allegories.",
+   "Its English author did not treat the device as a novelty: he recorded it as the regular practice of many seamen.",
+   "These are the earliest records of the device anywhere outside China.",
+   "A ship, he wrote, should carry a magnetised needle on a pivot that turns until it points north, to steer by on starless nights."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alexander Neckam (revision 1385561982)",
+    "url": "https://en.wikipedia.org/wiki/Alexander_Neckam?oldid=1385561982"
+   },
+   {
+    "title": "Britannica: Alexander Neckam",
+    "url": "https://www.britannica.com/biography/Alexander-Neckam"
+   },
+   {
+    "title": "Encyclopedia.com: Alexander Neckam",
+    "url": "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/alexander-neckam"
+   }
+  ],
+  "check": {
+   "skip": "De utensilibus / De naturis rerum have no dated items; qid is the author"
+  },
+  "note": "Both works dated 'about 1190' (Encyclopedia.com: De utensilibus c. 1187); slack 5. Place: Paris, where the article says he probably heard of the needle; he taught there in the 1180s."
+ }
+]

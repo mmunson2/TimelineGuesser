@@ -1,0 +1,1877 @@
+[
+  {
+    "id": "death-aethelstan",
+    "qid": "Q170017",
+    "cid": "Q170017-death",
+    "name": "Death of Æthelstan",
+    "year": 939,
+    "date": "0939-10-27",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Gloucester",
+      "qid": "Q170497",
+      "lat": 51.8653,
+      "lon": -2.2458
+    },
+    "people": [
+      "Q170017"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He shunned Winchester, the city that had opposed him, and was buried at Malmesbury Abbey instead.",
+      "William of Malmesbury claimed to have seen his remains, fair hair intertwined with gold threads.",
+      "He never married and left no children; his half-brother Edmund succeeded him.",
+      "Grandson of Alfred the Great, he is regarded as the first King of England and won the Battle of Brunanburh."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Æthelstan (revision 1387592963)",
+        "url": "https://en.wikipedia.org/wiki/%C3%86thelstan?oldid=1387592963"
+      },
+      {
+        "title": "Britannica: Athelstan",
+        "url": "https://www.britannica.com/biography/Athelstan"
+      }
+    ],
+    "names": {
+      "fr": "Æthelstan",
+      "de": "Æthelstan"
+    }
+  },
+  {
+    "id": "death-hugh-capet",
+    "qid": "Q159575",
+    "cid": "Q159575-death",
+    "name": "Death of Hugh Capet",
+    "year": 996,
+    "date": "0996-10-24",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Les Juifs, near Chartres",
+      "qid": "Q1820536",
+      "lat": 48.2767,
+      "lon": 1.7117
+    },
+    "people": [
+      "Q159575"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was laid to rest in the Basilica of Saint-Denis.",
+      "As Count of Paris he had made the city his power centre, which historians see as the beginning of modern France.",
+      "His son Robert, already crowned beside him, took over without difficulty.",
+      "He founded the dynasty whose cadet branches would rule France until Louis Philippe."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Hugh Capet (revision 1387663739)",
+        "url": "https://en.wikipedia.org/wiki/Hugh_Capet?oldid=1387663739"
+      },
+      {
+        "title": "Britannica: Hugh Capet",
+        "url": "https://www.britannica.com/biography/Hugh-Capet"
+      }
+    ],
+    "names": {
+      "fr": "Hugues Capet",
+      "de": "Hugo Capet"
+    },
+    "note": "Place of death (Les Juifs) is Wikidata's; the article names none."
+  },
+  {
+    "id": "birth-hugh-capet",
+    "qid": "Q159575",
+    "cid": "Q159575-birth",
+    "name": "Birth of Hugh Capet",
+    "year": 941,
+    "circa": true,
+    "slack": 3,
+    "kind": "birth",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Dourdan",
+      "qid": "Q646609",
+      "lat": 48.5289,
+      "lon": 2.0108
+    },
+    "people": [
+      "Q159575"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His paternal grandmother Beatrice of Vermandois descended from Charlemagne in the male line.",
+      "Through his mother Hedwige of Saxony he was a nephew of Otto the Great.",
+      "His father was Hugh the Great, Duke of the Franks, and his grandfather King Robert I.",
+      "He would replace the Carolingians and found the Capetian dynasty of French kings."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Hugh Capet (revision 1387663739)",
+        "url": "https://en.wikipedia.org/wiki/Hugh_Capet?oldid=1387663739"
+      },
+      {
+        "title": "Encyclopaedia Britannica (1911): Hugh Capet (via StudyLight)",
+        "url": "https://www.studylight.org/encyclopedias/eng/bri/h/hugh-capet.html"
+      }
+    ],
+    "names": {
+      "fr": "Hugues Capet",
+      "de": "Hugo Capet"
+    },
+    "note": "No source gives his birth date; Wikipedia: scholars often say c. 941; Wikidata 940; 1911 Britannica c. 938. Slack 3 covers these. Birthplace Dourdan is Wikidata's, not in the article."
+  },
+  {
+    "id": "death-edmund-i",
+    "qid": "Q190166",
+    "cid": "Q190166-death",
+    "name": "Death of Edmund I",
+    "year": 946,
+    "date": "0946-05-26",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Pucklechurch, Gloucestershire",
+      "qid": "Q7258264",
+      "lat": 51.4869,
+      "lon": -2.4353
+    },
+    "people": [
+      "Q190166"
+    ],
+    "themes": [
+      "monarchy",
+      "society"
+    ],
+    "facts": [
+      "It happened on the feast of Saint Augustine, the teacher of the English.",
+      "He was trying to rescue his steward from a thief named Leofa when he was stabbed himself.",
+      "Abbot Dunstan buried him at Glastonbury.",
+      "His sons Eadwig and Edgar were too young, so his brother Eadred took the throne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edmund I (revision 1380953986)",
+        "url": "https://en.wikipedia.org/wiki/Edmund_I?oldid=1380953986"
+      },
+      {
+        "title": "Britannica: Edmund I",
+        "url": "https://www.britannica.com/biography/Edmund-I"
+      }
+    ],
+    "names": {
+      "fr": "Edmond Ier",
+      "de": "Edmund I."
+    }
+  },
+  {
+    "id": "birth-edmund-i",
+    "qid": "Q190166",
+    "cid": "Q190166-birth",
+    "name": "Birth of Edmund I",
+    "year": 921,
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q190166"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the elder son of Edward the Elder's third wife, Queen Eadgifu.",
+      "He would fight beside his half-brother Æthelstan at the Battle of Brunanburh.",
+      "He would make Dunstan abbot of Glastonbury, the cradle of English monastic reform.",
+      "He was a grandson of Alfred the Great."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edmund I (revision 1380953986)",
+        "url": "https://en.wikipedia.org/wiki/Edmund_I?oldid=1380953986"
+      },
+      {
+        "title": "Britannica: Edmund I",
+        "url": "https://www.britannica.com/biography/Edmund-I"
+      }
+    ],
+    "names": {
+      "fr": "Edmond Ier",
+      "de": "Edmund I."
+    },
+    "note": "Wikipedia: born 920 or 921; Britannica: 921. Birthplace unrecorded; Winchester, the West Saxon royal seat, is used."
+  },
+  {
+    "id": "death-edgar-peaceful",
+    "qid": "Q192925",
+    "cid": "Q192925-death",
+    "name": "Death of Edgar the Peaceful",
+    "year": 975,
+    "date": "0975-07-08",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q192925"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He was only thirty-one or thirty-two years old.",
+      "He was buried at Glastonbury Abbey, beside his father, at the heart of the Benedictine reform he had championed.",
+      "Stories of his affairs, notably with nuns, may have held back his cult as a saint.",
+      "His sons Edward and Æthelred had rival supporters, and the succession was disputed."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edgar, King of England (revision 1386589770)",
+        "url": "https://en.wikipedia.org/wiki/Edgar,_King_of_England?oldid=1386589770"
+      },
+      {
+        "title": "Britannica: Edgar",
+        "url": "https://www.britannica.com/biography/Edgar-king-of-England"
+      }
+    ],
+    "names": {
+      "fr": "Edgar le Pacifique",
+      "de": "Edgar"
+    },
+    "note": "Place (Winchester) is Wikidata's; the article does not name it."
+  },
+  {
+    "id": "birth-edgar-peaceful",
+    "qid": "Q192925",
+    "cid": "Q192925-birth",
+    "name": "Birth of Edgar the Peaceful",
+    "year": 943,
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q192925"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His mother Ælfgifu died around the same time and was venerated as a saint at Shaftesbury.",
+      "He was brought up in the household of Æthelstan Half-King, a strong supporter of monastic reform.",
+      "He was the younger son of King Edmund I.",
+      "He would become king of all England on his brother Eadwig's death."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edgar, King of England (revision 1386589770)",
+        "url": "https://en.wikipedia.org/wiki/Edgar,_King_of_England?oldid=1386589770"
+      },
+      {
+        "title": "Britannica: Edgar",
+        "url": "https://www.britannica.com/biography/Edgar-king-of-England"
+      }
+    ],
+    "names": {
+      "fr": "Edgar le Pacifique",
+      "de": "Edgar"
+    },
+    "note": "Wikipedia and Britannica: 943 or 944. Birthplace unrecorded; Winchester, the West Saxon royal seat, is used."
+  },
+  {
+    "id": "death-harald-fairhair",
+    "qid": "Q206123",
+    "cid": "Q206123-death",
+    "name": "Death of Harald Fairhair",
+    "year": 932,
+    "circa": true,
+    "slack": 2,
+    "kind": "death",
+    "region": "Norway",
+    "country": "Norway",
+    "realm": "Kingdom of Norway",
+    "place": {
+      "name": "Rogaland",
+      "qid": "Q50624",
+      "lat": 58.97,
+      "lon": 5.71
+    },
+    "people": [
+      "Q206123"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "The sagas say he died of old age and was buried at Haugesund.",
+      "Legend says he vowed not to cut or comb his hair until he was king of all Norway.",
+      "He named Eric Bloodaxe, his favourite son, as his heir.",
+      "Tradition counts him the first King of Norway."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Harald Fairhair (revision 1385233417)",
+        "url": "https://en.wikipedia.org/wiki/Harald_Fairhair?oldid=1385233417"
+      },
+      {
+        "title": "Life in Norway: Facts About Viking King Harald Fairhair",
+        "url": "https://www.lifeinnorway.net/harald-fairhair/"
+      }
+    ],
+    "names": {
+      "fr": "Harald à la Belle Chevelure",
+      "de": "Harald I."
+    },
+    "note": "Wikipedia: c. 932 ('putatively'); Wikidata 933; other traditions c. 930. Some historians doubt he existed as the sagas describe."
+  },
+  {
+    "id": "death-eadwig",
+    "qid": "Q191203",
+    "cid": "Q191203-death",
+    "name": "Death of Eadwig",
+    "year": 959,
+    "date": "0959-10-01",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Gloucester",
+      "qid": "Q170497",
+      "lat": 51.8653,
+      "lon": -2.2458
+    },
+    "people": [
+      "Q191203"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had become king at about fifteen and was no more than twenty when he died.",
+      "In one year of his reign he gave away more land by charter than any European ruler matched for centuries.",
+      "Two years earlier the kingdom had been split, with his brother ruling north of the Thames.",
+      "His brother Edgar succeeded him as king of all England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Eadwig (revision 1387002107)",
+        "url": "https://en.wikipedia.org/wiki/Eadwig?oldid=1387002107"
+      },
+      {
+        "title": "Britannica: Eadwig",
+        "url": "https://www.britannica.com/biography/Eadwig"
+      }
+    ],
+    "names": {
+      "fr": "Eadwig",
+      "de": "Eadwig"
+    },
+    "note": "Place (Gloucester) is Wikidata's; the article does not name it."
+  },
+  {
+    "id": "death-henry-fowler",
+    "qid": "Q150620",
+    "cid": "Q150620-death",
+    "name": "Death of Henry the Fowler",
+    "year": 936,
+    "date": "0936-07-02",
+    "kind": "death",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "East Francia",
+    "place": {
+      "name": "Memleben",
+      "qid": "Q703786",
+      "lat": 51.2652,
+      "lon": 11.4901
+    },
+    "people": [
+      "Q150620"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He died in the Saxon town where he had been born.",
+      "He was buried at Quedlinburg Abbey, founded in his honour by his wife Matilda.",
+      "His nickname came from the tale that he was mending his bird nets when told he was to be king.",
+      "His son Otto the Great inherited a much stronger kingdom than the one he had been given."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry the Fowler (revision 1383416125)",
+        "url": "https://en.wikipedia.org/wiki/Henry_the_Fowler?oldid=1383416125"
+      },
+      {
+        "title": "Britannica: Henry I (king of Germany)",
+        "url": "https://www.britannica.com/biography/Henry-I-king-of-Germany"
+      }
+    ],
+    "names": {
+      "fr": "Henri Ier",
+      "de": "Heinrich I."
+    }
+  },
+  {
+    "id": "death-robert-i-france",
+    "qid": "Q208082",
+    "cid": "Q208082-death",
+    "name": "Death of Robert I of France",
+    "year": 923,
+    "date": "0923-06-15",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Soissons",
+      "qid": "Q167152",
+      "lat": 49.3811,
+      "lon": 3.3225
+    },
+    "people": [
+      "Q208082",
+      "Q187519"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He had been king for barely a year, crowned at Reims after driving out Charles the Simple.",
+      "He was killed in battle, though his side won and Charles was soon captured.",
+      "His brother Odo had also been elected king in place of a Carolingian.",
+      "His grandson Hugh Capet would found the Capetian dynasty."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Robert I of France (revision 1386250337)",
+        "url": "https://en.wikipedia.org/wiki/Robert_I_of_France?oldid=1386250337"
+      },
+      {
+        "title": "Britannica: Robert I (king of France)",
+        "url": "https://www.britannica.com/biography/Robert-I-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Robert Ier de France",
+      "de": "Robert I."
+    }
+  },
+  {
+    "id": "death-aethelflaed",
+    "qid": "Q235250",
+    "cid": "Q235250-death",
+    "name": "Death of Æthelflæd, Lady of the Mercians",
+    "year": 918,
+    "date": "0918-06-12",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Mercia",
+    "place": {
+      "name": "Tamworth",
+      "qid": "Q704864",
+      "lat": 52.6339,
+      "lon": -1.695
+    },
+    "people": [
+      "Q235250"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "Her body was carried to Gloucester and buried beside her husband in St Oswald's Minster.",
+      "Leicester had just surrendered to her without a fight, and the Vikings of York had offered her their loyalty.",
+      "Her daughter Ælfwynn succeeded her, until her uncle Edward carried her off to Wessex.",
+      "She was the eldest child of Alfred the Great."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Æthelflæd (revision 1384972520)",
+        "url": "https://en.wikipedia.org/wiki/%C3%86thelfl%C3%A6d?oldid=1384972520"
+      },
+      {
+        "title": "Britannica: Aethelflaed",
+        "url": "https://www.britannica.com/biography/Aethelflaed"
+      },
+      {
+        "title": "Fordham Medieval Sourcebook: Anglo-Saxon Chronicle on Æthelflæd",
+        "url": "https://sourcebooks.web.fordham.edu/source/911anglosaxonchronical-aethelflaed.asp"
+      }
+    ],
+    "names": {
+      "fr": "Æthelflæd",
+      "de": "Æthelflæd"
+    }
+  },
+  {
+    "id": "death-otto-ii",
+    "qid": "Q150512",
+    "cid": "Q150512-death",
+    "name": "Death of Emperor Otto II",
+    "year": 983,
+    "date": "0983-12-07",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q150512"
+    ],
+    "themes": [
+      "monarchy",
+      "disaster"
+    ],
+    "facts": [
+      "He is the only Holy Roman emperor buried at St Peter's, in the basilica's atrium.",
+      "He had come to the city to name a new pope, and was struck down by a malaria outbreak.",
+      "News of his death reached Germany only after his young son had been crowned at Aachen.",
+      "Called the Red, he was the son of Otto the Great and Adelaide of Italy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Otto II, Holy Roman Emperor (revision 1384942486)",
+        "url": "https://en.wikipedia.org/wiki/Otto_II,_Holy_Roman_Emperor?oldid=1384942486"
+      },
+      {
+        "title": "Britannica: Otto II",
+        "url": "https://www.britannica.com/biography/Otto-II-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Otton II du Saint-Empire",
+      "de": "Otto II."
+    }
+  },
+  {
+    "id": "birth-cnut",
+    "qid": "Q134128",
+    "cid": "Q134128-birth",
+    "name": "Birth of Cnut the Great",
+    "year": 995,
+    "circa": true,
+    "slack": 3,
+    "kind": "birth",
+    "region": "Denmark",
+    "country": "Denmark",
+    "realm": "Kingdom of Denmark",
+    "place": {
+      "name": "Denmark",
+      "qid": "Q35",
+      "lat": 56.0,
+      "lon": 10.0
+    },
+    "people": [
+      "Q134128"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Who his mother was is uncertain: a Wendish princess in the sagas, a daughter of Mieszko I of Poland in other sources.",
+      "A saga says he was trained as a warrior by Thorkell the Tall of the Jomsvikings.",
+      "He was a son of Sweyn Forkbeard and a grandson of Harald Bluetooth.",
+      "He would rule England, Denmark and Norway as a North Sea Empire."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cnut (revision 1381414256)",
+        "url": "https://en.wikipedia.org/wiki/Cnut?oldid=1381414256"
+      },
+      {
+        "title": "Viking Ship Museum (Roskilde): Cnut the Great",
+        "url": "https://vikingeskibsmuseet.dk/en/professions/education/viking-age-people/historical-characters/cnut-the-great-of-denmark-england-and-norway"
+      }
+    ],
+    "names": {
+      "fr": "Knut le Grand",
+      "de": "Knut der Große"
+    },
+    "note": "Date and place of birth are unknown. Wikipedia lead c. 995; Wikidata 994; Viking Ship Museum 996; EBSCO c. 995 at Jelling. Slack 3."
+  },
+  {
+    "id": "death-abd-al-rahman-iii",
+    "qid": "Q190418",
+    "cid": "Q190418-death",
+    "name": "Death of Abd al-Rahman III",
+    "year": 961,
+    "date": "0961-10-15",
+    "kind": "death",
+    "region": "Al-Andalus",
+    "country": "Spain",
+    "realm": "Caliphate of Córdoba",
+    "place": {
+      "name": "Córdoba",
+      "qid": "Q5818",
+      "lat": 37.89,
+      "lon": -4.78
+    },
+    "people": [
+      "Q190418"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He spent his last years in the palace-city of Medina Azahara, built outside his capital.",
+      "Blue-eyed and reddish-blond, he reportedly dyed his hair and beard black to look more Arab.",
+      "He had raised his emirate to a caliphate, becoming its first caliph.",
+      "His son al-Hakam II succeeded him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Abd al-Rahman III (revision 1386988247)",
+        "url": "https://en.wikipedia.org/wiki/Abd_al-Rahman_III?oldid=1386988247"
+      },
+      {
+        "title": "Britannica: ʿAbd al-Raḥmān III",
+        "url": "https://www.britannica.com/biography/Abd-al-Rahman-III"
+      }
+    ],
+    "names": {
+      "fr": "Abd al-Rahman III",
+      "de": "Abd ar-Rahman III."
+    }
+  },
+  {
+    "id": "death-pope-leo-viii",
+    "qid": "Q227965",
+    "cid": "Q227965-death",
+    "name": "Death of Pope Leo VIII",
+    "year": 965,
+    "date": "0965-03-01",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q227965",
+      "Q170559"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Still a layman when chosen, he was ordained through every rank to priest in a single day.",
+      "He was Emperor Otto I's man, set up against the deposed John XII.",
+      "He broke his rival Benedict V's pastoral staff over him at a synod.",
+      "The Church today counts him an antipope for his first year and a true pope after that."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Leo VIII (revision 1373405763)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Leo_VIII?oldid=1373405763"
+      },
+      {
+        "title": "Britannica: Leo VIII",
+        "url": "https://www.britannica.com/biography/Leo-VIII"
+      }
+    ],
+    "names": {
+      "fr": "Léon VIII",
+      "de": "Leo VIII."
+    },
+    "note": "Britannica: 'March 1?, 965'; Catholic Encyclopedia: between 20 February and 13 April 965."
+  },
+  {
+    "id": "death-rollo",
+    "qid": "Q273773",
+    "cid": "Q273773-death",
+    "name": "Death of Rollo",
+    "year": 930,
+    "circa": true,
+    "slack": 3,
+    "kind": "death",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Normandy",
+    "place": {
+      "name": "Rouen",
+      "qid": "Q30974",
+      "lat": 49.4431,
+      "lon": 1.1025
+    },
+    "people": [
+      "Q273773"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His tomb says he was in his eighties when he died.",
+      "He had carried off Poppa, daughter of a count of Rennes, from Bayeux, and married her.",
+      "He made Rouen the capital of the lands granted to him by Charles the Simple.",
+      "He was the Viking founder of Normandy, succeeded by his son William Longsword."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Rollo (revision 1387855344)",
+        "url": "https://en.wikipedia.org/wiki/Rollo?oldid=1387855344"
+      },
+      {
+        "title": "Britannica: Rollo",
+        "url": "https://www.britannica.com/biography/Rollo-duke-of-Normandy"
+      },
+      {
+        "title": "World History Encyclopedia: Rollo of Normandy",
+        "url": "https://www.worldhistory.org/Rollo_of_Normandy/"
+      }
+    ],
+    "names": {
+      "fr": "Rollon",
+      "de": "Rollo"
+    },
+    "note": "Wikipedia: died between Flodoard's last mention in 928 and 933 (lead gives 933); Britannica c. 932; WHE c. 930. Year 930 with slack 3 covers 928-933. Place of death unrecorded; his capital Rouen is used."
+  },
+  {
+    "id": "birth-eadred",
+    "qid": "Q191767",
+    "cid": "Q191767-birth",
+    "name": "Birth of Eadred",
+    "year": 923,
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q191767"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the younger son of Edward the Elder and his third wife, Eadgifu.",
+      "He would bring Northumbria for good under English rule by driving out Erik Bloodaxe.",
+      "Ill in his last years, he let his friend Dunstan draft charters in his name.",
+      "He would succeed his murdered brother Edmund I."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Eadred (revision 1382307975)",
+        "url": "https://en.wikipedia.org/wiki/Eadred?oldid=1382307975"
+      },
+      {
+        "title": "Britain Express: King Eadred",
+        "url": "https://www.britainexpress.com/History/King-Eadred.htm"
+      }
+    ],
+    "names": {
+      "fr": "Eadred",
+      "de": "Eadred"
+    },
+    "note": "Wikipedia and Britain Express: c. 923. Birthplace unrecorded; Winchester, the West Saxon royal seat, is used."
+  },
+  {
+    "id": "death-aelfweard",
+    "qid": "Q272322",
+    "cid": "Q272322-death",
+    "name": "Death of Ælfweard of Wessex",
+    "year": 924,
+    "date": "0924-08-02",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "Oxford",
+      "qid": "Q34217",
+      "lat": 51.7519,
+      "lon": -1.2578
+    },
+    "people": [
+      "Q272322"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He died only sixteen days after his father, and the two were buried together at Winchester.",
+      "Historians still argue whether he was ever king: Wessex may have chosen him while Mercia chose his half-brother.",
+      "He was the eldest son of Edward the Elder's second wife, Ælfflæd.",
+      "His death cleared the way for Æthelstan, the first King of England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ælfweard of Wessex (revision 1385032088)",
+        "url": "https://en.wikipedia.org/wiki/%C3%86lfweard_of_Wessex?oldid=1385032088"
+      },
+      {
+        "title": "The Henry Project (FASG): Edward the Elder and his children",
+        "url": "https://fasg.org/projects/henryproject/data/edwar001.htm"
+      }
+    ],
+    "names": {
+      "fr": "Ælfweard",
+      "de": "Æthelweard"
+    },
+    "note": "Wikipedia lead hedges 'c. 2 August'; the body gives 2 August at Oxford. Some give 1 August. Wikidata's de label is 'Æthelweard', copied as is."
+  },
+  {
+    "id": "death-berengar-i",
+    "qid": "Q274606",
+    "cid": "Q274606-death",
+    "name": "Death of Emperor Berengar I",
+    "year": 924,
+    "date": "0924-04-07",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Kingdom of Italy",
+    "place": {
+      "name": "Verona",
+      "qid": "Q2028",
+      "lat": 45.4386,
+      "lon": 10.9928
+    },
+    "people": [
+      "Q274606"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was murdered by one of his own men in the city he had made his fortified seat.",
+      "Rudolph of Burgundy and his own grandson had beaten him at Fiorenzuola the year before.",
+      "Critics say he never once won a pitched battle against his many rivals.",
+      "No one else was crowned emperor in the West until Otto I."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Berengar I of Italy (revision 1380970395)",
+        "url": "https://en.wikipedia.org/wiki/Berengar_I_of_Italy?oldid=1380970395"
+      },
+      {
+        "title": "Britannica: Berengar I",
+        "url": "https://www.britannica.com/biography/Berengar"
+      }
+    ],
+    "names": {
+      "fr": "Bérenger Ier de Frioul",
+      "de": "Berengar I."
+    }
+  },
+  {
+    "id": "birth-robert-ii-france",
+    "qid": "Q178918",
+    "cid": "Q178918-birth",
+    "name": "Birth of Robert the Pious",
+    "year": 972,
+    "circa": true,
+    "slack": 2,
+    "kind": "birth",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Orléans",
+      "qid": "Q6548",
+      "lat": 47.9022,
+      "lon": 1.9042
+    },
+    "people": [
+      "Q178918",
+      "Q159575"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was named after his ancestor Robert the Strong, who died fighting the Vikings.",
+      "He was the only son of Hugh Capet and Adelaide of Aquitaine.",
+      "He was taught at Reims by Gerbert of Aurillac, the future Pope Sylvester II.",
+      "He would marry three times, and the pope refused to let him annul a third marriage."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Robert II of France (revision 1387773945)",
+        "url": "https://en.wikipedia.org/wiki/Robert_II_of_France?oldid=1387773945"
+      },
+      {
+        "title": "Britannica: Robert II (king of France)",
+        "url": "https://www.britannica.com/biography/Robert-II-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Robert II de France",
+      "de": "Robert II."
+    },
+    "note": "Date and place unknown; historians favour 972 and Orléans (Wikipedia). Britannica: c. 970, Orléans. Wikidata's 27 March 972 is not used."
+  },
+  {
+    "id": "death-pope-sergius-iii",
+    "qid": "Q172424",
+    "cid": "Q172424-death",
+    "name": "Death of Pope Sergius III",
+    "year": 911,
+    "date": "0911-04-14",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q172424"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "As a bishop he had taken part in the Cadaver Synod, which put a dead pope's corpse on trial.",
+      "He was said to have ordered the murder of both of his predecessors.",
+      "He reputedly fathered a son with Marozia who became Pope John XI.",
+      "He restored the Lateran Palace."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Sergius III (revision 1387798716)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Sergius_III?oldid=1387798716"
+      },
+      {
+        "title": "Britannica: Sergius III",
+        "url": "https://www.britannica.com/biography/Sergius-III"
+      }
+    ],
+    "names": {
+      "fr": "Serge III",
+      "de": "Sergius III."
+    }
+  },
+  {
+    "id": "birth-henry-ii-hre",
+    "qid": "Q103556",
+    "cid": "Q103556-birth",
+    "name": "Birth of Saint Henry II",
+    "year": 973,
+    "date": "0973-05-06",
+    "kind": "birth",
+    "region": "Bavaria",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Bad Abbach, Bavaria",
+      "qid": "Q177280",
+      "lat": 48.9333,
+      "lon": 12.05
+    },
+    "people": [
+      "Q103556"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "His father the Duke of Bavaria rebelled against two emperors, so the boy spent long years in exile.",
+      "He was taught by Bishop Wolfgang of Regensburg and at the cathedral school of Hildesheim.",
+      "He was a great-grandson of Henry the Fowler.",
+      "He would be the last Ottonian emperor, and was later canonised for his piety."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry II, Holy Roman Emperor (revision 1386614468)",
+        "url": "https://en.wikipedia.org/wiki/Henry_II,_Holy_Roman_Emperor?oldid=1386614468"
+      },
+      {
+        "title": "Britannica: Henry II (Holy Roman emperor)",
+        "url": "https://www.britannica.com/biography/Henry-II-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Henri II",
+      "de": "Heinrich II."
+    },
+    "note": "Wikipedia lead and Britannica: 6 May 973; Britannica place 'Albach?, Bavaria'. Bad Abbach is Wikidata's; Vatican News says Bamberg."
+  },
+  {
+    "id": "death-pope-benedict-v",
+    "qid": "Q170559",
+    "cid": "Q170559-death",
+    "name": "Death of Pope Benedict V",
+    "year": 965,
+    "date": "0965-07-04",
+    "kind": "death",
+    "region": "Saxony",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Hamburg",
+      "qid": "Q1055",
+      "lat": 53.55,
+      "lon": 10.0
+    },
+    "people": [
+      "Q170559",
+      "Q227965"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He died in exile, in the care of Adaldag, Archbishop of Hamburg-Bremen.",
+      "His learning had earned him the nickname Grammaticus.",
+      "The Romans had chosen him over the emperor's man, and he was pope for only about a month before Otto I deposed him.",
+      "His bones were later taken back to Rome, but no one knows where they lie."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Benedict V (revision 1357281632)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Benedict_V?oldid=1357281632"
+      },
+      {
+        "title": "Catholic Encyclopedia (New Advent): Pope Benedict V",
+        "url": "https://www.newadvent.org/cathen/02428b.htm"
+      }
+    ],
+    "names": {
+      "fr": "Benoît V",
+      "de": "Benedikt V."
+    },
+    "note": "Wikipedia: 4 July 965. Britannica and Encyclopedia.com give 4 July 966 (?); 965 fits an exile that began early 965 and was 'brief'."
+  },
+  {
+    "id": "death-rudolph-france",
+    "qid": "Q273273",
+    "cid": "Q273273-death",
+    "name": "Death of King Rudolph of France",
+    "year": 936,
+    "date": "0936-01",
+    "kind": "death",
+    "region": "Burgundy",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Auxerre",
+      "qid": "Q167600",
+      "lat": 47.7975,
+      "lon": 3.5669
+    },
+    "people": [
+      "Q273273"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He fell ill soon after making peace with his old rival Herbert II of Vermandois.",
+      "He had been wounded in an ambush while fighting the Normans near Fauquembergues.",
+      "Duke of Burgundy, he had been elected king after his father-in-law Robert I fell in battle.",
+      "He left no sons, and the Carolingian Louis was recalled from England to succeed him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Rudolph of France (revision 1371524501)",
+        "url": "https://en.wikipedia.org/wiki/Rudolph_of_France?oldid=1371524501"
+      },
+      {
+        "title": "Britannica: Rudolf (king of France)",
+        "url": "https://www.britannica.com/biography/Rudolf-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Raoul de Bourgogne",
+      "de": "Rudolf von Burgund"
+    },
+    "note": "Died 14 or 15 January 936 (Wikipedia, Britannica); place Auxerre from Britannica."
+  },
+  {
+    "id": "birth-otto-iii",
+    "qid": "Q151090",
+    "cid": "Q151090-birth",
+    "name": "Birth of Emperor Otto III",
+    "year": 980,
+    "kind": "birth",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Reichswald, near Kleve",
+      "qid": "Q870039",
+      "lat": 51.7478,
+      "lon": 6.0153
+    },
+    "people": [
+      "Q151090",
+      "Q150512"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was born somewhere between Aachen and Nijmegen, while his parents were travelling.",
+      "His mother was the Byzantine princess Theophanu, who ruled as his regent.",
+      "He was only three when his father Otto II died and he was crowned king.",
+      "As emperor he would make his cousin pope, and then his tutor Gerbert of Aurillac."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Otto III, Holy Roman Emperor (revision 1378830918)",
+        "url": "https://en.wikipedia.org/wiki/Otto_III,_Holy_Roman_Emperor?oldid=1378830918"
+      },
+      {
+        "title": "Britannica: Otto III",
+        "url": "https://www.britannica.com/biography/Otto-III"
+      }
+    ],
+    "names": {
+      "fr": "Otton III du Saint-Empire",
+      "de": "Otto III."
+    },
+    "note": "Wikipedia: June or July 980; Britannica: July 980. Place: the Reichswald near Kessel (Wikidata, Deutsche Biographie)."
+  },
+  {
+    "id": "death-pope-gregory-v",
+    "qid": "Q58571",
+    "cid": "Q58571-death",
+    "name": "Death of Pope Gregory V",
+    "year": 999,
+    "date": "0999-02-18",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q58571",
+      "Q151090"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He died suddenly at about twenty-seven; later rumours of poison are unproven.",
+      "Driven out by Crescentius II, he returned with the emperor's army and saw the antipope John XVI mutilated.",
+      "Born Bruno of Carinthia, he is often called the first German pope.",
+      "His cousin Otto III replaced him with Gerbert of Aurillac, who became Sylvester II."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Gregory V (revision 1357282559)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Gregory_V?oldid=1357282559"
+      },
+      {
+        "title": "Britannica: Gregory V",
+        "url": "https://www.britannica.com/biography/Gregory-V"
+      }
+    ],
+    "names": {
+      "fr": "Grégoire V",
+      "de": "Gregor V."
+    },
+    "note": "Wikipedia 18 February 999; Britannica 'February 18?, 999'; Catholic Encyclopedia 4 February. Wikidata's 23 February not used."
+  },
+  {
+    "id": "death-louis-child",
+    "qid": "Q157099",
+    "cid": "Q157099-death",
+    "name": "Death of Louis the Child",
+    "year": 911,
+    "date": "0911-09",
+    "kind": "death",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "East Francia",
+    "place": {
+      "name": "Frankfurt am Main",
+      "qid": "Q1794",
+      "lat": 50.1106,
+      "lon": 8.6822
+    },
+    "people": [
+      "Q157099"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was only seventeen or eighteen, and may have been in deep despair.",
+      "His reign was overshadowed by Magyar raids, including the crushing Bavarian defeat at Pressburg.",
+      "He was buried at Saint Emmeram's in Regensburg, beside his father Arnulf.",
+      "He was the last of the East Frankish Carolingians; the dukes then elected Conrad of Franconia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis the Child (revision 1385839124)",
+        "url": "https://en.wikipedia.org/wiki/Louis_the_Child?oldid=1385839124"
+      },
+      {
+        "title": "Britannica: Louis IV (king of the East Franks)",
+        "url": "https://www.britannica.com/biography/Louis-IV-king-of-the-East-Franks"
+      }
+    ],
+    "names": {
+      "fr": "Louis IV l'Enfant",
+      "de": "Ludwig das Kind"
+    },
+    "note": "20 or 24 September 911 (Wikipedia, Britannica 'Frankfurt?'); Wikidata's 29 September not used."
+  },
+  {
+    "id": "birth-louis-iv-france",
+    "qid": "Q193658",
+    "cid": "Q193658-birth",
+    "name": "Birth of Louis d'Outremer",
+    "year": 921,
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Laon",
+      "qid": "Q167141",
+      "lat": 49.5644,
+      "lon": 3.6206
+    },
+    "people": [
+      "Q193658",
+      "Q187519"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His mother Eadgifu was a daughter of Edward the Elder of Wessex.",
+      "After his father was captured, his mother fled with him to England, which earned him his nickname.",
+      "He was the only son of Charles the Simple.",
+      "He would be recalled from overseas at fifteen to be crowned king of the Franks."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis IV of France (revision 1380330886)",
+        "url": "https://en.wikipedia.org/wiki/Louis_IV_of_France?oldid=1380330886"
+      },
+      {
+        "title": "Britannica: Louis IV (king of France)",
+        "url": "https://britannica.com/biography/Louis-IV-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Louis IV d'Outremer",
+      "de": "Ludwig IV."
+    },
+    "note": "Wikipedia: 920 or 921, between Laon and Reims; Britannica and Universalis: 921; Wikidata September 920."
+  },
+  {
+    "id": "death-oleg-wise",
+    "qid": "Q6131983",
+    "cid": "Q6131983-death",
+    "name": "Death of Oleg the Wise",
+    "year": 912,
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "Kievan Rus'",
+    "country": "Ukraine",
+    "realm": "Kievan Rus'",
+    "place": {
+      "name": "Kyiv",
+      "qid": "Q1899",
+      "lat": 50.45,
+      "lon": 30.5236
+    },
+    "people": [
+      "Q6131983"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Legend says a snake slid out of his dead horse's skull and bit him, fulfilling a prophecy.",
+      "He had seized Kiev by tricking and killing its rulers Askold and Dir.",
+      "He led a successful attack on Constantinople.",
+      "This Varangian prince laid the foundations of Kievan Rus', and was succeeded by Rurik's son Igor."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Oleg the Wise (revision 1383734008)",
+        "url": "https://en.wikipedia.org/wiki/Oleg_the_Wise?oldid=1383734008"
+      },
+      {
+        "title": "Britannica: Oleg",
+        "url": "https://www.britannica.com/eb/article-9057004/Oleg"
+      }
+    ],
+    "names": {
+      "fr": "Oleg le Sage",
+      "de": "Oleg"
+    },
+    "note": "Primary Chronicle and Wikipedia: 912; Britannica c. 912. The Novgorod First Chronicle dates it 922 and puts his grave at Ladoga."
+  },
+  {
+    "id": "death-pope-john-xiii",
+    "qid": "Q181952",
+    "cid": "Q181952-death",
+    "name": "Death of Pope John XIII",
+    "year": 972,
+    "date": "0972-09-06",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q181952"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "From childhood he was nicknamed 'the White Hen' for his pale hair.",
+      "Roman nobles once captured and imprisoned him; Otto I hanged twelve militia leaders in revenge.",
+      "He crowned Otto II co-emperor and arranged his marriage to the Byzantine Theophanu.",
+      "He was buried in the Basilica of Saint Paul Outside the Walls."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope John XIII (revision 1381236165)",
+        "url": "https://en.wikipedia.org/wiki/Pope_John_XIII?oldid=1381236165"
+      },
+      {
+        "title": "Britannica: John XIII",
+        "url": "https://www.britannica.com/biography/John-XIII"
+      }
+    ],
+    "names": {
+      "fr": "Jean XIII",
+      "de": "Johannes XIII."
+    }
+  },
+  {
+    "id": "birth-al-zahrawi",
+    "qid": "Q311495",
+    "cid": "Q311495-birth",
+    "name": "Birth of Al-Zahrawi",
+    "year": 936,
+    "circa": true,
+    "slack": 3,
+    "kind": "birth",
+    "region": "Al-Andalus",
+    "country": "Spain",
+    "realm": "Caliphate of Córdoba",
+    "place": {
+      "name": "Madinat al-Zahra, near Córdoba",
+      "qid": "Q211252",
+      "lat": 37.8861,
+      "lon": -4.8678
+    },
+    "people": [
+      "Q311495"
+    ],
+    "themes": [
+      "science"
+    ],
+    "facts": [
+      "He was born in a new palace-city outside Córdoba, founded around the same time.",
+      "He would serve as court physician to the caliph al-Hakam II.",
+      "Latin Europe knew him as Albucasis; the surgery part of his encyclopedia was its standard textbook for centuries.",
+      "He pioneered the use of catgut for internal stitches."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Al-Zahrawi (revision 1387310898)",
+        "url": "https://en.wikipedia.org/wiki/Al-Zahrawi?oldid=1387310898"
+      },
+      {
+        "title": "Bibliotheca Alexandrina SCIplanet: A Surgeon for All Times, Abu al-Qasim Al-Zahrawi",
+        "url": "https://www.bibalex.org/SCIplanet/en/Article/Details.aspx?id=5189"
+      }
+    ],
+    "names": {
+      "fr": "Abu Al-Qasim",
+      "de": "Abulcasis"
+    },
+    "note": "Wikipedia: around 936, when Madinat al-Zahra was founded; Bibliotheca Alexandrina: after 936. Slack 3."
+  },
+  {
+    "id": "death-dunstan",
+    "qid": "Q332130",
+    "cid": "Q332130-death",
+    "name": "Death of Saint Dunstan",
+    "year": 988,
+    "date": "0988-05-19",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Canterbury",
+      "qid": "Q29303",
+      "lat": 51.2783,
+      "lon": 1.0775
+    },
+    "people": [
+      "Q332130"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "On Ascension Day he preached three times, announced his coming death and chose the spot for his tomb.",
+      "In retirement he made bells and organs and corrected the books of the cathedral library.",
+      "Legend says he once held the Devil by the face with a pair of tongs.",
+      "Until Thomas Becket he was England's favourite saint; he is patron of goldsmiths."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Dunstan (revision 1379095257)",
+        "url": "https://en.wikipedia.org/wiki/Dunstan?oldid=1379095257"
+      },
+      {
+        "title": "Britannica: Saint Dunstan of Canterbury",
+        "url": "https://www.britannica.com/biography/Saint-Dunstan-of-Canterbury"
+      }
+    ],
+    "names": {
+      "fr": "Dunstan",
+      "de": "Dunstan von Canterbury"
+    }
+  },
+  {
+    "id": "birth-dunstan",
+    "qid": "Q332130",
+    "cid": "Q332130-birth",
+    "name": "Birth of Saint Dunstan",
+    "year": 909,
+    "circa": true,
+    "slack": 2,
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "near Glastonbury",
+      "qid": "Q210891",
+      "lat": 51.1475,
+      "lon": -2.7175
+    },
+    "people": [
+      "Q332130"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "His parents, Heorstan and Cynethryth, lived near Glastonbury.",
+      "As a boy he was taught by Irish monks at Glastonbury Abbey, where he also played the harp.",
+      "He was related to two bishops, and perhaps to an Archbishop of Canterbury.",
+      "He would become Archbishop of Canterbury and lead the reform of English monasteries."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Dunstan (revision 1379095257)",
+        "url": "https://en.wikipedia.org/wiki/Dunstan?oldid=1379095257"
+      },
+      {
+        "title": "The Episcopal Church: Dunstan",
+        "url": "https://www.episcopalchurch.org/?p=169873"
+      }
+    ],
+    "names": {
+      "fr": "Dunstan",
+      "de": "Dunstan von Canterbury"
+    },
+    "note": "Wikipedia lead c. 909, body 'around 910'; Episcopal Church c. 909. Britannica's 924 rests on reading 'oritur' as 'born', which Wikipedia argues against."
+  },
+  {
+    "id": "death-cuilen",
+    "qid": "Q432721",
+    "cid": "Q432721-death",
+    "name": "Death of Cuilén, King of Alba",
+    "year": 971,
+    "kind": "death",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Alba",
+    "place": {
+      "name": "Lothian",
+      "qid": "Q642024",
+      "lat": 55.9092,
+      "lon": -3.0844
+    },
+    "people": [
+      "Q432721"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "One chronicle says Britons killed him inside a burning house.",
+      "His killer is said to have been Rhydderch, whose daughter the king had abducted and raped.",
+      "His brother Eochaid died with him.",
+      "His son Custantín would later become king in his turn."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cuilén (revision 1379201223)",
+        "url": "https://en.wikipedia.org/wiki/Cuil%C3%A9n?oldid=1379201223"
+      },
+      {
+        "title": "Undiscovered Scotland: Culen",
+        "url": "https://www.undiscoveredscotland.co.uk/usbiography/monarchs/culen.html"
+      }
+    ],
+    "names": {
+      "fr": "Culen",
+      "de": "Culen"
+    },
+    "note": "Place uncertain: 'Ybandonia' (perhaps Abington, South Lanarkshire) or 'Loinas' (Lothian or the Lennox). Lothian is used; Wikidata's Abingdon-on-Thames is wrong."
+  },
+  {
+    "id": "death-leo-vi-wise",
+    "qid": "Q41618",
+    "cid": "Q41618-death",
+    "name": "Death of Leo the Wise",
+    "year": 912,
+    "date": "0912-05-11",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41618"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "Whether his father was Basil I or Michael III, whom Basil murdered, is still unclear.",
+      "His fourth marriage, to Zoe Karbonopsina, caused a scandal and cost a patriarch his post.",
+      "He completed the Basilika, a Greek update of Justinian's law code.",
+      "His brother Alexander succeeded him, then his young son Constantine VII."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Leo VI the Wise (revision 1375738402)",
+        "url": "https://en.wikipedia.org/wiki/Leo_VI_the_Wise?oldid=1375738402"
+      },
+      {
+        "title": "Britannica: Leo VI",
+        "url": "https://www.britannica.com/biography/Leo-VI-Byzantine-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Léon VI le Sage",
+      "de": "Leo VI."
+    }
+  },
+  {
+    "id": "death-pope-john-xi",
+    "qid": "Q181959",
+    "cid": "Q181959-death",
+    "name": "Death of Pope John XI",
+    "year": 935,
+    "date": "0935-12",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q181959"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "After an imprisonment, he spent his last years confined to the Lateran Palace.",
+      "The real ruler of Rome was first his mother Marozia, then his brother Alberic II.",
+      "Hostile chroniclers claimed his father was Pope Sergius III.",
+      "He was only in his mid-twenties."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope John XI (revision 1367305372)",
+        "url": "https://en.wikipedia.org/wiki/Pope_John_XI?oldid=1367305372"
+      },
+      {
+        "title": "Britannica: John XI",
+        "url": "https://www.britannica.com/biography/John-XI"
+      }
+    ],
+    "names": {
+      "fr": "Jean XI",
+      "de": "Johannes XI."
+    },
+    "note": "Wikipedia: December 935; Britannica: December 935 or January 936; Wikidata January 936; Catholic Encyclopedia 936."
+  },
+  {
+    "id": "birth-richard-i-normandy",
+    "qid": "Q333359",
+    "cid": "Q333359-birth",
+    "name": "Birth of Richard the Fearless",
+    "year": 932,
+    "date": "0932-08-28",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Normandy",
+    "place": {
+      "name": "Fécamp",
+      "qid": "Q269732",
+      "lat": 49.7575,
+      "lon": 0.3792
+    },
+    "people": [
+      "Q333359",
+      "Q313017"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His mother Sprota was a Breton bound to his father in the Danish manner, not by church marriage.",
+      "His birth was kept secret for years; when his father finally met him he kissed him and named him heir.",
+      "He was a son of William Longsword and a grandson of Rollo.",
+      "He would become duke at about ten, and King Louis IV would hold him captive at Laon."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Richard I of Normandy (revision 1375226086)",
+        "url": "https://en.wikipedia.org/wiki/Richard_I_of_Normandy?oldid=1375226086"
+      },
+      {
+        "title": "Britannica: Richard I (duke of Normandy)",
+        "url": "https://britannica.com/biography/Richard-I-duke-of-Normandy"
+      }
+    ],
+    "names": {
+      "fr": "Richard Ier de Normandie",
+      "de": "Richard I."
+    },
+    "note": "Wikipedia: 28 August 932; Britannica c. 932; Wikidata and genealogies 933. Birthplace Fécamp is Wikidata's; the article says only that he was raised at Bayeux."
+  },
+  {
+    "id": "death-john-tzimiskes",
+    "qid": "Q41603",
+    "cid": "Q41603-death",
+    "name": "Death of John Tzimiskes",
+    "year": 976,
+    "date": "0976-01-10",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41603",
+      "Q41833"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "Several sources say the chamberlain Basil Lekapenos poisoned him to keep his ill-gotten estates.",
+      "He was buried in the Church of Christ Chalkites, which he had rebuilt, and left his own fortune to the poor.",
+      "He had taken the throne by plotting his uncle Nikephoros Phokas's murder with the empress Theophano.",
+      "He had defeated Sviatoslav of Kiev and annexed Bulgaria; his ward Basil II succeeded him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: John I Tzimiskes (revision 1383399526)",
+        "url": "https://en.wikipedia.org/wiki/John_I_Tzimiskes?oldid=1383399526"
+      },
+      {
+        "title": "Britannica: John I Tzimisces",
+        "url": "https://britannica.com/biography/John-I-Tzimisces"
+      }
+    ],
+    "names": {
+      "fr": "Jean Ier Tzimiskès",
+      "de": "Johannes Tzimiskes"
+    }
+  },
+  {
+    "id": "birth-stephen-i-hungary",
+    "qid": "Q177903",
+    "cid": "Q177903-birth",
+    "name": "Birth of Saint Stephen of Hungary",
+    "year": 975,
+    "circa": true,
+    "slack": 3,
+    "kind": "birth",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Principality of Hungary",
+    "place": {
+      "name": "Esztergom",
+      "qid": "Q171353",
+      "lat": 47.7856,
+      "lon": 18.7403
+    },
+    "people": [
+      "Q177903"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He was given the pagan name Vajk, from a Turkic word meaning hero or prince.",
+      "His father Géza spread Christianity by force but never stopped worshipping the pagan gods.",
+      "He was the only son of Grand Prince Géza and Sarolt.",
+      "He would be crowned the first King of Hungary with a crown sent by the pope."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Stephen I of Hungary (revision 1386533643)",
+        "url": "https://en.wikipedia.org/wiki/Stephen_I_of_Hungary?oldid=1386533643"
+      },
+      {
+        "title": "Britannica: Saint Stephen I (king of Hungary)",
+        "url": "https://britannica.com/biography/Stephen-I-king-of-Hungary"
+      }
+    ],
+    "names": {
+      "fr": "Étienne Ier de Hongrie",
+      "de": "Stephan I."
+    },
+    "note": "Wikipedia: c. 975, 'in, or after, 975'; Britannica: c. 970-975. Slack 3."
+  },
+  {
+    "id": "accession-basil-ii",
+    "qid": "Q41833",
+    "cid": "Q41833-accession-Q18577504",
+    "name": "Basil II becomes senior Byzantine emperor",
+    "year": 976,
+    "date": "0976-01-10",
+    "kind": "accession",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41833",
+      "Q41603"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His father Romanos II had crowned him co-emperor as a small child, but two generals ruled before him.",
+      "His great-uncle, the eunuch Basil Lekapenos, kept the real power for years.",
+      "His early reign was taken up by civil wars against the generals Bardas Skleros and Bardas Phokas.",
+      "He would be remembered as the Bulgar-Slayer."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Basil II (revision 1383835629)",
+        "url": "https://en.wikipedia.org/wiki/Basil_II?oldid=1383835629"
+      },
+      {
+        "title": "Britannica: Basil II",
+        "url": "https://www.britannica.com/biography/Basil-II"
+      }
+    ],
+    "names": {
+      "fr": "Basile II",
+      "de": "Basileios II."
+    },
+    "note": "Became senior emperor on John Tzimiskes's death, 10 January 976; co-emperor since 960."
+  }
+]

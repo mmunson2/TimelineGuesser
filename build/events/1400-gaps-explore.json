@@ -1,0 +1,381 @@
+[
+ {
+  "id": "madeira-discovery",
+  "qid": "Q1807257",
+  "name": "Portuguese captains reach the Madeira islands",
+  "year": 1419,
+  "date": "1419",
+  "circa": true,
+  "slack": 1,
+  "kind": "exploration",
+  "region": "Madeira",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Porto Santo Island",
+   "qid": "Q27320",
+   "lat": 33.0667,
+   "lon": -16.3333
+  },
+  "people": [
+   "Q360742",
+   "Q463058",
+   "Q551801",
+   "Q182897"
+  ],
+  "themes": [
+   "exploration",
+   "trade"
+  ],
+  "facts": [
+   "Settlers cleared the dense laurel forest with fires that are said to have burned for seven years.",
+   "Two of Prince Henry's captains were blown off course by a storm and named the first island they found 'Holy Harbour' in thanks.",
+   "The larger island was named after the Portuguese word for wood, and its sugar plantations later became the model for the Caribbean and Brazil."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: History of Madeira (revision 1372359134)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Madeira?oldid=1372359134"
+   },
+   {
+    "title": "World History Encyclopedia: The Portuguese Colonization of Madeira",
+    "url": "https://www.worldhistory.org/article/1756/the-portuguese-colonization-of-madeira/"
+   },
+   {
+    "title": "Encyclopedia.com: João Gonçalves Zarco Inaugurates the Era of Portuguese Exploration with the Rediscovery of the Madeira Islands, 1418-20",
+    "url": "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/joao-goncalves-zarco-inaugurates-era-portuguese-exploration-rediscovery-madeira-islands-1418-20"
+   }
+  ],
+  "check": {
+   "skip": "qid is the history of the islands; Wikidata has no item for the landing"
+  },
+  "note": "Hand-added. Porto Santo reached in 1418 or 1419 and Madeira itself in 1419-1420; settlement from c. 1420-1425. Written as 1419, slack 1."
+ },
+ {
+  "id": "eanes-cape-bojador",
+  "qid": "Q360391",
+  "name": "Gil Eanes sails past Cape Bojador",
+  "year": 1434,
+  "date": "1434",
+  "kind": "exploration",
+  "region": "West Africa",
+  "country": "Western Sahara",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Cape Bojador",
+   "qid": "Q185222",
+   "lat": 26.1264,
+   "lon": -14.4922
+  },
+  "people": [
+   "Q360391",
+   "Q182897"
+  ],
+  "themes": [
+   "exploration"
+  ],
+  "facts": [
+   "He brought back wild roses picked from the shore beyond the headland to prove he had made it.",
+   "The year before, he had turned back and excused his failure by seizing captives in the Canary Islands, earning a cold welcome from his prince.",
+   "For years the cape's reefs, winds and fearsome legends had marked the limit of the known world, until a squire of Henry the Navigator got past it and home again."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Gil Eanes (revision 1386434318)",
+    "url": "https://en.wikipedia.org/wiki/Gil_Eanes?oldid=1386434318"
+   },
+   {
+    "title": "Britannica: Gil Eanes",
+    "url": "https://www.britannica.com/biography/Gil-Eanes"
+   }
+  ],
+  "check": {
+   "skip": "qid is the navigator; Wikidata has no item for the voyage"
+  },
+  "note": "Hand-added. Britannica notes the headland he called Bojador may in fact have been Cape Juby."
+ },
+ {
+  "id": "lagos-slave-sale",
+  "qid": "Q3076777",
+  "name": "Captives from Arguin are sold at Lagos before Prince Henry",
+  "year": 1444,
+  "date": "1444-08",
+  "kind": "other",
+  "region": "Portugal",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Lagos, Algarve",
+   "qid": "Q732548",
+   "lat": 37.1028,
+   "lon": -8.6731
+  },
+  "people": [
+   "Q3076777",
+   "Q182897",
+   "Q360391",
+   "Q1377941"
+  ],
+  "themes": [
+   "trade",
+   "society",
+   "exploration"
+  ],
+  "facts": [
+   "The chronicler Zurara described the scene in heart-breaking detail, including families being split apart.",
+   "The Berber fisherfolk who were seized had never seen ships before and took the sails for great seabirds.",
+   "The fleet's leader was knighted on the spot by Henry the Navigator, who watched from his horse and gave his own share of the captives away to his men."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lançarote de Freitas (revision 1347009750)",
+    "url": "https://en.wikipedia.org/wiki/Lan%C3%A7arote_de_Freitas?oldid=1347009750"
+   },
+   {
+    "title": "Miami University: Zurara, Chronicle of the Discovery and Conquest of Guinea (excerpt)",
+    "url": "https://sites.miamioh.edu/empire/files/2026/01/1444-Zurara-Chronicle-of-the-Discovery-and-Conquest-of-Guinea.pdf"
+   },
+   {
+    "title": "Portugal Resident: Lagos slave trade",
+    "url": "https://www.portugalresident.com/lagos-slave-trade/"
+   }
+  ],
+  "check": {
+   "skip": "qid is the fleet's leader; Wikidata has no item for the sale"
+  },
+  "note": "Hand-added. The fleet returned in early August; Lançarote was knighted on 8 August 1444. Zurara's count is about 235 captives (some give 253)."
+ },
+ {
+  "id": "bethencourt-canaries",
+  "qid": "Q447602",
+  "name": "Jean de Béthencourt sets out to conquer the Canary Islands",
+  "year": 1402,
+  "date": "1402-05-01",
+  "kind": "exploration",
+  "region": "Canary Islands",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Lanzarote",
+   "qid": "Q182432",
+   "lat": 29.0469,
+   "lon": -13.59
+  },
+  "people": [
+   "Q447602",
+   "Q1381678"
+  ],
+  "themes": [
+   "exploration",
+   "war"
+  ],
+  "facts": [
+   "He was drawn there partly by orchil, a lichen that yielded a rare and costly dye.",
+   "Two Franciscan priests on board wrote the expedition's chronicle, Le Canarien.",
+   "A Norman baron who sailed from La Rochelle, he took the islands for the King of Castile and then styled himself their king."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Jean de Béthencourt (revision 1380827108)",
+    "url": "https://en.wikipedia.org/wiki/Jean_de_B%C3%A9thencourt?oldid=1380827108"
+   },
+   {
+    "title": "Britannica: Jean de Béthencourt",
+    "url": "https://www.britannica.com/biography/Jean-de-Bethencourt"
+   }
+  ],
+  "check": {
+   "skip": "qid is the explorer; Wikidata has no item for the expedition"
+  },
+  "note": "Hand-added. Sailed from La Rochelle on 1 May 1402 and landed on Lanzarote that summer; place is the landing."
+ },
+ {
+  "id": "azores-santa-maria",
+  "qid": "Q681823",
+  "name": "Gonçalo Velho sights Santa Maria in the Azores",
+  "year": 1432,
+  "date": "1432",
+  "circa": true,
+  "slack": 2,
+  "kind": "exploration",
+  "region": "Azores",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Santa Maria Island",
+   "qid": "Q217262",
+   "lat": 36.9667,
+   "lon": -25.1
+  },
+  "people": [
+   "Q681823",
+   "Q182897",
+   "Q1226877"
+  ],
+  "themes": [
+   "exploration"
+  ],
+  "facts": [
+   "On a first try the year before, he found only a scatter of rocks later called the Formigas, 'the Ants'.",
+   "Before anyone settled there, sheep and other herd animals were turned loose to feed future colonists.",
+   "A monk of the Order of Christ, he had promised to name his first island after the Virgin, and the cry of 'land' came during the Ave Maria."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Gonçalo Velho Cabral (revision 1359735525)",
+    "url": "https://en.wikipedia.org/wiki/Gon%C3%A7alo_Velho_Cabral?oldid=1359735525"
+   },
+   {
+    "title": "Ravenstein, Martin Behaim: His Life and His Globe (Universitätsbibliothek Freiburg)",
+    "url": "https://dl.ub.uni-freiburg.de/diglit/ravenstein1908/0058/ocr"
+   },
+   {
+    "title": "Infopédia: Descobrimento dos Açores",
+    "url": "https://www.infopedia.pt/artigos/$descobrimento-dos-acores"
+   }
+  ],
+  "check": {
+   "skip": "qid is the navigator; Wikidata has no item for the landfall"
+  },
+  "note": "Hand-added. Conventional date 15 August 1432; the pilot Diogo de Silves may have sighted islands in 1427 (a reading of an old chart others give as 1432); settlement from 1439. Slack 2."
+ },
+ {
+  "id": "cape-verde-discovery",
+  "qid": "Q512094",
+  "name": "A storm drives Cadamosto's caravels to the Cape Verde Islands",
+  "year": 1456,
+  "date": "1456",
+  "kind": "exploration",
+  "region": "Cape Verde",
+  "country": "Cape Verde",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Boa Vista",
+   "qid": "Q110440",
+   "lat": 16.0833,
+   "lon": -22.8
+  },
+  "people": [
+   "Q360073",
+   "Q606364",
+   "Q182897"
+  ],
+  "themes": [
+   "exploration"
+  ],
+  "facts": [
+   "The captains thought there were only four islands; later explorers counted ten.",
+   "Finding them empty of people and uninteresting, the Venetian and Genoese captains sailed on to the Gambia River.",
+   "Diogo Gomes and António de Noli later claimed the discovery for themselves, and the first permanent European settlement in the tropics followed there."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alvise Cadamosto (revision 1383710070)",
+    "url": "https://en.wikipedia.org/wiki/Alvise_Cadamosto?oldid=1383710070"
+   },
+   {
+    "title": "Wikipedia: History of Cape Verde (revision 1375955054)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Cape_Verde?oldid=1375955054"
+   },
+   {
+    "title": "Encyclopedia.com: Alvise da Cadamosto",
+    "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/alvise-da-cadamosto"
+   }
+  ],
+  "check": {
+   "skip": "qid is the history of the islands; Wikidata has no item for the discovery"
+  },
+  "note": "Hand-added. Cadamosto's claim (1456) is disputed by Diogo Gomes, who dated his own landing with Noli to 1460 or 1462; the 1456 date is the usual one."
+ },
+ {
+  "id": "cao-congo",
+  "qid": "Q313060",
+  "name": "Diogo Cão reaches the mouth of the Congo",
+  "year": 1482,
+  "date": "1482-08",
+  "kind": "exploration",
+  "region": "Central Africa",
+  "country": "Angola",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Shark Point, mouth of the Congo River",
+   "qid": "Q3503",
+   "lat": -6.0833,
+   "lon": 12.3333
+  },
+  "people": [
+   "Q313060",
+   "Q217637"
+  ],
+  "themes": [
+   "exploration"
+  ],
+  "facts": [
+   "His ship carried stone pillars topped with a cross, to be set up at landmarks as markers of the king's claim.",
+   "When the messengers he sent upriver to the king of Kongo failed to return, he carried off four visitors to his ship as hostages.",
+   "The pillar he raised at the river mouth stood until the Dutch destroyed it."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Diogo Cão (revision 1380135710)",
+    "url": "https://en.wikipedia.org/wiki/Diogo_C%C3%A3o?oldid=1380135710"
+   },
+   {
+    "title": "Britannica: Diogo Cão",
+    "url": "https://www.britannica.com/biography/Diogo-Cao"
+   }
+  ],
+  "check": {
+   "skip": "qid is the navigator; Wikidata has no item for the voyage"
+  },
+  "note": "Hand-added. Place uses the Congo River item; Shark Point (Ponta do Padrão) is on the Angolan bank."
+ },
+ {
+  "id": "cabot-newfoundland",
+  "qid": "Q85642",
+  "name": "John Cabot's Matthew reaches North America",
+  "year": 1497,
+  "date": "1497-06-24",
+  "kind": "exploration",
+  "region": "Newfoundland",
+  "country": "Canada",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Cape Bonavista (traditional landfall)",
+   "qid": "Q5034593",
+   "lat": 48.7,
+   "lon": -53.0833
+  },
+  "people": [
+   "Q85642",
+   "Q675493"
+  ],
+  "themes": [
+   "exploration",
+   "trade"
+  ],
+  "facts": [
+   "Before this, its captain had failed to get a stone bridge over the Guadalquivir built for Seville.",
+   "Florentine bankers in London advanced money to help him 'go and find the new land'.",
+   "His patent from Henry VII required that all trade from his discoveries pass through Bristol, with a fifth of the profit for the king."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John Cabot (revision 1386703415)",
+    "url": "https://en.wikipedia.org/wiki/John_Cabot?oldid=1386703415"
+   },
+   {
+    "title": "Britannica: John Cabot",
+    "url": "https://www.britannica.com/biography/John-Cabot"
+   },
+   {
+    "title": "Parks Canada: Cabot's Landfall in the New World National Historic Event",
+    "url": "https://www.pc.gc.ca/apps/DFHD/page_nhs_eng.aspx?id=1036"
+   }
+  ],
+  "check": {
+   "skip": "qid is the explorer; Wikidata has no item for the voyage"
+  },
+  "note": "Hand-added. Landfall on St John's Day, 24 June 1497; the site is unknown (Newfoundland, Labrador or Cape Breton); Cape Bonavista is the officially commemorated choice."
+ }
+]

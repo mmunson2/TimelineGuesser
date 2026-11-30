@@ -1,0 +1,2911 @@
+[
+  {
+    "id": "death-columbus",
+    "qid": "Q7322",
+    "cid": "Q7322-death",
+    "name": "Death of Christopher Columbus",
+    "year": 1506,
+    "date": "1506-05-20",
+    "kind": "death",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Valladolid",
+      "qid": "Q8356",
+      "lat": 41.652,
+      "lon": -4.7286
+    },
+    "people": [
+      "Q7322"
+    ],
+    "themes": [
+      "exploration"
+    ],
+    "facts": [
+      "Plagued by gout and fevers for years, he travelled by mule to follow the royal court and press claims to his share of the Indies' riches.",
+      "His body was later moved to Seville and then across the ocean to Santo Domingo, before at least part of it came back to Seville Cathedral.",
+      "DNA from the remains in Seville was matched against bones of his brother and younger son.",
+      "The Genoese admiral died in a Castilian city still believing he had reached the coast of Asia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Christopher Columbus (revision 1388356973)",
+        "url": "https://en.wikipedia.org/wiki/Christopher_Columbus?oldid=1388356973"
+      },
+      {
+        "title": "Britannica: Christopher Columbus - The fourth voyage and final years",
+        "url": "https://www.britannica.com/biography/Christopher-Columbus/The-fourth-voyage-and-final-years"
+      }
+    ],
+    "names": {
+      "fr": "Christophe Colomb",
+      "de": "Christoph Kolumbus"
+    },
+    "group": "Q7322"
+  },
+  {
+    "id": "death-martin-luther",
+    "qid": "Q9554",
+    "cid": "Q9554-death",
+    "name": "Death of Martin Luther",
+    "year": 1546,
+    "date": "1546-02-18",
+    "kind": "death",
+    "region": "Saxony",
+    "country": "Germany",
+    "realm": "Holy Roman Empire (County of Mansfeld)",
+    "place": {
+      "name": "Eisleben",
+      "qid": "Q484870",
+      "lat": 51.5167,
+      "lon": 11.55
+    },
+    "people": [
+      "Q9554"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He preached his last sermon three days before he died, a harsh attack on the Jews.",
+      "A stroke took away his speech, and he died in the small hours of the morning.",
+      "When the emperor's troops entered Wittenberg a year later, Charles ordered them not to disturb his grave in the castle church.",
+      "The reformer of the Ninety-five Theses died in the town where he had been born, still excommunicated."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Martin Luther (revision 1387787720)",
+        "url": "https://en.wikipedia.org/wiki/Martin_Luther?oldid=1387787720"
+      },
+      {
+        "title": "Britannica: Martin Luther - Later years",
+        "url": "https://www.britannica.com/biography/Martin-Luther/Later-years"
+      }
+    ],
+    "names": {
+      "fr": "Martin Luther",
+      "de": "Martin Luther"
+    },
+    "group": "Q9554"
+  },
+  {
+    "id": "death-michelangelo",
+    "qid": "Q5592",
+    "cid": "Q5592-death",
+    "name": "Death of Michelangelo",
+    "year": 1564,
+    "date": "1564-02-18",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q5592"
+    ],
+    "themes": [
+      "art",
+      "architecture"
+    ],
+    "facts": [
+      "Six days before he died he was still carving a Pietà, cutting it away until too little stone was left to finish it.",
+      "He was then chief architect of St Peter's Basilica, whose dome was completed to his design after his death.",
+      "His body was carried back to Florence for burial in Santa Croce, in a tomb designed by Vasari.",
+      "The sculptor of David and painter of the Sistine Chapel ceiling died in his late eighties."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Michelangelo (revision 1386047915)",
+        "url": "https://en.wikipedia.org/wiki/Michelangelo?oldid=1386047915"
+      },
+      {
+        "title": "Italian Art Society: On this day, 18 February 1564, Michelangelo Buonarroti died in Rome",
+        "url": "https://www.italianartsociety.org/2019/02/on-this-day-18-february-1564-michelangelo-buonarroti-died-in-rome/"
+      }
+    ],
+    "names": {
+      "fr": "Michel-Ange Buronarroti",
+      "de": "Michelangelo"
+    },
+    "group": "Q5592"
+  },
+  {
+    "id": "death-mary-queen-of-scots",
+    "qid": "Q131412",
+    "cid": "Q131412-death",
+    "name": "Execution of Mary, Queen of Scots",
+    "year": 1587,
+    "date": "1587-02-08",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Fotheringhay Castle, Northamptonshire",
+      "qid": "Q1439593",
+      "lat": 52.5242,
+      "lon": -0.4357
+    },
+    "people": [
+      "Q131412",
+      "Q7207"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "She wore a crimson petticoat, the Catholic colour of martyrdom, to the scaffold in the castle's great hall.",
+      "It took more than one blow; when the executioner lifted her head, it fell from a wig, showing short grey hair.",
+      "A small dog was said to have crept out from among her skirts afterwards.",
+      "After eighteen years in English captivity she was beheaded for plotting against her cousin Elizabeth."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Mary, Queen of Scots (revision 1387612337)",
+        "url": "https://en.wikipedia.org/wiki/Mary,_Queen_of_Scots?oldid=1387612337"
+      },
+      {
+        "title": "National Library of Scotland: 1587 - Mary Queen of Scots beheaded",
+        "url": "https://digital.nls.uk/scotlandspages/timeline/15872.html"
+      }
+    ],
+    "names": {
+      "fr": "Marie Stuart",
+      "de": "Maria I. von Schottland"
+    },
+    "group": "Q131412"
+  },
+  {
+    "id": "death-charles-v",
+    "qid": "Q32500",
+    "cid": "Q32500-death",
+    "name": "Death of Emperor Charles V",
+    "year": 1558,
+    "date": "1558-09-21",
+    "kind": "death",
+    "region": "Extremadura",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Monastery of Yuste",
+      "qid": "Q936453",
+      "lat": 40.1142,
+      "lon": -5.7389
+    },
+    "people": [
+      "Q32500"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "Crippled by gout, he was carried about in a sedan chair, and a ramp was built so he could reach his rooms.",
+      "He lived among Titian's paintings and walls lined with clocks, and modern study suggests malaria finally killed him.",
+      "He died holding the cross his wife Isabella had held at her own death; their son later moved both to the Escorial.",
+      "Having handed Spain to Philip and the empire to his brother Ferdinand, he died in a secluded monastery."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charles V, Holy Roman Emperor (revision 1387887451)",
+        "url": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor?oldid=1387887451"
+      },
+      {
+        "title": "Britannica: Charles V, Holy Roman emperor (summary)",
+        "url": "https://www.britannica.com/summary/Charles-V-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Charles Quint",
+      "de": "Karl V., Kaiser"
+    },
+    "group": "Q32500"
+  },
+  {
+    "id": "death-suleiman",
+    "qid": "Q8474",
+    "cid": "Q8474-death",
+    "name": "Death of Suleiman the Magnificent",
+    "year": 1566,
+    "date": "1566-09-06",
+    "kind": "death",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Kingdom of Hungary (Ottoman camp at the siege)",
+    "place": {
+      "name": "Szigetvár",
+      "qid": "Q373542",
+      "lat": 46.0475,
+      "lon": 17.7994
+    },
+    "people": [
+      "Q8474"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "In his seventies he set out on his last campaign and watched the siege from a tent on a hill.",
+      "His grand vizier Sokollu Mehmed Pasha kept the death secret so the army would not lose heart, until Selim II could be enthroned.",
+      "His body went back to Istanbul, but his heart and other organs were buried outside the town, where a pilgrimage site grew up.",
+      "The sultan died in his tent one day before the Hungarian fortress he was besieging fell."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Suleiman the Magnificent (revision 1384460317)",
+        "url": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent?oldid=1384460317"
+      },
+      {
+        "title": "National Geographic: Hunt for Ottoman sultan's heart in Hungary",
+        "url": "https://www.nationalgeographic.com/adventure/article/140620-ottoman-empire-suleyman-hungary-turkey-sultans-heart"
+      }
+    ],
+    "names": {
+      "fr": "Soliman le Magnifique",
+      "de": "Süleyman I."
+    },
+    "note": "Some accounts give the night of 6-7 September or dawn on 7 September; Wikipedia's 6 September kept.",
+    "group": "Q8474"
+  },
+  {
+    "id": "death-thomas-more",
+    "qid": "Q42544",
+    "cid": "Q42544-death",
+    "name": "Execution of Thomas More",
+    "year": 1535,
+    "date": "1535-07-06",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Tower Hill, London",
+      "qid": "Q499565",
+      "lat": 51.5085,
+      "lon": -0.0782
+    },
+    "people": [
+      "Q42544"
+    ],
+    "themes": [
+      "law",
+      "church"
+    ],
+    "facts": [
+      "At the scaffold he asked the lieutenant to see him safe up, saying he could shift for himself coming down.",
+      "He moved his beard out of the axe's way, joking that it had committed no crime.",
+      "His head was set on a pike over London Bridge, as was the custom for traitors.",
+      "The author of Utopia, who would not swear the Oath of Supremacy, said he died the king's good servant, but God's first."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Thomas More (revision 1387492139)",
+        "url": "https://en.wikipedia.org/wiki/Thomas_More?oldid=1387492139"
+      },
+      {
+        "title": "The National Archives blog: The treason of Sir Thomas More",
+        "url": "https://blog.nationalarchives.gov.uk/the-treason-of-sir-thomas-more/"
+      }
+    ],
+    "names": {
+      "fr": "Thomas More",
+      "de": "Thomas Morus"
+    },
+    "group": "Q42544"
+  },
+  {
+    "id": "death-philip-ii-spain",
+    "qid": "Q34417",
+    "cid": "Q34417-death",
+    "name": "Death of Philip II of Spain",
+    "year": 1598,
+    "date": "1598-09-13",
+    "kind": "death",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Spanish Monarchy (Crown of Castile)",
+    "place": {
+      "name": "El Escorial",
+      "qid": "Q28471",
+      "lat": 40.5892,
+      "lon": -4.1478
+    },
+    "people": [
+      "Q34417"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "His bed was placed so that he could watch Mass at the church's high altar without rising.",
+      "In great pain in his last months, probably from cancer, he still read state papers.",
+      "He had forbidden any biography of himself to be published while he lived.",
+      "The king of the Armada died in the palace-monastery he had built outside Madrid."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Philip II of Spain (revision 1386250379)",
+        "url": "https://en.wikipedia.org/wiki/Philip_II_of_Spain?oldid=1386250379"
+      },
+      {
+        "title": "Britannica: Philip II, king of Spain and Portugal (facts)",
+        "url": "https://www.britannica.com/facts/Philip-II-king-of-Spain-and-Portugal"
+      }
+    ],
+    "names": {
+      "fr": "Philippe II",
+      "de": "Philipp II."
+    },
+    "group": "Q34417"
+  },
+  {
+    "id": "death-raphael",
+    "qid": "Q5597",
+    "cid": "Q5597-death",
+    "name": "Death of Raphael",
+    "year": 1520,
+    "date": "1520-04-06",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q5597"
+    ],
+    "themes": [
+      "art"
+    ],
+    "facts": [
+      "Vasari blamed exhaustion from endless love affairs; later writers suggest a fever made worse by bloodletting.",
+      "He died on Good Friday, possibly his own birthday, after a fortnight's illness.",
+      "Cardinals carried his body, and Pietro Bembo wrote the verse on his marble tomb in the Pantheon.",
+      "The painter of The School of Athens died young, while still working on the Vatican loggias."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Raphael (revision 1370412674)",
+        "url": "https://en.wikipedia.org/wiki/Raphael?oldid=1370412674"
+      },
+      {
+        "title": "National Gallery: A brief introduction to Raphael's life and times",
+        "url": "https://www.nationalgallery.org.uk/exhibitions/past/the-credit-suisse-exhibition-raphael/a-brief-introduction-to-raphael-s-life-and-times"
+      }
+    ],
+    "names": {
+      "fr": "Raphaël",
+      "de": "Raffael"
+    },
+    "group": "Q5597"
+  },
+  {
+    "id": "death-nostradamus",
+    "qid": "Q39978",
+    "cid": "Q39978-death",
+    "name": "Death of Nostradamus",
+    "year": 1566,
+    "date": "1566-07",
+    "kind": "death",
+    "region": "Provence",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Salon-de-Provence",
+      "qid": "Q232567",
+      "lat": 43.6406,
+      "lon": 5.0972
+    },
+    "people": [
+      "Q39978"
+    ],
+    "themes": [
+      "science",
+      "learning"
+    ],
+    "facts": [
+      "Years of painful gout had turned into dropsy, and he drew up a long will shortly before the end.",
+      "He is said to have told his secretary Jean de Chavigny that he would not be found alive at sunrise.",
+      "He was found next morning on the floor beside his bed; his tomb was later moved to the Collégiale Saint-Laurent.",
+      "The seer of Les Prophéties died in the Provençal town where he had settled and married."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Nostradamus (revision 1379911805)",
+        "url": "https://en.wikipedia.org/wiki/Nostradamus?oldid=1379911805"
+      },
+      {
+        "title": "Britannica: Nostradamus (facts)",
+        "url": "https://www.britannica.com/facts/Nostradamus"
+      }
+    ],
+    "names": {
+      "fr": "Nostradamus",
+      "de": "Nostradamus"
+    },
+    "note": "Found dead on the morning of 2 July after the evening of 1 July; Britannica gives 1 or 2 July, so the date is kept to the month.",
+    "group": "Q39978"
+  },
+  {
+    "id": "death-lady-jane-grey",
+    "qid": "Q162356",
+    "cid": "Q162356-death",
+    "name": "Execution of Lady Jane Grey",
+    "year": 1554,
+    "date": "1554-02-12",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Tower Green, Tower of London",
+      "qid": "Q62378",
+      "lat": 51.5082,
+      "lon": -0.0762
+    },
+    "people": [
+      "Q162356",
+      "Q82674"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "Her father's part in Wyatt's rebellion against Mary's Spanish marriage sealed her fate.",
+      "From her window she watched her husband Guildford Dudley's body carried back from Tower Hill.",
+      "Blindfolded, she could not find the block and cried out, 'What shall I do? Where is it?'",
+      "The Nine Days Queen was beheaded inside the Tower, aged sixteen or seventeen."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Lady Jane Grey (revision 1388099295)",
+        "url": "https://en.wikipedia.org/wiki/Lady_Jane_Grey?oldid=1388099295"
+      },
+      {
+        "title": "London Museum: The execution of Lady Jane Grey, 1554",
+        "url": "https://www.londonmuseum.org.uk/collections/london-stories/execution-lady-jane-grey-1554/"
+      }
+    ],
+    "names": {
+      "fr": "Jeanne Grey",
+      "de": "Jane Grey"
+    },
+    "group": "Q162356"
+  },
+  {
+    "id": "death-amerigo-vespucci",
+    "qid": "Q47674",
+    "cid": "Q47674-death",
+    "name": "Death of Amerigo Vespucci",
+    "year": 1512,
+    "date": "1512-02-22",
+    "kind": "death",
+    "region": "Andalusia",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Seville",
+      "qid": "Q8717",
+      "lat": 37.3886,
+      "lon": -5.995
+    },
+    "people": [
+      "Q47674"
+    ],
+    "themes": [
+      "exploration"
+    ],
+    "facts": [
+      "He left his clothes, books and navigational instruments to his nephew Giovanni, who went on to spy for Florence at the House of Trade.",
+      "He asked to be buried in a Franciscan habit in his wife's family tomb.",
+      "He was the Spanish crown's chief pilot, training and examining navigators bound for the Indies.",
+      "The Florentine whose name a German mapmaker put on the New World died in the Castilian port where he had settled."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Amerigo Vespucci (revision 1388273939)",
+        "url": "https://en.wikipedia.org/wiki/Amerigo_Vespucci?oldid=1388273939"
+      },
+      {
+        "title": "Britannica: Amerigo Vespucci",
+        "url": "https://www.britannica.com/biography/Amerigo-Vespucci"
+      }
+    ],
+    "names": {
+      "fr": "Amerigo Vespucci",
+      "de": "Amerigo Vespucci"
+    },
+    "group": "Q47674"
+  },
+  {
+    "id": "death-erasmus",
+    "qid": "Q43499",
+    "cid": "Q43499-death",
+    "name": "Death of Erasmus",
+    "year": 1536,
+    "date": "1536-07-12",
+    "kind": "death",
+    "region": "Switzerland",
+    "country": "Switzerland",
+    "realm": "Old Swiss Confederacy (Basel)",
+    "place": {
+      "name": "Basel",
+      "qid": "Q78",
+      "lat": 47.5581,
+      "lon": 7.5878
+    },
+    "people": [
+      "Q43499"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "A lifelong sufferer of fevers and poor digestion, he died after an attack of dysentery among printer friends such as Hieronymus Froben.",
+      "His last words were said to be 'Lord, put an end to it', then 'Dear God' in Dutch.",
+      "Though the city had turned Protestant, it let him have a Catholic requiem and a grave in the former cathedral.",
+      "The great humanist from Rotterdam died in the Swiss city where his books were printed."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Erasmus (revision 1387332032)",
+        "url": "https://en.wikipedia.org/wiki/Erasmus?oldid=1387332032"
+      },
+      {
+        "title": "Historisches Lexikon der Schweiz: Erasmus von Rotterdam",
+        "url": "https://hls-dhs-dss.ch/de/articles/010590/"
+      }
+    ],
+    "names": {
+      "fr": "Érasme",
+      "de": "Erasmus von Rotterdam"
+    },
+    "group": "Q43499"
+  },
+  {
+    "id": "death-hieronymus-bosch",
+    "qid": "Q130531",
+    "cid": "Q130531-death",
+    "name": "Death of Hieronymus Bosch",
+    "year": 1516,
+    "date": "1516-08",
+    "kind": "death",
+    "region": "Brabant",
+    "country": "Netherlands",
+    "realm": "Duchy of Brabant (Habsburg Netherlands)",
+    "place": {
+      "name": "'s-Hertogenbosch",
+      "qid": "Q2766547",
+      "lat": 51.7,
+      "lon": 5.3167
+    },
+    "people": [
+      "Q130531"
+    ],
+    "themes": [
+      "art"
+    ],
+    "facts": [
+      "He left no letters or diaries; most of what is known of him comes from town records and a religious brotherhood's account books.",
+      "That brotherhood, the Illustrious Brotherhood of Our Blessed Lady, held a memorial mass for him in the church of Saint John.",
+      "A drawn portrait of him as an old man, perhaps a self-portrait, was made shortly before he died.",
+      "The painter of The Garden of Earthly Delights died in the Brabant town that gave him his name."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Hieronymus Bosch (revision 1376116841)",
+        "url": "https://en.wikipedia.org/wiki/Hieronymus_Bosch?oldid=1376116841"
+      },
+      {
+        "title": "Museo del Prado: Bosch, Hieronymus",
+        "url": "https://www.museodelprado.es/en/the-collection/artist/el-bosco/c9716e4a-4c24-44dd-ac65-44bc4661c8b5"
+      }
+    ],
+    "names": {
+      "fr": "Jérôme Bosch",
+      "de": "Hieronymus Bosch"
+    },
+    "note": "The death date is unrecorded; 9 August 1516 is the funeral mass in the Brotherhood's accounts, so the date is kept to the month.",
+    "group": "Q130531"
+  },
+  {
+    "id": "death-teresa-of-avila",
+    "qid": "Q174880",
+    "cid": "Q174880-death",
+    "name": "Death of Teresa of Ávila",
+    "year": 1582,
+    "date": "1582-10-04",
+    "kind": "death",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Convent of the Annunciation, Alba de Tormes",
+      "qid": "Q43115071",
+      "lat": 40.8266,
+      "lon": -5.5147
+    },
+    "people": [
+      "Q174880"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "She fell ill on one of her endless journeys between convents, travelling from Burgos.",
+      "She died in the very night that Catholic Europe dropped ten days to switch to the Gregorian calendar.",
+      "When her coffin was opened months later her body was found intact; a hand was cut off and sent to Ávila.",
+      "The Carmelite mystic who reformed her order died in one of the convents she had founded."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Teresa of Ávila (revision 1387260172)",
+        "url": "https://en.wikipedia.org/wiki/Teresa_of_%C3%81vila?oldid=1387260172"
+      },
+      {
+        "title": "Britannica: Saint Teresa of Ávila (summary)",
+        "url": "https://www.britannica.com/summary/Saint-Teresa-of-Avila"
+      }
+    ],
+    "names": {
+      "fr": "Thérèse d’Avila",
+      "de": "Teresa von Ávila"
+    },
+    "note": "She died before midnight on 4 October (Julian) or early on 15 October (Gregorian); Britannica gives 4 October.",
+    "group": "Q174880"
+  },
+  {
+    "id": "birth-teresa-of-avila",
+    "qid": "Q174880",
+    "cid": "Q174880-birth",
+    "name": "Birth of Teresa of Ávila",
+    "year": 1515,
+    "date": "1515-03-28",
+    "kind": "birth",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Ávila",
+      "qid": "Q15688",
+      "lat": 40.6543,
+      "lon": -4.6962
+    },
+    "people": [
+      "Q174880"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Her grandfather was a converso whom the Inquisition had condemned for returning to Judaism.",
+      "Her father was a rich wool merchant who had bought himself a knighthood.",
+      "As a small child she ran away with her brother to seek martyrdom among the Moors, but an uncle brought them back.",
+      "The future Carmelite mystic and first woman Doctor of the Church was born in a walled Castilian city."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Teresa of Ávila (revision 1387260172)",
+        "url": "https://en.wikipedia.org/wiki/Teresa_of_%C3%81vila?oldid=1387260172"
+      },
+      {
+        "title": "Britannica: Saint Teresa of Ávila (summary)",
+        "url": "https://www.britannica.com/summary/Saint-Teresa-of-Avila"
+      }
+    ],
+    "names": {
+      "fr": "Thérèse d’Avila",
+      "de": "Teresa von Ávila"
+    },
+    "note": "Wikipedia gives Ávila or nearby Gotarrendura; Britannica gives Ávila.",
+    "group": "Q174880"
+  },
+  {
+    "id": "death-giordano-bruno",
+    "qid": "Q36330",
+    "cid": "Q36330-death",
+    "name": "Burning of Giordano Bruno",
+    "year": 1600,
+    "date": "1600-02-17",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Campo de' Fiori, Rome",
+      "qid": "Q220",
+      "lat": 41.8956,
+      "lon": 12.4722
+    },
+    "people": [
+      "Q36330"
+    ],
+    "themes": [
+      "science",
+      "church",
+      "law"
+    ],
+    "facts": [
+      "Cardinal Bellarmine oversaw his long trial and demanded a full recantation, which he refused.",
+      "He would not give up his belief in many worlds, with stars as distant suns circled by planets.",
+      "He was led out naked with his tongue gagged, burned alive in a market square, and his ashes thrown into the Tiber.",
+      "A hooded statue of the Dominican philosopher now stands on the Roman square where the Inquisition had him executed."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Giordano Bruno (revision 1385241303)",
+        "url": "https://en.wikipedia.org/wiki/Giordano_Bruno?oldid=1385241303"
+      },
+      {
+        "title": "History Today: Giordano Bruno Executed",
+        "url": "https://www.historytoday.com/archive/giordano-bruno-executed"
+      }
+    ],
+    "names": {
+      "fr": "Giordano Bruno",
+      "de": "Giordano Bruno"
+    },
+    "group": "Q36330"
+  },
+  {
+    "id": "death-ignatius-of-loyola",
+    "qid": "Q44281",
+    "cid": "Q44281-death",
+    "name": "Death of Ignatius of Loyola",
+    "year": 1556,
+    "date": "1556-07-31",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rooms of Saint Ignatius, Rome",
+      "qid": "Q128514443",
+      "lat": 41.8952,
+      "lon": 12.4799
+    },
+    "people": [
+      "Q44281"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "He probably died of 'Roman fever', a severe malaria; an autopsy also found kidney and bladder stones.",
+      "He was buried in the small church of Santa Maria della Strada, later pulled down to make way for the Gesù.",
+      "A former Basque soldier, he had set down his method of prayer in the Spiritual Exercises.",
+      "The founder and first Superior General of the Jesuits died in the city where the order had its headquarters."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ignatius of Loyola (revision 1386620283)",
+        "url": "https://en.wikipedia.org/wiki/Ignatius_of_Loyola?oldid=1386620283"
+      },
+      {
+        "title": "Britannica: St. Ignatius of Loyola (facts)",
+        "url": "https://www.britannica.com/facts/St-Ignatius-of-Loyola"
+      }
+    ],
+    "names": {
+      "fr": "Ignace de Loyola",
+      "de": "Ignatius von Loyola"
+    },
+    "group": "Q44281"
+  },
+  {
+    "id": "death-botticelli",
+    "qid": "Q5669",
+    "cid": "Q5669-death",
+    "name": "Death of Sandro Botticelli",
+    "year": 1510,
+    "date": "1510-05-17",
+    "kind": "death",
+    "region": "Tuscany",
+    "country": "Italy",
+    "realm": "Republic of Florence",
+    "place": {
+      "name": "Florence",
+      "qid": "Q2044",
+      "lat": 43.7714,
+      "lon": 11.2542
+    },
+    "people": [
+      "Q5669"
+    ],
+    "themes": [
+      "art"
+    ],
+    "facts": [
+      "Vasari wrote that in his last years he could not stand upright and moved about on crutches.",
+      "He lived and worked all his life in the Ognissanti quarter, as a neighbour of the Vespucci family.",
+      "He was buried in his parish church of All Saints, a few streets from where he was born.",
+      "The painter of The Birth of Venus died in his native city, long after his style had gone out of fashion."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sandro Botticelli (revision 1373618718)",
+        "url": "https://en.wikipedia.org/wiki/Sandro_Botticelli?oldid=1373618718"
+      },
+      {
+        "title": "Britannica: Sandro Botticelli - Late works",
+        "url": "https://www.britannica.com/biography/Sandro-Botticelli/Late-works"
+      }
+    ],
+    "names": {
+      "fr": "Sandro Botticelli",
+      "de": "Sandro Botticelli"
+    },
+    "group": "Q5669"
+  },
+  {
+    "id": "death-maximilian-i",
+    "qid": "Q150726",
+    "cid": "Q150726-death",
+    "name": "Death of Emperor Maximilian I",
+    "year": 1519,
+    "date": "1519-01-12",
+    "kind": "death",
+    "region": "Austria",
+    "country": "Austria",
+    "realm": "Holy Roman Empire (Archduchy of Austria)",
+    "place": {
+      "name": "Wels, Upper Austria",
+      "qid": "Q178582",
+      "lat": 48.15,
+      "lon": 14.0167
+    },
+    "people": [
+      "Q150726"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had carried his own coffin with him on his travels for years.",
+      "Innkeepers at Innsbruck refused his entourage further credit, and the rage that followed brought on a stroke.",
+      "For penance he asked that his hair be cut, his teeth knocked out and his body whipped, though his confessor ignored the order.",
+      "The 'last knight' died on the road; his body was buried at Wiener Neustadt and his heart in Mary of Burgundy's tomb at Bruges."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Maximilian I, Holy Roman Emperor (revision 1388236525)",
+        "url": "https://en.wikipedia.org/wiki/Maximilian_I,_Holy_Roman_Emperor?oldid=1388236525"
+      },
+      {
+        "title": "Britannica: Maximilian I, Holy Roman emperor",
+        "url": "https://www.britannica.com/biography/Maximilian-I-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Maximilien Ier de Habsbourg",
+      "de": "Maximilian I."
+    },
+    "group": "Q150726"
+  },
+  {
+    "id": "death-william-the-silent",
+    "qid": "Q78454",
+    "cid": "Q78454-death",
+    "name": "Assassination of William the Silent",
+    "year": 1584,
+    "date": "1584-07-10",
+    "kind": "death",
+    "region": "Holland",
+    "country": "Netherlands",
+    "realm": "United Provinces (County of Holland)",
+    "place": {
+      "name": "Prinsenhof, Delft",
+      "qid": "Q690",
+      "lat": 52.0117,
+      "lon": 4.3592
+    },
+    "people": [
+      "Q78454"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Philip II had declared him an outlaw and offered a large reward for his death.",
+      "His killer, the Burgundian Catholic Balthasar Gérard, had bought two wheel-lock pistols and asked for an appointment.",
+      "His recorded last words, in French, asked God to have pity on his soul and on 'this poor people'.",
+      "The Prince of Orange who led the Dutch Revolt was shot on the stairs of his house in Delft."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: William the Silent (revision 1385611175)",
+        "url": "https://en.wikipedia.org/wiki/William_the_Silent?oldid=1385611175"
+      },
+      {
+        "title": "Royal House of the Netherlands: William of Orange (1533-1584)",
+        "url": "https://royal-house.nl/topics/william-of-orange-1533-1584/career"
+      }
+    ],
+    "names": {
+      "fr": "Guillaume Ier d'Orange-Nassau",
+      "de": "Wilhelm I."
+    },
+    "group": "Q78454"
+  },
+  {
+    "id": "birth-william-the-silent",
+    "qid": "Q78454",
+    "cid": "Q78454-birth",
+    "name": "Birth of William the Silent",
+    "year": 1533,
+    "date": "1533-04-24",
+    "kind": "birth",
+    "region": "Nassau",
+    "country": "Germany",
+    "realm": "Holy Roman Empire (County of Nassau-Dillenburg)",
+    "place": {
+      "name": "Dillenburg Castle",
+      "qid": "Q517381",
+      "lat": 50.7333,
+      "lon": 8.2833
+    },
+    "people": [
+      "Q78454"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the eldest of twelve children of Count William of Nassau-Siegen and Juliana of Stolberg.",
+      "At eleven he inherited the principality of Orange from a childless cousin, on condition that he be raised a Catholic.",
+      "As a ward of Charles V he grew up at the Brussels court and became an imperial favourite.",
+      "The future leader of the Dutch Revolt was born in a castle in the hills of Hesse."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: William the Silent (revision 1385611175)",
+        "url": "https://en.wikipedia.org/wiki/William_the_Silent?oldid=1385611175"
+      },
+      {
+        "title": "Britannica: William I, stadholder of the United Provinces (summary)",
+        "url": "https://www.britannica.com/summary/William-I-stadholder-of-United-Provinces-of-The-Netherlands"
+      }
+    ],
+    "names": {
+      "fr": "Guillaume Ier d'Orange-Nassau",
+      "de": "Wilhelm I."
+    },
+    "group": "Q78454"
+  },
+  {
+    "id": "death-henry-iii-france",
+    "qid": "Q53448",
+    "cid": "Q53448-death",
+    "name": "Assassination of Henry III of France",
+    "year": 1589,
+    "date": "1589-08-02",
+    "kind": "death",
+    "region": "Île-de-France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Saint-Cloud",
+      "qid": "Q662491",
+      "lat": 48.8375,
+      "lon": 2.2164
+    },
+    "people": [
+      "Q53448"
+    ],
+    "themes": [
+      "monarchy",
+      "war",
+      "church"
+    ],
+    "facts": [
+      "Paris preachers had been calling him a tyrant ever since he had the Duke of Guise murdered.",
+      "A young Dominican friar with false papers whispered a 'secret message' in his ear and stabbed him in the belly.",
+      "Before he died he told his officers to be loyal to Henry of Navarre as their new king.",
+      "The last Valois king died in his camp outside Paris on the morning he meant to storm the city."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry III of France (revision 1386104934)",
+        "url": "https://en.wikipedia.org/wiki/Henry_III_of_France?oldid=1386104934"
+      },
+      {
+        "title": "Britannica: Jacques Clément",
+        "url": "https://www.britannica.com/topic/Jacques-Clement"
+      }
+    ],
+    "names": {
+      "fr": "Henri III",
+      "de": "Heinrich III., König von Frankreich"
+    },
+    "note": "Stabbed on 1 August, died the next morning.",
+    "group": "Q53448"
+  },
+  {
+    "id": "death-henry-ii-france",
+    "qid": "Q132545",
+    "cid": "Q132545-death",
+    "name": "Death of Henry II of France",
+    "year": 1559,
+    "date": "1559-07-10",
+    "kind": "death",
+    "region": "Paris",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Hôtel des Tournelles, Paris",
+      "qid": "Q1476769",
+      "lat": 48.8544,
+      "lon": 2.365
+    },
+    "people": [
+      "Q132545"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "The tournament celebrated a peace with Spain and his daughter Elisabeth's marriage to Philip II.",
+      "Wearing the colours of his mistress Diane de Poitiers, he was struck in the eye by a splinter from the lance of his Scottish Guard captain, Gabriel Montgomery.",
+      "Ambroise Paré and Andreas Vesalius could not save him, and his death helped end jousting in France.",
+      "The king died ten days after a jousting accident, leaving Catherine de' Medici with four young sons."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry II of France (revision 1387887852)",
+        "url": "https://en.wikipedia.org/wiki/Henry_II_of_France?oldid=1387887852"
+      },
+      {
+        "title": "History Today: Henry II of France Dies of Tournament Wounds",
+        "url": "https://www.historytoday.com/node/47795"
+      }
+    ],
+    "names": {
+      "fr": "Henri II",
+      "de": "Heinrich II."
+    },
+    "group": "Q132545"
+  },
+  {
+    "id": "death-anne-of-cleves",
+    "qid": "Q57126",
+    "cid": "Q57126-death",
+    "name": "Death of Anne of Cleves",
+    "year": 1557,
+    "date": "1557-07-16",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Chelsea Old Manor, London",
+      "qid": "Q84",
+      "lat": 51.4846,
+      "lon": -0.1697
+    },
+    "people": [
+      "Q57126"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "After her annulment Henry treated her generously, and she was known as 'the King's Beloved Sister'.",
+      "When her health failed, Mary I let her live in the Chelsea house where Catherine Parr had once lived.",
+      "She was buried as a queen in a hard-to-find tomb in Westminster Abbey, probably dead of cancer.",
+      "Henry VIII's fourth wife outlived all his other queens."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Anne of Cleves (revision 1386821178)",
+        "url": "https://en.wikipedia.org/wiki/Anne_of_Cleves?oldid=1386821178"
+      },
+      {
+        "title": "Westminster Abbey: Anne of Cleves, 4th wife of Henry VIII",
+        "url": "https://westminster-abbey.org/abbey-commemorations/royals/anne-of-cleves-4th-wife-of-henry-viii"
+      }
+    ],
+    "names": {
+      "fr": "Anne de Clèves",
+      "de": "Anna von Kleve"
+    },
+    "note": "Westminster Abbey gives 17 July; Wikipedia and most sources 16 July. The worklist's London is Chelsea Old Manor.",
+    "group": "Q57126"
+  },
+  {
+    "id": "birth-anne-of-cleves",
+    "qid": "Q57126",
+    "cid": "Q57126-birth",
+    "name": "Birth of Anne of Cleves",
+    "year": 1515,
+    "date": "1515",
+    "kind": "birth",
+    "region": "Rhineland",
+    "country": "Germany",
+    "realm": "Duchy of Berg (Holy Roman Empire)",
+    "place": {
+      "name": "Düsseldorf",
+      "qid": "Q1718",
+      "lat": 51.2256,
+      "lon": 6.7767
+    },
+    "people": [
+      "Q57126"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She was the second daughter of John III, Duke of Cleves, and Maria of Jülich-Berg, and grew up at Schloss Burg near Solingen.",
+      "She had no formal education and read and wrote only German, but was skilled at needlework and card games.",
+      "As a girl she was betrothed to the heir of Lorraine, a match that never took place.",
+      "The princess whose marriage to Henry VIII lasted six months was born in a Rhineland town."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Anne of Cleves (revision 1386821178)",
+        "url": "https://en.wikipedia.org/wiki/Anne_of_Cleves?oldid=1386821178"
+      },
+      {
+        "title": "Westminster Abbey: Anne of Cleves, 4th wife of Henry VIII",
+        "url": "https://westminster-abbey.org/abbey-commemorations/royals/anne-of-cleves-4th-wife-of-henry-viii"
+      }
+    ],
+    "names": {
+      "fr": "Anne de Clèves",
+      "de": "Anna von Kleve"
+    },
+    "note": "Born 28 June or 22 September 1515; the date is kept to the year.",
+    "group": "Q57126"
+  },
+  {
+    "id": "death-clement-vii",
+    "qid": "Q83159",
+    "cid": "Q83159-death",
+    "name": "Death of Pope Clement VII",
+    "year": 1534,
+    "date": "1534-09-25",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q83159"
+    ],
+    "themes": [
+      "church",
+      "art"
+    ],
+    "facts": [
+      "Days before he died he confirmed that Michelangelo should paint The Last Judgment over the Sistine altar.",
+      "Rumour, as was the custom, blamed poison from a death cap mushroom, though his symptoms do not fit.",
+      "He set a fashion: popes kept wearing beards like his for well over a century.",
+      "The Medici pope who saw Rome sacked and refused Henry VIII his annulment was later entombed in Santa Maria sopra Minerva."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Clement VII (revision 1385388205)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Clement_VII?oldid=1385388205"
+      },
+      {
+        "title": "Italian Art Society: Pope Clement VII died on 25 September 1534 in Rome",
+        "url": "https://www.italianartsociety.org/2015/09/pope-clement-vii-a-key-player-in-the-historical-and-artistic-events-of-the-high-renaissance-died-on-25-september-1534-in-rome/"
+      }
+    ],
+    "names": {
+      "fr": "Clément VII",
+      "de": "Clemens VII."
+    },
+    "group": "Q83159"
+  },
+  {
+    "id": "death-louis-xii",
+    "qid": "Q58514",
+    "cid": "Q58514-death",
+    "name": "Death of Louis XII of France",
+    "year": 1515,
+    "date": "1515-01-01",
+    "kind": "death",
+    "region": "Paris",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Hôtel des Tournelles, Paris",
+      "qid": "Q1476769",
+      "lat": 48.8544,
+      "lon": 2.365
+    },
+    "people": [
+      "Q58514"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He took the porcupine, believed able to shoot its quills, as his royal badge.",
+      "The Estates had named him 'Father of the People' for cutting the taille and reforming the law.",
+      "He died less than three months after marrying Mary Tudor, said to be worn out by her, though gout is more likely.",
+      "Leaving no son, the king was succeeded by his cousin and son-in-law Francis I."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis XII (revision 1382266578)",
+        "url": "https://en.wikipedia.org/wiki/Louis_XII?oldid=1382266578"
+      },
+      {
+        "title": "Britannica: Louis XII",
+        "url": "https://www.britannica.com/biography/Louis-XII"
+      }
+    ],
+    "names": {
+      "fr": "Louis XII",
+      "de": "Ludwig XII."
+    },
+    "group": "Q58514"
+  },
+  {
+    "id": "death-charles-ix-france",
+    "qid": "Q134309",
+    "cid": "Q134309-death",
+    "name": "Death of Charles IX of France",
+    "year": 1574,
+    "date": "1574-05-30",
+    "kind": "death",
+    "region": "Île-de-France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Château de Vincennes",
+      "qid": "Q663673",
+      "lat": 48.8428,
+      "lon": 2.4358
+    },
+    "people": [
+      "Q134309"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He told his nurse he still heard the screams of the murdered Huguenots, crying 'What blood shed! What murders!'",
+      "Tuberculosis killed him at the age of twenty-three, with no legitimate son.",
+      "His brother and heir Henry was away in Poland, where he had just been elected king, so Catherine de' Medici took the regency again.",
+      "The king who oversaw the St Bartholomew's Day Massacre died in a royal castle east of Paris."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charles IX of France (revision 1383098691)",
+        "url": "https://en.wikipedia.org/wiki/Charles_IX_of_France?oldid=1383098691"
+      },
+      {
+        "title": "Britannica: Charles IX, king of France",
+        "url": "https://www.britannica.com/biography/Charles-IX-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Charles IX de France",
+      "de": "Karl IX."
+    },
+    "group": "Q134309"
+  },
+  {
+    "id": "death-joanna-of-castile",
+    "qid": "Q171136",
+    "cid": "Q171136-death",
+    "name": "Death of Joanna the Mad",
+    "year": 1555,
+    "date": "1555-04-12",
+    "kind": "death",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Royal Palace of Tordesillas",
+      "qid": "Q286004",
+      "lat": 41.5009,
+      "lon": -5.0005
+    },
+    "people": [
+      "Q171136"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "When her father died, her keepers hid the news from her and pretended he still ruled.",
+      "Her son Charles told her caretakers that it was best no one should speak with her.",
+      "In her last years she believed some of the nuns caring for her wanted to kill her.",
+      "Queen of Castile in name only, she died aged seventy-five after almost half a century of confinement."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Joanna of Castile (revision 1387857892)",
+        "url": "https://en.wikipedia.org/wiki/Joanna_of_Castile?oldid=1387857892"
+      },
+      {
+        "title": "Britannica: Joan, queen of Castile and Aragon",
+        "url": "https://britannica.com/biography/Joan-queen-of-Castile-and-Aragon"
+      }
+    ],
+    "names": {
+      "fr": "Jeanne Ire de Castille",
+      "de": "Johanna von Kastilien"
+    },
+    "note": "Britannica gives 11 April, Wikipedia 12 April (Good Friday morning).",
+    "group": "Q171136"
+  },
+  {
+    "id": "death-francis-ii-france",
+    "qid": "Q132548",
+    "cid": "Q132548-death",
+    "name": "Death of Francis II of France",
+    "year": 1560,
+    "date": "1560-12-05",
+    "kind": "death",
+    "region": "Orléanais",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Orléans",
+      "qid": "Q6548",
+      "lat": 47.9022,
+      "lon": 1.9042
+    },
+    "people": [
+      "Q132548",
+      "Q131412"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "The royal surgeon Ambroise Paré thought of drilling into his skull to relieve the ear condition killing him.",
+      "Some Catholics whispered that Protestants had poisoned him, which was never proven.",
+      "His death freed the Prince of Condé, then jailed and awaiting execution, and sent his widow home to Scotland.",
+      "The teenage husband of Mary, Queen of Scots died after only seventeen months on the French throne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Francis II of France (revision 1383098238)",
+        "url": "https://en.wikipedia.org/wiki/Francis_II_of_France?oldid=1383098238"
+      },
+      {
+        "title": "Britannica: Francis II, king of France",
+        "url": "https://britannica.com/biography/Francis-II-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "François II",
+      "de": "Franz II."
+    },
+    "group": "Q132548"
+  },
+  {
+    "id": "death-cesare-borgia",
+    "qid": "Q187998",
+    "cid": "Q187998-death",
+    "name": "Death of Cesare Borgia",
+    "year": 1507,
+    "date": "1507-03-12",
+    "kind": "death",
+    "region": "Navarre",
+    "country": "Spain",
+    "realm": "Kingdom of Navarre",
+    "place": {
+      "name": "Viana, Navarre",
+      "qid": "Q907241",
+      "lat": 42.5151,
+      "lon": -2.3718
+    },
+    "people": [
+      "Q187998"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "After escaping prison in Spain he took service with his brother-in-law's kingdom, King John III of Navarre.",
+      "Chasing knights who slipped out of a besieged castle in a storm, he found himself alone and was speared in an ambush.",
+      "His killers stripped him, even of the leather mask covering half his face, and left him lying naked.",
+      "The pope's son whom Machiavelli admired was buried at a church on the road to Santiago."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cesare Borgia (revision 1387934963)",
+        "url": "https://en.wikipedia.org/wiki/Cesare_Borgia?oldid=1387934963"
+      },
+      {
+        "title": "History Today: Death of Cesare Borgia",
+        "url": "https://www.historytoday.com/archive/months-past/death-cesare-borgia"
+      }
+    ],
+    "names": {
+      "fr": "César Borgia",
+      "de": "Cesare Borgia"
+    },
+    "group": "Q187998"
+  },
+  {
+    "id": "death-elizabeth-of-york",
+    "qid": "Q207953",
+    "cid": "Q207953-death",
+    "name": "Death of Elizabeth of York",
+    "year": 1503,
+    "date": "1503-02-11",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Tower of London",
+      "qid": "Q62378",
+      "lat": 51.5082,
+      "lon": -0.0762
+    },
+    "people": [
+      "Q207953"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "For her lying-in her embroiderer made her a rich new bed hung with curtains of clouds and roses.",
+      "Her baby daughter Katherine died a few days after birth, and she followed, of an infection after childbirth.",
+      "She died on her birthday, and one biographer wrote that her death 'broke the heart' of her husband.",
+      "The Yorkist princess whose marriage to Henry VII joined the warring roses died in the fortress where her brothers had vanished."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Elizabeth of York (revision 1383702795)",
+        "url": "https://en.wikipedia.org/wiki/Elizabeth_of_York?oldid=1383702795"
+      },
+      {
+        "title": "Historic Royal Palaces: The death of Elizabeth of York at the Tower of London",
+        "url": "https://www.hrp.org.uk/blog/death-of-elizabeth-of-york-at-the-tower-of-london/"
+      }
+    ],
+    "names": {
+      "fr": "Élisabeth d'York",
+      "de": "Elizabeth of York"
+    },
+    "group": "Q207953"
+  },
+  {
+    "id": "death-margaret-tudor",
+    "qid": "Q523140",
+    "cid": "Q523140-death",
+    "name": "Death of Margaret Tudor",
+    "year": 1541,
+    "date": "1541-10-18",
+    "kind": "death",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Methven Castle, Perthshire",
+      "qid": "Q1964681",
+      "lat": 56.4168,
+      "lon": -3.5549
+    },
+    "people": [
+      "Q523140",
+      "Q137814"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She was struck by palsy, probably a stroke, and died four days later without making a will, sure she would recover.",
+      "Her son James V rode from Falkland Palace but arrived too late, then had her belongings packed up for himself.",
+      "She hoped her goods would go to her daughter Lady Margaret Douglas, and asked the friars to reconcile the king with the Earl of Angus.",
+      "Henry VIII's elder sister, widow of James IV, died in a castle that took its name from her third husband's title."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Margaret Tudor (revision 1387847127)",
+        "url": "https://en.wikipedia.org/wiki/Margaret_Tudor?oldid=1387847127"
+      },
+      {
+        "title": "Encyclopedia.com: Margaret Tudor (1489-1541)",
+        "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/margaret-tudor-1489-1541"
+      }
+    ],
+    "names": {
+      "fr": "Marguerite Tudor",
+      "de": "Margaret Tudor"
+    },
+    "note": "Worklist realm Kingdom of England corrected to Scotland.",
+    "group": "Q523140"
+  },
+  {
+    "id": "death-john-of-the-cross",
+    "qid": "Q190388",
+    "cid": "Q190388-death",
+    "name": "Death of John of the Cross",
+    "year": 1591,
+    "date": "1591-12-14",
+    "kind": "death",
+    "region": "Andalusia",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Úbeda",
+      "qid": "Q329984",
+      "lat": 38.0117,
+      "lon": -3.3717
+    },
+    "people": [
+      "Q190388"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "After quarrelling with his order's leader Nicolas Doria, he was stripped of his post and sent to a remote Andalusian friary.",
+      "He fell ill there and died of erysipelas at the monastery where he had gone for treatment.",
+      "Townspeople tore bits off his habit as relics; his body was later smuggled to Segovia and split between the two towns.",
+      "The Carmelite mystic poet of the Dark Night, Teresa of Ávila's confessor, died in southern Spain."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: John of the Cross (revision 1386533815)",
+        "url": "https://en.wikipedia.org/wiki/John_of_the_Cross?oldid=1386533815"
+      },
+      {
+        "title": "Britannica: St. John of the Cross",
+        "url": "https://britannica.com/biography/John-of-the-Cross"
+      }
+    ],
+    "names": {
+      "fr": "Jean de la Croix",
+      "de": "Johannes vom Kreuz"
+    },
+    "group": "Q190388"
+  },
+  {
+    "id": "death-hans-holbein",
+    "qid": "Q48319",
+    "cid": "Q48319-death",
+    "name": "Death of Hans Holbein the Younger",
+    "year": 1543,
+    "date": "1543",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Aldgate, London",
+      "qid": "Q84",
+      "lat": 51.5139,
+      "lon": -0.0755
+    },
+    "people": [
+      "Q48319"
+    ],
+    "themes": [
+      "art"
+    ],
+    "facts": [
+      "His will, witnessed by the goldsmith John of Antwerp, revealed two infant children in England in a nurse's care, while his wife lived on in Basel.",
+      "A later Dutch writer said he died of the plague, though friends attended his bedside.",
+      "He styled himself 'servant to the king's majesty'; one of his last portraits showed Henry with the barber-surgeons.",
+      "The German painter of the Tudor court died in London in his mid-forties."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Hans Holbein the Younger (revision 1388286940)",
+        "url": "https://en.wikipedia.org/wiki/Hans_Holbein_the_Younger?oldid=1388286940"
+      },
+      {
+        "title": "The Morgan Library & Museum: Holbein - Capturing Character",
+        "url": "https://themorgan.org/node/1351821"
+      }
+    ],
+    "names": {
+      "fr": "Hans Holbein le Jeune",
+      "de": "Hans Holbein der Jüngere"
+    },
+    "note": "Died between his will of 7 October and a note of 29 November 1543; the worklist's 29 November is the later bound, so the date is kept to the year.",
+    "group": "Q48319"
+  },
+  {
+    "id": "death-thomas-cranmer",
+    "qid": "Q199894",
+    "cid": "Q199894-death",
+    "name": "Burning of Thomas Cranmer",
+    "year": 1556,
+    "date": "1556-03-21",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Oxford",
+      "qid": "Q34217",
+      "lat": 51.7519,
+      "lon": -1.2578
+    },
+    "people": [
+      "Q199894",
+      "Q82674"
+    ],
+    "themes": [
+      "church",
+      "law"
+    ],
+    "facts": [
+      "He was brought to the University Church to read out one last public recantation, written in advance.",
+      "Instead he renounced all his recantations and called the pope 'Christ's enemy, and Antichrist'.",
+      "Pulled from the pulpit, he was burned where Latimer and Ridley had died, holding first into the flames the hand that had signed.",
+      "The Archbishop of Canterbury who wrote the Book of Common Prayer was burned for heresy under Mary I."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Thomas Cranmer (revision 1386855386)",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Cranmer?oldid=1386855386"
+      },
+      {
+        "title": "Britannica: Thomas Cranmer - Martyrdom",
+        "url": "https://www.britannica.com/biography/Thomas-Cranmer-archbishop-of-Canterbury/Martyrdom"
+      }
+    ],
+    "names": {
+      "fr": "Thomas Cranmer",
+      "de": "Thomas Cranmer"
+    },
+    "group": "Q199894"
+  },
+  {
+    "id": "death-thomas-wolsey",
+    "qid": "Q206512",
+    "cid": "Q206512-death",
+    "name": "Death of Cardinal Wolsey",
+    "year": 1530,
+    "date": "1530-11-29",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Leicester Abbey",
+      "qid": "Q83065",
+      "lat": 52.6461,
+      "lon": -1.1386
+    },
+    "people": [
+      "Q206512"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Arrested for treason at Cawood Castle, he was being taken south to London when dysentery struck him at Sheffield.",
+      "So weak he could hardly sit his mule, he had to be carried upstairs when he reached the abbey.",
+      "He lost his sight, made his confession at seven in the morning and died an hour later; his grave was later lost.",
+      "Henry VIII's fallen chief minister, who had built the palace the king took for Whitehall, died before he could face trial."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Thomas Wolsey (revision 1382416682)",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Wolsey?oldid=1382416682"
+      },
+      {
+        "title": "The Anne Boleyn Files: 29 November 1530 - Cardinal Wolsey dies at Leicester",
+        "url": "https://www.theanneboleynfiles.com/29-november-1530-cardinal-wolsey-dies-at-leicester/"
+      }
+    ],
+    "names": {
+      "fr": "Thomas Wolsey",
+      "de": "Thomas Wolsey"
+    },
+    "group": "Q206512"
+  },
+  {
+    "id": "death-paul-iii",
+    "qid": "Q133001",
+    "cid": "Q133001-death",
+    "name": "Death of Pope Paul III",
+    "year": 1549,
+    "date": "1549-11-10",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q133001"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "As a young cleric he had kept a mistress and fathered several children, later made legitimate.",
+      "Titian painted him with his grandsons Cardinal Alessandro and Ottavio Farnese.",
+      "A violent quarrel with his own grandson over Parma left him so overwrought that he fell ill and died, aged eighty-one.",
+      "The Farnese pope who approved the Jesuits and opened the Council of Trent died in his capital."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Paul III (revision 1376824892)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Paul_III?oldid=1376824892"
+      },
+      {
+        "title": "Britannica: Paul III",
+        "url": "https://www.britannica.com/biography/Paul-III"
+      }
+    ],
+    "names": {
+      "fr": "Paul III",
+      "de": "Paul III."
+    },
+    "group": "Q133001"
+  },
+  {
+    "id": "death-arthur-prince-of-wales",
+    "qid": "Q711801",
+    "cid": "Q711801-death",
+    "name": "Death of Arthur, Prince of Wales",
+    "year": 1502,
+    "date": "1502-04-02",
+    "kind": "death",
+    "region": "Welsh Marches",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Ludlow Castle, Shropshire",
+      "qid": "Q576369",
+      "lat": 52.3672,
+      "lon": -2.723
+    },
+    "people": [
+      "Q711801"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He and his wife fell ill together with 'a malign vapour'; sweating sickness, consumption, plague and influenza have all been suggested.",
+      "She recovered; he died six months short of his sixteenth birthday.",
+      "His embalmed body went down the Severn on a black-draped wagon to Worcester Cathedral, where a chantry chapel stands over his tomb.",
+      "Henry VII's heir died months after marrying Catherine of Aragon, who later wed his younger brother Henry."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Arthur, Prince of Wales (revision 1383964752)",
+        "url": "https://en.wikipedia.org/wiki/Arthur,_Prince_of_Wales?oldid=1383964752"
+      },
+      {
+        "title": "Worcester Cathedral: Prince Arthur",
+        "url": "https://www.worcestercathedral.org.uk/heritage/prince-arthur/"
+      }
+    ],
+    "names": {
+      "fr": "Arthur Tudor",
+      "de": "Arthur Tudor"
+    },
+    "group": "Q711801"
+  },
+  {
+    "id": "death-mary-boleyn",
+    "qid": "Q209502",
+    "cid": "Q209502-death",
+    "name": "Death of Mary Boleyn",
+    "year": 1543,
+    "date": "1543-07",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Rochford Hall, Essex",
+      "qid": "Q7354082",
+      "lat": 51.5848,
+      "lon": 0.6997
+    },
+    "people": [
+      "Q209502"
+    ],
+    "themes": [
+      "monarchy",
+      "society"
+    ],
+    "facts": [
+      "She died of unknown causes in obscurity, banished from court for secretly marrying a soldier with few prospects.",
+      "A papal nuncio later claimed the French king had known her in Paris as a very great whore.",
+      "She had been Henry VIII's mistress before he turned his attention to her younger sister.",
+      "Her sister Anne became queen and was beheaded; she outlived her by seven years."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Mary Boleyn (revision 1386549441)",
+        "url": "https://en.wikipedia.org/wiki/Mary_Boleyn?oldid=1386549441"
+      },
+      {
+        "title": "The Anne Boleyn Files: 19 July 1543 - Death of Mary Boleyn, sister of Queen Anne Boleyn",
+        "url": "https://theanneboleynfiles.com/19-july-1543-death-mary-boleyn-sister-queen-anne-boleyn"
+      }
+    ],
+    "names": {
+      "fr": "Mary Boleyn",
+      "de": "Mary Boleyn"
+    },
+    "note": "Day is 19 or 30 July (Weir favours 19, from the inquisition post mortem; Wilkinson 30), so only the month is given. Place 'most likely' Rochford Hall; worklist had just Essex.",
+    "group": "Q209502"
+  },
+  {
+    "id": "murder-lord-darnley",
+    "qid": "Q312381",
+    "cid": "Q312381-death",
+    "name": "Murder of Lord Darnley",
+    "year": 1567,
+    "date": "1567-02-10",
+    "kind": "death",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Kirk o' Field, Edinburgh",
+      "qid": "Q3815598",
+      "lat": 55.9479,
+      "lon": -3.1872
+    },
+    "people": [
+      "Q312381",
+      "Q131412",
+      "Q361184"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was recovering from smallpox, or perhaps syphilis, in a house near Holyrood when two barrels of gunpowder went off beneath his room.",
+      "His body was found in the orchard in his nightshirt, without a mark: he had been smothered, not blown up.",
+      "Suspicion fell on the Earl of Bothwell, who soon left Edinburgh with the queen and married her.",
+      "The husband of Mary, Queen of Scots, and father of the future James VI was killed while she attended a servant's wedding."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry Stuart, Lord Darnley (revision 1386844988)",
+        "url": "https://en.wikipedia.org/wiki/Henry_Stuart,_Lord_Darnley?oldid=1386844988"
+      },
+      {
+        "title": "The National Archives: Murder at Kirk o' Field",
+        "url": "https://www.nationalarchives.gov.uk/education/resources/kirk-o-field/"
+      }
+    ],
+    "names": {
+      "fr": "Henry Stuart",
+      "de": "Henry Stuart, Lord Darnley"
+    },
+    "note": "Killed in the night of 9/10 February, about 2 a.m.; 10 February used.",
+    "group": "Q312381"
+  },
+  {
+    "id": "death-manuel-i-portugal",
+    "qid": "Q191231",
+    "cid": "Q191231-death",
+    "name": "Death of Manuel I of Portugal",
+    "year": 1521,
+    "date": "1521-12-13",
+    "kind": "death",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "Kingdom of Portugal",
+    "place": {
+      "name": "Ribeira Palace, Lisbon",
+      "qid": "Q1939953",
+      "lat": 38.7075,
+      "lon": -9.1364
+    },
+    "people": [
+      "Q191231"
+    ],
+    "themes": [
+      "monarchy",
+      "exploration"
+    ],
+    "facts": [
+      "He stayed in his riverside palace while plague raged in the city, and died of a fever days later.",
+      "Known as the Fortunate, he had married three times: two sisters and then their niece.",
+      "He was laid in the great Belém monastery he had built, the Jerónimos.",
+      "The king who sent Vasco da Gama to India was succeeded by his son John III."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Manuel I of Portugal (revision 1377058583)",
+        "url": "https://en.wikipedia.org/wiki/Manuel_I_of_Portugal?oldid=1377058583"
+      },
+      {
+        "title": "Britannica: Manuel I",
+        "url": "https://www.britannica.com/biography/Manuel-I"
+      }
+    ],
+    "names": {
+      "fr": "Manuel Ier de Portugal",
+      "de": "Manuel I."
+    },
+    "note": "Britannica gives December 1521, Lisbon; the day is from Wikipedia and the 1911 Britannica. First burial at Restelo, moved to Jerónimos in 1551.",
+    "group": "Q191231"
+  },
+  {
+    "id": "death-giorgio-vasari",
+    "qid": "Q128027",
+    "cid": "Q128027-death",
+    "name": "Death of Giorgio Vasari",
+    "year": 1574,
+    "date": "1574-06-27",
+    "kind": "death",
+    "region": "Tuscany",
+    "country": "Italy",
+    "realm": "Grand Duchy of Tuscany",
+    "place": {
+      "name": "Florence",
+      "qid": "Q2044",
+      "lat": 43.7714,
+      "lon": 11.2542
+    },
+    "people": [
+      "Q128027"
+    ],
+    "themes": [
+      "art",
+      "learning"
+    ],
+    "facts": [
+      "He left unfinished a vast Last Judgement on the inside of the cathedral dome; Federico Zuccari completed it.",
+      "He was in effect the Medici court's minister of culture, and designed the corridor that crosses the Ponte Vecchio.",
+      "His Lives of the artists, gossip and errors included, coined the idea of a 'rebirth' of the arts.",
+      "The first art historian, friend of Michelangelo, died in the city whose artists his book praised above all."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Giorgio Vasari (revision 1387956441)",
+        "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari?oldid=1387956441"
+      },
+      {
+        "title": "Britannica: Giorgio Vasari",
+        "url": "https://www.britannica.com/biography/Giorgio-Vasari"
+      }
+    ],
+    "names": {
+      "fr": "Giorgio Vasari",
+      "de": "Giorgio Vasari"
+    },
+    "note": "Worklist realm Republic of Florence; by then the Grand Duchy of Tuscany.",
+    "group": "Q128027"
+  },
+  {
+    "id": "birth-giorgio-vasari",
+    "qid": "Q128027",
+    "cid": "Q128027-birth",
+    "name": "Birth of Giorgio Vasari",
+    "year": 1511,
+    "date": "1511-07-30",
+    "kind": "birth",
+    "region": "Tuscany",
+    "country": "Italy",
+    "realm": "Republic of Florence",
+    "place": {
+      "name": "Arezzo",
+      "qid": "Q13378",
+      "lat": 43.4631,
+      "lon": 11.8781
+    },
+    "people": [
+      "Q128027"
+    ],
+    "themes": [
+      "art",
+      "learning"
+    ],
+    "facts": [
+      "He was born prematurely, and a cousin, the painter Luca Signorelli, recommended him for training while still a child.",
+      "His first master was a maker of stained glass.",
+      "He later rose to the highest office of his native town and built a house there that is now a museum to him.",
+      "The future biographer of Leonardo and Michelangelo grew up to write the Lives of the artists."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Giorgio Vasari (revision 1387956441)",
+        "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari?oldid=1387956441"
+      },
+      {
+        "title": "Britannica: Giorgio Vasari",
+        "url": "https://www.britannica.com/biography/Giorgio-Vasari"
+      }
+    ],
+    "names": {
+      "fr": "Giorgio Vasari",
+      "de": "Giorgio Vasari"
+    },
+    "group": "Q128027"
+  },
+  {
+    "id": "death-gerardus-mercator",
+    "qid": "Q6353",
+    "cid": "Q6353-death",
+    "name": "Death of Gerardus Mercator",
+    "year": 1594,
+    "date": "1594-12-02",
+    "kind": "death",
+    "region": "Rhineland",
+    "country": "Germany",
+    "realm": "Duchy of Cleves",
+    "place": {
+      "name": "Duisburg",
+      "qid": "Q2100",
+      "lat": 51.4322,
+      "lon": 6.7611
+    },
+    "people": [
+      "Q6353"
+    ],
+    "themes": [
+      "science",
+      "exploration"
+    ],
+    "facts": [
+      "Once jailed for heresy, he had moved to a more tolerant town on the Rhine and lived there for the rest of his life.",
+      "After a run of strokes he finished a treatise on the Creation, which he thought his greatest work.",
+      "His son Rumold published the rest of his maps under the name of the mythical king he had chosen as his model: Atlas.",
+      "The Flemish mapmaker whose projection turns sailing courses into straight lines died in his eighties."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Gerardus Mercator (revision 1386871343)",
+        "url": "https://en.wikipedia.org/wiki/Gerardus_Mercator?oldid=1386871343"
+      },
+      {
+        "title": "MacTutor (St Andrews): Gerardus Mercator",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Mercator_Gerardus/"
+      }
+    ],
+    "names": {
+      "fr": "Gérard Mercator",
+      "de": "Gerhard Mercator"
+    },
+    "note": "Worklist realm Habsburg Netherlands; Duisburg was in the Duchy of Cleves (Britannica, MacTutor).",
+    "group": "Q6353"
+  },
+  {
+    "id": "death-anne-of-brittany",
+    "qid": "Q201143",
+    "cid": "Q201143-death",
+    "name": "Death of Anne of Brittany",
+    "year": 1514,
+    "date": "1514-01-09",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Château de Blois",
+      "qid": "Q4055",
+      "lat": 47.5856,
+      "lon": 1.3311
+    },
+    "people": [
+      "Q201143",
+      "Q58514"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Worn out by many pregnancies, she died of a kidney-stone attack early in the morning.",
+      "Her heart went in a gold reliquary to her parents' tomb in Nantes; her body to Saint-Denis after a funeral lasting forty days.",
+      "A herald cried 'The Queen is dead!' three times, the first time the lament is recorded.",
+      "The only woman to be queen consort of France twice had defended her duchy's independence to the end."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Anne of Brittany (revision 1386987573)",
+        "url": "https://en.wikipedia.org/wiki/Anne_of_Brittany?oldid=1386987573"
+      },
+      {
+        "title": "Britannica: Anne of Brittany",
+        "url": "https://www.britannica.com/biography/Anne-of-Brittany"
+      }
+    ],
+    "names": {
+      "fr": "Anne de Bretagne",
+      "de": "Anne de Bretagne"
+    },
+    "group": "Q201143"
+  },
+  {
+    "id": "death-pius-v",
+    "qid": "Q131945",
+    "cid": "Q131945-death",
+    "name": "Death of Pope Pius V",
+    "year": 1572,
+    "date": "1572-05-01",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q131945"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He refused an operation for bladder stones; three were found in his body after he died.",
+      "He had forged the Holy League whose fleet beat the Ottomans at Lepanto, and was said to have known by miracle when the battle ended.",
+      "His tomb is in Santa Maria Maggiore, and he was later made a saint.",
+      "The Dominican friar Michele Ghislieri also sent his engineer to design the walls of Valletta, Malta's new capital."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Pius V (revision 1386842811)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Pius_V?oldid=1386842811"
+      },
+      {
+        "title": "Britannica: Saint Pius V",
+        "url": "https://www.britannica.com/biography/Saint-Pius-V"
+      }
+    ],
+    "names": {
+      "fr": "Pie V",
+      "de": "Pius V."
+    },
+    "group": "Q131945"
+  },
+  {
+    "id": "death-christian-ii-denmark",
+    "qid": "Q154460",
+    "cid": "Q154460-death",
+    "name": "Death of Christian II of Denmark",
+    "year": 1559,
+    "date": "1559-01-25",
+    "kind": "death",
+    "region": "Denmark",
+    "country": "Denmark",
+    "realm": "Kingdom of Denmark",
+    "place": {
+      "name": "Kalundborg",
+      "qid": "Q204957",
+      "lat": 55.6814,
+      "lon": 11.085
+    },
+    "people": [
+      "Q154460"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He spent his last decade a prisoner in a castle, free to hunt and host parties as long as he stayed inside the town bounds.",
+      "He died a few days after Christian III, the cousin who had taken his throne.",
+      "He had been held captive for twenty-seven years after trying to win his kingdoms back.",
+      "Known as Christian the Tyrant for the Stockholm Bloodbath, he had fought to hold the Scandinavian kingdoms together in the Kalmar Union."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Christian II of Denmark (revision 1385474432)",
+        "url": "https://en.wikipedia.org/wiki/Christian_II_of_Denmark?oldid=1385474432"
+      },
+      {
+        "title": "Britannica: Christian II",
+        "url": "https://www.britannica.com/biography/Christian-II-Scandinavian-king"
+      }
+    ],
+    "names": {
+      "fr": "Christian II de Danemark",
+      "de": "Christian II."
+    },
+    "note": "Worklist realm Norway; Kalundborg is in Denmark.",
+    "group": "Q154460"
+  },
+  {
+    "id": "death-luca-pacioli",
+    "qid": "Q87620",
+    "cid": "Q87620-death",
+    "name": "Death of Luca Pacioli",
+    "year": 1517,
+    "date": "1517-06-19",
+    "kind": "death",
+    "region": "Tuscany",
+    "country": "Italy",
+    "realm": "Republic of Florence",
+    "place": {
+      "name": "Sansepolcro",
+      "qid": "Q52098",
+      "lat": 43.5756,
+      "lon": 12.1439
+    },
+    "people": [
+      "Q87620"
+    ],
+    "themes": [
+      "science",
+      "trade"
+    ],
+    "facts": [
+      "The Franciscan friar warned merchants not to go to sleep until their debits equalled their credits.",
+      "He taught mathematics to Leonardo da Vinci, who drew the solids for his book on the divine proportion.",
+      "Vasari accused him of copying Piero della Francesca's work without credit.",
+      "The 'father of accounting', first to publish the double-entry system, died at about seventy, probably in his home town."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Luca Pacioli (revision 1376116195)",
+        "url": "https://en.wikipedia.org/wiki/Luca_Pacioli?oldid=1376116195"
+      },
+      {
+        "title": "ICAEW Library: Luca Pacioli",
+        "url": "https://icaew.com/library/library-collection/historical-accounting-literature/pacioli"
+      }
+    ],
+    "names": {
+      "fr": "Luca Pacioli",
+      "de": "Luca Pacioli"
+    },
+    "note": "Died 'most likely' in Sansepolcro (Wikipedia, ICAEW).",
+    "group": "Q87620"
+  },
+  {
+    "id": "death-cornelius-agrippa",
+    "qid": "Q76568",
+    "cid": "Q76568-death",
+    "name": "Death of Heinrich Cornelius Agrippa",
+    "year": 1535,
+    "date": "1535-02-18",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Grenoble",
+      "qid": "Q1289",
+      "lat": 45.1869,
+      "lon": 5.7264
+    },
+    "people": [
+      "Q76568"
+    ],
+    "themes": [
+      "learning",
+      "science"
+    ],
+    "facts": [
+      "He had just been released after the French king arrested him for disparaging words about the queen mother, Louise of Savoy.",
+      "A wandering physician, lawyer, soldier and theologian, he argued against the persecution of witches.",
+      "Married three times, he had served Emperor Maximilian and once been jailed for debt in Brussels.",
+      "His Three Books of Occult Philosophy, drawing on Kabbalah and Hermeticism, made him the model Renaissance magus."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Heinrich Cornelius Agrippa (revision 1387782499)",
+        "url": "https://en.wikipedia.org/wiki/Heinrich_Cornelius_Agrippa?oldid=1387782499"
+      },
+      {
+        "title": "Britannica: Heinrich Cornelius Agrippa von Nettesheim",
+        "url": "https://www.britannica.com/biography/Heinrich-Cornelius-Agrippa-von-Nettesheim"
+      }
+    ],
+    "names": {
+      "fr": "Henri-Corneille Agrippa de Nettesheim",
+      "de": "Heinrich Cornelius Agrippa von Nettesheim"
+    },
+    "note": "Worklist realm Electorate of Cologne (his homeland); he died in Grenoble, France. The Catholic Encyclopedia hedges Grenoble or Lyon, 1534 or 1535; Britannica and Wikipedia give Grenoble, 18 February 1535.",
+    "group": "Q76568"
+  },
+  {
+    "id": "death-isabella-of-portugal",
+    "qid": "Q331575",
+    "cid": "Q331575-death",
+    "name": "Death of Empress Isabella of Portugal",
+    "year": 1539,
+    "date": "1539-05-01",
+    "kind": "death",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Toledo",
+      "qid": "Q5836",
+      "lat": 39.8667,
+      "lon": -4.0333
+    },
+    "people": [
+      "Q331575",
+      "Q32500"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She died two weeks after giving birth to a stillborn son, with her husband away.",
+      "The Duke of Gandía, escorting her body to Granada, was so shaken by its decay that he later became a Jesuit, Saint Francis Borgia.",
+      "Her grieving husband shut himself in a monastery, never remarried and wore black for the rest of his life.",
+      "The wife of Charles V, regent of Spain in his absences, was later painted from memory by Titian."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Isabella of Portugal (revision 1371886532)",
+        "url": "https://en.wikipedia.org/wiki/Isabella_of_Portugal?oldid=1371886532"
+      },
+      {
+        "title": "Encyclopedia.com (Women in World History): Isabella of Portugal (1503-1539)",
+        "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabella-portugal-1503-1539"
+      }
+    ],
+    "names": {
+      "fr": "Isabelle de Portugal",
+      "de": "Isabella von Portugal"
+    },
+    "note": "Worklist realm Habsburg Spain; Toledo was in the Crown of Castile.",
+    "group": "Q331575"
+  },
+  {
+    "id": "death-benvenuto-cellini",
+    "qid": "Q190116",
+    "cid": "Q190116-death",
+    "name": "Death of Benvenuto Cellini",
+    "year": 1571,
+    "date": "1571-02-13",
+    "kind": "death",
+    "region": "Tuscany",
+    "country": "Italy",
+    "realm": "Grand Duchy of Tuscany",
+    "place": {
+      "name": "Florence",
+      "qid": "Q2044",
+      "lat": 43.7714,
+      "lon": 11.2542
+    },
+    "people": [
+      "Q190116"
+    ],
+    "themes": [
+      "art"
+    ],
+    "facts": [
+      "By his own account he killed several men, and he once escaped from the Castel Sant'Angelo.",
+      "He made a gold salt cellar for Francis I that was stolen from a Vienna museum and later recovered.",
+      "He was buried with great pomp in the church of the Santissima Annunziata.",
+      "The goldsmith who cast Perseus with the Head of Medusa left one of the liveliest autobiographies of the age."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Benvenuto Cellini (revision 1383761381)",
+        "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini?oldid=1383761381"
+      },
+      {
+        "title": "Italian Art Society: Benvenuto Cellini died on 13 February 1571 in Florence",
+        "url": "https://www.italianartsociety.org/2017/02/benvenuto-cellini-died-on-13-february-1571-in-florence/"
+      }
+    ],
+    "names": {
+      "fr": "Benvenuto Cellini",
+      "de": "Benvenuto Cellini"
+    },
+    "note": "Worklist realm Republic of Florence; by then the Grand Duchy of Tuscany.",
+    "group": "Q190116"
+  },
+  {
+    "id": "death-giuseppe-arcimboldo",
+    "qid": "Q7751",
+    "cid": "Q7751-death",
+    "name": "Death of Giuseppe Arcimboldo",
+    "year": 1593,
+    "date": "1593-07-11",
+    "kind": "death",
+    "region": "Lombardy",
+    "country": "Italy",
+    "realm": "Duchy of Milan",
+    "place": {
+      "name": "Milan",
+      "qid": "Q490",
+      "lat": 45.4669,
+      "lon": 9.19
+    },
+    "people": [
+      "Q7751"
+    ],
+    "themes": [
+      "art"
+    ],
+    "facts": [
+      "He had retired home with his son, living in the house of a mathematician and poet friend.",
+      "He began, like his father, designing stained glass for cathedrals.",
+      "He served three Habsburg emperors in Vienna and Prague as portraitist, decorator and costume designer.",
+      "The painter of heads made of fruit, vegetables, fish and books died in his native city."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Giuseppe Arcimboldo (revision 1386880974)",
+        "url": "https://en.wikipedia.org/wiki/Giuseppe_Arcimboldo?oldid=1386880974"
+      },
+      {
+        "title": "Kunsthistorisches Museum Wien: Giuseppe Arcimboldo",
+        "url": "https://www.khm.at/en/digital/artists/giuseppe-arcimboldo"
+      }
+    ],
+    "names": {
+      "fr": "Giuseppe Arcimboldo",
+      "de": "Giuseppe Arcimboldo"
+    },
+    "group": "Q7751"
+  },
+  {
+    "id": "death-thomas-tallis",
+    "qid": "Q207789",
+    "cid": "Q207789-death",
+    "name": "Death of Thomas Tallis",
+    "year": 1585,
+    "date": "1585-11",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Greenwich",
+      "qid": "Q179385",
+      "lat": 51.48,
+      "lon": 0.0
+    },
+    "people": [
+      "Q207789"
+    ],
+    "themes": [
+      "art",
+      "church"
+    ],
+    "facts": [
+      "He left money in his will for a feast for his fellow gentlemen of the Chapel Royal.",
+      "He and his pupil William Byrd held a royal monopoly on printing music, but their first book sold badly.",
+      "His pupil Byrd mourned him with the elegy Ye Sacred Muses.",
+      "An 'unreformed Roman Catholic', he composed for four Tudor monarchs and was buried at St Alfege Church."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Thomas Tallis (revision 1385821485)",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Tallis?oldid=1385821485"
+      },
+      {
+        "title": "History Today: Death of Thomas Tallis",
+        "url": "https://historytoday.com/node/56559"
+      },
+      {
+        "title": "Britannica: Thomas Tallis",
+        "url": "https://www.britannica.com/biography/Thomas-Tallis"
+      }
+    ],
+    "names": {
+      "fr": "Thomas Tallis",
+      "de": "Thomas Tallis"
+    },
+    "note": "20 or 23 November (a register vs the Chapel Royal cheque book; Britannica gives both), so only the month.",
+    "group": "Q207789"
+  },
+  {
+    "id": "birth-elizabeth-i",
+    "qid": "Q7207",
+    "cid": "Q7207-birth",
+    "name": "Birth of Elizabeth I of England",
+    "year": 1533,
+    "date": "1533-09-07",
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Greenwich Palace",
+      "qid": "Q1424839",
+      "lat": 51.4822,
+      "lon": -0.0067
+    },
+    "people": [
+      "Q7207",
+      "Q38370",
+      "Q80823"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Archbishop Cranmer stood godfather at her baptism three days later.",
+      "She was named after her two grandmothers.",
+      "Her elder half-sister lost her place as heir to the newborn girl.",
+      "Henry VIII had hoped for a son from Anne Boleyn; instead came the last Tudor monarch."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Elizabeth I (revision 1386316117)",
+        "url": "https://en.wikipedia.org/wiki/Elizabeth_I?oldid=1386316117"
+      },
+      {
+        "title": "Royal Museums Greenwich: The Tudor dynasty and Elizabeth I",
+        "url": "https://www.rmg.co.uk/stories/royal-history/tudor-dynasty-elizabeth-i"
+      }
+    ],
+    "names": {
+      "fr": "Élisabeth Ire",
+      "de": "Elisabeth I."
+    },
+    "group": "Q7207"
+  },
+  {
+    "id": "burning-michael-servetus",
+    "qid": "Q185914",
+    "cid": "Q185914-death",
+    "name": "Burning of Michael Servetus",
+    "year": 1553,
+    "date": "1553-10-27",
+    "kind": "death",
+    "region": "Geneva",
+    "country": "Switzerland",
+    "realm": "Republic of Geneva",
+    "place": {
+      "name": "Champel, outside Geneva",
+      "qid": "Q2948668",
+      "lat": 46.193,
+      "lon": 6.157
+    },
+    "people": [
+      "Q185914",
+      "Q37577"
+    ],
+    "themes": [
+      "church",
+      "science"
+    ],
+    "facts": [
+      "Fleeing to Italy, he stopped in the city inexplicably and was arrested after attending a sermon.",
+      "He had already been burned in effigy by Catholic authorities in France, after escaping from prison in Vienne.",
+      "His book on the Restoration of Christianity rejected the Trinity, and held the first European description of the pulmonary circulation.",
+      "John Calvin, with whom he had traded angry letters, pushed his condemnation for heresy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Michael Servetus (revision 1387260204)",
+        "url": "https://en.wikipedia.org/wiki/Michael_Servetus?oldid=1387260204"
+      },
+      {
+        "title": "Britannica: Michael Servetus",
+        "url": "https://britannica.com/print/article/535958"
+      }
+    ],
+    "names": {
+      "fr": "Michel Servet",
+      "de": "Michael Servetus"
+    },
+    "note": "Worklist realm Spain (his origin); burned at Champel by order of Geneva's council.",
+    "group": "Q185914"
+  },
+  {
+    "id": "birth-oliver-cromwell",
+    "qid": "Q44279",
+    "cid": "Q44279-birth",
+    "name": "Birth of Oliver Cromwell",
+    "year": 1599,
+    "date": "1599-04-25",
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Huntingdon",
+      "qid": "Q685640",
+      "lat": 52.3364,
+      "lon": -0.1717
+    },
+    "people": [
+      "Q44279"
+    ],
+    "themes": [
+      "society"
+    ],
+    "facts": [
+      "He was the fifth of ten children, and the only boy to survive infancy.",
+      "His family's wealth came from a great-great-uncle's work dissolving the monasteries: Thomas Cromwell.",
+      "His father, a younger son, inherited only a house in the town and a little land.",
+      "The future Lord Protector, who would push for the execution of Charles I, was born a minor gentleman in Huntingdonshire."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Oliver Cromwell (revision 1386988105)",
+        "url": "https://en.wikipedia.org/wiki/Oliver_Cromwell?oldid=1386988105"
+      },
+      {
+        "title": "Cromwell Museum: Early Life",
+        "url": "https://cromwellmuseum.org/cromwell/cromwell-the-man/early-life"
+      }
+    ],
+    "names": {
+      "fr": "Oliver Cromwell",
+      "de": "Oliver Cromwell"
+    },
+    "group": "Q44279"
+  },
+  {
+    "id": "birth-galileo-galilei",
+    "qid": "Q307",
+    "cid": "Q307-birth",
+    "name": "Birth of Galileo Galilei",
+    "year": 1564,
+    "date": "1564-02-15",
+    "kind": "birth",
+    "region": "Tuscany",
+    "country": "Italy",
+    "realm": "Duchy of Florence",
+    "place": {
+      "name": "Pisa",
+      "qid": "Q13375",
+      "lat": 43.7167,
+      "lon": 10.4
+    },
+    "people": [
+      "Q307"
+    ],
+    "themes": [
+      "science"
+    ],
+    "facts": [
+      "His father Vincenzo was a leading lutenist and music theorist; the boy became an accomplished lutenist too.",
+      "He was the first of six children, and his younger brother's debts burdened him for life.",
+      "He was baptised in the famous baptistery of his native city's cathedral.",
+      "The 'father of observational astronomy' was born in the city of the leaning tower."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Galileo Galilei (revision 1388357903)",
+        "url": "https://en.wikipedia.org/wiki/Galileo_Galilei?oldid=1388357903"
+      },
+      {
+        "title": "Museo Galileo: Galileo's life",
+        "url": "https://museogalileo.it/en/galileo/life.html"
+      }
+    ],
+    "names": {
+      "fr": "Galilée",
+      "de": "Galileo Galilei"
+    },
+    "group": "Q307"
+  },
+  {
+    "id": "birth-mary-i-england",
+    "qid": "Q82674",
+    "cid": "Q82674-birth",
+    "name": "Birth of Mary I of England",
+    "year": 1516,
+    "date": "1516-02-18",
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Greenwich Palace",
+      "qid": "Q1424839",
+      "lat": 51.4822,
+      "lon": -0.0067
+    },
+    "people": [
+      "Q82674",
+      "Q38370",
+      "Q162819"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Before her, her mother had suffered several miscarriages and stillbirths and lost a short-lived son.",
+      "Cardinal Wolsey was one of her godparents.",
+      "She was the only child of Henry VIII and Catherine of Aragon to survive infancy.",
+      "The girl later called Bloody Mary was born at the riverside palace where her half-sister Elizabeth would also be born."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Mary I (revision 1388343618)",
+        "url": "https://en.wikipedia.org/wiki/Mary_I?oldid=1388343618"
+      },
+      {
+        "title": "History Today: 'Bloody Mary' born at Greenwich Palace",
+        "url": "https://www.historytoday.com/node/53766"
+      }
+    ],
+    "names": {
+      "fr": "Marie Ire d'Angleterre",
+      "de": "Maria I."
+    },
+    "group": "Q82674"
+  },
+  {
+    "id": "birth-james-vi-i",
+    "qid": "Q79972",
+    "cid": "Q79972-birth",
+    "name": "Birth of James VI and I",
+    "year": 1566,
+    "date": "1566-06-19",
+    "kind": "birth",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Edinburgh Castle",
+      "qid": "Q212065",
+      "lat": 55.9487,
+      "lon": -3.2007
+    },
+    "people": [
+      "Q79972",
+      "Q131412",
+      "Q312381"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "At his Catholic baptism at Stirling, his mother refused to let the archbishop spit in his mouth, as was the custom.",
+      "An English diplomat found the baby 'sucking at his nurse' and 'like to prove a goodly prince'.",
+      "He was anointed king at thirteen months, with John Knox preaching the sermon.",
+      "The son of Mary, Queen of Scots, and Lord Darnley would one day unite the Scottish and English crowns."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: James VI and I (revision 1386615702)",
+        "url": "https://en.wikipedia.org/wiki/James_VI_and_I?oldid=1386615702"
+      },
+      {
+        "title": "Edinburgh Castle blog: King James VI, the return of the king",
+        "url": "https://blog.edinburghcastle.scot/king-james-vi-the-return-of-the-king/"
+      }
+    ],
+    "names": {
+      "fr": "Jacques Ier d'Angleterre",
+      "de": "Jakob I."
+    },
+    "group": "Q79972"
+  },
+  {
+    "id": "death-philip-sidney",
+    "qid": "Q315509",
+    "cid": "Q315509-death",
+    "name": "Death of Sir Philip Sidney",
+    "year": 1586,
+    "date": "1586-10-17",
+    "kind": "death",
+    "region": "Netherlands",
+    "country": "Netherlands",
+    "realm": "Dutch Republic",
+    "place": {
+      "name": "Arnhem",
+      "qid": "Q1310",
+      "lat": 51.9833,
+      "lon": 5.9167
+    },
+    "people": [
+      "Q315509"
+    ],
+    "themes": [
+      "war",
+      "art"
+    ],
+    "facts": [
+      "He had taken off his thigh armour so as not to be better protected than one of his men, and was shot in the thigh.",
+      "Gangrene killed him almost four weeks later; he composed a song to be sung at his deathbed.",
+      "Wounded, he is said to have given his water to another soldier: 'Thy necessity is yet greater than mine'.",
+      "The poet of Astrophil and Stella died fighting the Spanish after Zutphen, and was buried in Old St Paul's."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Philip Sidney (revision 1380108757)",
+        "url": "https://en.wikipedia.org/wiki/Philip_Sidney?oldid=1380108757"
+      },
+      {
+        "title": "Orlando (Cambridge): Sir Philip Sidney",
+        "url": "https://orlando.cambridge.org/index.php/profiles/sidnph"
+      },
+      {
+        "title": "Britannica: Sir Philip Sidney",
+        "url": "https://www.britannica.com/print/article/543122"
+      }
+    ],
+    "names": {
+      "fr": "Philip Sidney",
+      "de": "Philip Sidney"
+    },
+    "note": "Wikipedia does not name the place; Orlando and Britannica give Arnhem.",
+    "group": "Q315509"
+  },
+  {
+    "id": "birth-rene-descartes",
+    "qid": "Q9191",
+    "cid": "Q9191-birth",
+    "name": "Birth of René Descartes",
+    "year": 1596,
+    "date": "1596-03-31",
+    "kind": "birth",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "La Haye en Touraine (now Descartes)",
+      "qid": "Q320299",
+      "lat": 46.9736,
+      "lon": 0.6978
+    },
+    "people": [
+      "Q9191"
+    ],
+    "themes": [
+      "learning",
+      "science"
+    ],
+    "facts": [
+      "His mother died the next year, and he was raised by his grandmother and a great-uncle.",
+      "His father sat in the Parlement of Rennes, far away in Brittany.",
+      "His fragile health delayed his start at the Jesuit college of La Flèche.",
+      "The philosopher who joined geometry and algebra was born in a Touraine village that now bears his name."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: René Descartes (revision 1388352624)",
+        "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes?oldid=1388352624"
+      },
+      {
+        "title": "Britannica: René Descartes",
+        "url": "https://www.britannica.com/biography/Rene-descartes"
+      }
+    ],
+    "group": "Q9191"
+  }
+]

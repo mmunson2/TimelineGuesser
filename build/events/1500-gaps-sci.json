@@ -1,0 +1,378 @@
+[
+ {
+  "id": "henlein-pocket-watch",
+  "qid": "Q61218",
+  "name": "Peter Henlein makes the first pocket watches",
+  "year": 1510,
+  "date": "1510",
+  "circa": true,
+  "slack": 5,
+  "kind": "invention",
+  "region": "Franconia",
+  "country": "Germany",
+  "realm": "Free Imperial City of Nuremberg",
+  "place": {
+   "name": "Nuremberg",
+   "qid": "Q2090",
+   "lat": 49.4539,
+   "lon": 11.0775
+  },
+  "people": [
+   "Q61218"
+  ],
+  "themes": [
+   "science",
+   "society"
+  ],
+  "facts": [
+   "Its maker had taken asylum in a Franciscan monastery after a brawl in which a fellow locksmith was killed.",
+   "A humanist praised the young man's little iron clocks that chimed for forty hours, even carried in a purse.",
+   "He was the first to build clockwork into pomanders, small pendant scent containers.",
+   "A Nuremberg locksmith made some of the first small spring-driven clocks worn on the body."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Peter Henlein (revision 1364821515)",
+    "url": "https://en.wikipedia.org/wiki/Peter_Henlein?oldid=1364821515"
+   },
+   {
+    "title": "Amusing Planet: Watch 1505, The World's First Watch",
+    "url": "https://www.amusingplanet.com/2024/03/watch-1505-worlds-first-watch.html"
+   }
+  ],
+  "check": {
+   "skip": "qid is the maker; dated by the 1505 pomander watch and Cochlaeus's praise of 1511"
+  },
+  "note": "No single year: the disputed 'Watch 1505' and Cochlaeus's tribute of 1511 bracket it; c. 1510, slack 5."
+ },
+ {
+  "id": "cardano-ars-magna",
+  "qid": "Q1231083",
+  "name": "Cardano publishes the Ars Magna",
+  "year": 1545,
+  "date": "1545",
+  "kind": "treatise",
+  "region": "Franconia",
+  "country": "Germany",
+  "realm": "Free Imperial City of Nuremberg",
+  "place": {
+   "name": "Nuremberg",
+   "qid": "Q2090",
+   "lat": 49.4539,
+   "lon": 11.0775
+  },
+  "people": [
+   "Q184530"
+  ],
+  "themes": [
+   "science",
+   "learning"
+  ],
+  "facts": [
+   "Its author called his answer involving the square root of a negative number 'as subtle as it is useless'.",
+   "Tartaglia had shared his method with the author only on a promise to keep it secret until he published it himself.",
+   "It credits the author's pupil Lodovico Ferrari with solving equations of the fourth degree.",
+   "Gerolamo Cardano's Latin book of algebra gave the first published solution of cubic equations."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ars Magna (Cardano book) (revision 1386567157)",
+    "url": "https://en.wikipedia.org/wiki/Ars_Magna_(Cardano_book)?oldid=1386567157"
+   },
+   {
+    "title": "MoMath + Wolfram: Cardano's Ars Magna",
+    "url": "https://wolframcloud.com/obj/history-of-mathematics/production/artifacts/cardanos-ars-magna"
+   },
+   {
+    "title": "MacTutor: Cardan (Strick)",
+    "url": "https://mathshistory.st-andrews.ac.uk/Strick/Cardan.pdf"
+   }
+  ],
+  "note": "First printed at Nuremberg (by Johannes Petreius)."
+ },
+ {
+  "id": "gessner-historia-animalium",
+  "qid": "Q3849598",
+  "name": "Conrad Gessner's History of Animals begins to appear",
+  "year": 1551,
+  "date": "1551",
+  "kind": "treatise",
+  "region": "Switzerland",
+  "country": "Switzerland",
+  "realm": "Old Swiss Confederacy",
+  "place": {
+   "name": "Zurich",
+   "qid": "Q72",
+   "lat": 47.3769,
+   "lon": 8.5417
+  },
+  "people": [
+   "Q60116"
+  ],
+  "themes": [
+   "science",
+   "learning"
+  ],
+  "facts": [
+   "It includes sea monks, sea bishops and other fantastical beasts, though its author knew curio-shop dragons were faked from dried rays.",
+   "Its author was nicknamed 'the Swiss Pliny'.",
+   "In England Edward Topsell condensed it into a Historie of foure-footed beastes.",
+   "This Zurich doctor's illustrated encyclopedia was the first modern work to try to describe every known animal."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Historia animalium (Gessner book) (revision 1384745905)",
+    "url": "https://en.wikipedia.org/wiki/Historia_animalium_(Gessner_book)?oldid=1384745905"
+   },
+   {
+    "title": "Folger Shakespeare Library catalogue: Gesner, Historiae animalium lib. I",
+    "url": "https://catalog.folger.edu/record/76264"
+   },
+   {
+    "title": "Gonville & Caius College: Historia Animalium (1551)",
+    "url": "https://www.cai.cam.ac.uk/historia-animalium-1551"
+   }
+  ],
+  "note": "Volume one (live-bearing quadrupeds), Zurich: Froschauer, 1551; later volumes to 1558 and 1587. Wikidata P577 says 1550; the title page (Folger, Caius) reads 1551: slack 1.",
+  "slack": 1
+ },
+ {
+  "id": "bellaso-cipher",
+  "qid": "Q55516",
+  "cid": "Q55516-invention",
+  "name": "Bellaso publishes the cipher later named after Vigenère",
+  "year": 1553,
+  "date": "1553",
+  "kind": "invention",
+  "region": "Venice",
+  "country": "Italy",
+  "realm": "Republic of Venice",
+  "place": {
+   "name": "Venice",
+   "qid": "Q641",
+   "lat": 45.4375,
+   "lon": 12.3358
+  },
+  "people": [
+   "Q1064308"
+  ],
+  "themes": [
+   "science",
+   "war"
+  ],
+  "facts": [
+   "It resisted every attempt to break it until Friedrich Kasiski published a general method.",
+   "It earned the name 'the indecipherable cipher'.",
+   "A short key - a word or phrase agreed in advance - switches the cipher alphabet at every letter.",
+   "A cryptologist from Brescia described it in a booklet; it was later wrongly credited to a Frenchman."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Vigenère cipher (revision 1386993516)",
+    "url": "https://en.wikipedia.org/wiki/Vigenère_cipher?oldid=1386993516"
+   },
+   {
+    "title": "History of Information: Bellaso's La cifra",
+    "url": "https://historyofinformation.com/detail.php?id=1677"
+   },
+   {
+    "title": "Pommerening (Univ. Mainz): Polyalphabetic ciphers in the Renaissance",
+    "url": "https://www.staff.uni-mainz.de/pommeren/Cryptology/Classic/2_Polyalph/Renaissance.html"
+   }
+  ],
+  "names": {
+   "fr": "chiffre de Vigenère",
+   "de": "Vigenère-Chiffre"
+  },
+  "note": "La cifra del Sig. Giovan Battista Bellaso, Venice 1553 (an improved reprint of a loose leaflet of 1552)."
+ },
+ {
+  "id": "de-re-metallica",
+  "qid": "Q3193676",
+  "cid": "Q3193676-treatise",
+  "name": "Agricola's De re metallica is published",
+  "year": 1556,
+  "date": "1556",
+  "kind": "treatise",
+  "region": "Switzerland",
+  "country": "Switzerland",
+  "realm": "Old Swiss Confederacy",
+  "place": {
+   "name": "Basel",
+   "qid": "Q78",
+   "lat": 47.5596,
+   "lon": 7.5886
+  },
+  "people": [
+   "Q76579"
+  ],
+  "themes": [
+   "science",
+   "trade"
+  ],
+  "facts": [
+   "Herbert Hoover and his wife Lou made its first English translation.",
+   "It came out a year after its author's death, held up by the preparation of its woodcuts.",
+   "Its author's pen name is simply the Latin for his German surname, Bauer - 'farmer'.",
+   "Written by a doctor from the mining towns of Joachimsthal and Chemnitz, it was the standard book on mining for well over a century."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: De re metallica (revision 1384745788)",
+    "url": "https://en.wikipedia.org/wiki/De_re_metallica?oldid=1384745788"
+   },
+   {
+    "title": "History of Information: Georgius Agricola Issues De Re Metallica",
+    "url": "https://historyofinformation.com/detail.php?entryid=4489"
+   },
+   {
+    "title": "Swiss National Museum blog: Agricola's 16th-century bestseller",
+    "url": "https://blog.nationalmuseum.ch/en/2022/01/agricolas-16th-century-bestseller/"
+   }
+  ],
+  "names": {
+   "fr": "De la métallurgie",
+   "de": "De re metallica libri XII"
+  },
+  "note": "Printed at Basel by the Froben press (Hieronymus Froben and Nicolaus Episcopius)."
+ },
+ {
+  "id": "equals-sign",
+  "qid": "Q214796",
+  "cid": "Q214796-invention",
+  "name": "Robert Recorde invents the equals sign",
+  "year": 1557,
+  "date": "1557",
+  "kind": "invention",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "London",
+   "qid": "Q84",
+   "lat": 51.5072,
+   "lon": -0.1275
+  },
+  "people": [
+   "Q318192"
+  ],
+  "themes": [
+   "science",
+   "learning"
+  ],
+  "facts": [
+   "Its first form was much wider than today's.",
+   "It was not used again in print for decades, and on the Continent rivals such as two vertical bars long held sway.",
+   "Its inventor called his design 'Gemowe lines', meaning twin lines.",
+   "A Welsh mathematician introduced it in The Whetstone of Witte, a year before he died."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Equals sign (revision 1386812107)",
+    "url": "https://en.wikipedia.org/wiki/Equals_sign?oldid=1386812107"
+   },
+   {
+    "title": "MAA Convergence: Mathematical Treasures - Robert Recorde's Whetstone of Witte",
+    "url": "https://old.maa.org/press/periodicals/convergence/mathematical-treasures-robert-recordes-whetstone-of-witte"
+   },
+   {
+    "title": "IUP: The Whetstone of Witte by Robert Recorde (1557)",
+    "url": "https://www.people.iup.edu/gsstoudt/history/images/witte.html"
+   }
+  ],
+  "names": {
+   "fr": "signe égal",
+   "de": "Gleichheitszeichen"
+  },
+  "note": "Printed in London by John Kyngstone."
+ },
+ {
+  "id": "stevin-de-thiende",
+  "qid": "Q4414473",
+  "name": "Simon Stevin's booklet on decimal fractions",
+  "year": 1585,
+  "date": "1585",
+  "kind": "treatise",
+  "region": "Holland",
+  "country": "Netherlands",
+  "realm": "Dutch Republic",
+  "place": {
+   "name": "Leiden",
+   "qid": "Q43631",
+   "lat": 52.16,
+   "lon": 4.49
+  },
+  "people": [
+   "Q23696"
+  ],
+  "themes": [
+   "science",
+   "trade"
+  ],
+  "facts": [
+   "Its dedication greets astrologers, land-measurers, measurers of tapestry and wine casks, mint-masters and merchants.",
+   "Its author marked each place with a circled sign rather than a decimal point.",
+   "Its author wrote a French version, La Disme, and published it the same year.",
+   "A Flemish engineer's booklet on 'the tenth' led to the wide use of decimal fractions in Europe."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: De Thiende (revision 1384379090)",
+    "url": "https://en.wikipedia.org/wiki/De_Thiende?oldid=1384379090"
+   },
+   {
+    "title": "MacTutor: Simon Stevin",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Stevin/"
+   },
+   {
+    "title": "DBNL: Stevin, De Thiende (facsimile edition, 1965)",
+    "url": "https://dbnl.org/tekst/stev001thie01_01/stev001thie01_01_0003.php"
+   }
+  ],
+  "note": "Published at Leiden (MacTutor), from the Plantin press."
+ },
+ {
+  "id": "gilbert-de-magnete",
+  "qid": "Q3312504",
+  "name": "William Gilbert publishes De Magnete",
+  "year": 1600,
+  "date": "1600",
+  "kind": "treatise",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "London",
+   "qid": "Q84",
+   "lat": 51.5072,
+   "lon": -0.1275
+  },
+  "people": [
+   "Q192706"
+  ],
+  "themes": [
+   "science"
+  ],
+  "facts": [
+   "To show that rubbing with other materials does not magnetise iron, its author ran an experiment with diamonds before witnesses.",
+   "From amber, elektron in Greek, its author coined the adjective electricus.",
+   "He believed the same force held the Moon in orbit around the Earth.",
+   "Experiments with a magnetised globe, the terrella, led an English physician to argue that the Earth itself is a great magnet."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: De Magnete (revision 1384745754)",
+    "url": "https://en.wikipedia.org/wiki/De_Magnete?oldid=1384745754"
+   },
+   {
+    "title": "NASA (D. Stern): William Gilbert and De Magnete",
+    "url": "https://pwg.gsfc.nasa.gov/earthmag/demagrev.htm"
+   },
+   {
+    "title": "IET Archives: Earth the magnet - William Gilbert's terrella",
+    "url": "https://theiet.org/membership/library-and-archives/the-iet-archives/archives-highlights/earth-the-magnet-william-gilberts-terrella"
+   }
+  ],
+  "note": "Printed in London by Peter Short."
+ }
+]

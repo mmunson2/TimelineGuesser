@@ -1,0 +1,2122 @@
+[
+  {
+    "id": "death-marco-polo",
+    "qid": "Q6101",
+    "cid": "Q6101-death",
+    "name": "Death of Marco Polo",
+    "year": 1324,
+    "date": "1324-01-08",
+    "kind": "death",
+    "region": "Venice",
+    "country": "Italy",
+    "realm": "Republic of Venice",
+    "place": {
+      "name": "Venice",
+      "qid": "Q641",
+      "lat": 45.4397,
+      "lon": 12.3319
+    },
+    "people": [
+      "Q6101"
+    ],
+    "themes": [
+      "exploration",
+      "trade"
+    ],
+    "facts": [
+      "While a prisoner of the Genoese, he dictated his stories to a cellmate, the romance writer Rustichello da Pisa.",
+      "His book gave Europe its first Western record of porcelain, paper money and gunpowder.",
+      "On his deathbed he freed his Tartar servant, Peter, and asked to be buried at San Lorenzo.",
+      "The Venetian who had served Kublai Khan for years died at home in his native city."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Marco Polo (revision 1382615098)",
+        "url": "https://en.wikipedia.org/wiki/Marco_Polo?oldid=1382615098"
+      },
+      {
+        "title": "Britannica: Marco Polo",
+        "url": "https://www.britannica.com/biography/Marco-Polo"
+      }
+    ],
+    "names": {
+      "fr": "Marco Polo",
+      "de": "Marco Polo"
+    }
+  },
+  {
+    "id": "death-edward-i-of-england",
+    "qid": "Q57798",
+    "cid": "Q57798-death",
+    "name": "Death of Edward I of England",
+    "year": 1307,
+    "date": "1307-07-07",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Burgh by Sands",
+      "qid": "Q1015005",
+      "lat": 54.9231,
+      "lon": -3.0508
+    },
+    "people": [
+      "Q57798"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "His height earned him the nickname Longshanks.",
+      "He had Robert the Bruce's sister imprisoned in a cage at Roxburgh Castle.",
+      "Marching north again against the Scots, he fell ill with dysentery and died in his servants' arms on the Solway marshes.",
+      "The 'Hammer of the Scots' left his son Edward II an unfinished war with Scotland."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edward I (revision 1388346590)",
+        "url": "https://en.wikipedia.org/wiki/Edward_I?oldid=1388346590"
+      },
+      {
+        "title": "Cumbria County History Trust: Death of a king, Burgh by Sands",
+        "url": "https://www.cumbriacountyhistory.org.uk/death-king-background-burgh-sands"
+      }
+    ],
+    "names": {
+      "fr": "Édouard Ier",
+      "de": "Eduard I."
+    }
+  },
+  {
+    "id": "death-edward-ii-of-england",
+    "qid": "Q5236",
+    "cid": "Q5236-death",
+    "name": "Death of Edward II of England",
+    "year": 1327,
+    "date": "1327-09-21",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Berkeley Castle",
+      "qid": "Q4891993",
+      "lat": 51.6886,
+      "lon": -2.4569
+    },
+    "people": [
+      "Q5236"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His close bond with his favourite Piers Gaveston enraged the barons, who seized and executed Gaveston.",
+      "He lost to Robert the Bruce at Bannockburn.",
+      "Deposed in favour of his son after his wife Isabella and Roger Mortimer invaded, he was held in a Gloucestershire castle.",
+      "The deposed king died at Berkeley Castle, probably murdered on the orders of the new regime."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edward II (revision 1386236556)",
+        "url": "https://en.wikipedia.org/wiki/Edward_II?oldid=1386236556"
+      },
+      {
+        "title": "Britannica: Edward II",
+        "url": "https://www.britannica.com/biography/Edward-II-king-of-England"
+      }
+    ],
+    "names": {
+      "fr": "Édouard II",
+      "de": "Eduard II."
+    }
+  },
+  {
+    "id": "death-catherine-of-siena",
+    "qid": "Q229190",
+    "cid": "Q229190-death",
+    "name": "Death of Catherine of Siena",
+    "year": 1380,
+    "date": "1380-04-29",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q229190"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "She dictated her spiritual treatise, the Dialogue of Divine Providence, to secretaries.",
+      "She urged Pope Gregory XI to leave Avignon for Rome, and later wrote to princes and cardinals backing Urban VI.",
+      "Exhausted by rigorous fasting, she died in Rome and was buried in Santa Maria sopra Minerva.",
+      "This mystic from Siena became a Doctor of the Church and a patron saint of Italy and of Europe."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Catherine of Siena (revision 1384298890)",
+        "url": "https://en.wikipedia.org/wiki/Catherine_of_Siena?oldid=1384298890"
+      },
+      {
+        "title": "Britannica: St. Catherine of Siena",
+        "url": "https://www.britannica.com/biography/Saint-Catherine-of-Siena"
+      }
+    ],
+    "names": {
+      "fr": "Catherine de Sienne",
+      "de": "Katharina von Siena"
+    }
+  },
+  {
+    "id": "birth-catherine-of-siena",
+    "qid": "Q229190",
+    "cid": "Q229190-birth",
+    "name": "Birth of Catherine of Siena",
+    "year": 1347,
+    "date": "1347-03-25",
+    "kind": "birth",
+    "region": "Tuscany",
+    "country": "Italy",
+    "realm": "Republic of Siena",
+    "place": {
+      "name": "Siena",
+      "qid": "Q2751",
+      "lat": 43.3183,
+      "lon": 11.3314
+    },
+    "people": [
+      "Q229190"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Her mother had already given birth to more than twenty children.",
+      "She was born a twin; her sister Giovanna was handed to a wet nurse and died soon after.",
+      "She arrived shortly before the Black Death swept through Europe.",
+      "The future mystic and Doctor of the Church was born to a dyer's family in Siena."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Catherine of Siena (revision 1384298890)",
+        "url": "https://en.wikipedia.org/wiki/Catherine_of_Siena?oldid=1384298890"
+      },
+      {
+        "title": "Britannica: St. Catherine of Siena",
+        "url": "https://www.britannica.com/biography/Saint-Catherine-of-Siena"
+      }
+    ],
+    "names": {
+      "fr": "Catherine de Sienne",
+      "de": "Katharina von Siena"
+    },
+    "note": "Robert Fawtier argued she was born earlier than the traditional date; Wikipedia and Britannica keep 25 March 1347."
+  },
+  {
+    "id": "death-petrarch",
+    "qid": "Q1401",
+    "cid": "Q1401-death",
+    "name": "Death of Petrarch",
+    "year": 1374,
+    "date": "1374-07-19",
+    "kind": "death",
+    "region": "Veneto",
+    "country": "Italy",
+    "realm": "Lordship of Padua",
+    "place": {
+      "name": "Arquà Petrarca",
+      "qid": "Q34638",
+      "lat": 45.2667,
+      "lon": 11.7167
+    },
+    "people": [
+      "Q1401"
+    ],
+    "themes": [
+      "art",
+      "learning"
+    ],
+    "facts": [
+      "He rediscovered Cicero's letters, often credited with starting Renaissance humanism.",
+      "He was the first to develop the idea of the 'Dark Ages'.",
+      "His will left Boccaccio money 'to buy a warm winter dressing gown'.",
+      "The poet of the sonnets to Laura died in his house in the Euganean Hills near Padua."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Petrarch (revision 1386833637)",
+        "url": "https://en.wikipedia.org/wiki/Petrarch?oldid=1386833637"
+      },
+      {
+        "title": "Britannica: Petrarch, later years",
+        "url": "https://www.britannica.com/biography/Petrarch/Later-years-1353-74"
+      }
+    ],
+    "names": {
+      "fr": "Pétrarque",
+      "de": "Francesco Petrarca"
+    },
+    "note": "Died on the night of 18/19 July; Wikipedia and Britannica Kids give 19 July."
+  },
+  {
+    "id": "death-john-wycliffe",
+    "qid": "Q173893",
+    "cid": "Q173893-death",
+    "name": "Death of John Wycliffe",
+    "year": 1384,
+    "date": "1384-12-31",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Lutterworth",
+      "qid": "Q2333774",
+      "lat": 52.4585,
+      "lon": -1.2029
+    },
+    "people": [
+      "Q173893"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "He held the crown living of a Leicestershire parish, from which he sent out tracts against monks and Pope Urban VI.",
+      "Later reformers called him the 'morning star' of the English Reformation.",
+      "He suffered a stroke while saying Mass on Holy Innocents' Day and died a few days later.",
+      "Decades on, the Council of Constance had the Oxford theologian's remains dug up and burned, the ashes thrown into the River Swift."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: John Wycliffe (revision 1385823665)",
+        "url": "https://en.wikipedia.org/wiki/John_Wycliffe?oldid=1385823665"
+      },
+      {
+        "title": "Britannica: John Wycliffe (facts)",
+        "url": "https://www.britannica.com/facts/John-Wycliffe"
+      }
+    ],
+    "names": {
+      "fr": "John Wyclif",
+      "de": "John Wyclif"
+    }
+  },
+  {
+    "id": "death-giotto",
+    "qid": "Q7814",
+    "cid": "Q7814-death",
+    "name": "Death of Giotto",
+    "year": 1337,
+    "date": "1337-01-08",
+    "kind": "death",
+    "region": "Tuscany",
+    "country": "Italy",
+    "realm": "Republic of Florence",
+    "place": {
+      "name": "Florence",
+      "qid": "Q2044",
+      "lat": 43.7714,
+      "lon": 11.2542
+    },
+    "people": [
+      "Q7814"
+    ],
+    "themes": [
+      "art"
+    ],
+    "facts": [
+      "A skeleton thought to be his showed front teeth worn as if he often held a brush between them.",
+      "The city chose him to design the new campanile of its cathedral.",
+      "His masterwork is the fresco cycle of the Scrovegni Chapel in Padua.",
+      "The painter credited with breaking from the Byzantine style died in Florence and was buried in the cathedral."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Giotto (revision 1387456701)",
+        "url": "https://en.wikipedia.org/wiki/Giotto?oldid=1387456701"
+      },
+      {
+        "title": "Britannica: Giotto (quick facts)",
+        "url": "https://britannica.com/facts/Giotto-di-Bondone"
+      }
+    ],
+    "names": {
+      "fr": "Giotto",
+      "de": "Giotto di Bondone"
+    },
+    "note": "8 January 1337 (1336 in the Florentine calendar, which began the year on 25 March)."
+  },
+  {
+    "id": "death-meister-eckhart",
+    "qid": "Q76548",
+    "cid": "Q76548-death",
+    "name": "Death of Meister Eckhart",
+    "year": 1328,
+    "date": "1328-01-28",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "Provence",
+    "country": "France",
+    "realm": "Papal States",
+    "place": {
+      "name": "Avignon",
+      "qid": "Q6397",
+      "lat": 43.9486,
+      "lon": 4.8083
+    },
+    "people": [
+      "Q76548"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "He worked with pious lay groups such as the Friends of God.",
+      "Excerpts of his Book of Divine Consolation were used against him at his trial.",
+      "Pope John XXII condemned his teachings in the bull In Agro Dominico, but he seems to have died before the verdict.",
+      "The German Dominican mystic, on trial for heresy, probably died at Avignon."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Meister Eckhart (revision 1385562792)",
+        "url": "https://en.wikipedia.org/wiki/Meister_Eckhart?oldid=1385562792"
+      },
+      {
+        "title": "Britannica: Meister Eckhart (summary)",
+        "url": "https://www.britannica.com/summary/Meister-Eckhart"
+      }
+    ],
+    "names": {
+      "fr": "Maître Eckhart",
+      "de": "Meister Eckhart"
+    },
+    "note": "Britannica gives 1327/28?; the Stanford Encyclopedia of Philosophy says before 30 April 1328, probably 28 January 1328."
+  },
+  {
+    "id": "death-charles-v-of-france",
+    "qid": "Q167782",
+    "cid": "Q167782-death",
+    "name": "Death of Charles V of France",
+    "year": 1380,
+    "date": "1380-09-16",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Château de Beauté, Nogent-sur-Marne",
+      "qid": "Q212274",
+      "lat": 48.8367,
+      "lon": 2.4827
+    },
+    "people": [
+      "Q167782"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He set up the first permanent French army paid regular wages.",
+      "His commander Bertrand du Guesclin won back almost all the land given up to the English.",
+      "He built or rebuilt the Bastille, the Louvre and the Château de Vincennes.",
+      "Charles the Wise died at his Château de Beauté on the Marne, leaving the throne to his son Charles VI."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charles V of France (revision 1386286458)",
+        "url": "https://en.wikipedia.org/wiki/Charles_V_of_France?oldid=1386286458"
+      },
+      {
+        "title": "Britannica: Charles V (facts)",
+        "url": "https://www.britannica.com/facts/Charles-V-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Charles V de France",
+      "de": "Karl V."
+    },
+    "note": "Wikipedia: Beauté-sur-Marne; Britannica: Nogent-sur-Marne (the same place). Worklist had Paris."
+  },
+  {
+    "id": "birth-charles-v-of-france",
+    "qid": "Q167782",
+    "cid": "Q167782-birth",
+    "name": "Birth of Charles V of France",
+    "year": 1338,
+    "date": "1338-01-21",
+    "kind": "birth",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Château de Vincennes",
+      "qid": "Q663673",
+      "lat": 48.8428,
+      "lon": 2.4358
+    },
+    "people": [
+      "Q167782"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was brought up at court with his young uncle Philip and the brother of Charles the Bad.",
+      "As regent he faced the Jacquerie and Étienne Marcel's Paris after his father was captured at Poitiers.",
+      "He would be the first heir to the French crown to bear the title Dauphin.",
+      "The future Charles the Wise was born at the Château de Vincennes, son of Prince John and Bonne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charles V of France (revision 1386286458)",
+        "url": "https://en.wikipedia.org/wiki/Charles_V_of_France?oldid=1386286458"
+      },
+      {
+        "title": "Britannica: Charles V (facts)",
+        "url": "https://www.britannica.com/facts/Charles-V-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Charles V de France",
+      "de": "Karl V."
+    }
+  },
+  {
+    "id": "death-boniface-viii",
+    "qid": "Q134646",
+    "cid": "Q134646-death",
+    "name": "Death of Boniface VIII",
+    "year": 1303,
+    "date": "1303-10-11",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q134646"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He set up the first Catholic jubilee year in Rome.",
+      "Dante placed him, ahead of time, among the simoniacs in the eighth circle of Hell.",
+      "Troops of Philip IV of France seized him at his palace in Anagni and held him for three days.",
+      "The pope who claimed supreme temporal power died in Rome a month after the outrage at Anagni."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Boniface VIII (revision 1369994479)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Boniface_VIII?oldid=1369994479"
+      },
+      {
+        "title": "Britannica: Boniface VIII",
+        "url": "https://www.britannica.com/biography/Boniface-VIII"
+      }
+    ],
+    "names": {
+      "fr": "Boniface VIII",
+      "de": "Bonifatius VIII."
+    }
+  },
+  {
+    "id": "death-philip-vi-of-france",
+    "qid": "Q170586",
+    "cid": "Q170586-death",
+    "name": "Death of Philip VI of France",
+    "year": 1350,
+    "date": "1350-08-22",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Coulombs Abbey, Nogent-le-Roi",
+      "qid": "Q501821",
+      "lat": 48.6475,
+      "lon": 1.5294
+    },
+    "people": [
+      "Q170586"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His reign was overshadowed by the claim of Edward III to his throne.",
+      "His fleet was annihilated at Sluys and his army beaten at Crécy.",
+      "Late in his reign he bought the Dauphiné for his grandson.",
+      "The first Valois king died at Coulombs Abbey and was succeeded by his son John II."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Philip VI of France (revision 1369999214)",
+        "url": "https://en.wikipedia.org/wiki/Philip_VI_of_France?oldid=1369999214"
+      },
+      {
+        "title": "Britannica: Philip VI",
+        "url": "https://www.britannica.com/biography/Philip-VI"
+      }
+    ],
+    "names": {
+      "fr": "Philippe VI de France",
+      "de": "Philipp VI."
+    },
+    "note": "Wikipedia: Coulombs Abbey, Nogent-le-Roi; Britannica only 'near Paris'. Worklist had Reims."
+  },
+  {
+    "id": "death-robert-ii-of-scotland",
+    "qid": "Q312592",
+    "cid": "Q312592-death",
+    "name": "Death of Robert II of Scotland",
+    "year": 1390,
+    "date": "1390-04-19",
+    "kind": "death",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Dundonald Castle",
+      "qid": "Q2844574",
+      "lat": 55.5767,
+      "lon": -4.5973
+    },
+    "people": [
+      "Q312592"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "In his last years power passed to his sons, first John, Earl of Carrick, then Robert, Earl of Fife.",
+      "He had legitimised his first family by marrying Elizabeth Mure.",
+      "He came to the throne at the age of fifty-five, after the death of his uncle David II.",
+      "The first Stewart king of Scots died at Dundonald Castle in Ayrshire and was buried at Scone."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Robert II of Scotland (revision 1381815795)",
+        "url": "https://en.wikipedia.org/wiki/Robert_II_of_Scotland?oldid=1381815795"
+      },
+      {
+        "title": "Britannica: Robert II",
+        "url": "https://www.britannica.com/biography/Robert-II-king-of-Scotland"
+      }
+    ],
+    "names": {
+      "fr": "Robert II d'Écosse",
+      "de": "Robert II."
+    }
+  },
+  {
+    "id": "birth-robert-ii-of-scotland",
+    "qid": "Q312592",
+    "cid": "Q312592-birth",
+    "name": "Birth of Robert II of Scotland",
+    "year": 1316,
+    "date": "1316-03-02",
+    "kind": "birth",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Paisley Abbey",
+      "qid": "Q3018559",
+      "lat": 55.845,
+      "lon": -4.4203
+    },
+    "people": [
+      "Q312592"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His mother Marjorie died after a riding accident while he was a baby.",
+      "His father was Walter Stewart, High Steward of Scotland.",
+      "Parliament named him heir presumptive while still an infant, until a son was born to Robert the Bruce.",
+      "The first Stewart king was born, a grandson of Robert the Bruce."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Robert II of Scotland (revision 1381815795)",
+        "url": "https://en.wikipedia.org/wiki/Robert_II_of_Scotland?oldid=1381815795"
+      },
+      {
+        "title": "Britannica: Robert II",
+        "url": "https://www.britannica.com/biography/Robert-II-king-of-Scotland"
+      }
+    ],
+    "names": {
+      "fr": "Robert II d'Écosse",
+      "de": "Robert II."
+    },
+    "note": "Birthplace uncertain: Paisley Abbey (worklist) or Renfrew."
+  },
+  {
+    "id": "death-charles-iv-of-france",
+    "qid": "Q174964",
+    "cid": "Q174964-death",
+    "name": "Death of Charles IV of France",
+    "year": 1328,
+    "date": "1328-02-01",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Château de Vincennes",
+      "qid": "Q663673",
+      "lat": 48.8428,
+      "lon": 2.4358
+    },
+    "people": [
+      "Q174964"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Known as 'the Fair', he took the Duchy of Guyenne from Edward II in the War of Saint-Sardos.",
+      "He made an unsuccessful bid to be elected Holy Roman Emperor.",
+      "His heart was buried at the Couvent des Jacobins in Paris.",
+      "With his death at Vincennes, without a son, the direct line of the Capetians came to an end."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charles IV of France (revision 1383485609)",
+        "url": "https://en.wikipedia.org/wiki/Charles_IV_of_France?oldid=1383485609"
+      },
+      {
+        "title": "Britannica: Charles IV (king of France)",
+        "url": "https://britannica.com/EBchecked/topic/106943/Charles-IV"
+      }
+    ],
+    "names": {
+      "fr": "Charles IV de France",
+      "de": "Karl IV."
+    }
+  },
+  {
+    "id": "death-louis-x-of-france",
+    "qid": "Q8384",
+    "cid": "Q8384-death",
+    "name": "Death of Louis X of France",
+    "year": 1316,
+    "date": "1316-06-05",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Château de Vincennes",
+      "qid": "Q663673",
+      "lat": 48.8428,
+      "lon": 2.4358
+    },
+    "people": [
+      "Q8384"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He emancipated serfs who could buy their freedom and readmitted Jews to France.",
+      "His first wife Margaret was imprisoned for infidelity in the Tour de Nesle affair.",
+      "A keen player of real tennis, he is said to have built the first indoor courts.",
+      "After an exhausting game at Vincennes he drank cold wine and died, leaving his wife pregnant."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis X of France (revision 1359864399)",
+        "url": "https://en.wikipedia.org/wiki/Louis_X_of_France?oldid=1359864399"
+      },
+      {
+        "title": "Britannica: Louis X",
+        "url": "https://www.britannica.com/biography/Louis-X"
+      }
+    ],
+    "names": {
+      "fr": "Louis X de France",
+      "de": "Ludwig X."
+    },
+    "note": "Pneumonia or pleurisy; poisoning was also suspected."
+  },
+  {
+    "id": "death-louis-i-of-hungary",
+    "qid": "Q53998",
+    "cid": "Q53998-death",
+    "name": "Death of Louis I of Hungary",
+    "year": 1382,
+    "date": "1382-09-10",
+    "kind": "death",
+    "region": "Hungary",
+    "country": "Slovakia",
+    "realm": "Kingdom of Hungary",
+    "place": {
+      "name": "Trnava",
+      "qid": "Q26175",
+      "lat": 48.3777,
+      "lon": 17.5862
+    },
+    "people": [
+      "Q53998"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He waged two campaigns in Naples to punish Queen Joanna for his brother's murder.",
+      "He founded a university at Pécs, which closed within two decades for lack of funds.",
+      "He inherited Poland from his uncle Casimir and spent his last years getting the Poles to accept his daughters.",
+      "Louis the Great died at Nagyszombat, now Trnava; his daughter Mary was crowned a week later."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis I of Hungary (revision 1387184110)",
+        "url": "https://en.wikipedia.org/wiki/Louis_I_of_Hungary?oldid=1387184110"
+      },
+      {
+        "title": "Britannica: Louis I (king of Hungary)",
+        "url": "https://www.britannica.com/biography/Louis-I-king-of-Hungary"
+      }
+    ],
+    "names": {
+      "fr": "Louis Ier de Hongrie",
+      "de": "Ludwig I."
+    }
+  },
+  {
+    "id": "death-john-of-scotland",
+    "qid": "Q310065",
+    "cid": "Q310065-death",
+    "name": "Death of John of Scotland",
+    "year": 1314,
+    "date": "1314",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "Picardy",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Château de Hélicourt, Picardy",
+      "qid": "Q5118889",
+      "lat": 49.9977,
+      "lon": 1.5751
+    },
+    "people": [
+      "Q310065"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Scots called him Toom Tabard, the 'empty coat'.",
+      "When his baggage was searched at Dover, the crown and seal of Scotland were found among his things.",
+      "After abdicating he was held in the Tower of London, then released into the custody of the pope.",
+      "The former king of Scots died in obscurity at his family's château in Picardy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: John Balliol (revision 1382315637)",
+        "url": "https://en.wikipedia.org/wiki/John_Balliol?oldid=1382315637"
+      },
+      {
+        "title": "World History Encyclopedia: John Balliol",
+        "url": "https://www.worldhistory.org/John_Balliol/"
+      }
+    ],
+    "names": {
+      "fr": "Jean Balliol",
+      "de": "John Balliol"
+    },
+    "note": "Wikipedia: late 1314 (Edward II heard of it by 4 January 1315); World History Encyclopedia says 1313 or 1315. Worklist day 25 November is unsourced."
+  },
+  {
+    "id": "death-louis-iv-of-bavaria",
+    "qid": "Q57161",
+    "cid": "Q57161-death",
+    "name": "Death of Louis IV of Bavaria",
+    "year": 1347,
+    "date": "1347-10-11",
+    "kind": "death",
+    "region": "Bavaria",
+    "country": "Germany",
+    "realm": "Duchy of Bavaria",
+    "place": {
+      "name": "Puch",
+      "qid": "Q1645984",
+      "lat": 48.1889,
+      "lon": 11.2211
+    },
+    "people": [
+      "Q57161"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He beat his Habsburg rival Frederick the Fair at Mühldorf.",
+      "Excommunicated by Pope John XXII, he tried to depose him and set up an antipope.",
+      "He was the last Bavarian king of Germany for four centuries.",
+      "The emperor called 'the Bavarian' died of a stroke during a bear hunt near Fürstenfeldbruck."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis IV, Holy Roman Emperor (revision 1384588096)",
+        "url": "https://en.wikipedia.org/wiki/Louis_IV,_Holy_Roman_Emperor?oldid=1384588096"
+      },
+      {
+        "title": "Britannica: Louis IV (Holy Roman emperor)",
+        "url": "https://www.britannica.com/biography/Louis-IV-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Louis IV de Bavière",
+      "de": "Ludwig IV."
+    },
+    "note": "Wikipedia: stroke at Puch; Britannica: heart attack, gives Munich."
+  },
+  {
+    "id": "death-philippa-of-hainault",
+    "qid": "Q229279",
+    "cid": "Q229279-death",
+    "name": "Death of Philippa of Hainault",
+    "year": 1369,
+    "date": "1369-08-15",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Windsor Castle",
+      "qid": "Q42646",
+      "lat": 51.4839,
+      "lon": -0.6044
+    },
+    "people": [
+      "Q229279"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She married Edward in York Minster.",
+      "She acted as regent while the king was away at war in France.",
+      "She persuaded her husband to spare the lives of the Burghers of Calais.",
+      "Edward III's queen died at Windsor Castle and was buried in Westminster Abbey."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Philippa of Hainault (revision 1365148225)",
+        "url": "https://en.wikipedia.org/wiki/Philippa_of_Hainault?oldid=1365148225"
+      },
+      {
+        "title": "Westminster Abbey: Edward III and Philippa of Hainault",
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iii-and-philippa-of-hainault"
+      }
+    ],
+    "names": {
+      "fr": "Philippa de Hainaut",
+      "de": "Philippa von Hennegau"
+    },
+    "note": "Westminster Abbey gives 14 August; Wikipedia 15 August."
+  },
+  {
+    "id": "death-clement-v",
+    "qid": "Q131463",
+    "cid": "Q131463-death",
+    "name": "Death of Clement V",
+    "year": 1314,
+    "date": "1314-04-20",
+    "kind": "death",
+    "region": "Provence",
+    "country": "France",
+    "realm": "Kingdom of Arles",
+    "place": {
+      "name": "Roquemaure",
+      "qid": "Q322376",
+      "lat": 44.0517,
+      "lon": 4.7783
+    },
+    "people": [
+      "Q131463"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "A Gascon who was neither Italian nor a cardinal, he was elected as a compromise.",
+      "A wall packed with spectators collapsed during his coronation, killing the Duke of Brittany.",
+      "He suppressed the Knights Templar.",
+      "The pope who moved the papacy to Avignon died in Provence; lightning was said to have struck the church where he lay in state."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Clement V (revision 1383116838)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Clement_V?oldid=1383116838"
+      },
+      {
+        "title": "Britannica: Clement V (article history)",
+        "url": "https://www.britannica.com/biography/Clement-V/article-history"
+      }
+    ],
+    "names": {
+      "fr": "Clément V",
+      "de": "Clemens V."
+    }
+  },
+  {
+    "id": "birth-henry-v-of-england",
+    "qid": "Q131581",
+    "cid": "Q131581-birth",
+    "name": "Birth of Henry V of England",
+    "year": 1386,
+    "date": "1386-09-16",
+    "kind": "birth",
+    "region": "Wales",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Monmouth Castle",
+      "qid": "Q525635",
+      "lat": 51.8125,
+      "lon": -2.7169
+    },
+    "people": [
+      "Q131581"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His birth was not formally recorded, because he was not close to the line of succession.",
+      "His father was Henry Bolingbroke, then only nineteen.",
+      "He was born in the tower above a castle gatehouse in the Welsh borders.",
+      "The future victor of Agincourt was born at Monmouth."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry V of England (revision 1388388494)",
+        "url": "https://en.wikipedia.org/wiki/Henry_V_of_England?oldid=1388388494"
+      },
+      {
+        "title": "Westminster Abbey: Henry V and Catherine de Valois",
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-v-and-catherine-de-valois"
+      }
+    ],
+    "names": {
+      "fr": "Henri V",
+      "de": "Heinrich V."
+    },
+    "note": "Older biographies give 1387; modern scholarship and Westminster Abbey favour 16 September 1386."
+  },
+  {
+    "id": "birth-edward-iii-of-england",
+    "qid": "Q129247",
+    "cid": "Q129247-birth",
+    "name": "Birth of Edward III of England",
+    "year": 1312,
+    "date": "1312-11-13",
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Windsor Castle",
+      "qid": "Q42646",
+      "lat": 51.4839,
+      "lon": -0.6044
+    },
+    "people": [
+      "Q129247"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "A contemporary prophecy called him 'the boar that would come out of Windsor'.",
+      "His father's reign was marked by royal favourites and defeats by the Scots.",
+      "His mother was Isabella of France.",
+      "The future king who began the Hundred Years' War was born at Windsor Castle."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edward III (revision 1383399140)",
+        "url": "https://en.wikipedia.org/wiki/Edward_III?oldid=1383399140"
+      },
+      {
+        "title": "History Today: Edward III born at Windsor Castle",
+        "url": "https://www.historytoday.com/archive/edward-iii-born-windsor-castle"
+      }
+    ],
+    "names": {
+      "fr": "Édouard III",
+      "de": "Eduard III."
+    }
+  },
+  {
+    "id": "birth-henry-iv-of-england",
+    "qid": "Q161866",
+    "cid": "Q161866-birth",
+    "name": "Birth of Henry IV of England",
+    "year": 1367,
+    "date": "1367-04",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Bolingbroke Castle",
+      "qid": "Q3241847",
+      "lat": 53.1651,
+      "lon": 0.0169
+    },
+    "people": [
+      "Q161866"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His mother Blanche was heiress to the wealthy Duke of Lancaster.",
+      "He was the son of John of Gaunt and a grandson of Edward III.",
+      "He would be the first English king since the Conquest whose mother tongue was English.",
+      "The future Henry IV was born in a Lincolnshire castle that gave him his nickname, Bolingbroke."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry IV of England (revision 1388409724)",
+        "url": "https://en.wikipedia.org/wiki/Henry_IV_of_England?oldid=1388409724"
+      },
+      {
+        "title": "EBSCO Research Starters: Henry IV (of England)",
+        "url": "https://ebsco.com/research-starters/biography/henry-iv-england"
+      }
+    ],
+    "names": {
+      "fr": "Henri IV",
+      "de": "Heinrich IV."
+    },
+    "note": "Wikipedia c. April 1367; EBSCO 3 April 1367; Britannica and Westminster Abbey allow April 1366."
+  },
+  {
+    "id": "birth-ibn-khaldun",
+    "qid": "Q9294",
+    "cid": "Q9294-birth",
+    "name": "Birth of Ibn Khaldun",
+    "year": 1332,
+    "date": "1332-05-27",
+    "kind": "birth",
+    "region": "Tunisia",
+    "country": "Tunisia",
+    "realm": "Hafsid Sultanate",
+    "place": {
+      "name": "Tunis",
+      "qid": "Q3572",
+      "lat": 36.8008,
+      "lon": 10.18
+    },
+    "people": [
+      "Q9294"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "His family had been among the leading Arab houses of Seville before moving to North Africa.",
+      "He would later meet Tamerlane.",
+      "His Muqaddimah has led some to call him a father of sociology and economics.",
+      "The great historian was born in Tunis into an Andalusian family."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ibn Khaldun (revision 1387347445)",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Khaldun?oldid=1387347445"
+      },
+      {
+        "title": "Britannica: Ibn Khaldūn",
+        "url": "https://www.britannica.com/biography/Ibn-Khaldun"
+      }
+    ],
+    "names": {
+      "fr": "Ibn Khaldoun",
+      "de": "Ibn Chaldūn"
+    },
+    "note": "Wikipedia's text gives 26 May (1 Ramadan 732 AH); infobox and Britannica 27 May."
+  },
+  {
+    "id": "birth-charles-iv",
+    "qid": "Q155669",
+    "cid": "Q155669-birth",
+    "name": "Birth of Charles IV",
+    "year": 1316,
+    "date": "1316-05-14",
+    "kind": "birth",
+    "region": "Bohemia",
+    "country": "Czech Republic",
+    "realm": "Kingdom of Bohemia",
+    "place": {
+      "name": "Prague",
+      "qid": "Q1085",
+      "lat": 50.0875,
+      "lon": 14.4214
+    },
+    "people": [
+      "Q155669"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was baptised Wenceslaus and took the name Charles at his confirmation, after his great-uncle the king of France.",
+      "His mother was the last of the Přemyslid line of Bohemia.",
+      "He would found the first university in Central Europe and issue the Golden Bull.",
+      "The future emperor was born in Prague, son of John the Blind of Bohemia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charles IV, Holy Roman Emperor (revision 1388112361)",
+        "url": "https://en.wikipedia.org/wiki/Charles_IV,_Holy_Roman_Emperor?oldid=1388112361"
+      },
+      {
+        "title": "Britannica: Charles IV (summary)",
+        "url": "https://www.britannica.com/summary/Charles-IV-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Charles IV de Luxembourg",
+      "de": "Karl IV."
+    }
+  },
+  {
+    "id": "death-anne-of-bohemia",
+    "qid": "Q170202",
+    "cid": "Q170202-death",
+    "name": "Death of Anne of Bohemia",
+    "year": 1394,
+    "date": "1394-06-07",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Sheen Manor (later Richmond Palace)",
+      "qid": "Q1059945",
+      "lat": 51.4613,
+      "lon": -0.3089
+    },
+    "people": [
+      "Q170202"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She and Richard were married for twelve years and had no children.",
+      "Historians think her counsel moderated her husband's conduct.",
+      "She died at Sheen Manor, probably of plague.",
+      "Richard II was so grief-stricken at his queen's death that he had the manor where she died demolished."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Anne of Bohemia (revision 1386002697)",
+        "url": "https://en.wikipedia.org/wiki/Anne_of_Bohemia?oldid=1386002697"
+      },
+      {
+        "title": "Encyclopedia.com: Anne of Bohemia (1366–1394)",
+        "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/anne-bohemia-1366-1394"
+      }
+    ],
+    "names": {
+      "fr": "Anne de Bohême",
+      "de": "Anne von Böhmen"
+    },
+    "note": "Worklist place was Sheen Priory; she died at the royal manor of Sheen."
+  },
+  {
+    "id": "birth-anne-of-bohemia",
+    "qid": "Q170202",
+    "cid": "Q170202-birth",
+    "name": "Birth of Anne of Bohemia",
+    "year": 1366,
+    "date": "1366-05-11",
+    "kind": "birth",
+    "region": "Bohemia",
+    "country": "Czech Republic",
+    "realm": "Kingdom of Bohemia",
+    "place": {
+      "name": "Prague",
+      "qid": "Q1085",
+      "lat": 50.0875,
+      "lon": 14.4214
+    },
+    "people": [
+      "Q170202"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Her mother was Elizabeth of Pomerania, her father's fourth wife.",
+      "She belonged to the House of Luxembourg.",
+      "She would become the first wife of Richard II of England.",
+      "The daughter of the Emperor Charles IV was born in Prague."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Anne of Bohemia (revision 1386002697)",
+        "url": "https://en.wikipedia.org/wiki/Anne_of_Bohemia?oldid=1386002697"
+      },
+      {
+        "title": "Encyclopedia.com: Anne of Bohemia (1366–1394)",
+        "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/anne-bohemia-1366-1394"
+      }
+    ],
+    "names": {
+      "fr": "Anne de Bohême",
+      "de": "Anne von Böhmen"
+    }
+  },
+  {
+    "id": "birth-sigismund",
+    "qid": "Q57124",
+    "cid": "Q57124-birth",
+    "name": "Birth of Sigismund",
+    "year": 1368,
+    "date": "1368-02",
+    "kind": "birth",
+    "region": "Bohemia",
+    "country": "Czech Republic",
+    "realm": "Kingdom of Bohemia",
+    "place": {
+      "name": "Prague",
+      "qid": "Q1085",
+      "lat": 50.0875,
+      "lon": 14.4214
+    },
+    "people": [
+      "Q57124"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His mother Elizabeth of Pomerania was his father's fourth wife.",
+      "Historians still argue whether he was born in Prague or in Nuremberg, where his father arranged his betrothal days later.",
+      "He would found the Order of the Dragon and drive the Council of Constance that ended the papal schism.",
+      "The last male of the House of Luxembourg was born, a son of the Emperor Charles IV."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sigismund, Holy Roman Emperor (revision 1388398296)",
+        "url": "https://en.wikipedia.org/wiki/Sigismund,_Holy_Roman_Emperor?oldid=1388398296"
+      },
+      {
+        "title": "Britannica: Sigismund (Holy Roman emperor)",
+        "url": "https://www.britannica.com/biography/Sigismund-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Sigismond de Luxembourg",
+      "de": "Sigismund"
+    },
+    "note": "14 or 15 February; Britannica says 15 February, probably Nuremberg; Wikipedia says Nuremberg was Lindner's inference and Czech sources give Prague. Worklist had Nuremberg."
+  },
+  {
+    "id": "death-henry-ii-of-castile",
+    "qid": "Q262363",
+    "cid": "Q262363-death",
+    "name": "Death of Henry II of Castile",
+    "year": 1379,
+    "date": "1379-05-29",
+    "kind": "death",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Santo Domingo de la Calzada",
+      "qid": "Q646564",
+      "lat": 42.4419,
+      "lon": -2.9525
+    },
+    "people": [
+      "Q262363"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Called 'the Fratricidal', he was an illegitimate son of Alfonso XI.",
+      "With Bertrand du Guesclin's Frenchmen he beat his half-brother Peter the Cruel at Montiel, then killed him with his own hand.",
+      "His entrails were buried in the cathedral of the Riojan town where he died.",
+      "The first Trastámara king of Castile died and was succeeded by his son John I."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry II of Castile (revision 1383532711)",
+        "url": "https://en.wikipedia.org/wiki/Henry_II_of_Castile?oldid=1383532711"
+      },
+      {
+        "title": "Britannica: Henry II (king of Castile)",
+        "url": "https://www.britannica.com/EBchecked/topic/261465/Henry-II"
+      }
+    ],
+    "names": {
+      "fr": "Henri II de Castille",
+      "de": "Heinrich II."
+    },
+    "note": "Wikipedia and his epitaph: Santo Domingo de la Calzada; Britannica says Burgos."
+  },
+  {
+    "id": "birth-giovanni-boccaccio",
+    "qid": "Q1402",
+    "cid": "Q1402-birth",
+    "name": "Birth of Giovanni Boccaccio",
+    "year": 1313,
+    "date": "1313",
+    "kind": "birth",
+    "region": "Tuscany",
+    "country": "Italy",
+    "realm": "Republic of Florence",
+    "place": {
+      "name": "Florence",
+      "qid": "Q2044",
+      "lat": 43.7714,
+      "lon": 11.2542
+    },
+    "people": [
+      "Q1402"
+    ],
+    "themes": [
+      "art",
+      "learning"
+    ],
+    "facts": [
+      "He was probably born out of wedlock, the son of a Florentine merchant and an unknown woman.",
+      "He would become known as 'the Certaldese', after his family's home town.",
+      "He devoted himself to copying the Divine Comedy and promoting Dante.",
+      "The author of the Decameron was born in Tuscany."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Giovanni Boccaccio (revision 1388164145)",
+        "url": "https://en.wikipedia.org/wiki/Giovanni_Boccaccio?oldid=1388164145"
+      },
+      {
+        "title": "Britannica: Giovanni Boccaccio",
+        "url": "https://www.britannica.com/biography/Giovanni-Boccaccio"
+      }
+    ],
+    "names": {
+      "fr": "Boccace",
+      "de": "Giovanni Boccaccio"
+    },
+    "note": "Born in Florence or near Certaldo; Wikipedia gives 16 June, Brown's Decameron Web July or August; Britannica gives only the year."
+  },
+  {
+    "id": "birth-james-i-of-scotland",
+    "qid": "Q235234",
+    "cid": "Q235234-birth",
+    "name": "Birth of James I of Scotland",
+    "year": 1394,
+    "date": "1394-07",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Dunfermline Abbey",
+      "qid": "Q2044924",
+      "lat": 56.0697,
+      "lon": -3.4632
+    },
+    "people": [
+      "Q235234"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was born to Robert III and Annabella Drummond, many years after their marriage.",
+      "Fleeing to France as a boy, he was captured by English pirates and handed to Henry IV.",
+      "He would spend eighteen years as a prisoner in England and fight for Henry V in France.",
+      "The future James I of Scots was born at a royal abbey in Fife."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: James I of Scotland (revision 1388341558)",
+        "url": "https://en.wikipedia.org/wiki/James_I_of_Scotland?oldid=1388341558"
+      },
+      {
+        "title": "World History Encyclopedia: James I of Scotland",
+        "url": "https://www.worldhistory.org/James_I_of_Scotland/"
+      }
+    ],
+    "names": {
+      "fr": "Jacques Ier d'Écosse",
+      "de": "Jakob I."
+    },
+    "note": "Probably late July (St James's Day, 25 July); some say December 1394. Worklist had Dunfermline Palace and 25 July."
+  },
+  {
+    "id": "death-urban-vi",
+    "qid": "Q171626",
+    "cid": "Q171626-death",
+    "name": "Death of Urban VI",
+    "year": 1389,
+    "date": "1389-10-15",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q171626"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was the last pope elected from outside the College of Cardinals.",
+      "His election began the Western Schism, as cardinals set up Clement VII at Avignon.",
+      "He fell from his mule at Narni while marching on Rome with troops.",
+      "The first pope of the Great Schism died in Rome, amid rumours of poison."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Urban VI (revision 1373210745)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Urban_VI?oldid=1373210745"
+      },
+      {
+        "title": "Britannica: Urban VI",
+        "url": "https://www.britannica.com/biography/Urban-VI"
+      }
+    ],
+    "names": {
+      "fr": "Urbain VI",
+      "de": "Urban VI."
+    }
+  },
+  {
+    "id": "death-ines-de-castro",
+    "qid": "Q234022",
+    "cid": "Q234022-death",
+    "name": "Death of Inês de Castro",
+    "year": 1355,
+    "date": "1355-01-07",
+    "kind": "death",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "Kingdom of Portugal",
+    "place": {
+      "name": "Coimbra",
+      "qid": "Q45412",
+      "lat": 40.2111,
+      "lon": -8.4289
+    },
+    "people": [
+      "Q234022"
+    ],
+    "themes": [
+      "monarchy",
+      "society"
+    ],
+    "facts": [
+      "She was a Galician noblewoman and courtier.",
+      "Her relationship with Prince Pedro was forbidden by his father, Afonso IV.",
+      "Legend says Pedro later had her exhumed corpse crowned queen.",
+      "Afonso's knights beheaded Pedro's lover in front of her children at the convent of Santa Clara in Coimbra."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Inês de Castro (revision 1381019267)",
+        "url": "https://en.wikipedia.org/wiki/In%C3%AAs_de_Castro?oldid=1381019267"
+      },
+      {
+        "title": "Britannica: Inês de Castro",
+        "url": "https://britannica.com/biography/Ines-de-Castro"
+      }
+    ],
+    "names": {
+      "fr": "Inés de Castro",
+      "de": "Inês de Castro"
+    }
+  },
+  {
+    "id": "birth-prince-henry-the-navigator",
+    "qid": "Q182897",
+    "cid": "Q182897-birth",
+    "name": "Birth of Prince Henry the Navigator",
+    "year": 1394,
+    "date": "1394-03-04",
+    "kind": "birth",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "Kingdom of Portugal",
+    "place": {
+      "name": "Porto",
+      "qid": "Q36433",
+      "lat": 41.15,
+      "lon": -8.6108
+    },
+    "people": [
+      "Q182897"
+    ],
+    "themes": [
+      "exploration",
+      "monarchy"
+    ],
+    "facts": [
+      "His mother was Philippa of Lancaster, sister of Henry IV of England.",
+      "He was baptised in the city's old mint, where his parents were living.",
+      "He would take part in the capture of Ceuta and direct voyages down the coast of Africa.",
+      "The prince called the Navigator was born, a son of King John I of Portugal."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Prince Henry the Navigator (revision 1387262179)",
+        "url": "https://en.wikipedia.org/wiki/Prince_Henry_the_Navigator?oldid=1387262179"
+      },
+      {
+        "title": "Britannica: Henry the Navigator",
+        "url": "https://www.britannica.com/biography/Henry-the-Navigator"
+      }
+    ],
+    "names": {
+      "fr": "Henri le Navigateur",
+      "de": "Heinrich der Seefahrer"
+    },
+    "note": "Baptised in Porto and probably born there; possibly at Leça do Balio nearby."
+  },
+  {
+    "id": "accession-stefan-dusan-becomes-king-of-serbia",
+    "qid": "Q207303",
+    "cid": "Q207303-accession-Q116",
+    "name": "Stefan Dušan becomes King of Serbia",
+    "year": 1331,
+    "date": "1331-09-08",
+    "kind": "accession",
+    "region": "Serbia",
+    "country": "Kosovo",
+    "realm": "Kingdom of Serbia",
+    "end": "1355-12-20",
+    "place": {
+      "name": "Svrčin",
+      "qid": "Q9006270",
+      "lat": 42.45,
+      "lon": 20.95
+    },
+    "people": [
+      "Q207303"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "As a boy he lived in exile in Constantinople and learned Greek.",
+      "He had fought with distinction against the Bulgarians at Velbazhd.",
+      "Pushed by the nobles, he turned on his father, Stefan Dečanski, and seized the throne.",
+      "The future Emperor of the Serbs and Greeks was crowned King of Serbia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Stefan Dušan (revision 1387567110)",
+        "url": "https://en.wikipedia.org/wiki/Stefan_Du%C5%A1an?oldid=1387567110"
+      },
+      {
+        "title": "Britannica: Stefan Dušan",
+        "url": "https://www.britannica.com/biography/Stefan-Dusan"
+      }
+    ],
+    "names": {
+      "fr": "Stefan Uroš IV Dušan",
+      "de": "Stefan Uroš IV. Dušan"
+    },
+    "note": "8 September 1331 (Wikipedia); Britannica: September 1331. Svrčin coordinates approximate (site near Uroševac)."
+  },
+  {
+    "id": "accession-andronikos-iii-becomes-sole-byzantine-emperor",
+    "qid": "Q37063",
+    "cid": "Q37063-accession-Q18577504",
+    "name": "Andronikos III becomes sole Byzantine emperor",
+    "year": 1328,
+    "date": "1328-05-24",
+    "kind": "accession",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "end": "1341-06-15",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q37063"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had rebelled against his grandfather years earlier.",
+      "His closest friend, John Kantakouzenos, became his chief minister.",
+      "He forced his grandfather Andronikos II to abdicate and enter a monastery.",
+      "The young co-emperor ousted his grandfather to become sole Byzantine emperor."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Andronikos III Palaiologos (revision 1387474684)",
+        "url": "https://en.wikipedia.org/wiki/Andronikos_III_Palaiologos?oldid=1387474684"
+      },
+      {
+        "title": "Britannica: Andronicus III Palaeologus",
+        "url": "https://britannica.com/biography/Andronicus-III-Palaeologus"
+      }
+    ],
+    "names": {
+      "fr": "Andronic III Paléologue",
+      "de": "Andronikos III."
+    }
+  },
+  {
+    "id": "death-andronikos-iii-palaiologos",
+    "qid": "Q37063",
+    "cid": "Q37063-death",
+    "name": "Death of Andronikos III Palaiologos",
+    "year": 1341,
+    "date": "1341-06-15",
+    "kind": "death",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q37063"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He won back Chios, Lesbos and Phocaea from the Genoese.",
+      "He was defeated by the Bulgarians at Rusokastro.",
+      "He died young, possibly of chronic malaria, and was buried in the Hodegon Monastery.",
+      "His death left a nine-year-old heir and set off the civil war between Anna of Savoy and John Kantakouzenos."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Andronikos III Palaiologos (revision 1387474684)",
+        "url": "https://en.wikipedia.org/wiki/Andronikos_III_Palaiologos?oldid=1387474684"
+      },
+      {
+        "title": "Britannica: Andronicus III Palaeologus",
+        "url": "https://britannica.com/biography/Andronicus-III-Palaeologus"
+      }
+    ],
+    "names": {
+      "fr": "Andronic III Paléologue",
+      "de": "Andronikos III."
+    }
+  },
+  {
+    "id": "accession-mary-is-crowned-king-of-hungary",
+    "qid": "Q154412",
+    "cid": "Q154412-accession-Q6412254",
+    "name": "Mary is crowned King of Hungary",
+    "year": 1382,
+    "date": "1382-09-17",
+    "kind": "accession",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Kingdom of Hungary",
+    "end": "1395-05-17",
+    "place": {
+      "name": "Székesfehérvár Basilica",
+      "qid": "Q130212",
+      "lat": 47.1903,
+      "lon": 18.4103
+    },
+    "people": [
+      "Q154412"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Her betrothal to Sigismund of Luxembourg was settled before her first birthday.",
+      "Because the Hungarians did not think a woman fit to rule, she was crowned 'king'.",
+      "Her mother Elizabeth of Bosnia took the regency.",
+      "Louis the Great's eleven-year-old daughter was crowned with the Holy Crown a day after his burial."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Mary, Queen of Hungary (revision 1375450134)",
+        "url": "https://en.wikipedia.org/wiki/Mary,_Queen_of_Hungary?oldid=1375450134"
+      },
+      {
+        "title": "Daily News Hungary: Mary, the first official woman ruler of the Kingdom of Hungary",
+        "url": "https://dailynewshungary.com/mary-the-first-official-woman-ruler-of-the-kingdom-of-hungary"
+      }
+    ],
+    "names": {
+      "fr": "Marie Ire de Hongrie",
+      "de": "Maria, Königin von Ungarn"
+    }
+  },
+  {
+    "id": "accession-john-kantakouzenos-takes-constantinople-and-becomes-emperor",
+    "qid": "Q37084",
+    "cid": "Q37084-accession-Q18577504",
+    "name": "John Kantakouzenos takes Constantinople and becomes emperor",
+    "year": 1347,
+    "date": "1347-02-08",
+    "kind": "accession",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "end": "1354",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q37084"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He had refused several times to be crowned co-emperor by his friend Andronikos III.",
+      "Overthrown as regent, he fought a long civil war, aided by Umur Bey and the Ottomans.",
+      "He gave his daughter Theodora in marriage to the Ottoman ruler Orhan.",
+      "The former regent entered Constantinople in triumph and was crowned co-emperor with the boy John V."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: John VI Kantakouzenos (revision 1384683147)",
+        "url": "https://en.wikipedia.org/wiki/John_VI_Kantakouzenos?oldid=1384683147"
+      },
+      {
+        "title": "Britannica: John VI Cantacuzenus",
+        "url": "https://www.britannica.com/EBchecked/topic/304830"
+      }
+    ],
+    "names": {
+      "fr": "Jean VI Cantacuzène",
+      "de": "Johannes VI."
+    },
+    "note": "Entered Constantinople 8 February 1347 (Wikipedia, Britannica February); crowned there in May. Worklist date 31 March."
+  },
+  {
+    "id": "death-john-vi-kantakouzenos",
+    "qid": "Q37084",
+    "cid": "Q37084-death",
+    "name": "Death of John VI Kantakouzenos",
+    "year": 1383,
+    "date": "1383-06-15",
+    "kind": "death",
+    "region": "Peloponnese",
+    "country": "Greece",
+    "realm": "Despotate of the Morea",
+    "place": {
+      "name": "Mystras",
+      "qid": "Q19053",
+      "lat": 37.074,
+      "lon": 22.3673
+    },
+    "people": [
+      "Q37084"
+    ],
+    "themes": [
+      "monarchy",
+      "learning"
+    ],
+    "facts": [
+      "As emperor he lost Gallipoli to the Ottomans, giving them their foothold in Europe.",
+      "Deposed by his former ward, he became the monk Joasaph.",
+      "He spent his last decades writing a history of his times.",
+      "The longest-lived of the Roman emperors died in the Peloponnese aged ninety-one."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: John VI Kantakouzenos (revision 1384683147)",
+        "url": "https://en.wikipedia.org/wiki/John_VI_Kantakouzenos?oldid=1384683147"
+      },
+      {
+        "title": "Britannica: John VI Cantacuzenus",
+        "url": "https://www.britannica.com/EBchecked/topic/304830"
+      }
+    ],
+    "names": {
+      "fr": "Jean VI Cantacuzène",
+      "de": "Johannes VI."
+    }
+  },
+  {
+    "id": "death-john-ball",
+    "qid": "Q505824",
+    "cid": "Q505824-death",
+    "name": "Death of John Ball",
+    "year": 1381,
+    "date": "1381-07-15",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "St Albans",
+      "qid": "Q6226",
+      "lat": 51.755,
+      "lon": -0.336
+    },
+    "people": [
+      "Q505824"
+    ],
+    "themes": [
+      "society",
+      "church"
+    ],
+    "facts": [
+      "He called himself 'Saint Mary's priest of York' and preached as a roving priest with no parish.",
+      "Froissart called him 'the mad priest of Kent'.",
+      "Rebels freed him from prison in Maidstone.",
+      "The preacher of the Peasants' Revolt was hanged, drawn and quartered at St Albans before Richard II."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: John Ball (priest) (revision 1382096422)",
+        "url": "https://en.wikipedia.org/wiki/John_Ball_(priest)?oldid=1382096422"
+      },
+      {
+        "title": "Britannica: John Ball",
+        "url": "https://www.britannica.com/biography/John-Ball"
+      }
+    ],
+    "names": {
+      "fr": "John Ball",
+      "de": "John Ball"
+    },
+    "note": "Captured at Coventry (the worklist place), executed at St Albans."
+  },
+  {
+    "id": "death-murad-i",
+    "qid": "Q96261",
+    "cid": "Q96261-death",
+    "name": "Death of Murad I",
+    "year": 1389,
+    "date": "1389-06-28",
+    "kind": "death",
+    "region": "Kosovo",
+    "country": "Kosovo",
+    "realm": "Ottoman Empire",
+    "place": {
+      "name": "Kosovo Field",
+      "qid": "Q20988473",
+      "lat": 42.7175,
+      "lon": 21.085
+    },
+    "people": [
+      "Q96261"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "His nickname Hüdavendigâr means 'sovereign'.",
+      "He moved his capital to Adrianople and made Serbia, Bulgaria and Byzantium pay tribute.",
+      "His internal organs were buried on the battlefield; the rest of him lies in Bursa.",
+      "The Ottoman sultan was assassinated during the battle against Prince Lazar's Serbs."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Murad I (revision 1387862460)",
+        "url": "https://en.wikipedia.org/wiki/Murad_I?oldid=1387862460"
+      },
+      {
+        "title": "Britannica: Murad I",
+        "url": "https://www.britannica.com/biography/Murad-I"
+      }
+    ],
+    "names": {
+      "fr": "Mourad Ier",
+      "de": "Murad I."
+    },
+    "note": "15 June 1389 Julian (Britannica: 28 June new style); Britannica also allows August."
+  },
+  {
+    "id": "birth-murad-i",
+    "qid": "Q96261",
+    "cid": "Q96261-birth",
+    "name": "Birth of Murad I",
+    "year": 1326,
+    "date": "1326-06-29",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Ottoman Beylik",
+    "place": {
+      "name": "Bursa",
+      "qid": "Q40738",
+      "lat": 40.1913,
+      "lon": 29.0805
+    },
+    "people": [
+      "Q96261"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His mother, Nilüfer Hatun, was of Greek descent.",
+      "His father Orhan had just taken Bursa from the Byzantines.",
+      "He would make Adrianople his capital and bring most of the Balkans under Ottoman rule.",
+      "The third Ottoman sultan was born, a son of Orhan Gazi."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Murad I (revision 1387862460)",
+        "url": "https://en.wikipedia.org/wiki/Murad_I?oldid=1387862460"
+      },
+      {
+        "title": "Britannica: Murad I",
+        "url": "https://www.britannica.com/biography/Murad-I"
+      }
+    ],
+    "names": {
+      "fr": "Mourad Ier",
+      "de": "Murad I."
+    },
+    "note": "Wikipedia 29 June 1326; Britannica 1326?. Birthplace not in the article; Bursa (worklist) was his father's new capital."
+  },
+  {
+    "id": "birth-wenceslaus-iv-of-bohemia",
+    "qid": "Q152148",
+    "cid": "Q152148-birth",
+    "name": "Birth of Wenceslaus IV of Bohemia",
+    "year": 1361,
+    "date": "1361-02-26",
+    "kind": "birth",
+    "region": "Franconia",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Nuremberg",
+      "qid": "Q2090",
+      "lat": 49.4539,
+      "lon": 11.0775
+    },
+    "people": [
+      "Q152148"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was baptised at St Sebaldus Church.",
+      "His father had him crowned King of Bohemia at the age of two.",
+      "Called 'the Idle', he was later deposed as King of the Romans and imprisoned by his half-brother Sigismund.",
+      "The eldest son of the Emperor Charles IV was born in the imperial city of Nuremberg."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Wenceslaus IV of Bohemia (revision 1387999038)",
+        "url": "https://en.wikipedia.org/wiki/Wenceslaus_IV_of_Bohemia?oldid=1387999038"
+      },
+      {
+        "title": "Britannica: Wenceslas (king of Bohemia and Germany)",
+        "url": "https://www.britannica.com/biography/Wenceslas"
+      }
+    ],
+    "names": {
+      "fr": "Venceslas Ier du Saint-Empire",
+      "de": "Wenzel IV."
+    }
+  },
+  {
+    "id": "death-charles-ii-of-navarre",
+    "qid": "Q43082",
+    "cid": "Q43082-death",
+    "name": "Death of Charles II of Navarre",
+    "year": 1387,
+    "date": "1387-01-01",
+    "kind": "death",
+    "region": "Navarre",
+    "country": "Spain",
+    "realm": "Kingdom of Navarre",
+    "place": {
+      "name": "Pamplona",
+      "qid": "Q10282",
+      "lat": 42.8167,
+      "lon": -1.65
+    },
+    "people": [
+      "Q43082"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Count of Évreux as well as king, he held wide lands in Normandy.",
+      "He kept switching sides between France and England in the Hundred Years' War.",
+      "His doctor had him sewn into a cloth soaked in brandy to keep him warm.",
+      "When a servant used a candle to cut the thread, Charles the Bad was burned alive in his palace in Pamplona."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charles II of Navarre (revision 1385562829)",
+        "url": "https://en.wikipedia.org/wiki/Charles_II_of_Navarre?oldid=1385562829"
+      },
+      {
+        "title": "Britannica: Charles II (king of Navarre)",
+        "url": "https://www.britannica.com/EBchecked/topic/106870/Charles-II"
+      }
+    ],
+    "names": {
+      "fr": "Charles II de Navarre",
+      "de": "Karl II."
+    },
+    "note": "Froissart says he lingered about a fortnight after the fire."
+  }
+]

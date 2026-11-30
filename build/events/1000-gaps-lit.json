@@ -1,0 +1,54 @@
+[
+ {
+  "id": "beowulf-manuscript",
+  "qid": "Q1227468",
+  "name": "Two scribes copy the Beowulf manuscript",
+  "year": 1000,
+  "date": "1000",
+  "circa": true,
+  "slack": 20,
+  "kind": "culture",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "British Library, London (where it is kept)",
+   "qid": "Q23308",
+   "lat": 51.5294,
+   "lon": -0.1269
+  },
+  "people": [],
+  "themes": [
+   "art",
+   "learning"
+  ],
+  "facts": [
+   "The second copyist takes over in the middle of a line of the main poem, writing in a noticeably older style of insular script.",
+   "Its five works - including Wonders of the East and a verse retelling of Judith - may have been gathered because all deal with monsters.",
+   "Fire swept the library of Sir Robert Cotton, scorching its pages so that the edges later crumbled away.",
+   "It holds the only surviving copy of the Old English epic Beowulf, so is often simply named after that poem."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nowell Codex (revision 1386440142)",
+    "url": "https://en.wikipedia.org/wiki/Nowell_Codex?oldid=1386440142"
+   },
+   {
+    "title": "British Library blog: Beowulf online",
+    "url": "https://www.bl.uk/stories/blogs/posts/beowulf-online"
+   },
+   {
+    "title": "University of Oxford, Old English coursepack: The Beowulf Manuscript",
+    "url": "https://english.nsms.ox.ac.uk/oecoursepack/beowulf/context/manuscript.html"
+   }
+  ],
+  "names": {
+   "fr": "Codex Nowell",
+   "de": "Nowell Codex"
+  },
+  "check": {
+   "skip": "Wikidata has no date for the codex; dated by its script"
+  },
+  "note": "Hand-added. Dated palaeographically 'around the turn of the first millennium', recent editions the decade after 1000; the British Library says c. 1000, under Aethelred. Place of copying unknown; place is where it is kept."
+ }
+]

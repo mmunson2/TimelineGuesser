@@ -1,0 +1,912 @@
+[
+ {
+  "id": "battle-otlukbeli",
+  "qid": "Q2007212",
+  "cid": "Q2007212-battle",
+  "name": "Battle of Otlukbeli",
+  "year": 1473,
+  "date": "1473-08-11",
+  "kind": "battle",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Ottoman Empire",
+  "place": {
+   "name": "Otlukbeli, near Erzincan",
+   "qid": "Q1023293",
+   "lat": 39.9736,
+   "lon": 40.0222
+  },
+  "people": [
+   "Q34503",
+   "Q374468"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The Turkoman ruler had allied with Venice and invaded central Anatolia before the sultan marched east against him.",
+   "To get away, the defeated ruler left a lookalike in his place, who was captured with his standard.",
+   "Mehmed II's victory over Uzun Hasan nearly broke the Aq Qoyunlu; the sultan announced it in a letter written in the Uyghur language."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Otlukbeli (revision 1386404957)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Otlukbeli?oldid=1386404957"
+   },
+   {
+    "title": "Mintage World: Uzun Hasan defeated in Battle of Otlukbeli",
+    "url": "https://www.mintageworld.com/media/detail/12521-uzun-hasan-defeated-in-battle-of-otlukbeli/"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Otlukbeli",
+   "de": "Schlacht von Otlukbeli"
+  },
+  "note": "Worklist realm 'Turkey' corrected to the Ottoman Empire. Weak second source (Mintage World); no Britannica page on the battle found."
+ },
+ {
+  "id": "battle-albulena",
+  "qid": "Q74072",
+  "cid": "Q74072-battle",
+  "name": "Battle of Albulena",
+  "year": 1457,
+  "date": "1457-09-02",
+  "kind": "battle",
+  "region": "Albania",
+  "country": "Albania",
+  "realm": "League of Lezhë",
+  "place": {
+   "name": "near Laç",
+   "qid": "Q18768",
+   "lat": 41.6019,
+   "lon": 19.7181
+  },
+  "people": [
+   "Q160614",
+   "Q60692"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The Ottoman army was co-led by the Albanian leader's own dissatisfied nephew, who had gone over to the sultan.",
+   "The Albanians split into small groups and hid in the mountains for months until the Ottomans believed them beaten.",
+   "Skanderbeg reassembled his men on a signal and fell on the Ottoman camp; his nephew Hamza Kastrioti was captured and sent to Naples."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Albulena (revision 1382552355)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Albulena?oldid=1382552355"
+   },
+   {
+    "title": "Telegrafi: Battle of Albulena, 560 years since Skanderbeg's unusual victory",
+    "url": "https://telegrafi.com/en/beteja-e-albulenes-560-vjet-nga-fitorja-e-pazakonte-e-skenderbeut/"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Albulena",
+   "de": "Schlacht von Albulena"
+  },
+  "note": "Worklist realm 'Albania' corrected to the League of Lezhë. Weak second source (Albanian news commemoration; shows the year only as '560 years')."
+ },
+ {
+  "id": "rebellion-alpujarras-1499",
+  "qid": "Q22948744",
+  "cid": "Q22948744-revolt",
+  "name": "First Rebellion of the Alpujarras",
+  "year": 1499,
+  "date": "1499-12-18",
+  "kind": "revolt",
+  "region": "Granada",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "end": "1501",
+  "place": {
+   "name": "Granada and the Alpujarras",
+   "qid": "Q661868",
+   "lat": 36.95,
+   "lon": -3.25
+  },
+  "people": [
+   "Q342392",
+   "Q12860"
+  ],
+  "themes": [
+   "war",
+   "church",
+   "society"
+  ],
+  "facts": [
+   "The uprising began in the Albaicín quarter of Granada after a constable sent to detain a convert was killed.",
+   "An archbishop of Toledo had been jailing Muslim nobles until they agreed to be baptised, against the gentler policy of the city's own archbishop.",
+   "After Cisneros's forced conversions provoked the revolt, Ferdinand used it to tear up the Treaty of Granada: Muslims had to convert or leave."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Rebellion of the Alpujarras (1499–1501) (revision 1370706457)",
+    "url": "https://en.wikipedia.org/wiki/Rebellion_of_the_Alpujarras_(1499–1501)?oldid=1370706457"
+   },
+   {
+    "title": "Explore Granada: The 1499–1501 Alpujarras Rising and the Treaty of 1500",
+    "url": "https://www.exploregranada.org/articles/alpujarras-rising-1499-1501-treaty-of-granada-1500"
+   }
+  ],
+  "names": {
+   "de": "Aufstand in den Alpujarras"
+  },
+  "note": "Wikidata has no French label. Worklist place (Kingdom of Granada) replaced by the Alpujarras. Weak second source (local history site)."
+ },
+ {
+  "id": "battle-fornovo",
+  "qid": "Q764793",
+  "cid": "Q764793-battle",
+  "name": "Battle of Fornovo",
+  "year": 1495,
+  "date": "1495-07-06",
+  "kind": "battle",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Milan",
+  "place": {
+   "name": "Fornovo di Taro, near Parma",
+   "qid": "Q100826",
+   "lat": 44.6833,
+   "lon": 10.1
+  },
+  "people": [
+   "Q134452",
+   "Q715191"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "A French king who had taken Naples almost without a fight was hurrying home with his booty when an Italian league blocked his road.",
+   "Venice celebrated the battle as a victory, and its commander commissioned a Madonna of Victory, though the French got through.",
+   "Charles VIII broke past Francesco Gonzaga's larger army on the Taro, in the first major pitched battle of the Italian Wars."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Fornovo (revision 1386473729)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Fornovo?oldid=1386473729"
+   },
+   {
+    "title": "Britannica: Battle of Fornovo",
+    "url": "https://www.britannica.com/topic/Battle-of-Fornovo"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Fornoue",
+   "de": "Schlacht bei Fornovo"
+  },
+  "note": "Worklist realm 'Italy' corrected; Fornovo lay in the Duchy of Milan's Parma territory."
+ },
+ {
+  "id": "conquest-ceuta",
+  "qid": "Q2888296",
+  "cid": "Q2888296-battle",
+  "name": "Portuguese conquest of Ceuta",
+  "year": 1415,
+  "date": "1415-08-21",
+  "kind": "siege",
+  "region": "North Africa",
+  "country": "Spain",
+  "realm": "Marinid Sultanate",
+  "place": {
+   "name": "Ceuta",
+   "qid": "Q5823",
+   "lat": 35.8958,
+   "lon": -5.3003
+  },
+  "people": [
+   "Q201575",
+   "Q182897"
+  ],
+  "themes": [
+   "war",
+   "exploration"
+  ],
+  "facts": [
+   "The target of the fleet was kept so secret that Ibiza and Sicily spent money preparing for an attack.",
+   "The queen, Philippa of Lancaster, died of plague days before the fleet sailed; the king went ahead anyway.",
+   "John I and his sons, among them Henry the Navigator, took the North African port, often seen as the start of the Portuguese Empire."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Portuguese conquest of Ceuta (revision 1383567392)",
+    "url": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_Ceuta?oldid=1383567392"
+   },
+   {
+    "title": "Universidade NOVA de Lisboa, Virtual Encyclopedia of Portuguese Expansion: The Conquest of Ceuta",
+    "url": "https://eve.fcsh.unl.pt/en/themes-and-facts/conquest-ceuta"
+   }
+  ],
+  "names": {
+   "fr": "prise de Ceuta"
+  },
+  "note": "Wikidata has no German label. Worklist country 'Almohad Caliphate' corrected to Spain (modern)."
+ },
+ {
+  "id": "siege-compiegne",
+  "qid": "Q668577",
+  "cid": "Q668577-siege",
+  "name": "Siege of Compiègne",
+  "year": 1430,
+  "date": "1430-05",
+  "kind": "siege",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "end": "1430",
+  "place": {
+   "name": "Compiègne",
+   "qid": "Q180871",
+   "lat": 49.4142,
+   "lon": 2.8222
+  },
+  "people": [
+   "Q7226",
+   "Q239337"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The town on the Oise refused to hand itself over to the Duke of Burgundy under a treaty with Charles VII.",
+   "The town gate was shut before the rearguard got back in, and its governor Guillaume de Flavy was accused of betrayal.",
+   "Joan of Arc was pulled from her horse and captured by Burgundian troops in a skirmish outside the walls."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Compiègne (revision 1370740333)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Compiègne?oldid=1370740333"
+   },
+   {
+    "title": "Britannica: Saint Joan of Arc – Capture, trial, and execution",
+    "url": "https://www.britannica.com/biography/Saint-Joan-of-Arc/Capture-trial-and-execution"
+   }
+  ],
+  "names": {
+   "fr": "siège de Compiègne",
+   "de": "Schlacht von Compiègne"
+  },
+  "note": "Joan was captured on 23 May 1430; the Burgundians withdrew several months later. Worklist realm 'France' corrected."
+ },
+ {
+  "id": "siege-constantinople-1422",
+  "qid": "Q700886",
+  "cid": "Q700886-siege",
+  "name": "Murad II's siege of Constantinople",
+  "year": 1422,
+  "date": "1422-06-10",
+  "kind": "siege",
+  "region": "Constantinople",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "end": "1422-09-06",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0167,
+   "lon": 28.9769
+  },
+  "people": [
+   "Q131394",
+   "Q37097"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "The emperor had meddled in the Ottoman succession after the death of Mehmed I, and the new sultan came to punish him.",
+   "The besiegers had their own cannon for the first time, short wide guns called 'falcons'.",
+   "Murad II had to lift the siege when his younger brother rebelled; Byzantines credited an apparition of the Virgin on the walls."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Constantinople (1422) (revision 1376674680)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(1422)?oldid=1376674680"
+   },
+   {
+    "title": "Britannica: Siege of Constantinople (1422)",
+    "url": "https://www.britannica.com/event/Siege-of-Constantinople-1422"
+   }
+  ],
+  "names": {
+   "fr": "siège de Constantinople",
+   "de": "Belagerung von Konstantinopel"
+  },
+  "note": "Named for the sultan to tell it apart from the Fall of Constantinople. The vanguard attacked on 10 June; Murad arrived on 20 June; lifted early September."
+ },
+ {
+  "id": "siege-trebizond-1461",
+  "qid": "Q9366875",
+  "cid": "Q9366875-siege",
+  "name": "Fall of Trebizond",
+  "year": 1461,
+  "date": "1461-08-15",
+  "kind": "siege",
+  "region": "Black Sea coast",
+  "country": "Turkey",
+  "realm": "Empire of Trebizond",
+  "place": {
+   "name": "Trebizond (Trabzon)",
+   "qid": "Q45301",
+   "lat": 41.005,
+   "lon": 39.73
+  },
+  "people": [
+   "Q34503",
+   "Q503069"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The Christian empire had asked the Turkoman ruler Uzun Hasan, a relative by marriage, to take over its tribute.",
+   "The sultan's army marched for over a month through mountain wilderness, while a fleet blockaded the city from the sea.",
+   "David Megas Komnenos surrendered to Mehmed II for estates elsewhere, ending the last outpost of Byzantine rule."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Trebizond (1461) (revision 1382823815)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Trebizond_(1461)?oldid=1382823815"
+   },
+   {
+    "title": "Foundation of the Hellenic World, Encyclopaedia of the Hellenic World: David Grand Komnenos",
+    "url": "http://constantinople.ehw.gr/Forms/filePage.aspx?lemmaId=7620"
+   }
+  ],
+  "names": {
+   "fr": "siège de Trébizonde"
+  },
+  "check": {
+   "skip": "Wikidata starts the item on 14 September 1460; the campaign set out in spring 1461 and the city surrendered on 15 August 1461"
+  },
+  "note": "Wikidata has no German label. The worklist date (14 September 1460) is wrong; the city surrendered on 15 August 1461 after about a month's siege."
+ },
+ {
+  "id": "ottoman-venetian-war-1499",
+  "qid": "Q1153331",
+  "cid": "Q1153331-war",
+  "name": "Second Ottoman–Venetian War",
+  "year": 1499,
+  "date": "1499",
+  "kind": "war",
+  "region": "Greece and the Adriatic",
+  "country": "Greece",
+  "realm": "Republic of Venice",
+  "end": "1503",
+  "place": {
+   "name": "Modon (Methoni)",
+   "qid": "Q998805",
+   "lat": 36.8197,
+   "lon": 21.7047
+  },
+  "people": [
+   "Q732272",
+   "Q165983"
+  ],
+  "themes": [
+   "war",
+   "trade"
+  ],
+  "facts": [
+   "Venice paid the King of Hungary a yearly subsidy to defend Croatia against raids that reached Dalmatia.",
+   "After beating Antonio Grimani's fleet off Zonchio, the Ottoman admiral had an army of craftsmen repair his ships at Lepanto.",
+   "Admiral Kemal Reis beat the Venetian fleet twice, and Venice lost Lepanto, Modon and Coron in Greece to Bayezid II."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ottoman–Venetian War (1499–1503) (revision 1370701539)",
+    "url": "https://en.wikipedia.org/wiki/Ottoman–Venetian_War_(1499–1503)?oldid=1370701539"
+   },
+   {
+    "title": "New World Encyclopedia: Turkish–Venetian War (1499–1503)",
+    "url": "https://www.newworldencyclopedia.org/entry/Turkish%E2%80%93Venetian_War_(1499%E2%80%931503)"
+   }
+  ],
+  "names": {
+   "fr": "guerre vénéto-ottomane"
+  },
+  "note": "Wikidata has no German label. Worklist place (Adriatic Sea) replaced by Modon, the main Venetian loss. Second source is the New World Encyclopedia, a Wikipedia derivative; weak."
+ },
+ {
+  "id": "battle-lipany",
+  "qid": "Q935088",
+  "cid": "Q935088-battle",
+  "name": "Battle of Lipany",
+  "year": 1434,
+  "date": "1434-05-30",
+  "kind": "battle",
+  "region": "Bohemia",
+  "country": "Czech Republic",
+  "realm": "Kingdom of Bohemia",
+  "place": {
+   "name": "Lipany, near Český Brod",
+   "qid": "Q1113619",
+   "lat": 50.0286,
+   "lon": 14.9369
+  },
+  "people": [
+   "Q366500",
+   "Q712603"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "Moderate Hussite nobles and Catholics joined forces against the radical Taborites and Orphans.",
+   "A feigned retreat lured the radicals out of their wagon fort, and hidden cavalry rode in through the gap.",
+   "Prokop the Great died at the wagons; Sigismund said only Bohemians could beat Bohemians, and the Hussite Wars were all but over."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Lipany (revision 1382465699)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Lipany?oldid=1382465699"
+   },
+   {
+    "title": "Bellum.cz: Battle of Lipany 30th May 1434",
+    "url": "https://bellum.cz/en/battle-of-lipany.html"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Lipany",
+   "de": "Schlacht bei Lipan"
+  },
+  "note": "Worklist realm 'Czech Republic' corrected. Second source is a Czech military-history site; weak."
+ },
+ {
+  "id": "battle-breadfield",
+  "qid": "Q690291",
+  "cid": "Q690291-battle",
+  "name": "Battle of Breadfield",
+  "year": 1479,
+  "date": "1479-10-13",
+  "kind": "battle",
+  "region": "Transylvania",
+  "country": "Romania",
+  "realm": "Kingdom of Hungary",
+  "place": {
+   "name": "Breadfield, near Șibot on the Mureș",
+   "qid": "Q303223",
+   "lat": 45.9375,
+   "lon": 23.3444
+  },
+  "people": [
+   "Q239785",
+   "Q687184"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Ottoman raiders who had crossed into the kingdom were caught while slowed down by the loot and prisoners they had taken.",
+   "The Christian army mixed Hungarians, Szeklers, Serbs, Transylvanian Saxons and Vlach volunteers under a former prince of Wallachia.",
+   "Pál Kinizsi and the voivode Stephen Báthory won the biggest battle Transylvania had yet seen against the Ottomans."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Breadfield (revision 1370435153)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Breadfield?oldid=1370435153"
+   },
+   {
+    "title": "Hungarian-Ottoman Wars: The Battle of Kenyérmező (Breadfield), 13 October 1479",
+    "url": "https://www.hungarianottomanwars.com/1372-1490/the-battle-of-breadfield-kenyermezo-1479/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Champ de Pain",
+   "de": "Schlacht auf dem Brodfeld"
+  },
+  "note": "Worklist realm 'Romania' corrected to the Kingdom of Hungary."
+ },
+ {
+  "id": "battle-blore-heath",
+  "qid": "Q581401",
+  "cid": "Q581401-battle",
+  "name": "Battle of Blore Heath",
+  "year": 1459,
+  "date": "1459-09-23",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Blore Heath, near Market Drayton",
+   "qid": "Q4928416",
+   "lat": 52.9136,
+   "lon": -2.4247
+  },
+  "people": [
+   "Q384856",
+   "Q646476"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The queen had been handing out silver swan badges to win knights and squires to her husband's cause.",
+   "A Yorkist earl marching to join his allies at Ludlow pretended to retreat, luring the Lancastrian horsemen across a steep brook.",
+   "Lord Audley was killed leading Margaret of Anjou's army against the Earl of Salisbury; a cross marks the spot."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Blore Heath (revision 1370434658)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Blore_Heath?oldid=1370434658"
+   },
+   {
+    "title": "Historic England: English Heritage Battlefield Report, Blore Heath 1459",
+    "url": "https://historicengland.org.uk/content/docs/listing/battlefields/blore-heath/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Blore Heath",
+   "de": "Schlacht von Blore Heath"
+  }
+ },
+ {
+  "id": "battle-morat",
+  "qid": "Q688502",
+  "cid": "Q688502-battle",
+  "name": "Battle of Morat",
+  "year": 1476,
+  "date": "1476-06-22",
+  "kind": "battle",
+  "region": "Switzerland",
+  "country": "Switzerland",
+  "realm": "Old Swiss Confederacy",
+  "place": {
+   "name": "Morat (Murten)",
+   "qid": "Q68283",
+   "lat": 46.9333,
+   "lon": 7.1167
+  },
+  "people": [
+   "Q151120"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It was fought at a small town about a day's march from Bern.",
+   "It was the second major engagement of the Duke of Burgundy's war with the Swiss.",
+   "Charles the Bold's losses to the Swiss Confederation were so heavy that his army never recovered."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Morat (revision 1383077276)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Morat?oldid=1383077276"
+   },
+   {
+    "title": "Britannica: Battle of Morat",
+    "url": "https://www.britannica.com/event/Battle-of-Morat"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Morat",
+   "de": "Schlacht bei Murten"
+  },
+  "note": "The Wikipedia article is a stub, so the facts are thin. Worklist realm 'Switzerland' corrected."
+ },
+ {
+  "id": "battle-harlaw",
+  "qid": "Q766136",
+  "cid": "Q766136-battle",
+  "name": "Battle of Harlaw",
+  "year": 1411,
+  "date": "1411-07-24",
+  "kind": "battle",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Harlaw, near Inverurie",
+   "qid": "Q1017537",
+   "lat": 57.3081,
+   "lon": -2.4119
+  },
+  "people": [
+   "Q3036052",
+   "Q2834058"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The quarrel was over the Earldom of Ross, which the regent Albany wanted for his younger son.",
+   "The western claimant had made an alliance with Henry IV of England before invading.",
+   "Donald, Lord of the Isles, fought the Earl of Mar's northeastern barons; Irish annals called it a great victory over the 'Galls of Scotland'."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Harlaw (revision 1374204791)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Harlaw?oldid=1374204791"
+   },
+   {
+    "title": "Historic UK: The Battle of Harlaw, 1411",
+    "url": "https://www.historic-uk.com/HistoryMagazine/DestinationsUK/The-Battle-of-Harlaw/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Harlaw",
+   "de": "Battle of Harlaw"
+  }
+ },
+ {
+  "id": "siege-smyrna-1402",
+  "qid": "Q6130091",
+  "cid": "Q6130091-siege",
+  "name": "Timur's siege of Smyrna",
+  "year": 1402,
+  "date": "1402-12",
+  "kind": "siege",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Knights Hospitaller",
+  "place": {
+   "name": "Smyrna (İzmir)",
+   "qid": "Q1379299",
+   "lat": 38.4239,
+   "lon": 27.1428
+  },
+  "people": [
+   "Q8462"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "About two hundred knights held the harbour and sea-castle, while the Turks held the inland citadel.",
+   "The wall came down when the besiegers set fire to the timbers propping up their tunnels.",
+   "After losing the city to Timur, the Knights of Rhodes built the Castle of Saint Peter at Bodrum instead."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Smyrna (revision 1369613358)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Smyrna?oldid=1369613358"
+   },
+   {
+    "title": "Medieval Reporter: The Siege of Smyrna – That Time the Hospitallers Met Timur",
+    "url": "https://medievalreporter.com/siege-of-smyrna/"
+   }
+  ],
+  "names": {
+   "fr": "siège de Smirne"
+  },
+  "note": "Wikidata has no German label. Worklist country/realm swapped (Byzantine Empire/Turkey); the sea-castle belonged to the Knights Hospitaller. Weak second source (popular history site)."
+ },
+ {
+  "id": "siege-rhodes-1480",
+  "qid": "Q701067",
+  "cid": "Q701067-siege",
+  "name": "Ottoman siege of Rhodes",
+  "year": 1480,
+  "date": "1480-05-23",
+  "kind": "siege",
+  "region": "Aegean",
+  "country": "Greece",
+  "realm": "Knights Hospitaller",
+  "end": "1480-08-17",
+  "place": {
+   "name": "Rhodes",
+   "qid": "Q188731",
+   "lat": 36.4341,
+   "lon": 28.2176
+  },
+  "people": [
+   "Q553156",
+   "Q2480875"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "The attackers first went for the Fortress of Saint Nicholas, which guarded the island's two harbours.",
+   "Janissaries broke into the city through the tower held by the Italian 'tongue' before being driven out.",
+   "Grand Master Pierre d'Aubusson, wounded five times, held off Mesih Pasha's army in the Ottomans' first attempt on the island."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Rhodes (1480) (revision 1385296258)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1480)?oldid=1385296258"
+   },
+   {
+    "title": "Ohio State University, eHistory: The Place of Danger is My Place",
+    "url": "https://ehistory.osu.edu/articles/place-danger-my-place"
+   }
+  ],
+  "names": {
+   "fr": "siège de Rhodes",
+   "de": "Belagerung von Rhodos"
+  },
+  "note": "Worklist realm 'Greece' corrected to the Knights Hospitaller. Sources disagree on the end (17, 22 or 27 August); Wikipedia's 17 August kept. Named 'Ottoman siege' to set it apart from the later siege of the island."
+ },
+ {
+  "id": "battle-edgcote",
+  "qid": "Q1849818",
+  "cid": "Q1849818-battle",
+  "name": "Battle of Edgcote",
+  "year": 1469,
+  "date": "1469-07-24",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Edgcote, near Banbury",
+   "qid": "Q5337626",
+   "lat": 52.1144,
+   "lon": -1.2472
+  },
+  "people": [
+   "Q1261083",
+   "Q437571"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The rebels were led by a mysterious 'Robin of Redesdale', whose real identity is still unknown.",
+   "The royal Welsh army broke when an advance guard arrived and was mistaken for the whole of the rebel earl's forces; Welsh poets mourned the dead for generations.",
+   "Pembroke was executed after the battle, and the Earl of Warwick briefly held Edward IV prisoner."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Edgcote (revision 1370439729)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Edgcote?oldid=1370439729"
+   },
+   {
+    "title": "Battlefields Trust: The Battle of Edgcote",
+    "url": "https://www.battlefieldstrust.com/resource-centre/warsoftheroses/battleview.asp?BattleFieldId=13"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Edgecote Moor",
+   "de": "Schlacht von Edgecote Moor"
+  },
+  "note": "Some sources give 26 July; Wikipedia's 24 July kept. Worklist place (Northamptonshire) narrowed to Edgcote."
+ },
+ {
+  "id": "battle-malesov",
+  "qid": "Q2237014",
+  "cid": "Q2237014-battle",
+  "name": "Battle of Malešov",
+  "year": 1424,
+  "date": "1424-06-07",
+  "kind": "battle",
+  "region": "Bohemia",
+  "country": "Czech Republic",
+  "realm": "Kingdom of Bohemia",
+  "place": {
+   "name": "Malešov, near Kutná Hora",
+   "qid": "Q1887287",
+   "lat": 49.9115,
+   "lon": 15.2243
+  },
+  "people": [
+   "Q215968"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "Hussites fought Hussites: the Orebites against the men of Prague and their Catholic allies.",
+   "Surrounded at Kostelec, the Orebite commander slipped away by night across the Elbe before turning to fight.",
+   "Chroniclers say Jan Žižka rolled carts full of stones down the hill into the Praguers' centre before his cavalry charged."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Malešov (revision 1382569652)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Malešov?oldid=1382569652"
+   },
+   {
+    "title": "Military History Institute Prague (VHU): Žižka's victory at Malešov and the legend of the stone-filled wagons",
+    "url": "https://www.vhu.cz/en/zizkovo-vitezstvi-u-malesova-a-vozy-naplnene-kamenim/"
+   }
+  ],
+  "names": {
+   "de": "Schlacht bei Maleschau"
+  },
+  "note": "Wikidata has no French label. Wikipedia presents the stone carts as fact; the VHU article calls them a later legend, so the hint says 'chroniclers say'. Worklist realm 'Czech Republic' corrected."
+ },
+ {
+  "id": "battle-st-jakob-birs",
+  "qid": "Q451853",
+  "cid": "Q451853-battle",
+  "name": "Battle of St. Jakob an der Birs",
+  "year": 1444,
+  "date": "1444-08-26",
+  "kind": "battle",
+  "region": "Switzerland",
+  "country": "Switzerland",
+  "realm": "Old Swiss Confederacy",
+  "place": {
+   "name": "St. Jakob, outside Basel",
+   "qid": "Q78",
+   "lat": 47.542,
+   "lon": 7.618
+  },
+  "people": [
+   "Q8058"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The French king sent idle mercenaries, the 'écorcheurs', to help Zürich and get them out of France during a truce with England.",
+   "Against orders, a small Swiss force crossed the river to attack an army many times its size.",
+   "The Swiss were wiped out, but the Dauphin Louis lost so many men that he turned back and made peace."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of St. Jakob an der Birs (revision 1370589828)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_St._Jakob_an_der_Birs?oldid=1370589828"
+   },
+   {
+    "title": "History and Headlines: Valiant Swiss Annihilated by French Mercenaries",
+    "url": "https://www.historyandheadlines.com/valiant-swiss-annihilated-by-french-mercenaries/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de la Birse",
+   "de": "Schlacht bei St. Jakob an der Birs"
+  },
+  "note": "Worklist realm 'Switzerland' corrected. Weak second source (popular history site); no Britannica page found."
+ },
+ {
+  "id": "battle-sauchieburn",
+  "qid": "Q3775989",
+  "cid": "Q3775989-battle",
+  "name": "Battle of Sauchieburn",
+  "year": 1488,
+  "date": "1488-06-11",
+  "kind": "battle",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Sauchie Burn, south of Stirling",
+   "qid": "Q182923",
+   "lat": 56.0667,
+   "lon": -3.9167
+  },
+  "people": [
+   "Q222616",
+   "Q137906"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Later chroniclers told of a fast grey horse given to the king that threw him in the fight.",
+   "The rebel nobles were nominally led by the king's own teenage son.",
+   "James III died in or after the battle; James IV did penance for his part by wearing an iron belt for the rest of his life."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Sauchieburn (revision 1370588761)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Sauchieburn?oldid=1370588761"
+   },
+   {
+    "title": "Historic Environment Scotland: Battle of Sauchieburn (BTL38)",
+    "url": "https://portal.historicenvironment.scot/apex/f?p=1505:300:::::VIEWTYPE,VIEWREF:designation,BTL38"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Sauchieburn"
+  },
+  "note": "Wikidata has no German label. Worklist place (Stirling) kept; the burn is about two miles south."
+ }
+]

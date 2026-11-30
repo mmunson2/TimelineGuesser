@@ -1,0 +1,412 @@
+[
+ {
+  "id": "nibelungenlied-written",
+  "qid": "Q131554",
+  "name": "The Nibelungenlied is written down",
+  "year": 1200,
+  "date": "1200",
+  "circa": true,
+  "slack": 10,
+  "kind": "culture",
+  "region": "Bavaria",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Passau",
+   "qid": "Q4190",
+   "lat": 48.5748,
+   "lon": 13.461
+  },
+  "people": [
+   "Q2591921"
+  ],
+  "themes": [
+   "art"
+  ],
+  "facts": [
+   "It gives odd prominence to Bishop Pilgrim of Passau, perhaps a compliment to its likely patron, Bishop Wolfger von Erla.",
+   "Wolfram von Eschenbach mentions Rumolt, a cook invented by its poet, so it must already have been known.",
+   "A sequel, the Klage, was soon written to soften the horror of its ending.",
+   "Rediscovered after centuries of neglect, it was hailed as the 'German Iliad' and later fed Nazi propaganda."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nibelungenlied (revision 1383797509)",
+    "url": "https://en.wikipedia.org/wiki/Nibelungenlied?oldid=1383797509"
+   },
+   {
+    "title": "Bayerische Staatsbibliothek, Digitale Sammlungen: Song of the Nibelungs",
+    "url": "https://www.digitale-sammlungen.de/en/song-of-the-nibelungs"
+   },
+   {
+    "title": "bavarikon: The Nibelungenlied manuscripts at the Bayerische Staatsbibliothek",
+    "url": "https://www.bavarikon.de/object/bav:BSB-CMS-0000000000004544?lang=en"
+   }
+  ],
+  "names": {
+   "fr": "Chanson des Nibelungen",
+   "de": "Nibelungenlied"
+  },
+  "note": "Hand-added. Conventionally c. 1200: rhyme technique fits 1190-1205 and Parzival (c. 1204/5) quotes it; patron probably Wolfger von Erla, bishop 1191-1204. Slack 10."
+ },
+ {
+  "id": "parzival-written",
+  "qid": "Q1247232",
+  "name": "Wolfram von Eschenbach writes Parzival",
+  "year": 1200,
+  "end": "1210",
+  "span": true,
+  "kind": "culture",
+  "region": "Franconia",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Wolframs-Eschenbach",
+   "qid": "Q502591",
+   "lat": 49.2264,
+   "lon": 10.7252
+  },
+  "people": [
+   "Q18821"
+  ],
+  "themes": [
+   "art"
+  ],
+  "facts": [
+   "Its author claimed to be illiterate - a boast scholars still argue over.",
+   "He named a Provençal poet, Kyot, as his source, but most scholars think Kyot was his own invention.",
+   "It reworks Chrétien de Troyes's unfinished Perceval, and makes the Holy Grail a gemstone.",
+   "Richard Wagner based his opera Parsifal on it."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Parzival (revision 1386786041)",
+    "url": "https://en.wikipedia.org/wiki/Parzival?oldid=1386786041"
+   },
+   {
+    "title": "Wikipedia: Wolfram von Eschenbach (revision 1381387732)",
+    "url": "https://en.wikipedia.org/wiki/Wolfram_von_Eschenbach?oldid=1381387732"
+   },
+   {
+    "title": "Britannica: Parzival",
+    "url": "https://www.britannica.com/topic/Parzival-epic-poem-by-Wolfram-von-Eschenbach"
+   }
+  ],
+  "names": {
+   "fr": "Parzival",
+   "de": "Parzival"
+  },
+  "note": "Hand-added. Britannica: written between 1200 and 1210; the Nibelungenlied article dates it c. 1204/5. Span 1200-1210. Place is the poet's presumed home town (officially designated, evidence circumstantial)."
+ },
+ {
+  "id": "cantar-de-mio-cid-copied",
+  "qid": "Q320713",
+  "name": "Per Abbat writes out the Cantar de mio Cid",
+  "year": 1207,
+  "date": "1207",
+  "circa": true,
+  "slack": 7,
+  "kind": "culture",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Kingdom of Castile",
+  "place": {
+   "name": "Burgos",
+   "qid": "Q9580",
+   "lat": 42.3408,
+   "lon": -3.6997
+  },
+  "people": [],
+  "themes": [
+   "art",
+   "war"
+  ],
+  "facts": [
+   "Its only medieval copy is missing its first page and two others from the middle.",
+   "The copyist's claim to have written it is now thought to have been carried over from an older, lost manuscript.",
+   "Its author seems to have known the country around Burgos and the law of his day well.",
+   "Spain's national epic follows Rodrigo Díaz de Vivar into exile and on his raids into Moorish lands."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cantar de mio Cid (revision 1368407635)",
+    "url": "https://en.wikipedia.org/wiki/Cantar_de_mio_Cid?oldid=1368407635"
+   },
+   {
+    "title": "Camino del Cid: The Vivar Codex",
+    "url": "https://www.caminodelcid.org/en/cid-history-legend/the-song-of-el-cid/the-vivar-codex"
+   },
+   {
+    "title": "Columbia University, World Epics: Poema del mio Cid",
+    "url": "https://edblogs.columbia.edu/worldepics/project/poema-del-mio-cid"
+   }
+  ],
+  "names": {
+   "fr": "Cantar de mio Cid",
+   "de": "Cantar de Mio Cid"
+  },
+  "check": {
+   "skip": "Wikidata has no date; the year is the copyist's colophon"
+  },
+  "note": "Hand-added. Per Abbat's colophon gives era 1245 = AD 1207 (May), probably copied from a lost model; the surviving copy is 14th-century. Menéndez Pidal dated composition c. 1140; others c. 1200. Circa, slack 7. Place: the poet knew the Burgos area; actual place unknown."
+ },
+ {
+  "id": "prose-edda-written",
+  "qid": "Q205882",
+  "name": "Snorri Sturluson writes the Prose Edda",
+  "year": 1220,
+  "date": "1220",
+  "circa": true,
+  "slack": 5,
+  "kind": "culture",
+  "region": "Iceland",
+  "country": "Iceland",
+  "realm": "Icelandic Commonwealth",
+  "place": {
+   "name": "Reykholt",
+   "qid": "Q360343",
+   "lat": 64.6644,
+   "lon": -21.2925
+  },
+  "people": [
+   "Q102323"
+  ],
+  "themes": [
+   "learning",
+   "art"
+  ],
+  "facts": [
+   "One part, 'the tricking of Gylfi', tells the Norse myths as a series of questions and answers.",
+   "It was meant as a textbook for poets, with long lists of kennings and poetic names.",
+   "Its last part, Háttatal, is a poem demonstrating the metres of skaldic verse.",
+   "It is the fullest source for Norse mythology, quoting poems that survive in the Poetic Edda."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Prose Edda (revision 1367985894)",
+    "url": "https://en.wikipedia.org/wiki/Prose_Edda?oldid=1367985894"
+   },
+   {
+    "title": "World History Encyclopedia: Edda",
+    "url": "https://www.worldhistory.org/Edda/"
+   },
+   {
+    "title": "Britannica Kids: Snorri Sturluson",
+    "url": "https://kids.britannica.com/students/article/Snorri-Sturluson/336796"
+   }
+  ],
+  "names": {
+   "fr": "Edda de Snorri",
+   "de": "Snorra-Edda"
+  },
+  "note": "Hand-added. Usually dated c. 1220 (Háttatal after his return from Norway, 1220); Britannica Kids 1222-23. Slack 5. Reykholt was his home from 1206."
+ },
+ {
+  "id": "carmina-burana-manuscript",
+  "qid": "Q157150",
+  "name": "Two scribes write the Carmina Burana manuscript",
+  "year": 1230,
+  "date": "1230",
+  "circa": true,
+  "slack": 5,
+  "kind": "culture",
+  "region": "Tyrol",
+  "country": "Italy",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Neustift Abbey, near Brixen",
+   "qid": "Q385925",
+   "lat": 46.7439,
+   "lon": 11.6484
+  },
+  "people": [],
+  "themes": [
+   "art",
+   "society"
+  ],
+  "facts": [
+   "Its songs are mostly bawdy, irreverent and satirical, and many mock simony and greed in the Church.",
+   "Its miniatures include a wheel of fortune, a pair of lovers, beer drinking and games of dice and chess.",
+   "It was found in the monastery of Benediktbeuern in Bavaria, which gave it its name, though it was probably made further south.",
+   "Carl Orff set some of its poems to music, opening and closing with 'O Fortuna'."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Carmina Burana (revision 1384744175)",
+    "url": "https://en.wikipedia.org/wiki/Carmina_Burana?oldid=1384744175"
+   },
+   {
+    "title": "bavarikon (Bayerische Staatsbibliothek): Carmina Burana",
+    "url": "https://www.bavarikon.de/object/bav:BSB-CMS-0000000000003987?lang=en"
+   },
+   {
+    "title": "Cambridge University Press, Revisiting the Codex Buranus: Introduction",
+    "url": "https://www.cambridge.org/core/books/revisiting-the-codex-buranus/introduction-the-codex-buranus-a-unique-challenge/B17A690D65B116A8A71D39CCFB40CADF"
+   }
+  ],
+  "names": {
+   "fr": "Carmina Burana",
+   "de": "Carmina Burana"
+  },
+  "check": {
+   "skip": "Wikidata P577 is the first printed edition (1847), not the manuscript"
+  },
+  "note": "Hand-added. Wikipedia: written in 1230; Cambridge and BSB: around 1230. Origin disputed: Neustift near Brixen or Seckau (Wikipedia, Cambridge 'South Tyrolian'); the BSB suggests Carinthia/Styria, perhaps Friesach. Neustift chosen."
+ },
+ {
+  "id": "sumer-is-icumen-in",
+  "qid": "Q1190737",
+  "name": "The round 'Sumer is icumen in' is written down",
+  "year": 1260,
+  "date": "1260",
+  "circa": true,
+  "slack": 8,
+  "kind": "music",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Reading Abbey",
+   "qid": "Q2482838",
+   "lat": 51.4563,
+   "lon": -0.9651
+  },
+  "people": [],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "facts": [
+   "Its composer is unknown, but may have been W. de Wycombe or a Reading monk, John of Fornsete.",
+   "Latin instructions tell each singer when to come in, while two lower voices repeat a short 'pes' underneath.",
+   "It is the oldest known musical composition in six-part polyphony.",
+   "Also called the Cuckoo Song, it was sung at the opening ceremony of the Munich Olympics."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sumer is icumen in (revision 1383754458)",
+    "url": "https://en.wikipedia.org/wiki/Sumer_is_icumen_in?oldid=1383754458"
+   },
+   {
+    "title": "Reading Museum: Harley 978 - 'Sumer is icumen in' and music at Reading Abbey",
+    "url": "https://www.readingmuseum.org.uk/node/16041"
+   },
+   {
+    "title": "DIAMM: GB-Lbl Harley 978",
+    "url": "https://www.diamm.ac.uk/sources/434"
+   }
+  ],
+  "names": {
+   "fr": "Sumer is icumen in",
+   "de": "Sumer is icumen in"
+  },
+  "check": {
+   "skip": "Wikidata has no date for the song"
+  },
+  "note": "Hand-added. Wikipedia: the manuscript was copied 1261-1264; DIAMM: third quarter of the 13th century; a study of Harley 978 gives 1245-65. Written c. 1260, slack 8."
+ },
+ {
+  "id": "summa-theologica-written",
+  "qid": "Q653871",
+  "name": "Thomas Aquinas writes the Summa Theologica",
+  "year": 1265,
+  "end": "1274",
+  "span": true,
+  "kind": "treatise",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Santa Sabina, Rome",
+   "qid": "Q592244",
+   "lat": 41.8844,
+   "lon": 12.4797
+  },
+  "people": [
+   "Q9438",
+   "Q3455489"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "group": "Q9438",
+  "facts": [
+   "Its author began it while teaching at the Dominican studium of Santa Sabina in Rome.",
+   "He circulated its first part in Italy before going back to teach at the University of Paris.",
+   "After a mystical experience at mass, he told his secretary Reginald that all he had written seemed like straw.",
+   "It breaks off in a section on penance; the rest was filled in from his commentary on Peter Lombard's Sentences."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Summa Theologica (revision 1385707702)",
+    "url": "https://en.wikipedia.org/wiki/Summa_Theologica?oldid=1385707702"
+   },
+   {
+    "title": "Wikipedia: Thomas Aquinas (revision 1387847784)",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas?oldid=1387847784"
+   },
+   {
+    "title": "Christian History Institute: Thomas Aquinas timeline",
+    "url": "https://christianhistoryinstitute.org/incontext/article/aquinas"
+   },
+   {
+    "title": "Stanford University: Thomas Aquinas",
+    "url": "https://bartholomew.stanford.edu/authors/thomasaquinastext.html"
+   }
+  ],
+  "names": {
+   "fr": "Somme théologique",
+   "de": "Summa theologica"
+  },
+  "check": {
+   "skip": "Wikidata P571 (1274) is the span's end, when Aquinas died with the work unfinished"
+  },
+  "note": "Hand-added. Begun after 1265 at Santa Sabina; he stopped writing after 6 December 1273 and died in March 1274 (Wikidata's P571 year). Span 1265-1274. Grouped with Aquinas's birth and death."
+ },
+ {
+  "id": "codex-regius-written",
+  "qid": "Q1106244",
+  "name": "The Codex Regius of the Poetic Edda is written",
+  "year": 1270,
+  "date": "1270",
+  "circa": true,
+  "slack": 10,
+  "kind": "culture",
+  "region": "Iceland",
+  "country": "Iceland",
+  "realm": "Kingdom of Norway",
+  "place": {
+   "name": "Árni Magnússon Institute, Reykjavík (where it is kept)",
+   "qid": "Q627418",
+   "lat": 64.1389,
+   "lon": -21.9514
+  },
+  "people": [],
+  "themes": [
+   "art",
+   "learning"
+  ],
+  "facts": [
+   "Several of its vellum leaves are now missing.",
+   "It is the only source for most of the Old Norse poems it contains.",
+   "A bishop of Skálholt, Brynjólfur Sveinsson, sent it as a gift to the King of Denmark - hence its name, the 'King's Book'.",
+   "When it was returned to Reykjavík it went by ship with a military escort, as flying it was thought too risky."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Codex Regius (revision 1371028019)",
+    "url": "https://en.wikipedia.org/wiki/Codex_Regius?oldid=1371028019"
+   },
+   {
+    "title": "Omnika: GKS 2365 4to, Codex Regius",
+    "url": "https://omnika.org/artifacts/gks-2365-4-codex-regius"
+   }
+  ],
+  "names": {
+   "fr": "Codex Regius",
+   "de": "Codex Regius"
+  },
+  "note": "Hand-added. Wikipedia: thought written in the 1270s; Omnika: around 1270; French Wikipedia c. 1275. Slack 10. Place of writing in Iceland unknown; place is where it is kept."
+ }
+]

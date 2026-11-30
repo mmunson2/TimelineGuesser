@@ -1,0 +1,1775 @@
+[
+ {
+  "id": "university-cambridge-founded",
+  "qid": "Q35794",
+  "cid": "Q35794-founding",
+  "name": "University of Cambridge founded",
+  "year": 1209,
+  "date": "1209",
+  "kind": "founding",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Cambridge",
+   "qid": "Q350",
+   "lat": 52.2054,
+   "lon": 0.1132
+  },
+  "people": [],
+  "themes": [
+   "learning"
+  ],
+  "facts": [
+   "Monks from nearby Ely had already given the town a scholarly reputation before the university began.",
+   "It grew out of a quarrel at Oxford: after a local woman died, the town hanged two scholars without consulting the church.",
+   "Oxford's town was then at odds with King John, and fleeing scholars scattered to Paris, Reading and this fenland town."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: University of Cambridge (revision 1386696063)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Cambridge?oldid=1386696063"
+   },
+   {
+    "title": "Britannica: University of Cambridge",
+    "url": "https://www.britannica.com/topic/University-of-Cambridge"
+   }
+  ],
+  "names": {
+   "fr": "Université de Cambridge",
+   "de": "University of Cambridge"
+  },
+  "note": "Britannica: the start of the university is generally taken as 1209. Roger of Wendover says three students were hanged; the article says two."
+ },
+ {
+  "id": "dominican-order-approved",
+  "qid": "Q131479",
+  "cid": "Q131479-founding",
+  "name": "Pope approves the Dominican Order",
+  "year": 1216,
+  "date": "1216-12-22",
+  "slack": 1,
+  "kind": "founding",
+  "region": "Papal States",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q44091",
+   "Q160182"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "Its first members were women: converts from heresy settled in a convent at Prouille, near Toulouse.",
+   "The order was meant to win back Cathars by preaching in the local languages, living as plainly as the heretics did.",
+   "Pope Honorius III gave the Castilian priest Dominic de Guzmán his approval in the bull Religiosam vitam."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Dominican Order (revision 1387136925)",
+    "url": "https://en.wikipedia.org/wiki/Dominican_Order?oldid=1387136925"
+   },
+   {
+    "title": "Britannica: Dominican order",
+    "url": "https://britannica.com/topic/Dominican-order"
+   }
+  ],
+  "names": {
+   "fr": "ordre des Prêcheurs",
+   "de": "Dominikaner"
+  },
+  "note": "Dominic gathered his community at Toulouse in 1215 (the worklist year); papal approval came on 22 December 1216 and was completed by a second bull in January 1217. Slack 1 covers 1215."
+ },
+ {
+  "id": "franciscan-rule-approved",
+  "qid": "Q165005",
+  "cid": "Q165005-founding",
+  "name": "Pope Innocent III approves Francis of Assisi's rule",
+  "year": 1209,
+  "date": "1209",
+  "kind": "founding",
+  "region": "Papal States",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q676555",
+   "Q128076"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "A sermon on the apostles going out without money, staff or bag moved him to give up everything.",
+   "His first brothers lived in a deserted leper colony and wandered the hills of Umbria singing and preaching.",
+   "Matthew Paris told a story that the pope first sent the shabby saint off to keep pigs."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Franciscans (revision 1386503274)",
+    "url": "https://en.wikipedia.org/wiki/Franciscans?oldid=1386503274"
+   },
+   {
+    "title": "Britannica: St. Francis of Assisi, The Franciscan rule",
+    "url": "https://www.britannica.com/biography/Saint-Francis-of-Assisi/The-Franciscan-rule"
+   }
+  ],
+  "names": {
+   "fr": "Ordre des Frères Mineurs",
+   "de": "Franziskanische Orden"
+  },
+  "note": "The approval was oral; sources give 16 or 23 April 1209, so only the year is used. The final rule was approved in 1223."
+ },
+ {
+  "id": "university-salamanca-founded",
+  "qid": "Q308963",
+  "cid": "Q308963-founding",
+  "name": "University of Salamanca founded",
+  "year": 1218,
+  "date": "1218",
+  "kind": "founding",
+  "region": "León",
+  "country": "Spain",
+  "realm": "Kingdom of León",
+  "place": {
+   "name": "Salamanca",
+   "qid": "Q15695",
+   "lat": 40.9614,
+   "lon": -5.6667
+  },
+  "people": [
+   "Q316115"
+  ],
+  "themes": [
+   "learning"
+  ],
+  "facts": [
+   "The city already had a cathedral school before it.",
+   "It is the oldest university in the Hispanic world still teaching.",
+   "King Alfonso IX of León set it up as the scholas Salamanticae; a later charter from Alfonso X first called it a university."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: University of Salamanca (revision 1388335291)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Salamanca?oldid=1388335291"
+   },
+   {
+    "title": "Universidad de Salamanca Alumni: Historia de la USAL",
+    "url": "https://alumni.usal.es/en/comunidad/historia-de-la-usal/"
+   }
+  ],
+  "names": {
+   "fr": "Université de Salamanque",
+   "de": "Universität Salamanca"
+  },
+  "note": "Britannica dates its real beginnings to the 1254 charter of Alfonso X; the university and most sources use 1218."
+ },
+ {
+  "id": "university-naples-founded",
+  "qid": "Q691851",
+  "cid": "Q691851-founding",
+  "name": "Frederick II founds the University of Naples",
+  "year": 1224,
+  "date": "1224-06-05",
+  "kind": "founding",
+  "region": "Kingdom of Sicily",
+  "country": "Italy",
+  "realm": "Kingdom of Sicily",
+  "place": {
+   "name": "Naples",
+   "qid": "Q2634",
+   "lat": 40.8472,
+   "lon": 14.2569
+  },
+  "people": [
+   "Q130221"
+  ],
+  "themes": [
+   "learning",
+   "monarchy"
+  ],
+  "facts": [
+   "It was meant to train officials, lawyers and judges for the king's government.",
+   "The founder wanted his subjects kept away from Bologna, a city hostile to him.",
+   "Thomas Aquinas was among its students; it was the first university set up by a ruler rather than the church."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: University of Naples Federico II (revision 1386518559)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Naples_Federico_II?oldid=1386518559"
+   },
+   {
+    "title": "University of Naples Federico II, DISES: History",
+    "url": "https://www.dises.unina.it/web/guest/unina-international/about-us/history"
+   }
+  ],
+  "names": {
+   "fr": "Université de Naples - Frédéric-II",
+   "de": "Universität Neapel Federico II"
+  },
+  "note": "The founding circular letter is dated 5 June 1224, probably at Syracuse."
+ },
+ {
+  "id": "beauvais-choir-collapse",
+  "qid": "Q513300",
+  "cid": "Q513300-building",
+  "name": "Vaults of Beauvais Cathedral collapse",
+  "year": 1284,
+  "date": "1284-11",
+  "kind": "disaster",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Beauvais",
+   "qid": "Q174257",
+   "lat": 49.4325,
+   "lon": 2.0814
+  },
+  "people": [],
+  "themes": [
+   "architecture",
+   "disaster"
+  ],
+  "facts": [
+   "Its builders meant to outdo Amiens and Notre-Dame de Paris, and raised the choir higher than any other Gothic vault.",
+   "Part of the vaulting of the newly finished choir fell, taking some flying buttresses with it.",
+   "It was rebuilt at the same height with extra columns; the planned nave was never built, and the cathedral is still unfinished."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Beauvais Cathedral (revision 1388191099)",
+    "url": "https://en.wikipedia.org/wiki/Beauvais_Cathedral?oldid=1388191099"
+   },
+   {
+    "title": "Cathédrale de Beauvais: History of Beauvais Cathedral",
+    "url": "https://cathedrale-beauvais.fr/en/history-of-beauvais-cathedral/"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale Saint-Pierre de Beauvais",
+   "de": "Kathedrale von Beauvais"
+  },
+  "check": {
+   "skip": "the item is the cathedral; its Wikidata date is the start of building in 1225"
+  },
+  "note": "One account puts the collapse on a Friday in November 1284."
+ },
+ {
+  "id": "first-council-lyon",
+  "qid": "Q831522",
+  "cid": "Q831522-council",
+  "name": "First Council of Lyon",
+  "year": 1245,
+  "date": "1245-06-28",
+  "kind": "council",
+  "region": "France",
+  "country": "France",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Lyon",
+   "qid": "Q456",
+   "lat": 45.7578,
+   "lon": 4.832
+  },
+  "people": [
+   "Q160609",
+   "Q130221"
+  ],
+  "themes": [
+   "church",
+   "monarchy"
+  ],
+  "facts": [
+   "It decreed that cardinals should wear a red hat.",
+   "A Ruthenian bishop brought the pope news of the Mongols, and his report circulated among those present.",
+   "Pope Innocent IV, who had fled Rome, used it to excommunicate and depose Emperor Frederick II and to call Louis IX's crusade."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: First Council of Lyon (revision 1382108933)",
+    "url": "https://en.wikipedia.org/wiki/First_Council_of_Lyon?oldid=1382108933"
+   },
+   {
+    "title": "Britannica: Councils of Lyon",
+    "url": "https://www.britannica.com/event/Council-of-Lyon-First-1245"
+   }
+  ],
+  "names": {
+   "fr": "premier concile de Lyon",
+   "de": "Erstes Konzil von Lyon"
+  },
+  "note": "Lyon was then outside the Kingdom of France, under its archbishop in the Kingdom of Arles."
+ },
+ {
+  "id": "second-council-lyon",
+  "qid": "Q10951",
+  "cid": "Q10951-council",
+  "name": "Second Council of Lyon",
+  "year": 1274,
+  "date": "1274-05-07",
+  "kind": "council",
+  "region": "France",
+  "country": "France",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Lyon",
+   "qid": "Q456",
+   "lat": 45.7578,
+   "lon": 4.832
+  },
+  "people": [
+   "Q161740",
+   "Q200033"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "Thomas Aquinas died on his way to it, and Bonaventure died while it was sitting.",
+   "It recognised Rudolf of Habsburg as King of the Romans, ending a long interregnum in the Empire.",
+   "Envoys of Michael VIII Palaiologos accepted the Filioque, and union of the Greek and Latin churches was proclaimed, briefly."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Second Council of Lyon (revision 1384383790)",
+    "url": "https://en.wikipedia.org/wiki/Second_Council_of_Lyon?oldid=1384383790"
+   },
+   {
+    "title": "Britannica: Council of Lyon (1274)",
+    "url": "https://www.britannica.com/event/Council-of-Lyon-Second-1274"
+   }
+  ],
+  "names": {
+   "fr": "deuxième concile de Lyon",
+   "de": "Zweites Konzil von Lyon"
+  }
+ },
+ {
+  "id": "auld-alliance",
+  "qid": "Q771662",
+  "cid": "Q771662-treaty",
+  "name": "Scotland and France make the Auld Alliance",
+  "year": 1295,
+  "date": "1295-10-23",
+  "kind": "treaty",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3508
+  },
+  "people": [
+   "Q230791",
+   "Q70972"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It was sought by the council governing Scotland after the death of the young Maid of Norway left the throne in dispute.",
+   "Each kingdom promised to invade England if the other were attacked; it was never formally revoked.",
+   "John Balliol and Philip IV signed it against Edward I, who invaded Scotland the very next year."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Auld Alliance (revision 1376992318)",
+    "url": "https://en.wikipedia.org/wiki/Auld_Alliance?oldid=1376992318"
+   },
+   {
+    "title": "The Breaking of Britain (University of Glasgow et al.): This week, 22-23 October 1295",
+    "url": "https://breakingofbritain.ac.uk/blogs/blog/this-week-22-23-october-1295/index.html"
+   }
+  ],
+  "names": {
+   "fr": "Auld Alliance",
+   "de": "Auld Alliance"
+  },
+  "note": "Signed at Paris on 23 October 1295; ratified by King John at Dunfermline in February 1296."
+ },
+ {
+  "id": "golden-bull-1222",
+  "qid": "Q775307",
+  "cid": "Q775307-other",
+  "name": "Andrew II issues the Golden Bull of Hungary",
+  "year": 1222,
+  "date": "1222",
+  "kind": "law",
+  "region": "Hungary",
+  "country": "Hungary",
+  "realm": "Kingdom of Hungary",
+  "place": {
+   "name": "Székesfehérvár",
+   "qid": "Q130212",
+   "lat": 47.1956,
+   "lon": 18.4089
+  },
+  "people": [
+   "Q271104"
+  ],
+  "themes": [
+   "law",
+   "monarchy"
+  ],
+  "facts": [
+   "Seven copies were made: for the pope, the Templars, the Hospitallers, the king, two cathedral chapters and the palatine.",
+   "It gave nobles the right to resist a king who broke the law, and freed them from war service abroad.",
+   "Often compared to Magna Carta, it was the first constitutional document of Hungary, issued at a diet in Fehérvár."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Golden Bull of 1222 (revision 1302013257)",
+    "url": "https://en.wikipedia.org/wiki/Golden_Bull_of_1222?oldid=1302013257"
+   },
+   {
+    "title": "Britannica: Golden Bull of 1222",
+    "url": "https://britannica.com/event/Golden-Bull-of-1222"
+   }
+  ],
+  "names": {
+   "fr": "Bulle d'or (Hongrie)",
+   "de": "Goldene Bulle"
+  },
+  "note": "Some give 24 April 1222; only the year is used."
+ },
+ {
+  "id": "treaty-of-perth",
+  "qid": "Q1456646",
+  "cid": "Q1456646-treaty",
+  "name": "Treaty of Perth",
+  "year": 1266,
+  "date": "1266-07-02",
+  "kind": "treaty",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Perth",
+   "qid": "Q203000",
+   "lat": 56.3958,
+   "lon": -3.4333
+  },
+  "people": [
+   "Q211109",
+   "Q334673"
+  ],
+  "themes": [
+   "monarchy",
+   "trade"
+  ],
+  "facts": [
+   "Scotland paid a lump sum and a yearly annuity, which was still being paid two centuries later until a royal marriage cancelled it.",
+   "Norway kept Orkney and Shetland, but gave up the islands its kings had held since Magnus Barefoot.",
+   "Magnus the Lawmender sued for peace after his father's expedition ended at Largs; Alexander III gained the Hebrides and the Isle of Man."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Perth (revision 1381613264)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Perth?oldid=1381613264"
+   },
+   {
+    "title": "Gazetteer for Scotland: Treaty of Perth",
+    "url": "https://www.scottish-places.info/events/eventfirst171.html"
+   }
+  ],
+  "names": {
+   "fr": "traité de Perth",
+   "de": "Frieden von Perth"
+  }
+ },
+ {
+  "id": "treaty-of-york",
+  "qid": "Q2230310",
+  "cid": "Q2230310-treaty",
+  "name": "Treaty of York fixes the Anglo-Scottish border",
+  "year": 1237,
+  "date": "1237-09-25",
+  "kind": "treaty",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "York",
+   "qid": "Q42462",
+   "lat": 53.95,
+   "lon": -1.0833
+  },
+  "people": [
+   "Q160311",
+   "Q237889"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "facts": [
+   "A papal legate, in England for a synod in London, attended; Matthew Paris sneered at both him and the Scottish king.",
+   "Scotland gave up its claims to Northumberland, Cumberland and Westmorland in return for estates in the north of England.",
+   "Henry III and Alexander II, his brother-in-law, fixed a frontier that is almost unchanged today."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of York (revision 1387178411)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_York?oldid=1387178411"
+   },
+   {
+    "title": "World History Encyclopedia: Alexander II of Scotland",
+    "url": "https://worldhistory.org/Alexander_II_of_Scotland"
+   }
+  ],
+  "names": {
+   "fr": "traité de York",
+   "de": "Vertrag von York"
+  }
+ },
+ {
+  "id": "treaty-of-le-goulet",
+  "qid": "Q449076",
+  "cid": "Q449076-treaty",
+  "name": "Treaty of Le Goulet",
+  "year": 1200,
+  "date": "1200-05",
+  "kind": "treaty",
+  "region": "Normandy",
+  "country": "France",
+  "realm": "Duchy of Normandy",
+  "place": {
+   "name": "Le Goulet, an island in the Seine near Vernon",
+   "qid": "Q212392",
+   "lat": 49.0934,
+   "lon": 1.4874
+  },
+  "people": [
+   "Q129308",
+   "Q34428"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "One side effect was to cut the Channel Islands off from mainland Normandy.",
+   "To seal it, Blanche of Castile was married to the French king's heir, the future Louis VIII.",
+   "King John gave up the Vexin and Évreux and accepted Philip II as overlord of his French lands; in return Philip dropped Arthur of Brittany."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Le Goulet (revision 1358107878)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Le_Goulet?oldid=1358107878"
+   },
+   {
+    "title": "Encyclopedia.com (A Dictionary of British History): Le Goulet, peace of",
+    "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/le-goulet-peace"
+   }
+  ],
+  "names": {
+   "fr": "traité du Goulet",
+   "de": "Vertrag von Le Goulet"
+  },
+  "note": "Probably sealed on 22 May 1200; only the month is used."
+ },
+ {
+  "id": "treaty-of-aberconwy",
+  "qid": "Q3405472",
+  "cid": "Q3405472-treaty",
+  "name": "Treaty of Aberconwy",
+  "year": 1277,
+  "date": "1277-11",
+  "kind": "treaty",
+  "region": "Wales",
+  "country": "United Kingdom",
+  "realm": "Principality of Wales",
+  "place": {
+   "name": "Aberconwy Abbey",
+   "qid": "Q252972",
+   "lat": 53.2807,
+   "lon": -3.8289
+  },
+  "people": [
+   "Q57798",
+   "Q369651"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "facts": [
+   "It was sealed at a Cistercian abbey on the Conwy, after an English army had invaded earlier that year.",
+   "The prince kept his title but only the west of Gwynedd; his brother Dafydd and the English crown took the east.",
+   "Llywelyn ap Gruffudd submitted to Edward I, all but ensuring Welsh self-rule would end with his death."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Aberconwy (revision 1237271266)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Aberconwy?oldid=1237271266"
+   },
+   {
+    "title": "Monastic Wales: Treaty of Aberconwy",
+    "url": "https://monasticwales.org/event/245"
+   }
+  ],
+  "names": {
+   "fr": "traité d'Aberconwy",
+   "de": "Vertrag von Aberconwy"
+  },
+  "note": "Agreed 9 November 1277 and ratified by Edward on 10 November."
+ },
+ {
+  "id": "treaty-of-alcanices",
+  "qid": "Q1365483",
+  "cid": "Q1365483-treaty",
+  "name": "Treaty of Alcañices",
+  "year": 1297,
+  "date": "1297-09-12",
+  "kind": "treaty",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Alcañices",
+   "qid": "Q1625868",
+   "lat": 41.6997,
+   "lon": -6.3486
+  },
+  "people": [
+   "Q212890",
+   "Q316859"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "facts": [
+   "One village it handed over, Olivenza, is still disputed; Spain has held it since the War of the Oranges.",
+   "It was followed by a marriage between the young Castilian king and the Portuguese king's daughter Constance, and forty years of peace.",
+   "Denis of Portugal and Fernando IV of Castile drew a frontier between their kingdoms that has barely changed since."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Alcañices (revision 1374630500)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Alca%C3%B1ices?oldid=1374630500"
+   },
+   {
+    "title": "Britannica: Treaty of Alcañices",
+    "url": "https://britannica.com/topic/Treaty-of-Alcanices"
+   }
+  ],
+  "names": {
+   "fr": "traité d'Alcañices",
+   "de": "Vertrag von Alcañices"
+  }
+ },
+ {
+  "id": "treaty-of-corbeil",
+  "qid": "Q175636",
+  "cid": "Q175636-treaty",
+  "name": "Treaty of Corbeil between France and Aragon",
+  "year": 1258,
+  "date": "1258-05-11",
+  "kind": "treaty",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Corbeil",
+   "qid": "Q208812",
+   "lat": 48.6139,
+   "lon": 2.4819
+  },
+  "people": [
+   "Q346",
+   "Q212052"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "The French king gave up claims dating back to Charlemagne over the old Spanish March.",
+   "The Aragonese king renounced Toulouse, Carcassonne, Béziers and a string of castles such as Quéribus and Peyrepertuse.",
+   "Louis IX and James I agreed it, slowly loosening Catalonia's ties with Languedoc."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Corbeil (1258) (revision 1336774687)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Corbeil_(1258)?oldid=1336774687"
+   },
+   {
+    "title": "Britannica: Treaty of Corbeil",
+    "url": "https://britannica.com/topic/Treaty-of-Corbeil"
+   }
+  ],
+  "names": {
+   "fr": "traité de Corbeil",
+   "de": "Vertrag von Corbeil"
+  },
+  "note": "Signed 11 May 1258 and ratified by James I on 16 July 1258; the worklist's 1259 is wrong.",
+  "check": {
+   "skip": "Wikidata gives 1259; the treaty is dated 11 May 1258 (Britannica and the article)"
+  }
+ },
+ {
+  "id": "ad-extirpanda",
+  "qid": "Q345664",
+  "cid": "Q345664-culture",
+  "name": "Pope allows the Inquisition to use torture",
+  "year": 1252,
+  "date": "1252-05-15",
+  "kind": "religion",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Kingdom of Italy",
+  "place": {
+   "name": "Lombardy",
+   "qid": "Q1210",
+   "lat": 45.585,
+   "lon": 9.93
+  },
+  "people": [
+   "Q160609",
+   "Q238744"
+  ],
+  "themes": [
+   "church",
+   "law"
+  ],
+  "facts": [
+   "It came weeks after Cathar sympathisers murdered the inquisitor of Lombardy, Peter of Verona.",
+   "Torture was allowed only short of death or loss of limb, as secular courts already did.",
+   "Pope Innocent IV's bull Ad extirpanda split heretics' confiscated property three ways and ordered their houses razed."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ad extirpanda (revision 1378353518)",
+    "url": "https://en.wikipedia.org/wiki/Ad_extirpanda?oldid=1378353518"
+   },
+   {
+    "title": "Sadowski, Torture in Light of the Bull Ad extirpanda (1252) of Pope Innocent IV, Miscellanea Historico-Iuridica (University of Białystok)",
+    "url": "https://miscellanea.uwb.edu.pl/article/view/767"
+   }
+  ],
+  "names": {
+   "fr": "Ad extirpanda",
+   "de": "Ad extirpanda"
+  },
+  "check": {
+   "prop": "P577"
+  },
+  "note": "Place is where the bull was addressed (Lombardy, Romagna and the March of Treviso); the article does not say where it was issued."
+ },
+ {
+  "id": "sword-brethren-founded",
+  "qid": "Q157605",
+  "cid": "Q157605-founding",
+  "name": "Founding of the Livonian Brothers of the Sword",
+  "year": 1202,
+  "date": "1202",
+  "kind": "founding",
+  "region": "Livonia",
+  "country": "Latvia",
+  "realm": "Bishopric of Riga",
+  "place": {
+   "name": "Riga",
+   "qid": "Q1773",
+   "lat": 56.9489,
+   "lon": 24.1064
+  },
+  "people": [
+   "Q60952"
+  ],
+  "themes": [
+   "church",
+   "war"
+  ],
+  "facts": [
+   "The order could keep a third of any land it conquered; the rest went to the bishop.",
+   "Its knights garrisoned castles along the Daugava, among peoples who had never been Christian.",
+   "Albert, the bishop of Riga, set up these crusading knights as a standing army for his new church."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Livonian Brothers of the Sword (revision 1376086412)",
+    "url": "https://en.wikipedia.org/wiki/Livonian_Brothers_of_the_Sword?oldid=1376086412"
+   },
+   {
+    "title": "Britannica: Order of the Brothers of the Sword",
+    "url": "https://www.britannica.com/topic/Order-of-the-Brothers-of-the-Sword"
+   }
+  ],
+  "names": {
+   "fr": "Chevaliers Porte-Glaive",
+   "de": "Schwertbrüderorden"
+  },
+  "note": "Possibly founded by the Cistercian Theoderich of Treyden instead; Innocent III sanctioned it in 1204."
+ },
+ {
+  "id": "toledo-cathedral-begun",
+  "qid": "Q1123180",
+  "cid": "Q1123180-building",
+  "name": "Toledo Cathedral begun",
+  "year": 1226,
+  "date": "1226",
+  "slack": 1,
+  "kind": "building",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Toledo",
+   "qid": "Q5836",
+   "lat": 39.8571,
+   "lon": -4.0239
+  },
+  "people": [
+   "Q243122",
+   "Q562428"
+  ],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "facts": [
+   "Its five naves follow the prayer hall of the great mosque it replaced, and its cloister sits on the mosque's courtyard.",
+   "It was modelled on Bourges Cathedral and built of white limestone from nearby quarries.",
+   "The foundation stone was laid under King Ferdinand III, with Archbishop Rodrigo Jiménez de Rada as its champion."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Toledo Cathedral (revision 1388150298)",
+    "url": "https://en.wikipedia.org/wiki/Toledo_Cathedral?oldid=1388150298"
+   },
+   {
+    "title": "Catedral Primada de Toledo: History",
+    "url": "https://www.catedralprimada.es/en/?p=3135"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale Sainte-Marie de Tolède",
+   "de": "Kathedrale von Toledo"
+  },
+  "note": "A papal bull of 1222 authorised it; work began in 1224 or 1225 and the foundation stone was laid in 1226 (some say 1227). The cathedral marked its eighth centenary in 2026."
+ },
+ {
+  "id": "barcelona-cathedral-begun",
+  "qid": "Q17155",
+  "cid": "Q17155-building",
+  "name": "Barcelona Cathedral begun",
+  "year": 1298,
+  "date": "1298-05-01",
+  "kind": "building",
+  "region": "Catalonia",
+  "country": "Spain",
+  "realm": "Crown of Aragon",
+  "place": {
+   "name": "Barcelona",
+   "qid": "Q1492",
+   "lat": 41.3839,
+   "lon": 2.1764
+  },
+  "people": [
+   "Q312735"
+  ],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "facts": [
+   "Thirteen white geese live in its cloister, one for each year of the martyr Saint Eulalia's life.",
+   "It rose on the foundations of earlier churches, built from the east end westwards over about a century and a half.",
+   "Work began under King James II of Aragon and Bishop Bernat Pelegrí; its neo-Gothic façade is far later."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Barcelona Cathedral (revision 1375755153)",
+    "url": "https://en.wikipedia.org/wiki/Barcelona_Cathedral?oldid=1375755153"
+   },
+   {
+    "title": "Catedral de Barcelona: History",
+    "url": "https://catedralbcn.org/en/?p=2455"
+   }
+  ],
+  "names": {
+   "fr": "cathédrale Sainte-Eulalie de Barcelone",
+   "de": "Kathedrale von Barcelona"
+  }
+ },
+ {
+  "id": "canticle-of-the-sun",
+  "qid": "Q686091",
+  "cid": "Q686091-culture",
+  "name": "Francis of Assisi composes the Canticle of the Sun",
+  "year": 1224,
+  "date": "1224",
+  "circa": true,
+  "slack": 2,
+  "kind": "culture",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "San Damiano, Assisi",
+   "qid": "Q395220",
+   "lat": 43.0619,
+   "lon": 12.6178
+  },
+  "people": [
+   "Q676555"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "facts": [
+   "It praises God for Brother Fire and Sister Water; the verse on Sister Death was added just before its author died.",
+   "It was made while the nearly blind author recovered in a cottage built for him by Clare and her sisters.",
+   "Written in Umbrian dialect, it is thought to be the first literary work in Italian by a known author."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Canticle of the Sun (revision 1387213048)",
+    "url": "https://en.wikipedia.org/wiki/Canticle_of_the_Sun?oldid=1387213048"
+   },
+   {
+    "title": "Christian History Institute: Francis of Assisi",
+    "url": "https://christianhistoryinstitute.org/incontext/article/francis"
+   }
+  ],
+  "names": {
+   "fr": "Cantique des créatures",
+   "de": "Sonnengesang"
+  },
+  "note": "Most of it was composed in late 1224 (winter 1224-25 in some sources); the last stanzas date from 1225-26, hence slack 2."
+ },
+ {
+  "id": "university-siena-founded",
+  "qid": "Q1245999",
+  "cid": "Q1245999-founding",
+  "name": "University of Siena founded",
+  "year": 1240,
+  "date": "1240-12-26",
+  "kind": "founding",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Siena",
+  "place": {
+   "name": "Siena",
+   "qid": "Q2751",
+   "lat": 43.3192,
+   "lon": 11.3325
+  },
+  "people": [],
+  "themes": [
+   "learning"
+  ],
+  "facts": [
+   "A pope later exempted its teachers and students from the city's taxes and forced labour.",
+   "Its Latin teachers were even excused from serving as night watchmen.",
+   "The podestà taxed citizens who let rooms to students, to pay the teachers of the new Studium Senese."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: University of Siena (revision 1379389021)",
+    "url": "https://en.wikipedia.org/wiki/University_of_Siena?oldid=1379389021"
+   },
+   {
+    "title": "Britannica: University of Siena",
+    "url": "https://www.britannica.com/topic/University-of-Siena"
+   }
+  ],
+  "names": {
+   "fr": "Université de Sienne",
+   "de": "Universität Siena"
+  }
+ },
+ {
+  "id": "magna-carta",
+  "qid": "Q12519",
+  "name": "King John seals Magna Carta",
+  "year": 1215,
+  "date": "1215-06-15",
+  "kind": "law",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Runnymede, near Windsor",
+   "qid": "Q1483542",
+   "lat": 51.4441,
+   "lon": -0.5652
+  },
+  "people": [
+   "Q129308",
+   "Q465329"
+  ],
+  "themes": [
+   "law",
+   "monarchy"
+  ],
+  "facts": [
+   "It was first drafted by the Archbishop of Canterbury, Stephen Langton, to make peace with rebel barons.",
+   "It promised a council of twenty-five barons to enforce it, but the pope annulled it within months and civil war followed.",
+   "Four originals survive: two in the British Library and one each at Lincoln and Salisbury."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Magna Carta (revision 1387642245)",
+    "url": "https://en.wikipedia.org/wiki/Magna_Carta?oldid=1387642245"
+   },
+   {
+    "title": "The National Archives: Magna Carta, 1215",
+    "url": "https://www.nationalarchives.gov.uk/education/resources/magna-carta/british-library-magna-carta-1215-runnymede/"
+   }
+  ],
+  "names": {
+   "fr": "Magna Carta",
+   "de": "Magna Carta"
+  }
+ },
+ {
+  "id": "provisions-of-oxford",
+  "qid": "Q1630360",
+  "name": "Provisions of Oxford",
+  "year": 1258,
+  "date": "1258-06",
+  "kind": "law",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Oxford",
+   "qid": "Q34217",
+   "lat": 51.752,
+   "lon": -1.2577
+  },
+  "people": [
+   "Q160311",
+   "Q310092"
+  ],
+  "themes": [
+   "law",
+   "monarchy"
+  ],
+  "facts": [
+   "Barons resented the king's foreign favourites, his Lusignan half-brothers and the queen's Savoyard kin, and his scheme to win Sicily for his son.",
+   "Copies were sent to every county in Latin, French and, unusually, English.",
+   "Henry III had to accept a council of fifteen and parliaments three times a year; Simon de Montfort was among the reformers."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Provisions of Oxford (revision 1387258812)",
+    "url": "https://en.wikipedia.org/wiki/Provisions_of_Oxford?oldid=1387258812"
+   },
+   {
+    "title": "Britannica: Provisions of Oxford",
+    "url": "https://britannica.com/event/Provisions-of-Oxford"
+   }
+  ],
+  "names": {
+   "fr": "Provisions d'Oxford",
+   "de": "Provisions of Oxford"
+  },
+  "check": {
+   "skip": "Wikidata item has no date"
+  }
+ },
+ {
+  "id": "montforts-parliament",
+  "qid": "Q4068786",
+  "name": "Simon de Montfort's Parliament",
+  "year": 1265,
+  "date": "1265-01-20",
+  "kind": "law",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Palace of Westminster",
+   "qid": "Q62408",
+   "lat": 51.4995,
+   "lon": -0.1248
+  },
+  "people": [
+   "Q310092",
+   "Q160311"
+  ],
+  "themes": [
+   "law",
+   "monarchy"
+  ],
+  "facts": [
+   "Few nobles backed its convener, so far more churchmen than barons were summoned.",
+   "It was called at a month's notice by a rebel earl ruling in the name of a captive king.",
+   "For the first time, two burgesses from towns such as York and Lincoln sat beside the knights of the shires."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Simon de Montfort's Parliament (revision 1377087990)",
+    "url": "https://en.wikipedia.org/wiki/Simon_de_Montfort%27s_Parliament?oldid=1377087990"
+   },
+   {
+    "title": "The National Archives: Montfort's Parliament, 1265",
+    "url": "https://www.nationalarchives.gov.uk/education/resources/magna-carta/montforts-parliament/"
+   }
+  ],
+  "names": {
+   "de": "De Montfort’s-Parliament"
+  },
+  "note": "Ran from 20 January to mid-March 1265.",
+  "check": {
+   "prop": "P580"
+  }
+ },
+ {
+  "id": "model-parliament",
+  "qid": "Q1026910",
+  "name": "Edward I summons the Model Parliament",
+  "year": 1295,
+  "date": "1295-11-13",
+  "kind": "law",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Palace of Westminster",
+   "qid": "Q62408",
+   "lat": 51.4995,
+   "lon": -0.1248
+  },
+  "people": [
+   "Q57798"
+  ],
+  "themes": [
+   "law",
+   "monarchy"
+  ],
+  "facts": [
+   "Its name was coined by the Victorian historian William Stubbs.",
+   "The king's writ declared that what touches all should be approved by all; he wanted money for wars with France and Scotland.",
+   "Each county sent two knights and each borough two burgesses, a pattern later parliaments followed."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Model Parliament (revision 1376232286)",
+    "url": "https://en.wikipedia.org/wiki/Model_Parliament?oldid=1376232286"
+   },
+   {
+    "title": "Britannica: Model Parliament",
+    "url": "https://britannica.com/topic/Model-Parliament"
+   }
+  ],
+  "names": {
+   "fr": "Parlement modèle"
+  }
+ },
+ {
+  "id": "sainte-chapelle-consecrated",
+  "qid": "Q193193",
+  "name": "Sainte-Chapelle consecrated",
+  "year": 1248,
+  "date": "1248-04-26",
+  "kind": "building",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Île de la Cité, Paris",
+   "qid": "Q190063",
+   "lat": 48.8554,
+   "lon": 2.345
+  },
+  "people": [
+   "Q346"
+  ],
+  "themes": [
+   "architecture",
+   "church",
+   "monarchy"
+  ],
+  "facts": [
+   "The whole chapel cost less than a third of what was paid for the relics it was built to hold.",
+   "Its royal builder had carried the relics barefoot through Paris, dressed as a penitent.",
+   "Louis IX built it beside his palace for the Crown of Thorns, bought from the Latin emperor Baldwin II; soon after, he left on crusade."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sainte-Chapelle (revision 1381885343)",
+    "url": "https://en.wikipedia.org/wiki/Sainte-Chapelle?oldid=1381885343"
+   },
+   {
+    "title": "World History Encyclopedia: Louis IX and Capetian Politics at Paris' Sainte-Chapelle",
+    "url": "https://www.worldhistory.org/article/2069/louis-ix-and-capetian-politics-at-paris-sainte-cha"
+   }
+  ],
+  "check": {
+   "skip": "the item is the building; its Wikidata dates are the construction span"
+  },
+  "note": "Built between about 1238/1243 and 1248; consecrated on 26 April 1248.",
+  "names": {
+   "fr": "Sainte-Chapelle",
+   "de": "Sainte-Chapelle"
+  }
+ },
+ {
+  "id": "statute-of-rhuddlan",
+  "qid": "Q1190809",
+  "name": "Statute of Rhuddlan",
+  "year": 1284,
+  "date": "1284-03-03",
+  "kind": "law",
+  "region": "Wales",
+  "country": "United Kingdom",
+  "realm": "Principality of Wales",
+  "place": {
+   "name": "Rhuddlan Castle",
+   "qid": "Q1585938",
+   "lat": 53.2889,
+   "lon": -3.4636
+  },
+  "people": [
+   "Q57798"
+  ],
+  "themes": [
+   "law",
+   "monarchy"
+  ],
+  "facts": [
+   "It was not an act of Parliament but a royal ordinance, named after the castle where it was proclaimed.",
+   "It brought in English common law and English-style shires, while letting some Welsh legal customs continue.",
+   "Edward I issued it after his conquest and the killing of Llywelyn ap Gruffudd; it governed the principality until Henry VIII's reign."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Statute of Rhuddlan (revision 1379396595)",
+    "url": "https://en.wikipedia.org/wiki/Statute_of_Rhuddlan?oldid=1379396595"
+   },
+   {
+    "title": "Encyclopedia.com (A Dictionary of British History): Rhuddlan, statute of",
+    "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/rhuddlan-statute"
+   }
+  ],
+  "note": "Made on 3 March 1284; some sources say promulgated at Rhuddlan on 19 March.",
+  "names": {
+   "fr": "statut de Rhuddlan",
+   "de": "Statut von Rhuddlan"
+  }
+ },
+ {
+  "id": "caernarfon-castle-begun",
+  "qid": "Q275128",
+  "name": "Edward I begins Caernarfon Castle",
+  "year": 1283,
+  "date": "1283",
+  "kind": "building",
+  "region": "Wales",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Caernarfon",
+   "qid": "Q275128",
+   "lat": 53.1394,
+   "lon": -4.2768
+  },
+  "people": [
+   "Q57798",
+   "Q59604"
+  ],
+  "themes": [
+   "architecture",
+   "monarchy",
+   "war"
+  ],
+  "facts": [
+   "A Norman motte already stood on the site, near the Roman fort of Segontium.",
+   "Its banded walls were meant to recall the walls of Constantinople.",
+   "Edward I and Queen Eleanor lodged in timber rooms while it rose; their son, the first English Prince of Wales, was said to be born there."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Caernarfon Castle (revision 1372633126)",
+    "url": "https://en.wikipedia.org/wiki/Caernarfon_Castle?oldid=1372633126"
+   },
+   {
+    "title": "World History Encyclopedia: Caernarfon Castle",
+    "url": "https://www.worldhistory.org/Caernarfon_Castle/"
+   }
+  ],
+  "note": "The first recorded work, a ditch between castle and town, dates from 24 June 1283; building stopped about 1330 with the castle unfinished.",
+  "names": {
+   "fr": "château de Caernarfon",
+   "de": "Caernarfon Castle"
+  }
+ },
+ {
+  "id": "sorbonne-founded",
+  "qid": "Q787286",
+  "name": "Robert de Sorbon founds the Sorbonne",
+  "year": 1257,
+  "date": "1257",
+  "slack": 1,
+  "kind": "founding",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Latin Quarter, Paris",
+   "qid": "Q321621",
+   "lat": 48.8487,
+   "lon": 2.3431
+  },
+  "people": [
+   "Q508679",
+   "Q346"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "facts": [
+   "Its founder was a peasant's son from the Ardennes who became the king's confessor.",
+   "It began with about twenty poor students of theology lodged in houses on what was then Rue Coupe-Gueule.",
+   "Louis IX confirmed it; friars had their own colleges, but this one housed students with no order to support them."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: College of Sorbonne (revision 1359379923)",
+    "url": "https://en.wikipedia.org/wiki/College_of_Sorbonne?oldid=1359379923"
+   },
+   {
+    "title": "Britannica: Robert de Sorbon",
+    "url": "https://britannica.com/biography/Robert-de-Sorbon"
+   }
+  ],
+  "note": "The article says founded 1253, confirmed by Louis IX in 1257; Britannica and the Sorbonne give 1257, so 1257 is used.",
+  "names": {
+   "fr": "collège de Sorbonne"
+  }
+ },
+ {
+  "id": "charter-of-the-forest",
+  "qid": "Q5086779",
+  "name": "Charter of the Forest",
+  "year": 1217,
+  "date": "1217-11-06",
+  "kind": "law",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Old St Paul's Cathedral, London",
+   "qid": "Q2576524",
+   "lat": 51.5138,
+   "lon": -0.0984
+  },
+  "people": [
+   "Q160311",
+   "Q348911"
+  ],
+  "themes": [
+   "law",
+   "society"
+  ],
+  "facts": [
+   "Royal forest then covered about a third of southern England, and it was not all trees: heath, grassland and wetland too.",
+   "It abolished death and mutilation as punishments for taking the king's deer.",
+   "Sealed for the boy king Henry III by his regent William Marshal, it restored commoners' rights to graze pigs and gather firewood."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charter of the Forest (revision 1382746327)",
+    "url": "https://en.wikipedia.org/wiki/Charter_of_the_Forest?oldid=1382746327"
+   },
+   {
+    "title": "St John's College, Oxford: The Charter of the Forest of King Henry III",
+    "url": "https://info.sjc.ox.ac.uk/forests/Carta.htm"
+   }
+  ],
+  "note": "The Magna Carta Project argues it was given on 14 or 15 November 1217; copies say 6 November.",
+  "names": {
+   "fr": "Charte des forêts"
+  }
+ },
+ {
+  "id": "stone-of-scone-taken",
+  "qid": "Q756442",
+  "name": "Edward I takes the Stone of Scone to England",
+  "year": 1296,
+  "date": "1296",
+  "kind": "other",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Scone Abbey, near Perth",
+   "qid": "Q1627594",
+   "lat": 56.4204,
+   "lon": -3.4033
+  },
+  "people": [
+   "Q57798"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "facts": [
+   "Geologists say it is sandstone quarried near Scone, despite legends of a far older origin.",
+   "It is a red block with an iron ring at each end, which Scottish kings were crowned upon.",
+   "Edward I's army carried it off during his invasion of Scotland; English and British monarchs were crowned over it for centuries after."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Stone of Scone (revision 1386837489)",
+    "url": "https://en.wikipedia.org/wiki/Stone_of_Scone?oldid=1386837489"
+   },
+   {
+    "title": "Historic Environment Scotland: 20 facts revealed about the Stone of Destiny",
+    "url": "https://historicenvironment.scot/about-us/news/20-facts-revealed-about-the-stone-of-destiny"
+   }
+  ],
+  "check": {
+   "skip": "the item is the stone; Wikidata has no date for its removal"
+  },
+  "note": "One source dates the removal to 8 August 1296, after Dunbar.",
+  "names": {
+   "fr": "Pierre du destin",
+   "de": "Stein von Scone"
+  }
+ },
+ {
+  "id": "treaty-of-lambeth-1217",
+  "qid": "Q1172884",
+  "name": "Treaty of Lambeth: Louis of France gives up the English crown",
+  "year": 1217,
+  "date": "1217-09",
+  "kind": "treaty",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Lambeth Palace, London",
+   "qid": "Q1130266",
+   "lat": 51.4952,
+   "lon": -0.1197
+  },
+  "people": [
+   "Q165284",
+   "Q348911",
+   "Q160311"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "facts": [
+   "No copy of it survives; talks moved between Staines, an island in the Thames near Kingston, and the archbishop's London house.",
+   "It pardoned the English rebels and handed the Channel Islands back to the English king.",
+   "The French prince renounced his claim to England for a payment, after defeats at Lincoln and Sandwich; William Marshal negotiated for the boy king Henry III."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Lambeth (revision 1384900457)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Lambeth?oldid=1384900457"
+   },
+   {
+    "title": "Encyclopedia.com (A Dictionary of British History): Lambeth, treaty of",
+    "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/lambeth-treaty"
+   }
+  ],
+  "note": "Sources give 11, 12 or 20 September 1217; Louis left England on 28 September.",
+  "check": {
+   "skip": "Wikidata item has no date"
+  },
+  "names": {
+   "fr": "traité de Lambeth",
+   "de": "Frieden von Lambeth"
+  }
+ },
+ {
+  "id": "dictum-of-kenilworth",
+  "qid": "Q5254422",
+  "name": "Dictum of Kenilworth",
+  "year": 1266,
+  "date": "1266-10-31",
+  "kind": "law",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Kenilworth Castle",
+   "qid": "Q1738764",
+   "lat": 52.3474,
+   "lon": -1.5904
+  },
+  "people": [
+   "Q160311"
+  ],
+  "themes": [
+   "law",
+   "monarchy"
+  ],
+  "facts": [
+   "It was drafted while the king's army was still besieging rebels in a castle that would not fall.",
+   "A papal legate pushed the king towards mercy, and a committee of bishops, earls and barons wrote the terms.",
+   "Montfort's defeated supporters could buy back their confiscated lands, at a price set by how deep they had been in the rebellion."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Dictum of Kenilworth (revision 1344472487)",
+    "url": "https://en.wikipedia.org/wiki/Dictum_of_Kenilworth?oldid=1344472487"
+   },
+   {
+    "title": "English Heritage: The Siege of Kenilworth Castle",
+    "url": "https://www.english-heritage.org.uk/visit/places/kenilworth-castle/history-and-stories/siege-kenilworth-castle/"
+   }
+  ],
+  "note": "It also annulled the Provisions of Oxford and was later folded into the Statute of Marlborough.",
+  "check": {
+   "skip": "Wikidata item has no date"
+  },
+  "names": {
+   "de": "Dictum of Kenilworth"
+  }
+ },
+ {
+  "id": "westminster-abbey-rebuilding-begun",
+  "qid": "Q5933",
+  "name": "Henry III begins rebuilding Westminster Abbey",
+  "year": 1245,
+  "date": "1245-07-06",
+  "kind": "building",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Westminster Abbey, London",
+   "qid": "Q5933",
+   "lat": 51.4994,
+   "lon": -0.1273
+  },
+  "people": [
+   "Q160311"
+  ],
+  "themes": [
+   "architecture",
+   "church",
+   "monarchy"
+  ],
+  "facts": [
+   "A Jewish widow, Licoricia of Winchester, was forced to make the largest single contribution to its golden shrine.",
+   "The king wanted to rival Reims and the Sainte-Chapelle, and to be buried there himself.",
+   "Henry III tore down the east end of Edward the Confessor's Romanesque church to build a Gothic shrine for that saint."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Westminster Abbey (revision 1386751812)",
+    "url": "https://en.wikipedia.org/wiki/Westminster_Abbey?oldid=1386751812"
+   },
+   {
+    "title": "The National Archives blog: Henry III and the rebuilding of Westminster Abbey",
+    "url": "https://blog.nationalarchives.gov.uk/henry-iii-rebuilding-westminster-abbey/"
+   }
+  ],
+  "check": {
+   "skip": "the item is the abbey; its Wikidata date is the first foundation"
+  },
+  "note": "Work began on 6 July 1245; the new church was consecrated in October 1269. A Traditio article argues the plan grew from about 1220.",
+  "names": {
+   "fr": "abbaye de Westminster",
+   "de": "Westminsterabtei"
+  }
+ },
+ {
+  "id": "louis-ix-canonised",
+  "qid": "Q346",
+  "name": "Louis IX declared a saint",
+  "year": 1297,
+  "date": "1297-08-11",
+  "kind": "religion",
+  "region": "Papal States",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Orvieto",
+   "qid": "Q541",
+   "lat": 42.7185,
+   "lon": 12.1107
+  },
+  "people": [
+   "Q346",
+   "Q134646",
+   "Q328747"
+  ],
+  "themes": [
+   "church",
+   "monarchy"
+  ],
+  "facts": [
+   "His friend and biographer Jean de Joinville gave evidence to the papal inquiry into his life.",
+   "He had died of dysentery on crusade in North Africa, decades before.",
+   "Pope Boniface VIII made him the only king of France ever declared a saint, pleasing the king's grandson Philip IV."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Louis IX of France (revision 1387105769)",
+    "url": "https://en.wikipedia.org/wiki/Louis_IX_of_France?oldid=1387105769"
+   },
+   {
+    "title": "Hérodote.net: 11 août 1297, canonisation de Saint Louis",
+    "url": "https://www.herodote.net/11_aout_1297-evenement-12970811.php"
+   }
+  ],
+  "group": "Q346",
+  "check": {
+   "skip": "the item is the person; Wikidata has no canonisation date"
+  },
+  "note": "Boniface announced his intention on 4 August and proclaimed it on 11 August 1297; one source gives 11 July. Orvieto, where the pope was, comes from Key to Umbria, not the article."
+ },
+ {
+  "id": "statute-of-westminster-1275",
+  "qid": "Q15206109",
+  "name": "First Statute of Westminster",
+  "year": 1275,
+  "date": "1275",
+  "kind": "law",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Palace of Westminster",
+   "qid": "Q62408",
+   "lat": 51.4995,
+   "lon": -0.1248
+  },
+  "people": [
+   "Q57798"
+  ],
+  "themes": [
+   "law"
+  ],
+  "facts": [
+   "One chapter ordered that felons who refused to plead be put in prison forte et dure.",
+   "Its clause requiring free elections is still law in the United Kingdom and in the Australian state of Victoria.",
+   "Edward I's first general parliament passed it; the historian Stubbs called it almost a code by itself."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Statute of Westminster 1275 (revision 1383309977)",
+    "url": "https://en.wikipedia.org/wiki/Statute_of_Westminster_1275?oldid=1383309977"
+   },
+   {
+    "title": "legislation.gov.uk: Statute of Westminster, The First (1275)",
+    "url": "https://www.legislation.gov.uk/aep/Edw1/3/5/contents"
+   }
+  ],
+  "names": {
+   "de": "Statut von Westminster (1275)"
+  }
+ },
+ {
+  "id": "treaty-of-birgham",
+  "qid": "Q1773139",
+  "cid": "Q1773139-treaty",
+  "name": "Treaty of Birgham",
+  "year": 1290,
+  "date": "1290-07-18",
+  "kind": "treaty",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Birgham, Berwickshire",
+   "qid": "Q4916256",
+   "lat": 55.645,
+   "lon": -2.334
+  },
+  "people": [
+   "Q229159",
+   "Q5236",
+   "Q57798"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "facts": [
+   "English negotiators slipped in enough reservations to make its independence clauses close to useless.",
+   "It promised that Scotland's church and parliament would stay separate from England's even after a royal marriage.",
+   "The Guardians agreed to marry the child queen Margaret, the Maid of Norway, to Edward I's son; she died on her way to Scotland."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Birgham (revision 1371078872)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Birgham?oldid=1371078872"
+   },
+   {
+    "title": "The Breaking of Britain: This week, 28 August 1290",
+    "url": "https://breakingofbritain.ac.uk/blogs/blog/this-week-28-august-1290/index.html"
+   }
+  ],
+  "names": {
+   "fr": "traité de Birgham",
+   "de": "Vertrag von Northampton"
+  },
+  "note": "The second of two treaties (the first at Salisbury in November 1289); drawn up at Birgham on 18 July and ratified at Northampton on 28 August 1290. A manuscript dated 14 March 1290 at Birgham also exists.",
+  "check": {
+   "skip": "the item covers both treaties; Wikidata's 1289 is the Salisbury treaty, this event is the Birgham treaty of July 1290"
+  }
+ },
+ {
+  "id": "becket-translation",
+  "qid": "Q192236",
+  "name": "Thomas Becket's relics moved to a new shrine at Canterbury",
+  "year": 1220,
+  "date": "1220-07-07",
+  "kind": "religion",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Canterbury Cathedral",
+   "qid": "Q29265",
+   "lat": 51.2798,
+   "lon": 1.0828
+  },
+  "people": [
+   "Q192236",
+   "Q465329",
+   "Q160311"
+  ],
+  "themes": [
+   "church"
+  ],
+  "facts": [
+   "Until then pilgrims had kissed the tomb in the crypt through two holes in its stone cover.",
+   "The saint's bones were placed in a jewelled golden casket on a pink marble base in the new Trinity Chapel.",
+   "Archbishop Stephen Langton staged it before the young Henry III and the papal legate, and a new July feast day followed."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Thomas Becket (revision 1387778462)",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Becket?oldid=1387778462"
+   },
+   {
+    "title": "British Library Medieval Manuscripts blog: The translation of Thomas Becket",
+    "url": "https://britishlibrary.typepad.co.uk/digitisedmanuscripts/2016/07/the-translation-of-thomas-becket.html"
+   }
+  ],
+  "check": {
+   "skip": "the item is the person; Wikidata has no date for the translation"
+  },
+  "note": "Henry VIII had the shrine destroyed in 1538."
+ }
+]

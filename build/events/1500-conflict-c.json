@@ -1,0 +1,111 @@
+[
+  {
+    "id": "siege-koszeg",
+    "qid": "Q673641",
+    "cid": "Q673641-siege",
+    "name": "Siege of Kőszeg",
+    "year": 1532,
+    "date": "1532-08-05",
+    "kind": "siege",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Kingdom of Hungary",
+    "end": "1532-08-30",
+    "place": {"name": "Kőszeg", "qid": "Q613813", "lat": 47.3888, "lon": 16.5407},
+    "people": ["Q8474", "Q606632", "Q511943"],
+    "themes": ["war"],
+    "facts": [
+      "A Croatian captain held a small border town near the Austrian frontier with a few soldiers, some hundreds of villagers and no cannon.",
+      "Ottoman mines blew holes in the walls, but countermines and stubborn defence beat back assault after assault.",
+      "Delayed for weeks and caught by the late-summer rains, Suleiman turned for home instead of marching on Vienna."
+    ],
+    "sources": [
+      {"title": "Wikipedia: Siege of Kőszeg (revision 1375078191)", "url": "https://en.wikipedia.org/wiki/Siege_of_K%C5%91szeg?oldid=1375078191"},
+      {"title": "EBSCO (Military History): Blunting the Sultan's Spear", "url": "https://www.ebsco.com/articles/military-history-and-science/4d593204-0c76-52b2-bfb0-ee4aa8e7eca9/blunting-the-sultan-s-spear/"}
+    ],
+    "names": {"fr": "siège de Kőszeg", "de": "Belagerung von Kőszeg"},
+    "note": "Worklist label is 'Siege of Güns'. Wikidata gives 5-30 August 1532. How it ended (refusal or nominal surrender) is disputed."
+  },
+  {
+    "id": "second-war-kappel",
+    "qid": "Q233594",
+    "cid": "Q233594-war",
+    "name": "Second War of Kappel",
+    "year": 1531,
+    "date": "1531-10-09",
+    "kind": "war",
+    "region": "Switzerland",
+    "country": "Switzerland",
+    "realm": "Old Swiss Confederacy",
+    "end": "1531-11-20",
+    "place": {"name": "Kappel am Albis", "qid": "Q64589", "lat": 47.2286, "lon": 8.5272},
+    "people": ["Q123034"],
+    "themes": ["war", "church"],
+    "facts": [
+      "Zurich mobilised too late, and its men reached the field in scattered, exhausted groups to face a far larger Catholic army.",
+      "A Protestant force sent to outflank the Catholics was attacked at night on Gubel Hill and fled.",
+      "The peace let each canton keep its own faith, leaving the Confederacy with two religions."
+    ],
+    "sources": [
+      {"title": "Wikipedia: Second War of Kappel (revision 1375450979)", "url": "https://en.wikipedia.org/wiki/Second_War_of_Kappel?oldid=1375450979"},
+      {"title": "World History Encyclopedia: Kappel Wars", "url": "https://www.worldhistory.org/Kappel_Wars/"},
+      {"title": "Historisches Lexikon der Schweiz: Reformation", "url": "https://hls-dhs-dss.ch/de/articles/013328/2013-01-29/"}
+    ],
+    "names": {"fr": "deuxième guerre de Kappel", "de": "Zweiter Kappelerkrieg"},
+    "note": "War declared 9 October, battle of Kappel 11 October (Wikidata's date), peace 20 November 1531. Zwingli's death at the battle is a separate event (Q123034-death); facts here avoid it."
+  },
+  {
+    "id": "polish-swedish-war-1600",
+    "qid": "Q598774",
+    "cid": "Q598774-war",
+    "name": "Polish–Swedish War over Estonia and Livonia",
+    "year": 1600,
+    "date": "1600",
+    "kind": "war",
+    "region": "Livonia",
+    "country": "Estonia",
+    "realm": "Polish–Lithuanian Commonwealth",
+    "end": "1611",
+    "place": {"name": "Estonia", "qid": "Q191", "lat": 59.0, "lon": 26.0},
+    "people": ["Q52940", "Q52939", "Q540840"],
+    "themes": ["war", "monarchy"],
+    "facts": [
+      "A king who had lost his Swedish crown to his own uncle had promised the Commonwealth's nobles he would win Estonia for them.",
+      "A Lithuanian hetman's winged hussars routed a far larger Swedish army near Riga.",
+      "Left unpaid for years, the hetman's own soldiers abandoned him to plunder the estates of their political rivals."
+    ],
+    "sources": [
+      {"title": "Wikipedia: Polish–Swedish War (1600–1611) (revision 1383359705)", "url": "https://en.wikipedia.org/wiki/Polish%E2%80%93Swedish_War_(1600%E2%80%931611)?oldid=1383359705"},
+      {"title": "EBSCO Research Starters: Polish-Swedish Wars for Livonia", "url": "https://www.ebsco.com/research-starters/history/polish-swedish-wars-livonia/"},
+      {"title": "History of War: Polish-Swedish War, 1600-29", "url": "https://www.historyofwar.org/articles/wars_polish_swedish_1600-29.html"}
+    ],
+    "names": {"fr": "guerre polono-suédoise"},
+    "note": "Renamed from the article title, which carries the years. Wikidata has no de label. Worklist people (Q3290518, Q172107) are not people; replaced with Sigismund III, Charles IX and Chodkiewicz."
+  },
+  {
+    "id": "siege-leiden",
+    "qid": "Q694619",
+    "cid": "Q694619-siege",
+    "name": "Siege of Leiden",
+    "year": 1574,
+    "date": "1574-10-03",
+    "kind": "siege",
+    "region": "Holland",
+    "country": "Netherlands",
+    "realm": "County of Holland",
+    "place": {"name": "Leiden", "qid": "Q43631", "lat": 52.16, "lon": 4.49},
+    "people": ["Q78454", "Q358905"],
+    "themes": ["war"],
+    "facts": [
+      "The rebels breached the dykes so the sea would flood the countryside and float a relief fleet up to the walls.",
+      "Its mayor told starving citizens who wanted to surrender that they could eat his arm first.",
+      "The relieving Sea Beggars handed out herring and white bread, which the town still gives away every autumn."
+    ],
+    "sources": [
+      {"title": "Wikipedia: Siege of Leiden (revision 1387768290)", "url": "https://en.wikipedia.org/wiki/Siege_of_Leiden?oldid=1387768290"},
+      {"title": "Leiden University Special Collections Blog: The chosen people - the relief of Leyden one century later", "url": "https://www.leidenspecialcollectionsblog.nl/articles/the-chosen-people-the-relief-of-leyden-one-century-later"}
+    ],
+    "names": {"fr": "siège de Leyde", "de": "Belagerung von Leiden"},
+    "note": "Dated to the relief, 3 October 1574 (Wikidata P585); the siege began 30 October 1573, with a break in spring 1574."
+  }
+]

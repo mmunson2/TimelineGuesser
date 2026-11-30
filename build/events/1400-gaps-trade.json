@@ -1,0 +1,220 @@
+[
+ {
+  "id": "bank-of-saint-george",
+  "qid": "Q806209",
+  "name": "Genoa founds the Bank of Saint George",
+  "year": 1407,
+  "date": "1407-04-23",
+  "kind": "founding",
+  "region": "Liguria",
+  "country": "Italy",
+  "realm": "Republic of Genoa",
+  "place": {
+   "name": "Palazzo San Giorgio, Genoa",
+   "qid": "Q533269",
+   "lat": 44.4098,
+   "lon": 8.9306
+  },
+  "people": [],
+  "themes": [
+   "trade",
+   "law"
+  ],
+  "facts": [
+   "Within half a century the republic handed it the government of Corsica and its colonies on the Black Sea.",
+   "Ferdinand and Isabella banked there, and Columbus wrote to its governors that his heart was always near them.",
+   "It was set up to consolidate a public debt swollen by the republic's wars with Venice, and the Financial Times has called it the world's first modern public bank.",
+   "Its seat was a waterfront palace in Genoa named after the city's patron saint, the dragon-slayer."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bank of Saint George (revision 1379836895)",
+    "url": "https://en.wikipedia.org/wiki/Bank_of_Saint_George?oldid=1379836895"
+   },
+   {
+    "title": "Musei di Genova: The First Ledger Book of Saint George",
+    "url": "https://museidigenova.it/en/first-ledger-book-saint-george"
+   },
+   {
+    "title": "Taviani, The Making of the Modern Corporation: The Casa di San Giorgio (Routledge, open access)",
+    "url": "https://library.oapen.org/handle/20.500.12657/90573"
+   }
+  ]
+ },
+ {
+  "id": "first-monte-di-pieta-perugia",
+  "qid": "Q1297903",
+  "name": "First mount of piety opens at Perugia",
+  "year": 1462,
+  "date": "1462",
+  "kind": "founding",
+  "region": "Umbria",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Perugia",
+   "qid": "Q3437",
+   "lat": 43.1119,
+   "lon": 12.3885
+  },
+  "people": [
+   "Q4861339"
+  ],
+  "themes": [
+   "trade",
+   "church",
+   "society"
+  ],
+  "facts": [
+   "Loans ran for a year, at most about two-thirds of the pledge's value, with a little interest to cover running costs.",
+   "Its capital came from donors who never expected their money back.",
+   "Franciscan friars preached it as a Christian alternative to moneylenders, and dozens more were set up within a few years.",
+   "Barnabas of Terni's charitable pawnshop for the poor, the first of the monti di pietà, opened in this Umbrian city."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mount of piety (revision 1375645300)",
+    "url": "https://en.wikipedia.org/wiki/Mount_of_piety?oldid=1375645300"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Barnabas of Terni",
+    "url": "https://www.newadvent.org/cathen/02301a.htm"
+   }
+  ],
+  "note": "Wikipedia: 'first recorded' monte di pietà, Perugia 1462; one source suggests Ascoli Piceno c. 1458 may be earlier. The qid is the institution type; no item for the Perugia monte.",
+  "check": {
+   "skip": "qid is the general institution; Perugia's monte has no Wikidata item"
+  }
+ },
+ {
+  "id": "monte-dei-paschi-founded",
+  "qid": "Q46730",
+  "cid": "Q46730-founding",
+  "name": "Siena founds the Monte dei Paschi",
+  "year": 1472,
+  "date": "1472-03-04",
+  "kind": "founding",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Siena",
+  "place": {
+   "name": "Siena",
+   "qid": "Q2751",
+   "lat": 43.3183,
+   "lon": 11.3314
+  },
+  "people": [],
+  "themes": [
+   "trade",
+   "society"
+  ],
+  "facts": [
+   "It began as a charitable pawn-lender, ordered by the city's magistrates when they approved its statute.",
+   "Its later name comes from state pastures in the Maremma, whose income a grand duke pledged to its depositors.",
+   "Guinness lists it as the oldest bank in continuous operation; its headquarters, the Palazzo Salimbeni, keeps an art collection.",
+   "This Sienese bank still trades today, now one of Italy's largest."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Banca Monte dei Paschi di Siena (revision 1383793752)",
+    "url": "https://en.wikipedia.org/wiki/Banca_Monte_dei_Paschi_di_Siena?oldid=1383793752"
+   },
+   {
+    "title": "Guinness World Records: Oldest continuously operating bank",
+    "url": "https://www.guinnessworldrecords.com/world-records/775711-oldest-continuously-operating-bank"
+   }
+  ],
+  "names": {
+   "fr": "Monte dei Paschi di Siena",
+   "de": "Banca Monte dei Paschi di Siena"
+  },
+  "note": "Statute approved 4 March 1472 (Wikipedia, Guinness); the bank's own history gives a General Council resolution of 27 February 1472."
+ },
+ {
+  "id": "merchant-adventurers-charter",
+  "qid": "Q261512",
+  "name": "Henry IV charters the Merchant Adventurers",
+  "year": 1407,
+  "date": "1407",
+  "kind": "founding",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "London",
+   "qid": "Q84",
+   "lat": 51.5072,
+   "lon": -0.1275
+  },
+  "people": [
+   "Q161866"
+  ],
+  "themes": [
+   "trade"
+  ],
+  "facts": [
+   "Its roots may lie in a Fraternity of St Thomas of Canterbury, and it claimed liberties going back two centuries.",
+   "It feuded with the Merchants of the Staple, who wanted to ship cloth to Flanders without joining it.",
+   "Most of its members were London mercers, alongside affiliated adventurers from York, Norwich, Exeter and Hull.",
+   "The king's charter favoured the English merchants living in Holland, Zeeland, Brabant and Flanders."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Company of Merchant Adventurers of London (revision 1376680617)",
+    "url": "https://en.wikipedia.org/wiki/Company_of_Merchant_Adventurers_of_London?oldid=1376680617"
+   },
+   {
+    "title": "Britannica: Merchant Adventurers",
+    "url": "https://britannica.com/print/article/375700"
+   }
+  ],
+  "check": {
+   "skip": "Wikidata has no inception for the company"
+  }
+ },
+ {
+  "id": "treaty-of-utrecht-hanse",
+  "qid": "Q559400",
+  "name": "Treaty of Utrecht between England and the Hanse",
+  "year": 1474,
+  "date": "1474-02-28",
+  "kind": "treaty",
+  "region": "Low Countries",
+  "country": "Netherlands",
+  "realm": "Prince-Bishopric of Utrecht",
+  "place": {
+   "name": "Utrecht",
+   "qid": "Q803",
+   "lat": 52.0908,
+   "lon": 5.1222
+  },
+  "people": [
+   "Q160341"
+  ],
+  "themes": [
+   "trade",
+   "war"
+  ],
+  "facts": [
+   "It ended a war of commerce raiding in which Danzig's great ship, the Peter von Danzig, had preyed on English shipping.",
+   "Londoners rioted at the terms, which spared the Germans' goods the tonnage and poundage levy.",
+   "Their London base, the walled Steelyard on the Thames, was bought outright the next year, and a warehouse at King's Lynn still survives from the deal.",
+   "Edward IV, short of money and planning a war with France, restored the Hanseatic League's privileges in England."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Treaty of Utrecht (1474) (revision 1362593280)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Utrecht_(1474)?oldid=1362593280"
+   },
+   {
+    "title": "Wikipedia: Steelyard (revision 1381788568)",
+    "url": "https://en.wikipedia.org/wiki/Steelyard?oldid=1381788568"
+   },
+   {
+    "title": "The National Archives catalogue: treaty of Utrecht with the Hanse, 28 February 1474",
+    "url": "https://beta.nationalarchives.gov.uk/catalogue/id/C3625365"
+   }
+  ],
+  "note": "Chosen as the Steelyard's best-dated milestone. The treaty article says it returned the Steelyard; the Steelyard article says the Hanse bought the site in 1475 - fact worded to follow the latter. Ratifications exchanged 1475."
+ }
+]

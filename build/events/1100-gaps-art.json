@@ -1,0 +1,48 @@
+[
+ {
+  "id": "lewis-chessmen",
+  "qid": "Q217796",
+  "name": "The Lewis chessmen are carved",
+  "year": 1175,
+  "date": "1175",
+  "circa": true,
+  "slack": 25,
+  "kind": "artwork",
+  "region": "Norway",
+  "country": "Norway",
+  "realm": "Kingdom of Norway",
+  "place": {
+   "name": "Trondheim",
+   "qid": "Q25804",
+   "lat": 63.4305,
+   "lon": 10.3951
+  },
+  "people": [],
+  "themes": [
+   "art",
+   "trade",
+   "society"
+  ],
+  "facts": [
+   "Some of the rooks are wild-eyed berserkers biting their shields.",
+   "They were probably part of a merchant's wares when they were lost on a Hebridean island.",
+   "Most of the pieces are carved from walrus ivory, perhaps from Greenland.",
+   "Found buried on the Isle of Lewis, these glum-faced kings, queens and bishops are now split between London and Edinburgh."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lewis chessmen (revision 1388052496)",
+    "url": "https://en.wikipedia.org/wiki/Lewis_chessmen?oldid=1388052496"
+   },
+   {
+    "title": "National Museums Scotland: The Lewis chess pieces",
+    "url": "https://www.nms.ac.uk/explore-our-collections/stories/scottish-history-and-archaeology/lewis-chess-pieces/"
+   }
+  ],
+  "names": {
+   "fr": "Figurines de Lewis",
+   "de": "Lewis-Schachfiguren"
+  },
+  "note": "Probably made 1150-1200 (Wikipedia; British Museum 1150/1175); written as c. 1175, slack 25. Place: Trondheim, the commonly proposed workshop (NMS: probably Trondheim); Icelandic or Hebridean origin also suggested."
+ }
+]

@@ -1,0 +1,1612 @@
+[
+ {
+  "id": "battle-mohacs",
+  "qid": "Q178510",
+  "cid": "Q178510-battle",
+  "name": "Battle of Mohács",
+  "year": 1526,
+  "date": "1526-08-29",
+  "kind": "battle",
+  "region": "Hungary",
+  "country": "Hungary",
+  "realm": "Kingdom of Hungary",
+  "place": {
+   "name": "Mohács",
+   "qid": "Q320798",
+   "lat": 45.9414,
+   "lon": 18.6472
+  },
+  "people": [
+   "Q157092",
+   "Q8474",
+   "Q511943"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Hungarian historical memory keeps the defeat alive in the saying \"More was lost here\".",
+   "Fleeing the field, the young King Louis II drowned in a marshy stream, weighed down by his armour.",
+   "Suleiman the Magnificent's victory ended Jagiellonian rule in Hungary and Bohemia and led to the kingdom's partition."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Mohács (revision 1388277071)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs?oldid=1388277071"
+   },
+   {
+    "title": "Britannica: Battle of Mohács",
+    "url": "https://www.britannica.com/event/Battle-of-Mohacs"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Mohács",
+   "de": "Schlacht bei Mohács"
+  },
+  "note": "Worklist place Sátorhely (the battlefield memorial village) kept as coordinates; named after nearby Mohács."
+ },
+ {
+  "id": "siege-vienna-1529",
+  "qid": "Q207576",
+  "cid": "Q207576-siege",
+  "name": "First Ottoman Siege of Vienna",
+  "year": 1529,
+  "date": "1529-09-27",
+  "kind": "siege",
+  "region": "Austria",
+  "country": "Austria",
+  "realm": "Holy Roman Empire",
+  "end": "1529-10-15",
+  "place": {
+   "name": "Vienna",
+   "qid": "Q1741",
+   "lat": 48.2083,
+   "lon": 16.3731
+  },
+  "people": [
+   "Q8474",
+   "Q511943"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Unusually heavy spring rains flooded the roads, forcing the attackers to leave many of their big guns behind.",
+   "Niklas Graf Salm led a garrison of no more than about a fifth the size of the besieging army.",
+   "Suleiman the Magnificent gave up after just over two weeks; his successors would try again more than a century and a half later."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Vienna (1529) (revision 1381850553)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Vienna_(1529)?oldid=1381850553"
+   },
+   {
+    "title": "Britannica: Siege of Vienna",
+    "url": "https://www.britannica.com/event/Siege-of-Vienna-1529"
+   }
+  ],
+  "names": {
+   "fr": "siège de Vienne",
+   "de": "Erste Wiener Türkenbelagerung"
+  },
+  "note": "Name changed from 'First Turkish Siege of Vienna'; 'First' kept since it does not reveal the year."
+ },
+ {
+  "id": "sack-rome-1527",
+  "qid": "Q465627",
+  "cid": "Q465627-siege",
+  "name": "Sack of Rome",
+  "year": 1527,
+  "date": "1527-05-06",
+  "kind": "siege",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8333,
+   "lon": 12.5
+  },
+  "people": [
+   "Q32500",
+   "Q83159",
+   "Q506466",
+   "Q44990"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "The goldsmith Benvenuto Cellini was an eyewitness and wrote about it.",
+   "The Swiss Guard was almost wiped out in a rearguard action while the pope escaped to Castel Sant'Angelo.",
+   "Unpaid, mutinous troops of Charles V, many of them Lutherans, broke into the city and looted it, holding Clement VII until he paid a ransom."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sack of Rome (1527) (revision 1388102470)",
+    "url": "https://en.wikipedia.org/wiki/Sack_of_Rome_(1527)?oldid=1388102470"
+   },
+   {
+    "title": "Britannica: Sack of Rome",
+    "url": "https://www.britannica.com/event/Sack-of-Rome-1527"
+   }
+  ],
+  "names": {
+   "fr": "sac de Rome",
+   "de": "Sacco di Roma"
+  }
+ },
+ {
+  "id": "battle-lepanto",
+  "qid": "Q165425",
+  "cid": "Q165425-battle",
+  "name": "Battle of Lepanto",
+  "year": 1571,
+  "date": "1571-10-07",
+  "kind": "battle",
+  "region": "Greece",
+  "country": "Greece",
+  "realm": "Ottoman Empire",
+  "place": {
+   "name": "Gulf of Patras",
+   "qid": "Q934883",
+   "lat": 38.25,
+   "lon": 21.2
+  },
+  "people": [
+   "Q157107",
+   "Q131945",
+   "Q5682"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "A young Miguel de Cervantes fought in it, years before he wrote Don Quixote.",
+   "It was the last major Western battle fought almost entirely between oared galleys.",
+   "A Holy League fleet under John of Austria all but destroyed the Ottoman navy in the Gulf of Patras."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Lepanto (revision 1388073888)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto?oldid=1388073888"
+   },
+   {
+    "title": "Britannica: Battle of Lepanto",
+    "url": "https://www.britannica.com/event/Battle-of-Lepanto"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Lépanto",
+   "de": "Seeschlacht von Lepanto"
+  }
+ },
+ {
+  "id": "great-siege-malta",
+  "qid": "Q58732",
+  "cid": "Q58732-siege",
+  "name": "Great Siege of Malta",
+  "year": 1565,
+  "date": "1565-05-18",
+  "kind": "siege",
+  "region": "Malta",
+  "country": "Malta",
+  "realm": "Hospitaller Malta",
+  "end": "1565-09-08",
+  "place": {
+   "name": "Grand Harbour",
+   "qid": "Q220899",
+   "lat": 35.8919,
+   "lon": 14.5183
+  },
+  "people": [
+   "Q8474",
+   "Q264097",
+   "Q367350"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "Voltaire later wrote that nothing was better known than this siege, where a sultan's fortune failed.",
+   "The newly built Fort Saint Elmo, at the seaward end of the peninsula where a new capital would later rise, bore the first assault.",
+   "Grand Master Jean de Valette's Knights Hospitaller, driven from Rhodes decades before, held out for nearly four months against Suleiman's army."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Great Siege of Malta (revision 1388286907)",
+    "url": "https://en.wikipedia.org/wiki/Great_Siege_of_Malta?oldid=1388286907"
+   },
+   {
+    "title": "Britannica: Siege of Malta",
+    "url": "https://www.britannica.com/event/Siege-of-Malta"
+   }
+  ],
+  "names": {
+   "fr": "grand siège de Malte",
+   "de": "Belagerung von Malta"
+  }
+ },
+ {
+  "id": "battle-marignano",
+  "qid": "Q330",
+  "cid": "Q330-battle",
+  "name": "Battle of Marignano",
+  "year": 1515,
+  "date": "1515-09-13",
+  "kind": "battle",
+  "region": "Lombardy",
+  "country": "Italy",
+  "realm": "Duchy of Milan",
+  "end": "1515-09-14",
+  "place": {
+   "name": "Melegnano",
+   "qid": "Q42932",
+   "lat": 45.3667,
+   "lon": 9.3167
+  },
+  "people": [
+   "Q129857",
+   "Q742997",
+   "Q506466"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The king was trying on a new suit of armour in his tent when scouts reported the enemy coming.",
+   "The fighting went on into the night by moonlight, with the Chevalier Bayard charging at the king's side.",
+   "The newly crowned Francis I beat the Swiss pikemen near Milan, leading to a 'Perpetual Peace' with the Swiss Confederacy."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Marignano (revision 1370449034)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Marignano?oldid=1370449034"
+   },
+   {
+    "title": "Britannica: Battle of Marignano",
+    "url": "https://www.britannica.com/event/Battle-of-Marignano"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Marignan",
+   "de": "Schlacht bei Marignano"
+  },
+  "note": "Worklist realm 'Italy' corrected to the Duchy of Milan."
+ },
+ {
+  "id": "schmalkaldic-war",
+  "qid": "Q168556",
+  "cid": "Q168556-war",
+  "name": "Schmalkaldic War",
+  "year": 1546,
+  "date": "1546-07-10",
+  "kind": "war",
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "end": "1547-05-23",
+  "place": {
+   "name": "Holy Roman Empire",
+   "qid": "Q12548",
+   "lat": 50.0,
+   "lon": 10.0
+  },
+  "people": [
+   "Q32500",
+   "Q317710",
+   "Q506182",
+   "Q169319",
+   "Q80847"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "Its Lutheran leaders struck first, deciding they could raise troops faster than the emperor's hired armies arrived.",
+   "Maurice of Saxony sided with the emperor against his own cousin and was rewarded with his cousin's title of Elector.",
+   "Charles V fought a defensive league of Lutheran princes, captured Elector John Frederick at Mühlberg and imprisoned Philip of Hesse."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Schmalkaldic War (revision 1374728834)",
+    "url": "https://en.wikipedia.org/wiki/Schmalkaldic_War?oldid=1374728834"
+   },
+   {
+    "title": "Britannica: Schmalkaldic War",
+    "url": "https://www.britannica.com/topic/Schmalkaldic-War"
+   }
+  ],
+  "names": {
+   "fr": "guerre de Smalkalde",
+   "de": "Schmalkaldischer Krieg"
+  }
+ },
+ {
+  "id": "italian-war-1521",
+  "qid": "Q698281",
+  "cid": "Q698281-war",
+  "name": "Four Years' War (Italian War)",
+  "year": 1521,
+  "date": "1521",
+  "kind": "war",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Milan",
+  "end": "1526",
+  "place": {
+   "name": "Italy",
+   "qid": "Q38",
+   "lat": 42.5,
+   "lon": 12.5
+  },
+  "people": [
+   "Q129857",
+   "Q32500",
+   "Q38370",
+   "Q506466",
+   "Q695489"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It grew out of a rivalry over who would be elected Holy Roman Emperor.",
+   "The French military leader Charles de Bourbon changed sides and invaded Provence at the head of a Spanish army.",
+   "Francis I was captured at Pavia and held in Madrid, where he signed away his Italian claims, then repudiated the treaty once free."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Italian War of 1521–1526 (revision 1387122282)",
+    "url": "https://en.wikipedia.org/wiki/Italian_War_of_1521%E2%80%931526?oldid=1387122282"
+   },
+   {
+    "title": "History of War: Battle of Pavia, 24 February 1525",
+    "url": "https://www.historyofwar.org/articles/battles_pavia.html"
+   }
+  ],
+  "names": {
+   "fr": "sixième guerre d'Italie",
+   "de": "Italienischer Krieg 1521–1526"
+  },
+  "note": "Weak second source: History of War's Pavia article (shows 1525 and the war, not its start). Fighting began in Navarre and the Low Countries late in 1521."
+ },
+ {
+  "id": "german-peasants-war",
+  "qid": "Q154031",
+  "cid": "Q154031-revolt",
+  "name": "German Peasants' War",
+  "year": 1524,
+  "date": "1524",
+  "kind": "revolt",
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "end": "1525",
+  "place": {
+   "name": "Swabia",
+   "qid": "Q11812551",
+   "lat": 48.5,
+   "lon": 9.5
+  },
+  "people": [
+   "Q153981",
+   "Q9554"
+  ],
+  "themes": [
+   "war",
+   "society",
+   "church"
+  ],
+  "facts": [
+   "It was Europe's largest popular uprising before the French Revolution.",
+   "Martin Luther sided with the princes, urging them to put the rebels down like mad dogs.",
+   "The radical preacher Thomas Müntzer backed the rebels, who were slaughtered by the aristocracy's armies in their tens of thousands."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: German Peasants' War (revision 1382673873)",
+    "url": "https://en.wikipedia.org/wiki/German_Peasants%27_War?oldid=1382673873"
+   },
+   {
+    "title": "Britannica: Peasants' War",
+    "url": "https://www.britannica.com/event/Peasants-War"
+   }
+  ],
+  "names": {
+   "fr": "guerre des Paysans allemands",
+   "de": "Deutscher Bauernkrieg"
+  },
+  "note": "No worklist place; placed in Swabia, in the south-west where the risings began."
+ },
+ {
+  "id": "battle-alcacer-quibir",
+  "qid": "Q1121532",
+  "cid": "Q1121532-battle",
+  "name": "Battle of Alcácer Quibir",
+  "year": 1578,
+  "date": "1578-08-04",
+  "kind": "battle",
+  "region": "Morocco",
+  "country": "Morocco",
+  "realm": "Saadi Sultanate",
+  "place": {
+   "name": "Ksar el-Kebir",
+   "qid": "Q52603",
+   "lat": 35.0167,
+   "lon": -5.9
+  },
+  "people": [
+   "Q272899",
+   "Q4664565",
+   "Q334768"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "In Morocco it is remembered as the Battle of the Three Kings, after the three rulers who died.",
+   "A young king educated by Jesuits led a crusade to restore a deposed sultan to his throne.",
+   "The death of the childless Sebastian of Portugal ended the Aviz dynasty and led to the union of Portugal with Spain."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Alcácer Quibir (revision 1385702597)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Alc%C3%A1cer_Quibir?oldid=1385702597"
+   },
+   {
+    "title": "Britannica: Battle of the Three Kings",
+    "url": "https://www.britannica.com/event/Battle-of-the-Three-Kings"
+   }
+  ],
+  "names": {
+   "fr": "bataille des Trois Rois",
+   "de": "Schlacht von Alcácer-Quibir"
+  },
+  "note": "Worklist realm 'Saadi dynasty' given as the Saadi Sultanate."
+ },
+ {
+  "id": "battle-st-quentin-1557",
+  "qid": "Q2066129",
+  "cid": "Q2066129-siege",
+  "name": "Battle of St. Quentin",
+  "year": 1557,
+  "date": "1557-08-10",
+  "kind": "battle",
+  "region": "Picardy",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Saint-Quentin",
+   "qid": "Q182744",
+   "lat": 49.85,
+   "lon": 3.29
+  },
+  "people": [
+   "Q76508",
+   "Q356952",
+   "Q34417"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Martin Guerre, whose identity was later famously stolen in his home village, lost a leg fighting here.",
+   "To mark the victory on St Lawrence's Day, Philip II built El Escorial in the shape of the saint's gridiron.",
+   "Emmanuel Philibert of Savoy's Spanish army crushed a French relief force and captured the Constable, Anne de Montmorency."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of St. Quentin (1557) (revision 1382390924)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_St._Quentin_(1557)?oldid=1382390924"
+   },
+   {
+    "title": "EBSCO Research Starters: Battle of Saint-Quentin",
+    "url": "https://www.ebsco.com/research-starters/military-history-and-science/battle-saint-quentin"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Saint-Quentin",
+   "de": "Schlacht bei Saint-Quentin"
+  },
+  "note": "Worklist kind 'siege' changed to battle (the relief battle of 10 August). Worklist realm 'France' given as the Kingdom of France."
+ },
+ {
+  "id": "italian-war-1551",
+  "qid": "Q2524228",
+  "cid": "Q2524228-war",
+  "name": "Italian War of Henry II",
+  "year": 1551,
+  "date": "1551",
+  "kind": "war",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Holy Roman Empire",
+  "end": "1559",
+  "place": {
+   "name": "Italy",
+   "qid": "Q38",
+   "lat": 42.5,
+   "lon": 12.5
+  },
+  "people": [
+   "Q132545",
+   "Q32500",
+   "Q34417"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Historians stress how gunpowder and new fortifications built to resist cannon shaped this war.",
+   "The French king allied with German Protestant princes and took the bishoprics of Metz, Toul and Verdun.",
+   "It ended at Cateau-Cambrésis, and Henry II died of a jousting wound suffered at the celebrations of the peace."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Italian War of 1551–1559 (revision 1381771723)",
+    "url": "https://en.wikipedia.org/wiki/Italian_War_of_1551%E2%80%931559?oldid=1381771723"
+   },
+   {
+    "title": "EBSCO Research Starters: Valois-Habsburg Wars",
+    "url": "https://ebsco.com/research-starters/history/valois-habsburg-wars"
+   }
+  ],
+  "names": {
+   "fr": "dixième guerre d'Italie",
+   "de": "Italienischer Krieg 1551–1559"
+  },
+  "note": "Weak second source (EBSCO Valois-Habsburg overview). History of War dates this phase 1547-59; Wikipedia starts it with Henry II's declaration of war in 1551."
+ },
+ {
+  "id": "ketts-rebellion",
+  "qid": "Q27566029",
+  "cid": "Q27566029-revolt",
+  "name": "Kett's Rebellion",
+  "year": 1549,
+  "date": "1549-07-08",
+  "kind": "revolt",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "end": "1549-08-27",
+  "place": {
+   "name": "Mousehold Heath, Norwich",
+   "qid": "Q6926094",
+   "lat": 52.64,
+   "lon": 1.32
+  },
+  "people": [
+   "Q594511",
+   "Q347125",
+   "Q83229"
+  ],
+  "themes": [
+   "war",
+   "society"
+  ],
+  "facts": [
+   "It began with villagers tearing down fences put up by wealthy landowners to enclose common land.",
+   "A yeoman whose own fences were targeted agreed to lead the rebels instead, and they camped on Mousehold Heath outside Norwich.",
+   "The Earl of Warwick crushed the rising at Dussindale, and Robert Kett was hanged from the walls of Norwich Castle."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kett's Rebellion (revision 1384094078)",
+    "url": "https://en.wikipedia.org/wiki/Kett%27s_Rebellion?oldid=1384094078"
+   },
+   {
+    "title": "Newcastle University, Wastes and Strays: Kett's Rebellion 1549",
+    "url": "https://research.ncl.ac.uk/wastesandstrays/wastesandstraysblog/ketts-rebellion"
+   }
+  ],
+  "names": {
+   "fr": "révolte de Kett"
+  }
+ },
+ {
+  "id": "conquest-tunis-1535",
+  "qid": "Q700893",
+  "cid": "Q700893-siege",
+  "name": "Charles V's Conquest of Tunis",
+  "year": 1535,
+  "date": "1535-06-16",
+  "kind": "siege",
+  "region": "Tunisia",
+  "country": "Tunisia",
+  "realm": "Hafsid Sultanate",
+  "end": "1535",
+  "place": {
+   "name": "La Goulette, Tunis",
+   "qid": "Q798445",
+   "lat": 36.8,
+   "lon": 10.1667
+  },
+  "people": [
+   "Q32500",
+   "Q156521",
+   "Q200582"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "A celebrated series of tapestries by Willem de Pannemaker recorded the campaign.",
+   "It was one of the largest amphibious operations of its age; the emperor afterwards founded what is now the oldest marine infantry still in existence.",
+   "Charles V's fleet under Andrea Doria took the city and Barbarossa's fleet, though the corsair admiral himself escaped."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Conquest of Tunis (1535) (revision 1384683443)",
+    "url": "https://en.wikipedia.org/wiki/Conquest_of_Tunis_(1535)?oldid=1384683443"
+   },
+   {
+    "title": "HistoryNet: Emperor vs. Pirate: Tunis 1535",
+    "url": "https://www.historynet.com/emperor-vs-pirate-tunis-1535.htm"
+   }
+  ],
+  "names": {
+   "fr": "conquête de Tunis",
+   "de": "Tunisfeldzug"
+  },
+  "note": "Worklist realm 'Ifriqiya' given as the Hafsid Sultanate, which Barbarossa had just overthrown in Tunis. Odd-rank rows for Tunis 1534 and 1574 are different events."
+ },
+ {
+  "id": "prayer-book-rebellion",
+  "qid": "Q499763",
+  "cid": "Q499763-revolt",
+  "name": "Prayer Book Rebellion",
+  "year": 1549,
+  "date": "1549-06-06",
+  "kind": "revolt",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "end": "1549-08-17",
+  "place": {
+   "name": "Sampford Courtenay, Devon",
+   "qid": "Q1769749",
+   "lat": 50.7928,
+   "lon": -3.9478
+  },
+  "people": [
+   "Q5941272",
+   "Q745977",
+   "Q83229"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "The rebels mocked the new English church service as 'but like a Christmas game'.",
+   "It started when the parishioners of Sampford Courtenay in Devon forced their priest back to the old Latin service.",
+   "Catholics in Cornwall and Devon rose against the first Book of Common Prayer and were crushed by John Russell's army."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Prayer Book Rebellion (revision 1378175120)",
+    "url": "https://en.wikipedia.org/wiki/Prayer_Book_Rebellion?oldid=1378175120"
+   },
+   {
+    "title": "University of Southampton: Western Rebellion",
+    "url": "https://www.southampton.ac.uk/news/2022/08/western-rebellion.page"
+   }
+  ],
+  "names": {
+   "fr": "révolte du livre de la prière commune"
+  },
+  "note": "Worklist placed it in Cornwall; it began at Sampford Courtenay in Devon. Southampton page shows the year in its text, not checked in full."
+ },
+ {
+  "id": "war-of-cyprus",
+  "qid": "Q961430",
+  "cid": "Q961430-war",
+  "name": "War of Cyprus",
+  "year": 1570,
+  "date": "1570-06-27",
+  "kind": "war",
+  "region": "Cyprus",
+  "country": "Cyprus",
+  "realm": "Republic of Venice",
+  "end": "1573-03-07",
+  "place": {
+   "name": "Cyprus",
+   "qid": "Q229",
+   "lat": 35.0,
+   "lon": 33.0
+  },
+  "people": [
+   "Q161872",
+   "Q472202"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Legend blamed the sultan's love of Cypriot wine; his friend Joseph Nasi had a crown made, hoping to be king of the island.",
+   "The capital Nicosia fell quickly, but Famagusta held out for eleven months.",
+   "Selim II's Ottomans took the island from Venice, which ceded it in a separate peace despite the Holy League's victory at sea."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ottoman–Venetian War (1570–1573) (revision 1387661734)",
+    "url": "https://en.wikipedia.org/wiki/Ottoman%E2%80%93Venetian_War_(1570%E2%80%931573)?oldid=1387661734"
+   },
+   {
+    "title": "Britannica: Selim II",
+    "url": "https://www.britannica.com/biography/Selim-II"
+   }
+  ],
+  "names": {
+   "fr": "guerre de Chypre",
+   "de": "Eroberung Zyperns durch die Osmanen 1570/71"
+  },
+  "note": "Second source is Britannica's Selim II biography, which dates the conquest of Cyprus to 1570-71 and the peace to 1573."
+ },
+ {
+  "id": "rising-of-the-north",
+  "qid": "Q427513",
+  "cid": "Q427513-revolt",
+  "name": "Rising of the North",
+  "year": 1569,
+  "date": "1569-11",
+  "kind": "revolt",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "end": "1570",
+  "place": {
+   "name": "Durham",
+   "qid": "Q179815",
+   "lat": 54.7761,
+   "lon": -1.5733
+  },
+  "people": [
+   "Q4572973",
+   "Q2701365",
+   "Q7207",
+   "Q131412"
+  ],
+  "themes": [
+   "war",
+   "church",
+   "monarchy"
+  ],
+  "facts": [
+   "The rebels besieged Barnard Castle for eleven days, some defenders jumping over the walls to join them.",
+   "After occupying Durham, they had Mass celebrated again in its cathedral.",
+   "The Catholic earls of Westmorland and Northumberland rose to put Mary, Queen of Scots, in Elizabeth I's place, then fled into Scotland."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Rising of the North (revision 1386540700)",
+    "url": "https://en.wikipedia.org/wiki/Rising_of_the_North?oldid=1386540700"
+   },
+   {
+    "title": "EBSCO Research Starters: Rebellion of the Northern Earls",
+    "url": "https://www.ebsco.com/research-starters/history/rebellion-northern-earls"
+   }
+  ],
+  "names": {
+   "fr": "soulèvement du Nord"
+  },
+  "note": "Worklist place 'Northern England' narrowed to Durham, which the rebels occupied first."
+ },
+ {
+  "id": "revolt-comuneros",
+  "qid": "Q151663",
+  "cid": "Q151663-revolt",
+  "name": "Revolt of the Comuneros",
+  "year": 1520,
+  "date": "1520",
+  "kind": "revolt",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "end": "1521-10",
+  "place": {
+   "name": "Toledo",
+   "qid": "Q5836",
+   "lat": 39.8567,
+   "lon": -4.0244
+  },
+  "people": [
+   "Q32500",
+   "Q1339628",
+   "Q2742060",
+   "Q57087"
+  ],
+  "themes": [
+   "war",
+   "society",
+   "monarchy"
+  ],
+  "facts": [
+   "Some historians call it one of the first modern revolutions; Spanish liberals later made it a myth.",
+   "The rebels chose the king's own confined mother, Queen Joanna, as their alternative ruler.",
+   "Castilian cities rose against the Flemish-raised Charles I; their leaders were beheaded after the defeat at Villalar."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Revolt of the Comuneros (revision 1373631495)",
+    "url": "https://en.wikipedia.org/wiki/Revolt_of_the_Comuneros?oldid=1373631495"
+   },
+   {
+    "title": "EBSCO Research Starters: Comunero Revolt",
+    "url": "https://ebsco.com/research-starters/history/comunero-revolt"
+   }
+  ],
+  "names": {
+   "fr": "guerre des Communautés de Castille",
+   "de": "Comuneros-Aufstand"
+  },
+  "note": "Placed at Toledo, where the revolt began and held out longest (worklist gave Madrid-area coordinates for the Crown of Castile). EBSCO dates it 1520-1522."
+ },
+ {
+  "id": "northern-seven-years-war",
+  "qid": "Q158677",
+  "cid": "Q158677-war",
+  "name": "Northern Seven Years' War",
+  "year": 1563,
+  "date": "1563",
+  "kind": "war",
+  "region": "Scandinavia",
+  "country": "Sweden",
+  "realm": "Kingdom of Sweden",
+  "end": "1570-12-13",
+  "place": {
+   "name": "Scandinavia",
+   "qid": "Q21195",
+   "lat": 57.5,
+   "lon": 13.5
+  },
+  "people": [
+   "Q154041",
+   "Q52945"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "One bone of contention was the Danish king's use of the Three Crowns emblem in his coat of arms.",
+   "Denmark–Norway, Lübeck and Poland–Lithuania joined against Sweden after the break-up of the Kalmar Union.",
+   "Frederick II of Denmark and Eric XIV of Sweden fought until both sides were exhausted; the peace at Stettin left the borders unchanged."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Northern Seven Years' War (revision 1381059213)",
+    "url": "https://en.wikipedia.org/wiki/Northern_Seven_Years%27_War?oldid=1381059213"
+   },
+   {
+    "title": "Britannica: Nordic Seven Years War",
+    "url": "https://www.britannica.com/event/Nordic-Seven-Years-War"
+   }
+  ],
+  "names": {
+   "fr": "guerre nordique de Sept Ans",
+   "de": "Dreikronenkrieg"
+  },
+  "note": "Worklist coordinates (central Norway) moved to southern Sweden, where most fighting took place."
+ },
+ {
+  "id": "cologne-war",
+  "qid": "Q524189",
+  "cid": "Q524189-war",
+  "name": "Cologne War",
+  "year": 1583,
+  "date": "1583",
+  "kind": "war",
+  "region": "Rhineland",
+  "country": "Germany",
+  "realm": "Electorate of Cologne",
+  "end": "1588",
+  "place": {
+   "name": "Bonn",
+   "qid": "Q586",
+   "lat": 50.7339,
+   "lon": 7.0997
+  },
+  "people": [
+   "Q70963",
+   "Q62051",
+   "Q109845"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "It is sometimes called the Seneschal's War, after the title of the archbishop's family.",
+   "The prince-archbishop turned Protestant and married Agnes von Mansfeld instead of resigning, hoping to make his see a hereditary duchy.",
+   "Gebhard Truchsess was driven out by the Catholic Ernst of Bavaria, the first of his family to hold the electorate."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cologne War (revision 1387039285)",
+    "url": "https://en.wikipedia.org/wiki/Cologne_War?oldid=1387039285"
+   },
+   {
+    "title": "Britannica: Gebhard, archbishop of Cologne",
+    "url": "https://www.britannica.com/biography/Gebhard"
+   }
+  ],
+  "names": {
+   "fr": "guerre de Cologne",
+   "de": "Truchsessischer Krieg"
+  },
+  "note": "Weak second source: Britannica's biography of Gebhard (mentions the Cologne War of 1583). Placed at Bonn, the electorate's capital."
+ },
+ {
+  "id": "rebellion-alpujarras",
+  "qid": "Q685757",
+  "cid": "Q685757-revolt",
+  "name": "Rebellion of the Alpujarras",
+  "year": 1568,
+  "date": "1568-12-24",
+  "kind": "revolt",
+  "region": "Granada",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "end": "1571-03",
+  "place": {
+   "name": "Alpujarras",
+   "qid": "Q661868",
+   "lat": 36.95,
+   "lon": -3.25
+  },
+  "people": [
+   "Q34417",
+   "Q336879",
+   "Q157107"
+  ],
+  "themes": [
+   "war",
+   "church",
+   "society"
+  ],
+  "facts": [
+   "It began on Christmas Eve, when a descendant of the caliphs of Córdoba was robed in purple as king.",
+   "The nominally Catholic descendants of Muslims rose against Philip II, fighting from the southern slopes of the Sierra Nevada.",
+   "After the Morisco revolt was crushed, most Moriscos were expelled from the Kingdom of Granada and scattered across Castile."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Rebellion of the Alpujarras (1568–1571) (revision 1386811061)",
+    "url": "https://en.wikipedia.org/wiki/Rebellion_of_the_Alpujarras_(1568%E2%80%931571)?oldid=1386811061"
+   },
+   {
+    "title": "Gran Enciclopèdia Catalana: revolta de les Alpujarras",
+    "url": "https://www.enciclopedia.cat/EC-GEC-0002967"
+   }
+  ],
+  "names": {
+   "fr": "révolte des Alpujarras",
+   "de": "2. Aufstand in den Alpujarras"
+  },
+  "note": "Worklist realm 'Hispanic Monarchy' given as the Crown of Castile (Kingdom of Granada). Second source shows the span, not checked in detail."
+ },
+ {
+  "id": "fall-of-antwerp",
+  "qid": "Q697823",
+  "cid": "Q697823-siege",
+  "name": "Fall of Antwerp",
+  "year": 1585,
+  "date": "1585-08-17",
+  "kind": "siege",
+  "region": "Brabant",
+  "country": "Belgium",
+  "realm": "Spanish Netherlands",
+  "place": {
+   "name": "Antwerp",
+   "qid": "Q12892",
+   "lat": 51.2167,
+   "lon": 4.4
+  },
+  "people": [
+   "Q312903"
+  ],
+  "themes": [
+   "war",
+   "trade"
+  ],
+  "facts": [
+   "Unable to take a key fort, the besiegers blocked the river with a great fortified bridge of tree trunks and boats.",
+   "Protestants were given four years to settle their affairs and leave; many moved north to Amsterdam.",
+   "Alessandro Farnese starved the rebel city into surrender after more than a year, and the Dutch then blockaded the Scheldt for two centuries."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Fall of Antwerp (revision 1375863582)",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_Antwerp?oldid=1375863582"
+   },
+   {
+    "title": "Britannica: Siege of Antwerp",
+    "url": "https://www.britannica.com/event/Battle-of-Antwerp"
+   }
+  ],
+  "names": {
+   "fr": "siège d'Anvers",
+   "de": "Belagerung von Antwerpen"
+  },
+  "check": {
+   "skip": "Wikidata dates the siege start (1584); the event is the fall in 1585"
+  },
+  "note": "Dated to the surrender (17 August 1585); the siege began in July 1584 (worklist year 1584). Britannica's Quick Facts box says July 1585, its text July 1584."
+ },
+ {
+  "id": "siege-eger-1552",
+  "qid": "Q3321519",
+  "cid": "Q3321519-siege",
+  "name": "Siege of Eger",
+  "year": 1552,
+  "date": "1552-09",
+  "kind": "siege",
+  "region": "Hungary",
+  "country": "Hungary",
+  "realm": "Kingdom of Hungary",
+  "end": "1552-10",
+  "place": {
+   "name": "Eger Castle",
+   "qid": "Q721728",
+   "lat": 47.9039,
+   "lon": 20.3794
+  },
+  "people": [
+   "Q513502",
+   "Q1571856",
+   "Q835030"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Géza Gárdonyi's novel Eclipse of the Crescent Moon made the defence a beloved Hungarian story.",
+   "The young officer Gergely Bornemissza rolled a water-mill wheel packed with gunpowder into the attackers' ranks.",
+   "István Dobó's small garrison, a few dozen women among them, held the castle against Kara Ahmed Pasha's far larger Ottoman army."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Eger (1552) (revision 1382442767)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Eger_(1552)?oldid=1382442767"
+   },
+   {
+    "title": "Hungarian Defence Forces: The Unsuccessful Ottoman Siege of Eger",
+    "url": "https://honvedelem.hu/hirek/the-unsuccessful-ottoman-siege-of-eger-september-4-october-18-1552-1552.html"
+   }
+  ],
+  "names": {
+   "fr": "siège d'Eğri"
+  },
+  "note": "Wikipedia's infobox gives 9 September to 17 October; the Hungarian Defence Forces article 4 September to 18 October. Odd-rank 1596 siege is a different event."
+ },
+ {
+  "id": "battle-molodi",
+  "qid": "Q1760784",
+  "cid": "Q1760784-battle",
+  "name": "Battle of Molodi",
+  "year": 1572,
+  "date": "1572-07-30",
+  "kind": "battle",
+  "region": "Russia",
+  "country": "Russia",
+  "realm": "Tsardom of Russia",
+  "end": "1572-08-02",
+  "place": {
+   "name": "Molodi",
+   "qid": "Q4300606",
+   "lat": 55.275,
+   "lon": 37.5086
+  },
+  "people": [
+   "Q7996",
+   "Q735719"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The year before, the same khan had burned Moscow.",
+   "With so much close fighting with sabres and spears, the Tatars' famous archery was of little use.",
+   "Ivan the Terrible's army under Prince Mikhail Vorotynsky turned back Devlet Giray's Crimean invasion south of Moscow."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Molodi (revision 1387273617)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Molodi?oldid=1387273617"
+   },
+   {
+    "title": "Russian Life: A Great Overlooked Victory",
+    "url": "https://www.russianlife.com/the-russia-file/a-great-overlooked-victory"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Molodi",
+   "de": "Schlacht bei Molodi"
+  },
+  "note": "Weak second source (Russian Life). Wikipedia's lead says the fighting peaked on 8 August; its infobox and other sources give about 29 July to 2 August."
+ },
+ {
+  "id": "battle-marj-dabiq",
+  "qid": "Q971248",
+  "cid": "Q971248-battle",
+  "name": "Battle of Marj Dabiq",
+  "year": 1516,
+  "date": "1516-08-24",
+  "kind": "battle",
+  "region": "Syria",
+  "country": "Syria",
+  "realm": "Mamluk Sultanate",
+  "place": {
+   "name": "Dabiq, north of Aleppo",
+   "qid": "Q21572167",
+   "lat": 36.545,
+   "lon": 37.275
+  },
+  "people": [
+   "Q494660",
+   "Q286337",
+   "Q4116132"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "How the defeated sultan died is disputed: beheaded, a ruptured gallbladder, or poison, depending on the account.",
+   "The Mamluk governor of Aleppo had secretly gone over to the enemy, and his wing was the first to quit the field.",
+   "Selim I's Ottomans crushed the Mamluk army of Qansuh al-Ghawri north of Aleppo, opening the way to Egypt."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Marj Dabiq (revision 1385422931)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Marj_Dabiq?oldid=1385422931"
+   },
+   {
+    "title": "Britannica: Battle of Marj Dābiq",
+    "url": "https://www.britannica.com/topic/Battle-of-Marj-Dabiq"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Marj Dabiq",
+   "de": "Schlacht von Mardsch Dabiq"
+  },
+  "note": "Worklist realm 'Syria' given as the Mamluk Sultanate."
+ },
+ {
+  "id": "siege-godesberg",
+  "qid": "Q7510052",
+  "cid": "Q7510052-siege",
+  "name": "Siege of Godesberg",
+  "year": 1583,
+  "date": "1583-11-18",
+  "kind": "siege",
+  "region": "Rhineland",
+  "country": "Germany",
+  "realm": "Electorate of Cologne",
+  "end": "1583-12-17",
+  "place": {
+   "name": "Godesburg, Bad Godesberg",
+   "qid": "Q895670",
+   "lat": 50.6847,
+   "lon": 7.1528
+  },
+  "people": [
+   "Q62051"
+  ],
+  "themes": [
+   "war",
+   "architecture"
+  ],
+  "facts": [
+   "The attackers finally got into the inner courtyard through the latrines.",
+   "Sappers tunnelled into the basalt hill beneath the castle, packed it with powder and blew up much of the fortress.",
+   "Bavarian troops fighting for the Catholic archbishop Ernst took the hilltop castle guarding the road to Bonn, killing most of those left in the keep."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Godesberg (revision 1386429160)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Godesberg?oldid=1386429160"
+   },
+   {
+    "title": "Bonn-Region: Godesburg",
+    "url": "https://bonn-region.de/godesburg-en.html"
+   }
+  ],
+  "names": {
+   "fr": "siège de Godesberg",
+   "de": "Belagerung von Godesberg 1583"
+  },
+  "note": "Weak second source (regional tourism page; it says Bavarian troops blew up the castle after Gebhard's conversion, year shown)."
+ },
+ {
+  "id": "battle-keresztes",
+  "qid": "Q690495",
+  "cid": "Q690495-battle",
+  "name": "Battle of Keresztes",
+  "year": 1596,
+  "date": "1596-10-24",
+  "kind": "battle",
+  "region": "Hungary",
+  "country": "Hungary",
+  "realm": "Kingdom of Hungary",
+  "end": "1596-10-26",
+  "place": {
+   "name": "Mezőkeresztes",
+   "qid": "Q966970",
+   "lat": 47.8253,
+   "lon": 20.6881
+  },
+  "people": [
+   "Q171465",
+   "Q283909",
+   "Q368154",
+   "Q2369205"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The Christian soldiers broke into the camp and danced on the treasury's chests of gold, letting victory slip away.",
+   "The sultan wanted to flee, but his tutor, the cleric Hoca Sadeddin, told him to fight on to the end.",
+   "Mehmed III's Ottomans routed a Habsburg-Transylvanian army in northern Hungary, but were too battered to follow up their victory."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Keresztes (revision 1380849406)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Keresztes?oldid=1380849406"
+   },
+   {
+    "title": "Britannica: Mehmed III",
+    "url": "https://www.britannica.com/biography/Mehmed-III"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Keresztes",
+   "de": "Schlacht bei Mezőkeresztes"
+  },
+  "note": "Second source is Britannica's Mehmed III biography (victory at Hachova / Mező-Keresztes in his 1596 campaign)."
+ },
+ {
+  "id": "battle-solent",
+  "qid": "Q2297059",
+  "cid": "Q2297059-battle",
+  "name": "Battle of the Solent",
+  "year": 1545,
+  "date": "1545-07-18",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "end": "1545-07-19",
+  "place": {
+   "name": "The Solent",
+   "qid": "Q1143832",
+   "lat": 50.7775,
+   "lon": -1.2264
+  },
+  "people": [
+   "Q38370",
+   "Q129857",
+   "Q2978302"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The French admiral lost his first flagship to an accidental fire before the fleet even left the Seine.",
+   "The night before the main fighting, the king dined aboard the flagship Great Harry.",
+   "Henry VIII's carrack Mary Rose heeled over and sank, probably through open gunports, while fighting off a French invasion fleet."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of the Solent (revision 1388357988)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Solent?oldid=1388357988"
+   },
+   {
+    "title": "Mary Rose Trust: The Battle of the Solent",
+    "url": "https://maryrose.org/discover/history/battle-of-the-solent"
+   }
+  ],
+  "names": {
+   "fr": "bataille du Solent"
+  }
+ },
+ {
+  "id": "battle-orsha",
+  "qid": "Q1207310",
+  "cid": "Q1207310-battle",
+  "name": "Battle of Orsha",
+  "year": 1514,
+  "date": "1514-09-08",
+  "kind": "battle",
+  "region": "Lithuania",
+  "country": "Belarus",
+  "realm": "Grand Duchy of Lithuania",
+  "place": {
+   "name": "Orsha",
+   "qid": "Q208609",
+   "lat": 54.5,
+   "lon": 30.3833
+  },
+  "people": [
+   "Q712444",
+   "Q1675899",
+   "Q54056",
+   "Q49686"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Almost everything known about it comes from Sigismund von Herberstein's book on Muscovy, whose numbers historians now dispute.",
+   "The largest army the Polish Crown had yet put in the field rode with the Lithuanians, most of them well-trained cavalry.",
+   "Hetman Konstanty Ostrogski's smaller Polish-Lithuanian army beat Vasili III's Muscovites and captured their camp and commander, Ivan Chelyadnin."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Orsha (revision 1388106204)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Orsha?oldid=1388106204"
+   },
+   {
+    "title": "Britannica: Battle of Orsza",
+    "url": "https://www.britannica.com/topic/Battle-of-Orsza"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Orcha",
+   "de": "Schlacht bei Orscha"
+  },
+  "note": "Worklist realm 'Belarus' given as the Grand Duchy of Lithuania. Britannica's entry is a stub. A Polish article gives 14 September."
+ },
+ {
+  "id": "siege-nice-1543",
+  "qid": "Q815184",
+  "cid": "Q815184-siege",
+  "name": "Siege of Nice",
+  "year": 1543,
+  "date": "1543-08-06",
+  "kind": "siege",
+  "region": "Nice",
+  "country": "France",
+  "realm": "Duchy of Savoy",
+  "end": "1543-08-22",
+  "place": {
+   "name": "Nice",
+   "qid": "Q33959",
+   "lat": 43.7,
+   "lon": 7.2667
+  },
+  "people": [
+   "Q200582",
+   "Q129857",
+   "Q444189",
+   "Q156521",
+   "Q1051058"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The stiff resistance gave rise to the legend of the washerwoman Catherine Ségurane.",
+   "The Ottoman admiral complained about the French ships, asking whether they were seamen to fill their casks with wine.",
+   "A French and Ottoman force under Barbarossa took the Savoyard city but not its castle, and withdrew as Andrea Doria's fleet approached."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Nice (revision 1374546456)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Nice?oldid=1374546456"
+   },
+   {
+    "title": "University of Cincinnati Libraries: Siege of the Ottoman and French fleet of Nice in 1543",
+    "url": "https://libapps.libraries.uc.edu/sites/s/illustrated-human/item/77"
+   }
+  ],
+  "names": {
+   "fr": "siège de Nice",
+   "de": "Belagerung von Nizza (1543)"
+  },
+  "note": "Worklist realm 'France' corrected to the Duchy of Savoy, which held Nice then. Worklist date 22 August is the city's surrender; the attack began on 6 August."
+ },
+ {
+  "id": "battle-garigliano-1503",
+  "qid": "Q1443091",
+  "cid": "Q1443091-battle",
+  "name": "Battle of the Garigliano",
+  "year": 1503,
+  "date": "1503-12-29",
+  "kind": "battle",
+  "region": "Naples",
+  "country": "Italy",
+  "realm": "Kingdom of Naples",
+  "place": {
+   "name": "Garigliano river, near Minturno",
+   "qid": "Q287568",
+   "lat": 41.25,
+   "lon": 13.75
+  },
+  "people": [
+   "Q318699",
+   "Q1063295",
+   "Q552017"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The armies faced each other for weeks across a river, camped in a marshy and unhealthy plain.",
+   "The Spanish commander secretly built bridges of boats and barrels to cross upstream, while the Chevalier Bayard covered the French retreat at a bridge.",
+   "Gonzalo Fernández de Córdoba's victory over the Marquis of Saluzzo's French army secured Naples for Spain."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Garigliano (1503) (revision 1382312809)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Garigliano_(1503)?oldid=1382312809"
+   },
+   {
+    "title": "History of War: Battle of the Garigliano, 28-29 December 1503",
+    "url": "https://www.historyofwar.org/articles/battles_garigliano.html"
+   }
+  ],
+  "names": {
+   "fr": "bataille du Garigliano",
+   "de": "Schlacht am Garigliano (1503)"
+  },
+  "note": "Worklist placed it at Gaeta, the French supply port; the battle was on the Garigliano."
+ },
+ {
+  "id": "battle-gravelines-1558",
+  "qid": "Q2236963",
+  "cid": "Q2236963-battle",
+  "name": "Battle of Gravelines",
+  "year": 1558,
+  "date": "1558-07-13",
+  "kind": "battle",
+  "region": "Flanders",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Gravelines",
+   "qid": "Q323399",
+   "lat": 50.9872,
+   "lon": 2.1283
+  },
+  "people": [
+   "Q435844",
+   "Q2063354",
+   "Q34417"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The French army, weighed down by plunder from Dunkirk and Nieuwpoort, was cut off from the river crossing home.",
+   "English warships offshore fired on the French as they reached the sand dunes.",
+   "Lamoral, Count of Egmont routed Marshal de Thermes near Calais, pushing France towards the peace of Cateau-Cambrésis."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Gravelines (1558) (revision 1383779166)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Gravelines_(1558)?oldid=1383779166"
+   },
+   {
+    "title": "EBSCO Research Starters: Battle of Gravelines",
+    "url": "https://www.ebsco.com/research-starters/military-history-and-science/battle-gravelines"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Gravelines",
+   "de": "Schlacht bei Gravelines"
+  },
+  "note": "Not the naval battle of Gravelines against the Armada (odd-rank row). Worklist realm 'France' given as the Kingdom of France."
+ },
+ {
+  "id": "italian-war-1536",
+  "qid": "Q2452024",
+  "cid": "Q2452024-war",
+  "name": "Italian War of Francis I and Charles V over Milan",
+  "year": 1536,
+  "date": "1536-03",
+  "kind": "war",
+  "region": "Provence",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "end": "1538-06-18",
+  "place": {
+   "name": "Provence",
+   "qid": "Q101081",
+   "lat": 43.5,
+   "lon": 5.5
+  },
+  "people": [
+   "Q129857",
+   "Q32500",
+   "Q131959"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "One story says the French left over-ripe fruit on the trees to give the invaders dysentery.",
+   "It broke out after the last Sforza duke of Milan died without heirs and the emperor gave the duchy to his son Philip.",
+   "Francis I took Turin and Charles V invaded Provence; the pope's Truce of Nice left Milan Habsburg and Piedmont French."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Italian War of 1536–1538 (revision 1374565270)",
+    "url": "https://en.wikipedia.org/wiki/Italian_War_of_1536%E2%80%931538?oldid=1374565270"
+   },
+   {
+    "title": "History of War: Third Hapsburg-Valois War (1536-38)",
+    "url": "https://www.historyofwar.org/articles/wars_third_hapsburg_valois.html"
+   }
+  ],
+  "names": {
+   "fr": "huitième guerre d'Italie"
+  },
+  "note": "Dated to the French invasion of Piedmont (March 1536). Worklist realm 'Italy' changed to the Kingdom of France (Provence)."
+ },
+ {
+  "id": "siege-buda-1541",
+  "qid": "Q604587",
+  "cid": "Q604587-siege",
+  "name": "Ottoman Capture of Buda",
+  "year": 1541,
+  "date": "1541-05-04",
+  "kind": "siege",
+  "region": "Hungary",
+  "country": "Hungary",
+  "realm": "Eastern Hungarian Kingdom",
+  "end": "1541-08-29",
+  "place": {
+   "name": "Buda Castle",
+   "qid": "Q46313",
+   "lat": 47.4962,
+   "lon": 19.0396
+  },
+  "people": [
+   "Q8474",
+   "Q94386",
+   "Q313396",
+   "Q235591"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "At the decisive moment the sultan cried out, 'The black soup is still to come!' and his men disarmed the Hungarian envoys.",
+   "While the infant king's nobles were guests in the sultan's tent, his soldiers strolled into the fortress as sightseers, then seized it.",
+   "Suleiman the Magnificent's relief army broke a Habsburg siege of the Hungarian capital, then kept the city, beginning about a century and a half of Ottoman rule."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Buda (1541) (revision 1373785650)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Buda_(1541)?oldid=1373785650"
+   },
+   {
+    "title": "Hungarian Defence Forces: Buda Falls into Turkish Hands - August 29, 1541",
+    "url": "https://honvedelem.hu/hirek/buda-falls-into-turkish-hands-the-country-is-torn-into-three-parts-august-29-1541-1541.html"
+   }
+  ],
+  "names": {
+   "fr": "siège de Buda",
+   "de": "Belagerung von Ofen (1541)"
+  },
+  "note": "Wikipedia ends the siege with the relief battle of 21 August; the Hungarian Defence Forces date the fall of Buda to 29 August."
+ }
+]

@@ -1,0 +1,156 @@
+[
+ {
+  "id": "song-of-roland-composed",
+  "qid": "Q185427",
+  "name": "The Song of Roland takes its final form",
+  "year": 1100,
+  "date": "1100",
+  "circa": true,
+  "slack": 15,
+  "kind": "culture",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Normandy (place of composition uncertain)",
+   "qid": "Q15878",
+   "lat": 49.1,
+   "lon": 0.3
+  },
+  "people": [],
+  "themes": [
+   "art",
+   "war"
+  ],
+  "facts": [
+   "Some lines of its oldest copy end in the puzzling letters AOI, perhaps a cue for a performer or a copyist's mark.",
+   "A poet named Turold - Turoldus in the manuscript - may have written it.",
+   "Its oldest surviving copy, written in Anglo-Norman, is kept at the Bodleian Library in Oxford.",
+   "This Old French epic, the first chanson de geste, retells the fall of Charlemagne's rearguard at Roncevaux Pass."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Song of Roland (revision 1383797395)",
+    "url": "https://en.wikipedia.org/wiki/Song_of_Roland?oldid=1383797395"
+   },
+   {
+    "title": "A. S. Kline (trans.), The Song of Roland, Poetry in Translation",
+    "url": "https://www.poetryintranslation.com/klineassongroland.php"
+   },
+   {
+    "title": "Bodleian Library, Medieval Manuscripts in Oxford Libraries: Chanson de Roland",
+    "url": "https://medieval.bodleian.ox.ac.uk/catalog/work_10865"
+   }
+  ],
+  "names": {
+   "fr": "Chanson de Roland",
+   "de": "Rolandslied"
+  },
+  "note": "Hand-added. Scholars put composition c. 1040-1115, most alterations done by about 1098; the Oxford manuscript (Digby 23) itself dates 1129-1165. Written as the poem's final form, c. 1100, slack 15. Place of composition unknown; Normandy chosen for the Anglo-Norman text."
+ },
+ {
+  "id": "scivias-completed",
+  "qid": "Q3045605",
+  "name": "Hildegard of Bingen completes the Scivias",
+  "year": 1151,
+  "date": "1151",
+  "circa": true,
+  "slack": 1,
+  "kind": "treatise",
+  "region": "Rhineland",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Rupertsberg, Bingen",
+   "qid": "Q772422",
+   "lat": 49.9658,
+   "lon": 7.8892
+  },
+  "people": [
+   "Q70991"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "facts": [
+   "Its author said a vision ordered her to share what she saw, and that she fell ill as punishment for hesitating.",
+   "The monk Volmar and one of her nuns, Richardis von Stade, helped her write it down.",
+   "Pope Eugene III approved her early writings after they were read aloud at the Synod of Trier.",
+   "Its finest manuscript, made under her supervision, was lost after being sent to Dresden for safekeeping during the Second World War."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Scivias (revision 1336167738)",
+    "url": "https://en.wikipedia.org/wiki/Scivias?oldid=1336167738"
+   },
+   {
+    "title": "Encyclopedia.com: Hildegard of Bingen",
+    "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/hildegard-bingen-1098-1179"
+   },
+   {
+    "title": "Kennedy Center: Hildegard von Bingen",
+    "url": "https://www.kennedy-center.org/artists/v/vo-vz/hildegard-von-bingen/"
+   }
+  ],
+  "names": {
+   "fr": "Scivias",
+   "de": "Scivias"
+  },
+  "note": "Hand-added. Begun 1141, completed 1151 or 1152 soon after the move to Rupertsberg (Wikipedia); Kennedy Center 1151, Britannica 1141-52. Slack 1."
+ },
+ {
+  "id": "perotin-viderunt-omnes",
+  "qid": "Q7928054",
+  "name": "Pérotin's Viderunt omnes",
+  "year": 1198,
+  "date": "1198",
+  "circa": true,
+  "slack": 2,
+  "kind": "music",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Notre-Dame de Paris",
+   "qid": "Q2981",
+   "lat": 48.853,
+   "lon": 2.3498
+  },
+  "people": [
+   "Q206275"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "facts": [
+   "The Bishop of Paris, Eudes de Sully, was promoting the use of polyphony at the time.",
+   "Almost everything known of its composer comes from an English student in Paris known only as Anonymous IV.",
+   "It is one of the few surviving examples of organum quadruplum, with florid upper voices over a slow Gregorian chant.",
+   "This setting of the Christmas gradual opens the surviving copies of the Great Organum Book of Notre-Dame."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Viderunt omnes (revision 1386028210)",
+    "url": "https://en.wikipedia.org/wiki/Viderunt_omnes?oldid=1386028210"
+   },
+   {
+    "title": "Wikipedia: Pérotin (revision 1382744269)",
+    "url": "https://en.wikipedia.org/wiki/P%C3%A9rotin?oldid=1382744269"
+   },
+   {
+    "title": "LibreTexts, Music Appreciation I: Perotinus (Perotin)",
+    "url": "https://human.libretexts.org/Bookshelves/Music/Music_Appreciation/Music_Appreciation_I_(Jones)/01%3A_Medieval_and_Renaissance/1.08%3A_Perotinus_(Perotin)"
+   }
+  ],
+  "names": {
+   "fr": "Viderunt Omnes",
+   "de": "Viderunt omnes"
+  },
+  "check": {
+   "skip": "Wikidata has no date for this setting"
+  },
+  "note": "Hand-added. 'May have been written for the Feast of the Circumcision in 1198', inferred from Bishop Eudes de Sully's edicts on polyphony; slack 2."
+ }
+]

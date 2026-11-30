@@ -1,0 +1,297 @@
+[
+ {
+  "id": "de-sphaera-mundi",
+  "qid": "Q1880362",
+  "name": "Sacrobosco writes De sphaera",
+  "year": 1230,
+  "date": "1230",
+  "circa": true,
+  "slack": 10,
+  "kind": "treatise",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8484,
+   "lon": 2.3436
+  },
+  "people": [
+   "Q433841"
+  ],
+  "themes": [
+   "science",
+   "learning"
+  ],
+  "facts": [
+   "It calls the universe the machina mundi, the machine of the world, and treats the darkness at the Crucifixion as a disturbance of it.",
+   "It argues that the Earth is a sphere: stars rise and set sooner for people further east.",
+   "Hundreds of hand-copied manuscripts survive, and dozens of printed editions followed its first, at Ferrara.",
+   "A Paris teacher, John of Holywood, wrote this short introduction to astronomy for students, based on Ptolemy's Almagest."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: De sphaera mundi (revision 1384744371)",
+    "url": "https://en.wikipedia.org/wiki/De_sphaera_mundi?oldid=1384744371"
+   },
+   {
+    "title": "Cambridge HPS, Starry Messenger: Johannes de Sacrobosco",
+    "url": "https://www.sites.hps.cam.ac.uk/starry/sacrobosco.html"
+   },
+   {
+    "title": "MPIWG Sphaera project: Sacrobosco's Sphaera",
+    "url": "https://sphaera.mpiwg-berlin.mpg.de/collections/sacrobosco_sphaera.html"
+   }
+  ],
+  "note": "Usually c. 1230; the Dictionary of Scientific Biography says about 1220. Slack 10."
+ },
+ {
+  "id": "alfonsine-tables",
+  "qid": "Q622577",
+  "group": "Q47595",
+  "name": "Alfonso the Wise's astronomers compile their tables",
+  "year": 1263,
+  "end": "1272",
+  "span": true,
+  "kind": "treatise",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Toledo",
+   "qid": "Q5836",
+   "lat": 39.8567,
+   "lon": -4.0244
+  },
+  "people": [
+   "Q47595"
+  ],
+  "themes": [
+   "science",
+   "learning"
+  ],
+  "facts": [
+   "Copernicus bought a copy as a student at Cracow and had it bound in wood and leather.",
+   "Their data run from the day their royal sponsor was crowned.",
+   "The observations were made by Jewish scholars, Judah ben Moses ha-Cohen and Isaac ibn Sid.",
+   "They gave the positions of the Sun, Moon and planets, correcting the older Tables of Toledo for the King of Castile."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alfonsine tables (revision 1387484131)",
+    "url": "https://en.wikipedia.org/wiki/Alfonsine_tables?oldid=1387484131"
+   },
+   {
+    "title": "Britannica: Alfonsine Tables",
+    "url": "https://www.britannica.com/topic/Alfonsine-Tables"
+   },
+   {
+    "title": "Jewish Encyclopedia: Alfonsine Tables",
+    "url": "https://www.jewishencyclopedia.com/articles/1196-alfonsine-tables"
+   }
+  ],
+  "note": "Span = the observations at Toledo, 1263-1272, per the prologue of the canons (a Seville blog gives 1262-1272). Royal copy finished in the 1270s. Group = Alfonso X.",
+  "check": {
+   "skip": "P577 1252 is the tables' epoch (Alfonso's coronation), not when they were made"
+  }
+ },
+ {
+  "id": "opus-majus-sent",
+  "qid": "Q4373704",
+  "group": "Q171677",
+  "name": "Roger Bacon sends his Opus Majus to the Pope",
+  "year": 1267,
+  "date": "1267",
+  "slack": 1,
+  "kind": "treatise",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3522
+  },
+  "people": [
+   "Q171677"
+  ],
+  "themes": [
+   "science",
+   "learning",
+   "church"
+  ],
+  "facts": [
+   "It proposes dropping a day at regular intervals to cure the drift of the Julian calendar.",
+   "Its optics section draws on al-Kindi and Alhazen, covering lenses, mirrors and the anatomy of the eye.",
+   "Its section on experimental science takes in alchemy and the making of gunpowder - the first record of the powder's formula in Europe.",
+   "A Franciscan friar wrote it at the request of Pope Clement IV, and sent a shorter summary, the Opus Minus, after it."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Opus Majus (revision 1384744624)",
+    "url": "https://en.wikipedia.org/wiki/Opus_Majus?oldid=1384744624"
+   },
+   {
+    "title": "Oxford Cabinet of Curiosities: Gunpowder",
+    "url": "https://www.cabinet.ox.ac.uk/node/357"
+   },
+   {
+    "title": "Britannica: Roger Bacon",
+    "url": "https://www.britannica.com/biography/Roger-Bacon"
+   }
+  ],
+  "note": "Sent in 1267 (Bacon article: '1267 or '68'), slack 1. Place: Bacon was then a Franciscan at Paris; the work went to Clement in Italy. Group = Bacon, so it never shares a run with his death."
+ },
+ {
+  "id": "epistola-de-magnete",
+  "qid": "Q577394",
+  "name": "Petrus Peregrinus writes his Letter on the Magnet",
+  "year": 1269,
+  "date": "1269-08-08",
+  "kind": "treatise",
+  "region": "Apulia",
+  "country": "Italy",
+  "realm": "Kingdom of Sicily",
+  "place": {
+   "name": "Siege camp at Lucera",
+   "qid": "Q51933",
+   "lat": 41.5052,
+   "lon": 15.3374
+  },
+  "people": [
+   "Q577394"
+  ],
+  "themes": [
+   "science",
+   "learning"
+  ],
+  "facts": [
+   "It is addressed to an otherwise unknown Picard countryman, a soldier named Sygerus of Foucaucourt.",
+   "One manuscript says it was finished in an army camp, during a siege the Pope had sanctioned as a crusade.",
+   "It tries to prove that a toothed wheel driven by a lodestone could turn for ever.",
+   "William Gilbert later took its experiments into his own book on the subject.",
+   "It is the first surviving account of magnetic polarity - the first to call the ends 'poles' - and describes a pivoted compass needle."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Petrus Peregrinus de Maricourt (revision 1385562055)",
+    "url": "https://en.wikipedia.org/wiki/Petrus_Peregrinus_de_Maricourt?oldid=1385562055"
+   },
+   {
+    "title": "Project Gutenberg: The Letter of Petrus Peregrinus on the Magnet, A.D. 1269 (trans. Brother Arnold)",
+    "url": "https://gutenberg.org/cache/epub/50524/pg50524-images.html"
+   },
+   {
+    "title": "History of Information: Peter Peregrinus Discovers the Compass",
+    "url": "https://historyofinformation.com/detail.php?entryid=297"
+   }
+  ],
+  "check": {
+   "skip": "the work has no item of its own; qid is the author"
+  },
+  "note": "Date and place from the closing legend in one of the surviving manuscripts (siege of Lucera, 8 Aug 1269)."
+ },
+ {
+  "id": "fabriano-paper",
+  "qid": "Q13145",
+  "name": "Paper-making begins at Fabriano",
+  "year": 1276,
+  "date": "1276",
+  "circa": true,
+  "slack": 3,
+  "kind": "other",
+  "region": "Marche",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Fabriano",
+   "qid": "Q13145",
+   "lat": 43.3386,
+   "lon": 12.9085
+  },
+  "people": [],
+  "themes": [
+   "trade",
+   "science"
+  ],
+  "facts": [
+   "Arab prisoners settled near Ferrara are said to have taught the craft to its artisans, then known for wool-weaving.",
+   "Its craftsmen pulped rags with stamping hammers and sized their sheets with animal glue.",
+   "They pressed watermarks into the sheet as it formed, a mark the town is still known for.",
+   "This hill town in the Marche became one of the earliest places in Europe to make paper."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Fabriano (revision 1375119576)",
+    "url": "https://en.wikipedia.org/wiki/Fabriano?oldid=1375119576"
+   },
+   {
+    "title": "Wikipedia: History of paper (revision 1386724042)",
+    "url": "https://en.wikipedia.org/wiki/History_of_paper?oldid=1386724042"
+   },
+   {
+    "title": "Oxford Cabinet of Curiosities: Early papermaking in Italy",
+    "url": "https://www.cabinet.ox.ac.uk/node/6954"
+   },
+   {
+    "title": "History of Information: The First Paper Mills in Italy at Fabriano",
+    "url": "https://www.historyofinformation.com/detail.php?id=2547"
+   }
+  ],
+  "check": {
+   "skip": "qid is the town; 1276 is the usual date for its first paper"
+  },
+  "note": "1276 per Wikipedia; History of Information gives 'as early as 1279'. Slack 3. Chosen over Xàtiva, whose firsts are dated 1056, 1150 and 1282 by different sources."
+ },
+ {
+  "id": "spectacles-invented-pisa",
+  "qid": "Q37501",
+  "cid": "Q37501-invention",
+  "name": "Spectacles are invented in Italy",
+  "year": 1286,
+  "date": "1286",
+  "circa": true,
+  "slack": 5,
+  "kind": "invention",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Pisa",
+  "place": {
+   "name": "Pisa",
+   "qid": "Q13375",
+   "lat": 43.7167,
+   "lon": 10.4
+  },
+  "people": [],
+  "themes": [
+   "science",
+   "society"
+  ],
+  "facts": [
+   "A Dominican friar, preaching in Florence, said he had met and talked with the man who first discovered the art.",
+   "Friar Alessandro della Spina of Pisa copied the device after its first maker refused to share it, and gave it away to everyone.",
+   "Venice, with the fine glass of Murano, soon became a centre of manufacture, with guild rules and then a guild of its own for the craft.",
+   "The new lenses for better sight were first made in central Italy, most likely in Pisa or Florence."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Glasses (revision 1384938344)",
+    "url": "https://en.wikipedia.org/wiki/Glasses?oldid=1384938344"
+   },
+   {
+    "title": "Oxford Cabinet of Curiosities: Spectacles: technology unknown to the ancients, c. 1290",
+    "url": "https://www.cabinet.ox.ac.uk/node/10901"
+   }
+  ],
+  "names": {
+   "fr": "lunettes de vue",
+   "de": "Brille"
+  },
+  "check": {
+   "skip": "P575 on the generic glasses item is a rough 1270; Giordano da Pisa's sermon of Feb 1306 (1305 Florentine style) says 'not yet twenty years' since the art was found"
+  },
+  "note": "Dated from Giordano's sermon: c. 1286; slack 5 covers 'by about 1290'. Florence vs Pisa disputed; Pisa chosen (della Spina, Giordano)."
+ }
+]

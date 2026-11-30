@@ -1,0 +1,9 @@
+id,year,name,kind,qid,wikidata_years,from,score,file,flags
+battle-bornhoved-1227,1227,Battle of Bornhöved,battle,Q490223,1227,P585,0.2017,1200-conflict-b.json,
+battle-saule,1236,Battle of Saule,battle,Q853754,1236,P585,0.4965,1200-conflict-b.json,
+battle-forbie,1244,Battle of La Forbie,battle,Q578201,1244,P580,0.137,1200-conflict-b.json,
+battle-pelagonia,1259,Battle of Pelagonia,battle,Q763428,1259,P585,0.273,1200-conflict-b.json,
+battle-durbe,1260,Battle of Durbe,battle,Q600609,1260,P585,0.2671,1200-conflict-b.json,
+reconquest-constantinople-1261,1261,Byzantine Reconquest of Constantinople,battle,Q1400402,1261,P585,0.4021,1200-conflict-b.json,
+aragonese-crusade,1284,Aragonese Crusade,war,Q625133,,"skipped: Wikidata P580 gives 1283, the pope's grant of Aragon to Charles of Valois; the crusade ran 1284-1285",0.4675,1200-conflict-b.json,
+franco-flemish-war,1297,Franco-Flemish War,war,Q195983,1297,P580,0.3553,1200-conflict-b.json,

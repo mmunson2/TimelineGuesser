@@ -1,0 +1,929 @@
+[
+  {
+    "id": "volcanic-winter-536",
+    "qid": "Q581103",
+    "cid": "Q581103-other",
+    "name": "Volcanic winter: the sun darkens over Europe",
+    "year": 536,
+    "date": "0536",
+    "circa": true,
+    "slack": 1,
+    "kind": "disaster",
+    "region": "Europe",
+    "country": "France",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople, where darkened skies were reported",
+      "qid": "Q16869",
+      "lat": 41.0125,
+      "lon": 28.98
+    },
+    "people": [],
+    "themes": [
+      "disaster",
+      "science"
+    ],
+    "facts": [
+      "Irish oak tree rings show almost no growth that summer, and ice cores from Greenland and Antarctica hold a thick layer of volcanic sulphate.",
+      "Procopius wrote that the sun gave its light without brightness all year, as if in eclipse; Cassiodorus called its rays weak and bluish.",
+      "One historian called it the beginning of one of the worst periods to be alive, as an eruption of unknown origin chilled the Northern Hemisphere and crops failed."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Volcanic winter of 536 (revision 1380549845)",
+        "url": "https://en.wikipedia.org/wiki/Volcanic_winter_of_536?oldid=1380549845"
+      },
+      {
+        "title": "Helama et al., Volcanic dust veils from sixth century tree-ring isotopes (Scientific Reports, PMC)",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5778132/"
+      }
+    ],
+    "names": {
+      "fr": "événement climatique de 535",
+      "de": "Klimaanomalie 536–550"
+    },
+    "note": "Wikipedia: eruption in early 536 or possibly late 535; Wikidata starts it in 535. Written 536, the year of the darkened sun, slack 1. Placed at Constantinople, where the darkness was recorded from March."
+  },
+  {
+    "id": "third-council-toledo",
+    "qid": "Q1236473",
+    "cid": "Q1236473-council",
+    "name": "Third Council of Toledo",
+    "year": 589,
+    "date": "0589-05-04",
+    "kind": "council",
+    "region": "Spain",
+    "country": "Spain",
+    "realm": "Visigothic Kingdom",
+    "place": {
+      "name": "Toledo",
+      "qid": "Q5836",
+      "lat": 39.8567,
+      "lon": -4.0244
+    },
+    "people": [
+      "Q313057",
+      "Q577125"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Only eight Arian bishops could be persuaded to attend; they signed anathemas against Arius along with the Gothic nobles.",
+      "The king's confession of faith read out at the opening was almost certainly ghostwritten for him by Bishop Leander of Seville.",
+      "King Reccared led the Visigoths from Arianism into the Catholic Church, and the creed the bishops adopted added the filioque - the Spirit proceeding 'from the Father and the Son'."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Third Council of Toledo (revision 1384652279)",
+        "url": "https://en.wikipedia.org/wiki/Third_Council_of_Toledo?oldid=1384652279"
+      },
+      {
+        "title": "Britannica: Councils of Toledo",
+        "url": "https://www.britannica.com/event/councils-of-Toledo"
+      }
+    ],
+    "names": {
+      "fr": "IIIe concile de Tolède"
+    },
+    "note": "Also covers the worklist's filioque row (Q204085), dated by this council. Opened 4 May 589."
+  },
+  {
+    "id": "consolation-of-philosophy",
+    "qid": "Q861927",
+    "cid": "Q861927-culture",
+    "name": "Boethius writes The Consolation of Philosophy",
+    "year": 524,
+    "date": "0524",
+    "circa": true,
+    "slack": 1,
+    "kind": "culture",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Pavia (Ticinum), where Boethius was held",
+      "qid": "Q6259",
+      "lat": 45.185,
+      "lon": 9.1542
+    },
+    "people": [
+      "Q102851",
+      "Q105105"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "King Alfred, Chaucer and Queen Elizabeth I all translated it into English.",
+      "In it the author, lamenting his fall, is visited by Philosophy in the form of a woman, who explains the turning Wheel of Fortune.",
+      "Boethius wrote it in prison while awaiting execution for treason by the Ostrogothic king Theodoric."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: On the Consolation of Philosophy (revision 1385984361)",
+        "url": "https://en.wikipedia.org/wiki/On_the_Consolation_of_Philosophy?oldid=1385984361"
+      },
+      {
+        "title": "Encyclopedia.com: The Consolation of Philosophy",
+        "url": "https://www.encyclopedia.com/arts/culture-magazines/consolation-philosophy"
+      }
+    ],
+    "names": {
+      "fr": "De la consolation de la philosophie",
+      "de": "Der Trost der Philosophie"
+    },
+    "note": "Wikipedia says written in 523, during a year's imprisonment; Wikidata and Encyclopedia.com 524. Written 524, slack 1. Pavia as place of imprisonment is from other sources, not the article."
+  },
+  {
+    "id": "rabbula-gospels",
+    "qid": "Q1246486",
+    "cid": "Q1246486-culture",
+    "name": "Rabbula Gospels completed",
+    "year": 586,
+    "date": "0586",
+    "kind": "culture",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Monastery of St John of Zagba, between Antioch and Apamea",
+      "qid": "Q617550",
+      "lat": 35.4167,
+      "lon": 36.4
+    },
+    "people": [],
+    "themes": [
+      "art",
+      "church"
+    ],
+    "facts": [
+      "It later served as a register of the Maronite patriarchs, who carried it to the Laurentian Library in Florence.",
+      "Its scribe signed it, but nothing else is known about him; the text is the Syriac Peshitta version of the Gospels.",
+      "Its full-page Crucifixion is the earliest to survive in any illuminated manuscript."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Rabbula Gospels (revision 1331907505)",
+        "url": "https://en.wikipedia.org/wiki/Rabbula_Gospels?oldid=1331907505"
+      },
+      {
+        "title": "Smithsonian National Museum of Asian Art: The Rabbula Gospels",
+        "url": "https://asia.si.edu/?p=45325"
+      }
+    ],
+    "names": {
+      "fr": "Évangiles de Rabula",
+      "de": "Rabbula-Evangeliar"
+    },
+    "note": "Worklist placed it in Florence, where it is kept. Written at Beth Zagba, now thought to be between Antioch and Apamea; Apamea used for the coordinates."
+  },
+  {
+    "id": "silkworm-smuggling",
+    "qid": "Q16931947",
+    "cid": "Q16931947-other",
+    "name": "Monks smuggle silkworms into the Byzantine Empire",
+    "year": 553,
+    "date": "0553",
+    "circa": true,
+    "slack": 2,
+    "kind": "other",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0125,
+      "lon": 28.98
+    },
+    "people": [
+      "Q41866"
+    ],
+    "themes": [
+      "trade",
+      "science"
+    ],
+    "facts": [
+      "Until then the Romans had believed silk was made in India.",
+      "Adult worms are too fragile to travel, so eggs or tiny larvae were hidden inside bamboo canes, probably brought out through Sogdiana.",
+      "Two monks who had seen silk being made in China agreed, for Justinian's generous promises, to bring the secret back, breaking the Chinese and Persian monopoly."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Smuggling of silkworm eggs into the East Roman Empire (revision 1386925541)",
+        "url": "https://en.wikipedia.org/wiki/Smuggling_of_silkworm_eggs_into_the_East_Roman_Empire?oldid=1386925541"
+      },
+      {
+        "title": "EBSCO Research Starters: Silk Worms Are Smuggled into the Byzantine Empire",
+        "url": "https://www.ebsco.com/research-starters/history/silk-worms-are-smuggled-byzantine-empire"
+      }
+    ],
+    "names": {
+      "fr": "introduction d'œufs de ver à soie dans l'Empire byzantin",
+      "de": "Schmuggel von Seidenraupeneiern ins Byzantinisches Reich"
+    },
+    "note": "The monks approached Justinian in 552 and the expedition took about two years (Wikipedia); other accounts give 553-554. Written c. 553, slack 2."
+  },
+  {
+    "id": "lex-burgundionum",
+    "qid": "Q188350",
+    "cid": "Q188350-other",
+    "name": "Lex Burgundionum (Law of Gundobad)",
+    "year": 502,
+    "date": "0502",
+    "circa": true,
+    "slack": 5,
+    "kind": "law",
+    "region": "Burgundy",
+    "country": "France",
+    "realm": "Kingdom of the Burgundians",
+    "place": {
+      "name": "Lyon",
+      "qid": "Q456",
+      "lat": 45.7675,
+      "lon": 4.835
+    },
+    "people": [
+      "Q364245",
+      "Q318347"
+    ],
+    "themes": [
+      "law",
+      "monarchy"
+    ],
+    "facts": [
+      "A later bishop of Lyon, Agobard, protested against it, proving it was still in use long after the kingdom fell to the Franks.",
+      "If a bride refused her betrothed of her own accord, she could be engaged to another without penalty; her parents refusing cost them fourfold the bride-price.",
+      "King Gundobad wrote down his people's customs, setting fines and wergild, with separate rules for his Gallo-Roman subjects."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Lex Burgundionum (revision 1388328875)",
+        "url": "https://en.wikipedia.org/wiki/Lex_Burgundionum?oldid=1388328875"
+      },
+      {
+        "title": "Ames Foundation (Harvard Law School): Comparative Legal History lecture outline",
+        "url": "https://amesfoundation.law.harvard.edu/CLH/lectures/outl04.pdf"
+      }
+    ],
+    "names": {
+      "fr": "loi Gombette",
+      "de": "Burgunderrecht"
+    },
+    "note": "Dating is loose: compiled by Gundobad (d. 516), first dated constitution 501/502 (Harvard outline, Wikidata), with additions by Sigismund; the Cologne Leges database dates Sigismund's issue to 517. Written c. 502, slack 5."
+  },
+  {
+    "id": "constantinople-earthquake-557",
+    "qid": "Q1491406",
+    "cid": "Q1491406-disaster",
+    "name": "Great earthquake at Constantinople",
+    "year": 557,
+    "date": "0557-12-14",
+    "kind": "disaster",
+    "region": "Constantinople",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0125,
+      "lon": 28.98
+    },
+    "people": [
+      "Q41866"
+    ],
+    "themes": [
+      "disaster"
+    ],
+    "facts": [
+      "It struck towards midnight during the Brumalia festival, and Agathias saw noble and low-born women mingling freely in the streets.",
+      "Justinian did not wear his crown for forty days afterwards.",
+      "The shock weakened the dome of Hagia Sophia, which fell the next spring, and opened gaps in the city walls that Hun raiders later slipped through."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: 557 Constantinople earthquake (revision 1366275018)",
+        "url": "https://en.wikipedia.org/wiki/557_Constantinople_earthquake?oldid=1366275018"
+      },
+      {
+        "title": "Columbia University, Medieval Architecture: The Collapse of Hagia Sophia's First Dome",
+        "url": "https://projects.mcah.columbia.edu/medieval-architecture/htm/or/ma_or_gloss_collapse.htm"
+      }
+    ]
+  },
+  {
+    "id": "treaty-andelot",
+    "qid": "Q2005392",
+    "cid": "Q2005392-treaty",
+    "name": "Treaty of Andelot",
+    "year": 587,
+    "date": "0587",
+    "kind": "treaty",
+    "region": "Francia",
+    "country": "France",
+    "realm": "Kingdom of the Franks",
+    "place": {
+      "name": "Andelot-Blancheville",
+      "qid": "Q1332796",
+      "lat": 48.2433,
+      "lon": 5.2986
+    },
+    "people": [
+      "Q295086",
+      "Q230639",
+      "Q312606",
+      "Q67841"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Gregory of Tours went on the embassy that led to it, and copied its full text into his history.",
+      "To Gregory's satisfaction, it handed his city of Tours to the king of Austrasia.",
+      "King Guntram of Burgundy adopted his nephew Childebert II, Queen Brunhilda's son, as heir and allied with him against rebel nobles."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Andelot (revision 1291952416)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Andelot?oldid=1291952416"
+      },
+      {
+        "title": "UNCG (R. E. Barton): Gregory of Tours - The World of the Franks",
+        "url": "https://www.uncg.edu/~rebarton/frankish-queens.htm"
+      }
+    ],
+    "names": {
+      "fr": "traité d'Andelot",
+      "de": "Vertrag von Andelot"
+    },
+    "note": "Wikidata gives 28 November 587 (the day is not in Wikipedia, so only the year is written). The UNCG page lists it under 588. Worklist placed it at Andelot-en-Montagne (Jura); Wikipedia says Andelot-Blancheville (Haute-Marne)."
+  },
+  {
+    "id": "first-council-orleans",
+    "qid": "Q366127",
+    "cid": "Q366127-council",
+    "name": "Clovis's Council of Orléans",
+    "year": 511,
+    "date": "0511",
+    "kind": "council",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of the Franks",
+    "place": {
+      "name": "Orléans",
+      "qid": "Q6548",
+      "lat": 47.9025,
+      "lon": 1.909
+    },
+    "people": [
+      "Q82339"
+    ],
+    "themes": [
+      "church",
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "Its opening canons protected murderers, adulterers and thieves who took sanctuary in a church.",
+      "The king who called it never attended; the bishops wrote to him afterwards for his approval.",
+      "Clovis summoned the bishops of Gaul four years after defeating the Visigoths at Vouillé, the first church council of the Merovingian kingdom."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: First Council of Orléans (revision 1370955570)",
+        "url": "https://en.wikipedia.org/wiki/First_Council_of_Orl%C3%A9ans?oldid=1370955570"
+      },
+      {
+        "title": "Catholic Encyclopedia (New Advent): Councils of Orléans",
+        "url": "https://www.newadvent.org/cathen/11318a.htm"
+      }
+    ],
+    "names": {
+      "fr": "concile d’Orléans",
+      "de": "Konzil von Orléans"
+    },
+    "note": "Wikidata gives July 511; Wikipedia only the year."
+  },
+  {
+    "id": "first-council-dvin",
+    "qid": "Q20509601",
+    "cid": "Q20509601-council",
+    "name": "First Council of Dvin",
+    "year": 506,
+    "date": "0506",
+    "kind": "council",
+    "region": "Armenia",
+    "country": "Armenia",
+    "realm": "Sasanian Armenia",
+    "place": {
+      "name": "Dvin",
+      "qid": "Q429059",
+      "lat": 40.0044,
+      "lon": 44.5783
+    },
+    "people": [],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Its acts were lost for centuries until an Armenian scholar rediscovered and published them.",
+      "Delegates of the Georgian and Caucasian Albanian churches sat with the Armenian bishops and princes.",
+      "Called by the Catholicos Babgen I, it accepted Emperor Zeno's Henotikon, the first formal Armenian step away from the Council of Chalcedon."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: First Council of Dvin (revision 1377304353)",
+        "url": "https://en.wikipedia.org/wiki/First_Council_of_Dvin?oldid=1377304353"
+      },
+      {
+        "title": "Britannica: Council of Dvin",
+        "url": "https://www.britannica.com/topic/Council-of-Dvin"
+      }
+    ],
+    "names": {
+      "fr": "premier concile de Dvin"
+    }
+  },
+  {
+    "id": "council-epaone",
+    "qid": "Q1282605",
+    "cid": "Q1282605-council",
+    "name": "Council of Epaone",
+    "year": 517,
+    "date": "0517-09",
+    "kind": "council",
+    "region": "Burgundy",
+    "country": "France",
+    "realm": "Kingdom of the Burgundians",
+    "place": {
+      "name": "Epaone, near Anneyron",
+      "qid": "Q863563",
+      "lat": 45.2711,
+      "lon": 4.8878
+    },
+    "people": [
+      "Q225201"
+    ],
+    "themes": [
+      "church",
+      "law"
+    ],
+    "facts": [
+      "It banned clergy from hunting and from Jewish banquets, and abolished the consecration of widows as deaconesses.",
+      "Laymen attended and were allowed to question the morals of the local clergy.",
+      "Presided over by Avitus of Vienne in the Burgundian kingdom, it passed the first law against wooden altars, allowing only stone ones."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Council of Epaone (revision 1359529644)",
+        "url": "https://en.wikipedia.org/wiki/Council_of_Epaone?oldid=1359529644"
+      },
+      {
+        "title": "Oxford, Cult of Saints E02107: The council of Épaone (Gaul, 517 AD)",
+        "url": "https://portal.sds.ox.ac.uk/articles/online_resource/E02107_The_council_of_paone_Gaul_517_AD_decrees_that_no_relics_should_be_deposited_in_rural_oratories_unless_there_is_a_cleric_to_attend_them_/13814768"
+      }
+    ],
+    "names": {
+      "fr": "concile d'Épaone"
+    },
+    "note": "Worklist placed it at Albon; Wikipedia puts Epaone near Anneyron (Drôme)."
+  },
+  {
+    "id": "iona-founded",
+    "qid": "Q198409",
+    "name": "Columba founds the monastery of Iona",
+    "year": 563,
+    "date": "0563",
+    "kind": "founding",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Dál Riata",
+    "place": {
+      "name": "Iona",
+      "qid": "Q610",
+      "lat": 56.335,
+      "lon": -6.3914
+    },
+    "people": [
+      "Q236326",
+      "Q729736"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He first landed on Kintyre, but moved further north because Ulster was still in sight.",
+      "The founder crossed from Ireland with twelve companions in a leather-covered wicker currach, and his kinsman the king of Dál Riata gave him the island.",
+      "From this Hebridean island monks spread Christianity to the Picts, and later Aidan left it to found Lindisfarne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Iona Abbey (revision 1367141159)",
+        "url": "https://en.wikipedia.org/wiki/Iona_Abbey?oldid=1367141159"
+      },
+      {
+        "title": "Wikipedia: Columba (revision 1386533305)",
+        "url": "https://en.wikipedia.org/wiki/Columba?oldid=1386533305"
+      },
+      {
+        "title": "Historic Environment Scotland: Iona Abbey and Nunnery, history",
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/iona-abbey-and-nunnery/history"
+      }
+    ],
+    "names": {
+      "fr": "abbaye d'Iona",
+      "de": "Iona Abbey"
+    }
+  },
+  {
+    "id": "clonmacnoise-founded",
+    "qid": "Q927223",
+    "name": "Ciarán founds Clonmacnoise",
+    "year": 544,
+    "date": "0544",
+    "circa": true,
+    "slack": 2,
+    "kind": "founding",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Gaelic Ireland",
+    "place": {
+      "name": "Clonmacnoise, on the Shannon south of Athlone",
+      "qid": "Q927223",
+      "lat": 53.3239,
+      "lon": -7.9911
+    },
+    "people": [
+      "Q738988",
+      "Q1274101"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "Its founder died of plague within a few years, not yet thirty-three, and was said to lie beneath the first wooden church.",
+      "It stood where the main east-west road across the bogs of central Ireland crossed the River Shannon, and many high kings were later buried there.",
+      "A young saint arrived with seven companions and, with the future high king Diarmait mac Cerbaill, built a small wooden church."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Clonmacnoise (revision 1362385337)",
+        "url": "https://en.wikipedia.org/wiki/Clonmacnoise?oldid=1362385337"
+      },
+      {
+        "title": "Catholic Encyclopedia (New Advent): Abbey and School of Clonmacnoise",
+        "url": "https://www.newadvent.org/cathen/04065a.htm"
+      }
+    ],
+    "names": {
+      "fr": "monastère de Clonmacnoise",
+      "de": "Clonmacnoise"
+    },
+    "check": {
+      "skip": "Wikidata P571 gives only the sixth century"
+    }
+  },
+  {
+    "id": "bangor-abbey-founded",
+    "qid": "Q591192",
+    "name": "Comgall founds Bangor Abbey",
+    "year": 558,
+    "date": "0558",
+    "circa": true,
+    "slack": 3,
+    "kind": "founding",
+    "region": "Ireland",
+    "country": "United Kingdom",
+    "realm": "Gaelic Ireland",
+    "place": {
+      "name": "Bangor, County Down",
+      "qid": "Q806551",
+      "lat": 54.656,
+      "lon": -5.675
+    },
+    "people": [
+      "Q1282428"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "Legend called the site the 'Vale of Angels', where St Patrick saw the valley filled with angels.",
+      "Columbanus and Gall set out from here for the Continent, and the earliest Irish chronicle was probably written here.",
+      "On the southern shore of Belfast Lough, Comgall's monastery became famous for its learning and its harsh rule of prayer and fasting."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bangor Abbey (revision 1370488834)",
+        "url": "https://en.wikipedia.org/wiki/Bangor_Abbey?oldid=1370488834"
+      },
+      {
+        "title": "Catholic Encyclopedia (New Advent): Bangor Abbey",
+        "url": "https://www.newadvent.org/cathen/02250a.htm"
+      }
+    ],
+    "names": {
+      "fr": "abbaye de Bangor",
+      "de": "Bangor Abbey"
+    },
+    "note": "The annals give dates from 552 to 559; the Annals of Tigernach and Inisfallen give 558. Written c. 558, slack 3.",
+    "check": {
+      "skip": "Wikidata P571 gives only the sixth century"
+    }
+  },
+  {
+    "id": "luxeuil-founded",
+    "qid": "Q1232116",
+    "name": "Columbanus founds Luxeuil Abbey",
+    "year": 590,
+    "date": "0590",
+    "circa": true,
+    "slack": 2,
+    "kind": "founding",
+    "region": "Burgundy",
+    "country": "France",
+    "realm": "Kingdom of Burgundy (Frankish)",
+    "place": {
+      "name": "Luxeuil-les-Bains",
+      "qid": "Q634124",
+      "lat": 47.8169,
+      "lon": 6.3814
+    },
+    "people": [
+      "Q319653"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "Its choirs took turns so that chanting went on day and night.",
+      "The Irish monks moved from cells at Annegray into the overgrown ruins of a Gallo-Roman town with thermal baths, ravaged by Attila.",
+      "Columbanus's house became the leading monastery in Gaul, until the king and Queen Brunhilda drove him out."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Luxeuil Abbey (revision 1359662426)",
+        "url": "https://en.wikipedia.org/wiki/Luxeuil_Abbey?oldid=1359662426"
+      },
+      {
+        "title": "World History Encyclopedia: Saint Columbanus",
+        "url": "https://www.worldhistory.org/Saint_Columbanus/"
+      }
+    ],
+    "names": {
+      "fr": "abbaye de Luxeuil",
+      "de": "Kloster Luxeuil"
+    },
+    "note": "Wikipedia: c. 590; other sources 590 or 591.",
+    "check": {
+      "skip": "Wikidata P571 gives only the sixth century"
+    }
+  },
+  {
+    "id": "lex-salica",
+    "qid": "Q152507",
+    "name": "Clovis issues the Salic law",
+    "year": 509,
+    "date": "0509",
+    "circa": true,
+    "slack": 2,
+    "kind": "law",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of the Franks",
+    "place": {
+      "name": "Paris, Clovis's capital",
+      "qid": "Q90",
+      "lat": 48.8567,
+      "lon": 2.3522
+    },
+    "people": [
+      "Q82339"
+    ],
+    "themes": [
+      "law",
+      "monarchy"
+    ],
+    "facts": [
+      "Glosses in its Latin text contain what may be the earliest surviving full sentence in Old Dutch.",
+      "Four commissioners wrote down customs that until then had been kept only in the memories of elders.",
+      "Its rule excluding women from inheriting land was later used to bar women from the French throne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Salic law (revision 1385984593)",
+        "url": "https://en.wikipedia.org/wiki/Salic_law?oldid=1385984593"
+      },
+      {
+        "title": "Britannica: Salic Law",
+        "url": "https://www.britannica.com/topic/Salic-Law"
+      }
+    ],
+    "names": {
+      "fr": "loi salique",
+      "de": "Lex Salica"
+    },
+    "note": "Published between 507 and 511 (Wikipedia, Britannica); written c. 509, slack 2. Place is the capital, as no place is recorded.",
+    "check": {
+      "skip": "Wikidata gives c. 500 (century-rounded); sources say 507-511"
+    }
+  },
+  {
+    "id": "anno-domini-devised",
+    "qid": "Q159791",
+    "name": "Dionysius Exiguus devises Anno Domini dating",
+    "year": 525,
+    "date": "0525",
+    "kind": "invention",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8933,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q274091",
+      "Q160916"
+    ],
+    "themes": [
+      "church",
+      "science"
+    ],
+    "facts": [
+      "He gave the current year only by its consul, Probus Junior, and never said in which year Christ was born.",
+      "It was not widely used for centuries, until Bede adopted it in his history of the English Church.",
+      "A monk drawing up a table of future Easter dates replaced the years of the persecutor Diocletian with years counted from the incarnation of Christ."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Anno Domini (revision 1388380142)",
+        "url": "https://en.wikipedia.org/wiki/Anno_Domini?oldid=1388380142"
+      },
+      {
+        "title": "Encyclopedia.com: Dionysius Exiguus",
+        "url": "https://encyclopedia.com/people/history/historians-european-biographies/dionysius-exiguus"
+      }
+    ],
+    "names": {
+      "fr": "Anno Domini",
+      "de": "Anno Domini"
+    },
+    "note": "Overlaps death-dionysius-exiguus (0500-people) on the invention; facts here avoid repeating its wording.",
+    "check": {
+      "skip": "Wikidata has no date for the era item"
+    }
+  },
+  {
+    "id": "saint-germain-des-pres-founded",
+    "qid": "Q334186",
+    "name": "Childebert founds the abbey of Saint-Germain-des-Prés",
+    "year": 558,
+    "date": "0558",
+    "kind": "founding",
+    "region": "Paris",
+    "country": "France",
+    "realm": "Kingdom of the Franks",
+    "place": {
+      "name": "Saint-Germain-des-Prés, Paris",
+      "qid": "Q334186",
+      "lat": 48.8539,
+      "lon": 2.3344
+    },
+    "people": [
+      "Q212852",
+      "Q550505"
+    ],
+    "themes": [
+      "church",
+      "architecture"
+    ],
+    "facts": [
+      "It began as a church of the Holy Cross and Saint Vincent in the meadows outside the walls, on the Left Bank of the Seine.",
+      "It was built to show off relics the king brought back from besieging Zaragoza: a piece of the True Cross and Saint Vincent's tunic.",
+      "A son of Clovis founded it and was buried there the year it was dedicated, making it the first burial place of the Merovingian kings."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Saint-Germain-des-Prés (church) (revision 1380491012)",
+        "url": "https://en.wikipedia.org/wiki/Saint-Germain-des-Pr%C3%A9s_(church)?oldid=1380491012"
+      },
+      {
+        "title": "Oxford, Cult of Saints E02098: Gregory of Tours records the burial in 558 of King Childebert in the church of Vincent",
+        "url": "https://portal.sds.ox.ac.uk/articles/online_resource/E02098_Gregory_of_Tours_in_his_Histories_4_20_records_the_burial_in_558_of_King_Childebert_in_the_church_of_Vincent_deacon_and_martyr_of_Saragossa_and_Valencia_S00290_in_Paris_which_he_had_built_Written_in_Latin_in_Tours_north-west_Gaul_575/13814636/1"
+      }
+    ],
+    "names": {
+      "fr": "abbaye Royale de Saint-Germain-des-Prés",
+      "de": "Abtei Saint-Germain-des-Prés"
+    },
+    "note": "Dedicated in 558, the year Childebert died; Encyclopedia.com dates the foundation c. 543. Written as the 558 dedication.",
+    "check": {
+      "skip": "Wikidata P571 gives only the sixth century"
+    }
+  },
+  {
+    "id": "council-macon-585",
+    "qid": "Q1414335",
+    "name": "Council of Mâcon legislates tithes",
+    "year": 585,
+    "date": "0585",
+    "kind": "council",
+    "region": "Burgundy",
+    "country": "France",
+    "realm": "Kingdom of Burgundy (Frankish)",
+    "place": {
+      "name": "Mâcon",
+      "qid": "Q174247",
+      "lat": 46.3063,
+      "lon": 4.8313
+    },
+    "people": [
+      "Q295086"
+    ],
+    "themes": [
+      "church",
+      "law"
+    ],
+    "facts": [
+      "A Lutheran pastor arguing for polygamy started a myth that it debated whether women have souls.",
+      "The legend grew from Gregory of Tours' story of a bishop who doubted that women were included in the Latin word for 'man'.",
+      "Called by King Guntram of Burgundy, it formally made paying tithes to the Church a law."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Synod of Mâcon (revision 1317969587)",
+        "url": "https://en.wikipedia.org/wiki/Synod_of_M%C3%A2con?oldid=1317969587"
+      },
+      {
+        "title": "Michael Nolan, The Mysterious Affair at Mâcon (New Blackfriars, Cambridge)",
+        "url": "https://cambridge.org/core/journals/new-blackfriars/article/mysterious-affair-at-macon-the-bishops-and-the-souls-of-women/02B1CAC6F97FB7D2AA9DEA0A9800FFAA"
+      }
+    ],
+    "names": {
+      "fr": "Concile de Mâcon",
+      "de": "Synode von Mâcon"
+    },
+    "note": "The item covers all the synods of Mâcon; this is the third (585).",
+    "check": {
+      "skip": "item covers several synods; no date"
+    }
+  },
+  {
+    "id": "holy-cross-poitiers-founded",
+    "qid": "Q2335135",
+    "name": "Radegund founds the Abbey of the Holy Cross, Poitiers",
+    "year": 556,
+    "date": "0556",
+    "circa": true,
+    "slack": 4,
+    "kind": "founding",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of the Franks",
+    "place": {
+      "name": "Poitiers",
+      "qid": "Q6616",
+      "lat": 46.5791,
+      "lon": 0.3476
+    },
+    "people": [
+      "Q236974",
+      "Q28984",
+      "Q44934"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Its nuns later rebelled against their abbess, led by two royal princesses, and fighting went on inside the walls for days.",
+      "It was later renamed for a fragment of the True Cross sent by the Byzantine emperor, for which Venantius Fortunatus wrote the hymn Vexilla Regis.",
+      "A Thuringian princess who fled her husband King Chlothar I founded the first nunnery of the Frankish realm."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Holy Cross Abbey (Poitiers) (revision 1380221238)",
+        "url": "https://en.wikipedia.org/wiki/Holy_Cross_Abbey_(Poitiers)?oldid=1380221238"
+      },
+      {
+        "title": "Jennifer C. Edwards, on Radegund's relic and Bishop Maroveus (Project MUSE)",
+        "url": "https://muse.jhu.edu/article/239737/"
+      }
+    ],
+    "names": {
+      "fr": "abbaye Sainte-Croix de Poitiers",
+      "de": "Ste-Croix (Poitiers)"
+    },
+    "note": "The abbey article says 552; the Radegund article and other sources c. 560. Written c. 556, slack 4, covering both.",
+    "check": {
+      "skip": "Wikidata P571 gives only the sixth century"
+    }
+  }
+]

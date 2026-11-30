@@ -1,0 +1,1340 @@
+[
+  {
+    "id": "gothic-war-535",
+    "qid": "Q477973",
+    "cid": "Q477973-war",
+    "name": "Gothic War in Italy",
+    "year": 535,
+    "date": "0535",
+    "end": "0554",
+    "kind": "war",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Italian Peninsula",
+      "qid": "Q145694",
+      "lat": 42,
+      "lon": 14
+    },
+    "people": [
+      "Q41866",
+      "Q174943",
+      "Q159707",
+      "Q294781"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "It began soon after Justinian's armies had recovered North Africa from the Vandals.",
+      "Its first phase ended with Belisarius taking Ravenna; then a revival under King Totila dragged the fighting on for years more, until the eunuch Narses crushed it.",
+      "It left Italy so devastated and depopulated that the empire could not stop the Lombards when they invaded soon after."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Gothic War (535–554) (revision 1388033310)",
+        "url": "https://en.wikipedia.org/wiki/Gothic_War_(535–554)?oldid=1388033310"
+      },
+      {
+        "title": "World History Edu: History and Major Facts about the Gothic War (535 – 554)",
+        "url": "https://worldhistoryedu.com/history-and-major-facts-about-the-gothic-war-535-554/"
+      }
+    ],
+    "names": {
+      "fr": "guerre des Goths",
+      "de": "Gotenkrieg"
+    },
+    "note": "Worklist place was Sicily (where the war opened); placed on the Italian peninsula. Some northern cities held out until 562."
+  },
+  {
+    "id": "nika-riots",
+    "qid": "Q162665",
+    "cid": "Q162665-revolt",
+    "name": "Nika riots",
+    "year": 532,
+    "date": "0532-01-13",
+    "end": "0532-01",
+    "kind": "revolt",
+    "region": "Constantinople",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Hippodrome of Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41866",
+      "Q204843",
+      "Q416343",
+      "Q174943",
+      "Q294781",
+      "Q530014"
+    ],
+    "themes": [
+      "society",
+      "monarchy"
+    ],
+    "facts": [
+      "It broke out at the chariot races, when the rival Blue and Green fans joined forces against the emperor.",
+      "The rioters proclaimed Hypatius, a nephew of an earlier emperor, in Justinian's place, and fires destroyed the great church of Hagia Sophia.",
+      "Empress Theodora is said to have talked her husband out of fleeing: royalty, she said, makes a fine burial shroud."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Nika riots (revision 1388245321)",
+        "url": "https://en.wikipedia.org/wiki/Nika_riots?oldid=1388245321"
+      },
+      {
+        "title": "Britannica: Nika riots",
+        "url": "https://www.britannica.com/topic/Nika-riots"
+      }
+    ],
+    "names": {
+      "fr": "sédition Nika",
+      "de": "Nika-Aufstand"
+    },
+    "note": "Place qid is Constantinople; the riot centred on the Hippodrome. The riot began on 13 January and lasted a week."
+  },
+  {
+    "id": "battle-badon",
+    "qid": "Q595320",
+    "cid": "Q595320-battle",
+    "name": "Battle of Mount Badon",
+    "year": 500,
+    "circa": true,
+    "slack": 5,
+    "kind": "battle",
+    "region": "Britain",
+    "country": "United Kingdom",
+    "realm": "Post-Roman Britain",
+    "place": {
+      "name": "Southern Britain (site unknown; Bath is one proposal)",
+      "qid": "Q22889",
+      "lat": 51.38,
+      "lon": -2.36
+    },
+    "people": [
+      "Q459606",
+      "Q45792"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Gildas, who claimed to have been born in the year it was fought, describes it as a siege rather than an open battle.",
+      "Bede names Ambrosius Aurelianus as the leader of the Britons there.",
+      "A great British victory over the Anglo-Saxons, it was later credited to Arthur."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Badon (revision 1383171043)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Badon?oldid=1383171043"
+      },
+      {
+        "title": "Fordham Internet History Sourcebooks: The Annales Cambriae",
+        "url": "https://sourcebooks.fordham.edu/source/annalescambriae.asp"
+      }
+    ],
+    "names": {
+      "fr": "bataille du Mont Badon",
+      "de": "Schlacht von Mons Badonicus"
+    },
+    "note": "Undated and partly legendary. Bede's reckoning puts it between 493 and 500; scholars propose 493, 501 or 516; the Annales Cambriae (Welsh annals) give 516. Written as c. 500 with slack 5. Site unknown (Bath, Braydon and others proposed); placed at Bath, one proposed site, as the worklist did."
+  },
+  {
+    "id": "battle-dara",
+    "qid": "Q385604",
+    "cid": "Q385604-battle",
+    "name": "Battle of Dara",
+    "year": 530,
+    "date": "0530-06",
+    "kind": "battle",
+    "region": "Mesopotamia",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Dara",
+      "qid": "Q585145",
+      "lat": 37.18,
+      "lon": 40.955
+    },
+    "people": [
+      "Q174943",
+      "Q41866",
+      "Q244071"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The defenders dug trenches outside the fortress walls to protect their infantry and channel the attack.",
+      "Cavalry on the flanks shattered the wings of a much larger Persian army and set it to flight.",
+      "It made the name of Belisarius, who would soon go on to win back North Africa and Italy for Justinian."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Dara (revision 1382821908)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Dara?oldid=1382821908"
+      },
+      {
+        "title": "Britannica: Belisarius",
+        "url": "https://www.britannica.com/biography/Belisarius"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Dara",
+      "de": "Schlacht bei Dara"
+    }
+  },
+  {
+    "id": "siege-rome-537",
+    "qid": "Q1834148",
+    "cid": "Q1834148-siege",
+    "name": "Vitiges besieges Rome",
+    "year": 537,
+    "date": "0537-03-02",
+    "end": "0538-03-12",
+    "kind": "siege",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.9,
+      "lon": 12.5
+    },
+    "people": [
+      "Q174943",
+      "Q312607",
+      "Q704662"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The besiegers cut the city's aqueducts and seized its port to starve the defenders.",
+      "Belisarius held the walls with only a few thousand soldiers, artillery and armed citizens.",
+      "The Gothic king gave up after a year when a Byzantine force took Rimini, close to his capital at Ravenna."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Rome (537–538) (revision 1381232527)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Rome_(537–538)?oldid=1381232527"
+      },
+      {
+        "title": "J. B. Bury, History of the Later Roman Empire, vol. 2, ch. XVIII §5: Siege of Rome (A.D. 537-538) (LacusCurtius)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/18C*.html"
+      }
+    ],
+    "names": {
+      "fr": "siège de Rome (537-538)"
+    }
+  },
+  {
+    "id": "battle-taginae",
+    "qid": "Q769358",
+    "cid": "Q769358-battle",
+    "name": "Battle of Taginae",
+    "year": 552,
+    "date": "0552-07",
+    "kind": "battle",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Gualdo Tadino",
+      "qid": "Q20457",
+      "lat": 43.2333,
+      "lon": 12.7833
+    },
+    "people": [
+      "Q294781",
+      "Q159707",
+      "Q310031"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "It is also called Busta Gallorum, 'the tombs of the Gauls'.",
+      "The Gothic king pulled his army back as if for lunch, hoping the enemy would leave their position and follow; they did not.",
+      "Volleys of arrows broke the Gothic cavalry charge, and King Totila was mortally wounded."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Taginae (revision 1387275093)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Taginae?oldid=1387275093"
+      },
+      {
+        "title": "Britannica: Battle of Taginae",
+        "url": "https://www.britannica.com/event/Battle-of-Taginae"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Taginae",
+      "de": "Schlacht von Busta Gallorum"
+    }
+  },
+  {
+    "id": "battle-mons-lactarius",
+    "qid": "Q1137764",
+    "cid": "Q1137764-battle",
+    "name": "Battle of Mons Lactarius",
+    "year": 552,
+    "date": "0552-10",
+    "circa": true,
+    "slack": 1,
+    "kind": "battle",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Monti Lattari, near Vesuvius",
+      "qid": "Q929453",
+      "lat": 40.65,
+      "lon": 14.5
+    },
+    "people": [
+      "Q294781",
+      "Q310031"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The Goths marched to rescue Cumae, where much of their dead king's treasure was kept.",
+      "The armies faced each other for two months in rugged country near Mount Vesuvius.",
+      "King Teia was killed, and the last Gothic army surrendered on terms, ending their kingdom in Italy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Mons Lactarius (revision 1370252747)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Mons_Lactarius?oldid=1370252747"
+      },
+      {
+        "title": "World History Encyclopedia: Timeline - Totila",
+        "url": "https://www.worldhistory.org/timeline/Totila/"
+      }
+    ],
+    "names": {
+      "fr": "bataille du Vésuve",
+      "de": "Schlacht am Mons Lactarius"
+    },
+    "note": "Wikipedia and Bury give October 552; some sources (WHE's Ostrogoth page, Britannica Kids) give 553. Slack 1."
+  },
+  {
+    "id": "battle-camlann",
+    "qid": "Q862619",
+    "cid": "Q862619-battle",
+    "name": "Battle of Camlann",
+    "year": 537,
+    "circa": true,
+    "slack": 5,
+    "kind": "battle",
+    "region": "Britain",
+    "country": "United Kingdom",
+    "realm": "Post-Roman Britain",
+    "place": {
+      "name": "Britain (site unknown; Camboglanna on Hadrian's Wall is one proposal)",
+      "qid": "Q3651196",
+      "lat": 54.965,
+      "lon": -2.761
+    },
+    "people": [
+      "Q45792",
+      "Q81109"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "A Welsh triad names just three men who survived it, one because he was so ugly that no one dared strike him.",
+      "Later French romances called it the Battle of Salisbury.",
+      "It is the legendary last battle of King Arthur, fought against or alongside Mordred, who also fell."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Camlann (revision 1382943225)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Camlann?oldid=1382943225"
+      },
+      {
+        "title": "Fordham Internet History Sourcebooks: The Annales Cambriae",
+        "url": "https://sourcebooks.fordham.edu/source/annalescambriae.asp"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Camlann",
+      "de": "Schlacht von Camlann"
+    },
+    "note": "Legendary; its historicity is disputed. The only date is the Annales Cambriae entry for 537 ('the strife of Camlann, in which Arthur and Medraut fell'), a tenth-century text. Written as c. 537 with slack 5. Site unknown; placed at Camboglanna (Castlesteads) on Hadrian's Wall, one proposal."
+  },
+  {
+    "id": "battle-deorham",
+    "qid": "Q1429157",
+    "cid": "Q1429157-battle",
+    "name": "Battle of Deorham",
+    "year": 577,
+    "kind": "battle",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Wessex",
+    "place": {
+      "name": "Dyrham",
+      "qid": "Q3396948",
+      "lat": 51.4889,
+      "lon": -2.3684
+    },
+    "people": [
+      "Q363849",
+      "Q3847844"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "A British bishop, Saint Aldate, is said to have been killed in the fighting.",
+      "The chronicle says three British kings, Coinmail, Condidan and Farinmail, died there.",
+      "Ceawlin's West Saxons took the old Roman towns of Gloucester, Cirencester and Bath."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Deorham (revision 1377153707)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Deorham?oldid=1377153707"
+      },
+      {
+        "title": "Encyclopedia.com (Oxford Companion to British History): Dyrham, battle of",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/dyrham-battle"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Dyrham",
+      "de": "Schlacht von Deorham"
+    },
+    "note": "Known only from the Anglo-Saxon Chronicle annal for 577."
+  },
+  {
+    "id": "battle-ad-decimum",
+    "qid": "Q1127353",
+    "cid": "Q1127353-battle",
+    "name": "Battle of Ad Decimum",
+    "year": 533,
+    "date": "0533-09-13",
+    "kind": "battle",
+    "region": "North Africa",
+    "country": "Tunisia",
+    "realm": "Vandal Kingdom",
+    "place": {
+      "name": "Near Carthage",
+      "qid": "Q6343",
+      "lat": 36.765,
+      "lon": 10.225
+    },
+    "people": [
+      "Q174943",
+      "Q294777",
+      "Q20047918",
+      "Q3105329"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Its name means 'at the tenth', from the milestone ten Roman miles from the city.",
+      "The king's ambush failed when his brother and nephew were beaten separately before he arrived, and he stopped to mourn his brother.",
+      "Belisarius's victory over the Vandal king Gelimer opened the road to Carthage."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Ad Decimum (revision 1388527260)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Ad_Decimum?oldid=1388527260"
+      },
+      {
+        "title": "World History Encyclopedia: Battle of Ad Decimum",
+        "url": "https://www.worldhistory.org/article/1280/battle-of-ad-decimum/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de l'Ad Decimum",
+      "de": "Schlacht bei Ad Decimum"
+    }
+  },
+  {
+    "id": "sack-rome-546",
+    "qid": "Q2628454",
+    "cid": "Q2628454-siege",
+    "name": "Totila sacks Rome",
+    "year": 546,
+    "date": "0546-12-17",
+    "kind": "siege",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8858,
+      "lon": 12.5086
+    },
+    "people": [
+      "Q159707",
+      "Q174943"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Byzantine commanders inside the starving city hoarded grain and sold it to the citizens at inflated prices.",
+      "Isaurian guards betrayed the city and let a small party of Goths through the walls at night.",
+      "A letter from Belisarius persuaded the Gothic king not to destroy the city's monuments."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sack of Rome (546) (revision 1370252576)",
+        "url": "https://en.wikipedia.org/wiki/Sack_of_Rome_(546)?oldid=1370252576"
+      },
+      {
+        "title": "J. B. Bury, History of the Later Roman Empire, vol. 2, ch. XIX §§4-8 (LacusCurtius)",
+        "url": "http://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/19B*.html"
+      }
+    ],
+    "names": {
+      "fr": "siège de Rome"
+    },
+    "note": "The siege lasted about a year; dated by the fall of the city on 17 December 546."
+  },
+  {
+    "id": "siege-rome-549",
+    "qid": "Q13554386",
+    "cid": "Q13554386-siege",
+    "name": "Totila retakes Rome",
+    "year": 549,
+    "date": "0549-06",
+    "end": "0550-01-16",
+    "kind": "siege",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8767,
+      "lon": 12.4814
+    },
+    "people": [
+      "Q159707"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Defenders angry at years of unpaid wages opened a gate to the besiegers.",
+      "A band of Byzantine cavalry held out for a while in the Tomb of Hadrian before most of them changed sides.",
+      "This time the Gothic king meant to keep the city: he settled Goths there and brought back captive senators."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Rome (549–550) (revision 1370252613)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Rome_(549–550)?oldid=1370252613"
+      },
+      {
+        "title": "World History Encyclopedia: Totila",
+        "url": "https://www.worldhistory.org/Totila/"
+      }
+    ],
+    "names": {
+      "fr": "siège de Rome"
+    },
+    "note": "The siege began in June 549; the city fell on 16 January 550."
+  },
+  {
+    "id": "iberian-war",
+    "qid": "Q2326066",
+    "cid": "Q2326066-war",
+    "name": "Iberian War",
+    "year": 526,
+    "end": "0532",
+    "kind": "war",
+    "region": "Caucasus and Mesopotamia",
+    "country": "Georgia",
+    "realm": "Kingdom of Iberia",
+    "place": {
+      "name": "Kingdom of Iberia",
+      "qid": "Q19083",
+      "lat": 41.44,
+      "lon": 43.24
+    },
+    "people": [
+      "Q244071",
+      "Q41866",
+      "Q174943",
+      "Q207381"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "The Persian king had tried to force the Christians of a Georgian kingdom to become Zoroastrians, and their king turned to Constantinople for help.",
+      "The two empires also quarrelled over tribute and the trade in spices and silk with India.",
+      "Belisarius won at Dara but lost at Callinicum, and the war ended with the so-called Perpetual Peace."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Iberian War (revision 1383960929)",
+        "url": "https://en.wikipedia.org/wiki/Iberian_War?oldid=1383960929"
+      },
+      {
+        "title": "HistoriaRex: The Iberian War (526-532)",
+        "url": "https://historiarex.com/e/en/232-the-iberian-war-526-532"
+      },
+      {
+        "title": "J. B. Bury, History of the Later Roman Empire, vol. 2, ch. XVI §2: The First War (A.D. 527-532) (LacusCurtius)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/16*.html"
+      }
+    ],
+    "names": {
+      "fr": "guerre d'Ibérie"
+    },
+    "note": "Wikipedia and HistoriaRex give 526-532; Bury dates the first war 527-532. Worklist had no country or realm; set to Georgia / Kingdom of Iberia, the war's cause, though most fighting was in Mesopotamia."
+  },
+  {
+    "id": "battle-tricamarum",
+    "qid": "Q598261",
+    "cid": "Q598261-battle",
+    "name": "Battle of Tricamarum",
+    "year": 533,
+    "date": "0533-12-15",
+    "kind": "battle",
+    "region": "North Africa",
+    "country": "Tunisia",
+    "realm": "Vandal Kingdom",
+    "place": {
+      "name": "Tricamarum, west of Carthage",
+      "qid": "Q6343",
+      "lat": 36.85,
+      "lon": 10.3167
+    },
+    "people": [
+      "Q174943",
+      "Q294777",
+      "Q1282687",
+      "Q3502063"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The Vandal king tried to bribe the Hunnic mercenaries in the Byzantine army to change sides.",
+      "The king's brother Tzazo was killed, and the victors lost all discipline plundering the Vandal camp.",
+      "Gelimer fled into the mountains and later surrendered, ending the Vandal kingdom in Africa."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Tricamarum (revision 1370591535)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Tricamarum?oldid=1370591535"
+      },
+      {
+        "title": "J. B. Bury, History of the Later Roman Empire, vol. 2, ch. XVII §1: The Conquest (A.D. 533-534) (LacusCurtius)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/17*.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Tricaméron",
+      "de": "Schlacht bei Tricamarum"
+    },
+    "note": "Place qid is Carthage; the battlefield was about 27 km west of the city."
+  },
+  {
+    "id": "lazic-war",
+    "qid": "Q2082222",
+    "cid": "Q2082222-war",
+    "name": "Lazic War",
+    "year": 541,
+    "end": "0562",
+    "kind": "war",
+    "region": "Caucasus",
+    "country": "Georgia",
+    "realm": "Lazica",
+    "place": {
+      "name": "Colchis (Lazica)",
+      "qid": "Q183150",
+      "lat": 42.2667,
+      "lon": 42
+    },
+    "people": [
+      "Q207381",
+      "Q41866",
+      "Q1262203"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "It was fought over a Black Sea kingdom whose king had first invited the Persians in, then rose against them.",
+      "The Persians seized the fortress of Petra, which the Byzantines later besieged against a stubborn garrison.",
+      "It ended with the Fifty-Year Peace, under which Constantinople paid Persia a yearly sum."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Lazic War (revision 1386182577)",
+        "url": "https://en.wikipedia.org/wiki/Lazic_War?oldid=1386182577"
+      },
+      {
+        "title": "J. B. Bury, History of the Later Roman Empire, vol. 2, ch. XVI §§3-5: The Second War (A.D. 540-545), The Lazic War (A.D. 549-557), Conclusion of Peace (A.D. 562) (LacusCurtius)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/16*.html"
+      }
+    ],
+    "names": {
+      "fr": "guerre lazique"
+    },
+    "note": "Wikipedia dates the war 541-562 (Khosrow takes Petra 541; Fifty-Year Peace 562). Bury separates a second war (540-545) from the Lazic War proper (549-557); some sources put the treaty in 561."
+  },
+  {
+    "id": "battle-callinicum",
+    "qid": "Q1265750",
+    "cid": "Q1265750-battle",
+    "name": "Battle of Callinicum",
+    "year": 531,
+    "date": "0531-04-19",
+    "kind": "battle",
+    "region": "Syria",
+    "country": "Syria",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Callinicum (Raqqa), on the Euphrates",
+      "qid": "Q12881740",
+      "lat": 35.95,
+      "lon": 39.0167
+    },
+    "people": [
+      "Q174943",
+      "Q4832268",
+      "Q244071"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "It was fought on the day before Easter, and the general's men insisted on fighting though he wanted to avoid battle.",
+      "The Persian army had marched up the Euphrates aiming for Antioch.",
+      "The defeated Belisarius was cleared by an inquiry but recalled, while the victorious Persian commander was disgraced by his own king."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Callinicum (revision 1384993987)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Callinicum?oldid=1384993987"
+      },
+      {
+        "title": "J. B. Bury, History of the Later Roman Empire, vol. 2, ch. XVI §2: The First War (A.D. 527-532) (LacusCurtius)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/16*.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Callinicum",
+      "de": "Schlacht von Callinicum"
+    },
+    "note": "Worklist country 'Seleucid Empire' corrected to Syria. Bury places the invasion in spring 531."
+  },
+  {
+    "id": "siege-ravenna-539",
+    "qid": "Q3625516",
+    "cid": "Q3625516-siege",
+    "name": "Belisarius takes Ravenna",
+    "year": 539,
+    "end": "0540-05",
+    "kind": "siege",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Ravenna",
+      "qid": "Q13364",
+      "lat": 44.4178,
+      "lon": 12.1994
+    },
+    "people": [
+      "Q174943",
+      "Q312607",
+      "Q41866"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The besieged Goths turned down Frankish help, remembering earlier Frankish betrayals.",
+      "The Gothic nobles secretly offered to make the besieging general Western Roman emperor.",
+      "He seemed to accept, but once the gates opened he refused the crown, arrested King Witigis and seized the treasury for Justinian."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Ravenna (539–540) (revision 1370992510)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Ravenna_(539–540)?oldid=1370992510"
+      },
+      {
+        "title": "J. B. Bury, History of the Later Roman Empire, vol. 2, ch. XVIII §10: Fall of Ravenna (A.D. 540, Spring) (LacusCurtius)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/18D*.html"
+      }
+    ],
+    "names": {
+      "fr": "siège de Ravenne"
+    },
+    "note": "Siege from late 539; the city fell in May 540 (Bury: spring 540)."
+  },
+  {
+    "id": "siege-naples-542",
+    "qid": "Q3625498",
+    "cid": "Q3625498-siege",
+    "name": "Totila takes Naples",
+    "year": 542,
+    "date": "0542-11",
+    "end": "0543",
+    "kind": "siege",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Naples",
+      "qid": "Q2634",
+      "lat": 40.8358,
+      "lon": 14.2486
+    },
+    "people": [
+      "Q159707"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "A relief fleet was caught by the Goths' fast light ships, and its captured commander was made to urge the citizens to give in.",
+      "The besieger gave the starving garrison generous terms and let them leave freely.",
+      "The Gothic king raised the citizens' rations only gradually, so that they would not harm themselves after the famine."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Naples (542–543) (revision 1370252516)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Naples_(542–543)?oldid=1370252516"
+      },
+      {
+        "title": "J. B. Bury, History of the Later Roman Empire, vol. 2, ch. XIX §2: The First Successes of Totila (A.D. 541-543) (LacusCurtius)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/19A*.html"
+      }
+    ],
+    "names": {
+      "fr": "siège de Naples",
+      "de": "Belagerung von Neapel (542–543)"
+    },
+    "note": "Siege from November 542; Conon surrendered in March or April 543."
+  },
+  {
+    "id": "battle-faventia",
+    "qid": "Q1895789",
+    "cid": "Q1895789-battle",
+    "name": "Battle of Faventia",
+    "year": 542,
+    "kind": "battle",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Faenza",
+      "qid": "Q52981",
+      "lat": 44.2856,
+      "lon": 11.8833
+    },
+    "people": [
+      "Q159707"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Before the fighting, a Gothic champion challenged the enemy to single combat; he and the Armenian officer who killed him both died.",
+      "The Goths sent a small detachment round to fall on the Byzantine rear, which caused panic.",
+      "It was the new Gothic king Totila's first great victory, against an army more than twice the size of his."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Faventia (revision 1374311877)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Faventia?oldid=1374311877"
+      },
+      {
+        "title": "J. B. Bury, History of the Later Roman Empire, vol. 2, ch. XIX §2: The First Successes of Totila (A.D. 541-543) (LacusCurtius)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/19A*.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Faventia",
+      "de": "Schlacht von Faventia"
+    },
+    "note": "Spring 542 (Bury, following the continuator of Marcellinus). Worklist place qid replaced with Faenza."
+  },
+  {
+    "id": "battle-melantias",
+    "qid": "Q34588915",
+    "cid": "Q34588915-battle",
+    "name": "Battle of Melantias",
+    "year": 559,
+    "date": "0559-03",
+    "kind": "battle",
+    "region": "Thrace",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Melantias, near Constantinople",
+      "qid": "Q38251618",
+      "lat": 41,
+      "lon": 28.33
+    },
+    "people": [
+      "Q174943",
+      "Q3433357",
+      "Q41866"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The raiders had crossed the frozen Danube and come within a day's ride of Constantinople.",
+      "The old general was called out of retirement and gathered a scratch force including civilians and farmers.",
+      "He ambushed the Kutrigur horsemen in a narrow place and used tricks to make his army look larger."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Melantias (revision 1384673863)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Melantias?oldid=1384673863"
+      },
+      {
+        "title": "J. B. Bury, History of the Later Roman Empire, vol. 2, ch. XX §3: The Invasion of Zabergan (A.D. 558) (LacusCurtius)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/20*.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Mélantias"
+    },
+    "note": "Bury: the Kutrigurs crossed the Danube in the winter of 558-559."
+  },
+  {
+    "id": "battle-arfderydd",
+    "qid": "Q2633662",
+    "cid": "Q2633662-battle",
+    "name": "Battle of Arfderydd",
+    "year": 573,
+    "circa": true,
+    "slack": 2,
+    "kind": "battle",
+    "region": "Cumbria",
+    "country": "United Kingdom",
+    "realm": "Hen Ogledd",
+    "place": {
+      "name": "Arthuret, near Longtown",
+      "qid": "Q1160465",
+      "lat": 55.0167,
+      "lon": -2.9167
+    },
+    "people": [
+      "Q983627",
+      "Q887367",
+      "Q1283396"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The Welsh Triads call it one of the Three Futile Battles of the Island of Britain.",
+      "The British lord Gwenddoleu was defeated and killed.",
+      "His bard Myrddin is said to have gone mad and fled into the forest, one origin of the legend of Merlin."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Arfderydd (revision 1378907345)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Arfderydd?oldid=1378907345"
+      },
+      {
+        "title": "Oxford Reference: Arfderydd",
+        "url": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803095423767"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Arfderydd",
+      "de": "Schlacht von Arfderydd"
+    },
+    "note": "The Annales Cambriae give 573 (Oxford Reference: 573 or 575); slack 2."
+  },
+  {
+    "id": "battle-mucellium",
+    "qid": "Q2237629",
+    "cid": "Q2237629-battle",
+    "name": "Battle of Mucellium",
+    "year": 542,
+    "kind": "battle",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Mugello valley",
+      "qid": "Q283034",
+      "lat": 43.95,
+      "lon": 11.3833
+    },
+    "people": [
+      "Q159707",
+      "Q704662"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The Goths had just lifted their siege of Florence and pulled back up a valley north of the city.",
+      "The Byzantine commanders cast lots to choose who would lead the first attack.",
+      "A rout on a hillside set off a panic that broke the whole larger army, and Totila marched on into southern Italy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Mucellium (revision 1370994005)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Mucellium?oldid=1370994005"
+      },
+      {
+        "title": "J. B. Bury, History of the Later Roman Empire, vol. 2, ch. XIX §2: The First Successes of Totila (A.D. 541-543) (LacusCurtius)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/19A*.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Mucellium",
+      "de": "Schlacht von Mucellium"
+    },
+    "note": "Bury places Faventia and Mugello in spring 542."
+  },
+  {
+    "id": "anastasian-war",
+    "qid": "Q2576016",
+    "cid": "Q2576016-war",
+    "name": "Anastasian War",
+    "year": 502,
+    "end": "0506",
+    "kind": "war",
+    "region": "Mesopotamia",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Amida",
+      "qid": "Q555783",
+      "lat": 37.915,
+      "lon": 40.235
+    },
+    "people": [
+      "Q173470",
+      "Q244071"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The Persian king needed money to pay debts to the Hephthalites, who had helped him back onto his throne.",
+      "After a long siege the city of Amida fell and many of its people were deported to Persia.",
+      "Lacking a frontier base, the emperor afterwards built the fortress city of Dara."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Anastasian War (revision 1387482600)",
+        "url": "https://en.wikipedia.org/wiki/Anastasian_War?oldid=1387482600"
+      },
+      {
+        "title": "Encyclopaedia Iranica: Kawād I, i. Reign",
+        "url": "https://www.iranicaonline.org/articles/kawad-i/kawad-i-reign/"
+      }
+    ],
+    "names": {
+      "fr": "guerre d'Anastase"
+    },
+    "note": "Worklist place Osroene; placed at Amida, the war's chief siege. Bury dates the truce to 505, Iranica and WHE to 506."
+  },
+  {
+    "id": "battle-sena-gallica",
+    "qid": "Q2119353",
+    "cid": "Q2119353-battle",
+    "name": "Battle of Sena Gallica",
+    "year": 551,
+    "kind": "battle",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Off Senigallia",
+      "qid": "Q124925",
+      "lat": 43.7131,
+      "lon": 13.2528
+    },
+    "people": [
+      "Q704662"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The Gothic king had built a fleet to challenge Byzantine command of the sea.",
+      "It was fought to relieve the besieged port of Ancona.",
+      "The Gothic ships fell into disorder against more experienced sailors, ending their bid to control the seas."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Sena Gallica (551) (revision 1370993725)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sena_Gallica_(551)?oldid=1370993725"
+      },
+      {
+        "title": "J. B. Bury, History of the Later Roman Empire, vol. 2, ch. XIX §9: Battle of Sena Gallica (A.D. 551) (LacusCurtius)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/19C*.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Sena Gallica",
+      "de": "Seeschlacht von Sena Gallica"
+    }
+  },
+  {
+    "id": "siege-naples-536",
+    "qid": "Q3625499",
+    "cid": "Q3625499-siege",
+    "name": "Belisarius storms Naples",
+    "year": 536,
+    "date": "0536-10",
+    "end": "0536-11",
+    "kind": "siege",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Naples",
+      "qid": "Q2634",
+      "lat": 40.8358,
+      "lon": 14.2486
+    },
+    "people": [
+      "Q174943"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The citizens, urged on by pro-Gothic leaders, refused the general's generous terms.",
+      "He was close to giving up when his men found a narrow way into the city near the aqueduct and widened it in secret.",
+      "Its fall opened the road to Rome, which the Byzantines entered without a fight weeks later."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Naples (536) (revision 1370743882)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Naples_(536)?oldid=1370743882"
+      },
+      {
+        "title": "J. B. Bury, History of the Later Roman Empire, vol. 2, ch. XVIII §4: Siege of Naples, and Accession of Witigis (A.D. 536) (LacusCurtius)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/18B*.html"
+      }
+    ],
+    "names": {
+      "fr": "siège de Naples",
+      "de": "Belagerung von Neapel"
+    }
+  },
+  {
+    "id": "battle-cul-dreimhne",
+    "qid": "Q16245323",
+    "cid": "Q16245323-battle",
+    "name": "Battle of Cúl Dreimhne",
+    "year": 560,
+    "circa": true,
+    "slack": 2,
+    "kind": "battle",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Kingdom of Tara",
+    "place": {
+      "name": "Near Drumcliff, County Sligo",
+      "qid": "Q910059",
+      "lat": 54.3333,
+      "lon": -8.5
+    },
+    "people": [
+      "Q236326",
+      "Q1274101",
+      "Q622112"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "A late legend says it began with a dispute over who owned a copy of a book: 'to every cow belongs her calf, therefore to every book belongs its copy'.",
+      "Another account blames the king's killing of a prince who was under a saint's protection.",
+      "Soon afterwards Columba left Ireland and founded the monastery of Iona."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Cúl Dreimhne (revision 1370109481)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Cúl_Dreimhne?oldid=1370109481"
+      },
+      {
+        "title": "Plagiarism Today: Copyright in 561 AD",
+        "url": "https://www.plagiarismtoday.com/2009/07/24/copyright-in-561-ad/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Cúl Dreimhne",
+      "de": "Schlacht von Cúl Dreimhne"
+    },
+    "note": "Dates range from 555 to 561; modern scholars favour 560 (worklist and many popular accounts 561). Written as c. 560 with slack 2. Realm: the kingship of Tara held by Diarmait mac Cerbaill."
+  },
+  {
+    "id": "battle-vezeronce",
+    "qid": "Q966386",
+    "cid": "Q966386-battle",
+    "name": "Battle of Vézeronce",
+    "year": 524,
+    "date": "0524-06",
+    "kind": "battle",
+    "region": "Burgundy",
+    "country": "France",
+    "realm": "Kingdom of the Burgundians",
+    "place": {
+      "name": "Vézeronce-Curtin",
+      "qid": "Q660021",
+      "lat": 45.6506,
+      "lon": 5.4706
+    },
+    "people": [
+      "Q189660",
+      "Q886997",
+      "Q233461"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "A helmet of Byzantine make, perhaps a Frankish chief's, was later found in a peat marsh nearby.",
+      "A Frankish king charged into what he took for his own men, was killed, and had his head shown on a pike.",
+      "Godomar's Burgundians held off the sons of Clovis, but lost their kingdom to them within a decade."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Vézeronce (revision 1376332266)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Vézeronce?oldid=1376332266"
+      },
+      {
+        "title": "Britannica: Battle of Vézeronce",
+        "url": "https://www.britannica.com/topic/battle-of-Vezeronce"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Vézeronce",
+      "de": "Schlacht bei Vézeronce"
+    },
+    "note": "Wikipedia's battle article gives 21 June, its Godomar II article and the worklist 25 June; written to the month. Worklist place Morestel replaced with Vézeronce-Curtin."
+  },
+  {
+    "id": "battle-volturnus-554",
+    "qid": "Q4873036",
+    "cid": "Q1458166-battle",
+    "name": "Battle of the Volturnus",
+    "year": 554,
+    "date": "0554-10",
+    "kind": "battle",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Volturno river, near Capua",
+      "qid": "Q572191",
+      "lat": 41.0917,
+      "lon": 14.0567
+    },
+    "people": [
+      "Q294781"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The invaders were Franks and Alemanni; half their army had already been wasted by plague on its way home.",
+      "Told that a quarrel with his Heruli mercenaries had weakened the Byzantine centre, the enemy charged it in a wedge.",
+      "Narses let the wedge press into his centre and then closed in on its rear with horse archers."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the Volturnus (revision 1371819341)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Volturnus?oldid=1371819341"
+      },
+      {
+        "title": "J. B. Bury, History of the Later Roman Empire, vol. 2, ch. XIX §12: The Franco-Alamannic Invasion (A.D. 553-554): Battle of Capua (LacusCurtius)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/BURLAT/19C*.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille du Volturno",
+      "de": "Schlacht am Casilinus"
+    },
+    "note": "Also called the Battle of Casilinum or of Capua. The enwiki article's Wikidata item is Q4873036; the worklist row is a duplicate item, Q1458166, which carries the date.",
+    "check": {
+      "skip": "the enwiki article's item Q4873036 has no date; its duplicate Q1458166 gives 554"
+    }
+  },
+  {
+    "id": "battle-autun-532",
+    "qid": "Q444201",
+    "cid": "Q444201-battle",
+    "name": "Battle of Autun",
+    "year": 532,
+    "kind": "battle",
+    "region": "Burgundy",
+    "country": "France",
+    "realm": "Kingdom of the Burgundians",
+    "place": {
+      "name": "Autun",
+      "qid": "Q190827",
+      "lat": 46.9517,
+      "lon": 4.2994
+    },
+    "people": [
+      "Q212852",
+      "Q28984",
+      "Q886997"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The attackers claimed to be avenging their brother, killed by the same enemy years before.",
+      "The defeated king's fate afterwards is not known.",
+      "Two sons of Clovis, Childebert and Chlothar, defeated King Godomar and soon divided his Burgundian kingdom between them."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Godomar II (revision 1356562822)",
+        "url": "https://en.wikipedia.org/wiki/Godomar_II?oldid=1356562822"
+      },
+      {
+        "title": "World History Encyclopedia: Chlothar I",
+        "url": "https://www.worldhistory.org/Chlothar_I/"
+      },
+      {
+        "title": "Wikipedia: Battle of Autun (532) (revision 1370432747)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Autun_(532)?oldid=1370432747"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Autun",
+      "de": "Schlacht von Autun"
+    },
+    "note": "The battle article is a stub; facts are from the Godomar II article and WHE. WHE describes a siege of Autun in 532; Hodgkin puts Godomar's defeat at Autun in 534. The kingdom was divided in 534."
+  }
+]

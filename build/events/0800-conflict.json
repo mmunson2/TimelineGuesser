@@ -1,0 +1,1886 @@
+[
+ {
+  "id": "battle-edington",
+  "qid": "Q2305651",
+  "cid": "Q2305651-battle",
+  "name": "Battle of Edington",
+  "year": 878,
+  "date": "0878-05",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Wessex",
+  "place": {
+   "name": "Edington, Wiltshire",
+   "qid": "Q1018659",
+   "lat": 51.2797,
+   "lon": -2.1047
+  },
+  "people": [
+   "Q83476",
+   "Q462987"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Weeks earlier a surprise attack on Chippenham had driven the king into hiding in the Somerset marshes at Athelney.",
+   "After the fight the victors besieged the beaten army in its stronghold until it surrendered.",
+   "Alfred the Great defeated Guthrum, who then accepted baptism and withdrew to East Anglia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Edington (revision 1388103510)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Edington?oldid=1388103510"
+   },
+   {
+    "title": "Britannica: Battle of Edington",
+    "url": "https://www.britannica.com/topic/Battle-of-Edington"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Ethandun",
+   "de": "Schlacht von Edington"
+  },
+  "note": "Worklist coordinates were near Chippenham; used the village's own."
+ },
+ {
+  "id": "siege-paris-885",
+  "qid": "Q815192",
+  "cid": "Q815192-siege",
+  "name": "Count Odo's defence of Paris",
+  "year": 885,
+  "date": "0885-11",
+  "kind": "siege",
+  "region": "France",
+  "country": "France",
+  "realm": "West Francia",
+  "end": "0886",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8566,
+   "lon": 2.3522
+  },
+  "people": [
+   "Q208086",
+   "Q150712"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "A monk named Abbo, who was inside the walls, described it in a Latin poem.",
+   "Two fortified bridges either side of the Île de la Cité blocked the raiders' huge fleet on the Seine.",
+   "When Charles the Fat paid the Vikings to go and raid Burgundy instead, the city's defender Odo won such fame that he was later elected king."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Paris (885–886) (revision 1370744326)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Paris_(885%E2%80%93886)?oldid=1370744326"
+   },
+   {
+    "title": "World History Encyclopedia: Viking Raids on Paris",
+    "url": "https://www.worldhistory.org/Viking_Raids_on_Paris/"
+   }
+  ],
+  "names": {
+   "fr": "siège de Paris",
+   "de": "Belagerung von Paris (885–886)"
+  }
+ },
+ {
+  "id": "sack-paris-845",
+  "qid": "Q3485986",
+  "cid": "Q3485986-siege",
+  "name": "Ragnar's sack of Paris",
+  "year": 845,
+  "date": "0845-03",
+  "kind": "siege",
+  "region": "France",
+  "country": "France",
+  "realm": "West Francia",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8566,
+   "lon": 2.3522
+  },
+  "people": [
+   "Q71231"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The raiders hanged over a hundred Frankish prisoners on an island in the Seine as an offering to Odin.",
+   "Plague broke out in the Viking camp, and eased only after they fasted on the advice of a Christian captive.",
+   "Charles the Bald paid a huge ransom in silver and gold to make the fleet of Reginherus, perhaps the legendary Ragnar Lodbrok, leave."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Paris (845) (revision 1384720329)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Paris_(845)?oldid=1384720329"
+   },
+   {
+    "title": "The Archaeologist: The Viking Age Invasions, the Siege of Paris 845 AD",
+    "url": "https://www.thearchaeologist.org/blog/the-viking-age-invasions-the-siege-of-paris-845-ad"
+   }
+  ],
+  "names": {
+   "fr": "siège de Paris",
+   "de": "Belagerung von Paris"
+  },
+  "note": "The Vikings entered Paris on Easter Sunday, 29 March (worklist 28 March); date kept to the month."
+ },
+ {
+  "id": "battle-hafrsfjord",
+  "qid": "Q515561",
+  "cid": "Q515561-battle",
+  "name": "Battle of Hafrsfjord",
+  "year": 872,
+  "date": "0872",
+  "kind": "battle",
+  "region": "Norway",
+  "country": "Norway",
+  "realm": "Norwegian petty kingdoms",
+  "circa": true,
+  "slack": 5,
+  "place": {
+   "name": "Hafrsfjord",
+   "qid": "Q1303218",
+   "lat": 58.9415,
+   "lon": 5.6715
+  },
+  "people": [
+   "Q206123"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Its only near-contemporary record is a praise poem by the victor's own court skald.",
+   "Three giant bronze swords set in the rock beside the fjord commemorate it today.",
+   "Harald Fairhair's sea victory near Stavanger crushed the south-western chieftains and is remembered as the unification of Norway."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Hafrsfjord (revision 1388246567)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Hafrsfjord?oldid=1388246567"
+   },
+   {
+    "title": "Science Norway: What Norwegians learn about the birth of Norway may be wrong",
+    "url": "https://www.sciencenorway.no/history-norway-viking-age/what-norwegians-learn-about-the-birth-of-norway-may-be-wrong/2661777"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Hafrsfjord",
+   "de": "Schlacht am Hafrsfjord"
+  },
+  "note": "872 is Keyser's traditional date (Wikidata too); estimates run 870-900, most scholars now favour the 880s. Written as c. 872, slack 5."
+ },
+ {
+  "id": "battle-pliska",
+  "qid": "Q403416",
+  "cid": "Q403416-battle",
+  "name": "Battle of Pliska",
+  "year": 811,
+  "date": "0811-07-26",
+  "kind": "battle",
+  "region": "Bulgaria",
+  "country": "Bulgaria",
+  "realm": "First Bulgarian Empire",
+  "place": {
+   "name": "Vărbitsa Pass, near Pliska",
+   "qid": "Q1226056",
+   "lat": 42.9275,
+   "lon": 26.6683
+  },
+  "people": [
+   "Q208754",
+   "Q192104"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The invaders first plundered and burned the Bulgar capital, which gave their enemy time to block the mountain passes behind them.",
+   "Trapped by ambushes and night attacks in a Balkan pass, almost the whole imperial army was wiped out.",
+   "Khan Krum had the skull of the slain Emperor Nikephoros I lined with silver and used it as a drinking cup."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Pliska (revision 1380959686)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Pliska?oldid=1380959686"
+   },
+   {
+    "title": "World History Encyclopedia: Nikephoros I",
+    "url": "https://www.worldhistory.org/Nikephoros_I/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Pliska",
+   "de": "Schlacht am Warbiza-Pass"
+  }
+ },
+ {
+  "id": "battle-cynwit",
+  "qid": "Q573774",
+  "cid": "Q573774-battle",
+  "name": "Battle of Cynwit",
+  "year": 878,
+  "date": "0878",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Wessex",
+  "place": {
+   "name": "Countisbury, Devon",
+   "qid": "Q1994485",
+   "lat": 51.232,
+   "lon": -3.796
+  },
+  "people": [
+   "Q1370586",
+   "Q19668444"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The defenders sheltered in a hill fort that seemed to have no water, so the attackers settled down to starve them out.",
+   "The victors captured the Vikings' famous raven banner.",
+   "Ealdorman Odda's men of Devon burst out at dawn and killed the Viking leader Ubba, while Alfred was in hiding in Somerset."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Cynwit (revision 1370438030)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Cynwit?oldid=1370438030"
+   },
+   {
+    "title": "Exmoor Historic Environment Record: Battle of Cynwit, Countisbury",
+    "url": "https://www.exmoorher.co.uk/Monument/MEM25099"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Cynuit",
+   "de": "Schlacht bei Cynuit"
+  },
+  "note": "Worklist placed it at Cannington Camp; the article and Exmoor HER favour Countisbury."
+ },
+ {
+  "id": "battle-ashdown",
+  "qid": "Q2237365",
+  "cid": "Q2237365-battle",
+  "name": "Battle of Ashdown",
+  "year": 871,
+  "date": "0871-01-08",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Wessex",
+  "place": {
+   "name": "Berkshire Downs (site unknown)",
+   "qid": "Q23220",
+   "lat": 51.535,
+   "lon": -1.23
+  },
+  "people": [
+   "Q272233",
+   "Q83476",
+   "Q922769",
+   "Q779168"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The fighting raged around a small thorn tree on a ridge the Danes had reached first.",
+   "The king would not leave his tent until Mass was over, so his younger brother led an uphill charge without him.",
+   "Æthelred and Alfred of Wessex won, and the Danish king Bagsecg was killed with five of his earls."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Ashdown (revision 1388109510)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Ashdown?oldid=1388109510"
+   },
+   {
+    "title": "English Monarchs: The Battle of Ashdown",
+    "url": "https://englishmonarchs.co.uk/battle_ashdown.html"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Ashdown",
+   "de": "Schlacht von Ashdown"
+  }
+ },
+ {
+  "id": "battle-york-867",
+  "qid": "Q98785100",
+  "cid": "Q98785100-battle",
+  "name": "Battle of York",
+  "year": 867,
+  "date": "0867-03-21",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Northumbria",
+  "place": {
+   "name": "York",
+   "qid": "Q42462",
+   "lat": 53.9583,
+   "lon": -1.0803
+  },
+  "people": [
+   "Q271398",
+   "Q880635",
+   "Q350321",
+   "Q1370586"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The city's old Roman walls were crumbling and gave the defenders little protection.",
+   "Two rival claimants to the Northumbrian throne set aside their civil war to try to retake their capital.",
+   "Ælla and Osberht both died fighting the Great Heathen Army, which went on to rule from the city."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of York (867) (revision 1373480140)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_York_(867)?oldid=1373480140"
+   },
+   {
+    "title": "Seven Swords: The Siege and Capture of York, 866-867",
+    "url": "https://sevenswords.uk/siege-and-capture-of-york-866-867/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de York (867)"
+  }
+ },
+ {
+  "id": "rus-attack-constantinople-860",
+  "qid": "Q815167",
+  "cid": "Q815167-siege",
+  "name": "Rus' attack on Constantinople",
+  "year": 860,
+  "date": "0860-06-18",
+  "kind": "siege",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "people": [
+   "Q243187",
+   "Q41622"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "A fortress built on the Don for the Khazars, cutting a trade route, is thought to have provoked it.",
+   "About two hundred ships sailed into the Bosporus while the emperor and his army were away fighting the Arabs.",
+   "Patriarch Photios urged the city to pray to the Virgin, and later tradition credited her with saving it from the Rus'."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Constantinople (860) (revision 1383884320)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(860)?oldid=1383884320"
+   },
+   {
+    "title": "HeritageDaily: The Viking Rus' siege of Constantinople",
+    "url": "https://www.heritagedaily.com/2021/06/the-viking-russ-siege-of-constantinople/139507"
+   }
+  ],
+  "names": {
+   "fr": "guerre entre Rus' et Byzantins",
+   "de": "Belagerung von Konstantinopel (860)"
+  }
+ },
+ {
+  "id": "sack-amorium",
+  "qid": "Q1669285",
+  "cid": "Q1669285-siege",
+  "name": "Sack of Amorium",
+  "year": 838,
+  "date": "0838-08-01",
+  "kind": "siege",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "end": "0838-08",
+  "place": {
+   "name": "Amorium",
+   "qid": "Q174270",
+   "lat": 39.0225,
+   "lon": 31.295
+  },
+  "people": [
+   "Q284550",
+   "Q60199"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "A local man showed the besiegers a weak spot in the wall, and the officer guarding it opened private talks with the enemy.",
+   "The city was chosen as the target because it was the birthplace of the ruling dynasty.",
+   "Caliph al-Mu'tasim razed it in revenge for a raid by Theophilos, a blow that helped discredit Iconoclasm."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sack of Amorium (revision 1387566982)",
+    "url": "https://en.wikipedia.org/wiki/Sack_of_Amorium?oldid=1387566982"
+   },
+   {
+    "title": "Foreign Exchanges: Today in Middle Eastern history, the Sack of Amorium (838)",
+    "url": "https://www.foreignexchanges.news/p/today-in-middle-eastern-history-the-f45"
+   }
+  ],
+  "names": {
+   "fr": "expédition d'Amorium",
+   "de": "Plünderung von Amorion"
+  }
+ },
+ {
+  "id": "battle-reading-871",
+  "qid": "Q2065046",
+  "cid": "Q2065046-battle",
+  "name": "Battle of Reading",
+  "year": 871,
+  "date": "0871-01-04",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Wessex",
+  "place": {
+   "name": "Reading",
+   "qid": "Q161491",
+   "lat": 51.4543,
+   "lon": -0.9781
+  },
+  "people": [
+   "Q272233",
+   "Q83476",
+   "Q922769",
+   "Q779168"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The Danes had dug a ditch and rampart between the Thames and the Kennet to guard their camp.",
+   "The local ealdorman, a victor only days before, was killed and his body secretly carried off to Derby for burial.",
+   "Æthelred and Alfred attacked the Viking camp but were routed when the Danes burst out of the gate."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Reading (871) (revision 1388109573)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Reading_(871)?oldid=1388109573"
+   },
+   {
+    "title": "Today in British History: The Saxons are defeated at the Battle of Reading",
+    "url": "https://todayinbritishhistory.com/2014/01/saxons-defeated-the-battle-of-reading-4-january-871/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Reading",
+   "de": "Schlacht von Reading"
+  },
+  "note": "Worklist date 8 January is Ashdown's; the article dates Reading to about 4 January."
+ },
+ {
+  "id": "battle-ostia",
+  "qid": "Q1268954",
+  "cid": "Q1268954-battle",
+  "name": "Battle of Ostia",
+  "year": 849,
+  "date": "0849",
+  "kind": "battle",
+  "region": "Papal States",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Ostia",
+   "qid": "Q1012797",
+   "lat": 41.7333,
+   "lon": 12.2833
+  },
+  "people": [
+   "Q228205"
+  ],
+  "themes": [
+   "war",
+   "church",
+   "art"
+  ],
+  "facts": [
+   "Raphael painted it on a wall of the Vatican palace centuries later.",
+   "A storm scattered the Muslim fleet in mid-battle, and its remnants were easily picked off.",
+   "Pope Leo IV blessed the allied ships of Naples, Amalfi and Gaeta, and the prisoners were put to work on the walls around the Vatican."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Ostia (revision 1387568542)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Ostia?oldid=1387568542"
+   },
+   {
+    "title": "History Atlas: Ostia, Battle of",
+    "url": "https://www.historyatlas.com/topics/ostia-battle-of/"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Ostie",
+   "de": "Seeschlacht von Ostia"
+  }
+ },
+ {
+  "id": "battle-ellendun",
+  "qid": "Q1939977",
+  "cid": "Q1939977-battle",
+  "name": "Battle of Ellendun",
+  "year": 825,
+  "date": "0825-09",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Wessex",
+  "place": {
+   "name": "Wroughton, near Swindon",
+   "qid": "Q1863505",
+   "lat": 51.525,
+   "lon": -1.792
+  },
+  "people": [
+   "Q154934",
+   "Q818595"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It is also named after a Wiltshire village near Swindon.",
+   "Sir Frank Stenton called it one of the most decisive battles of English history.",
+   "Ecgberht of Wessex beat Beornwulf of Mercia, ending Mercian dominance of southern England."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Ellendun (revision 1381346440)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Ellendun?oldid=1381346440"
+   },
+   {
+    "title": "Encyclopedia.com: Ellendun, battle of",
+    "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ellendun-battle"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Ellendune",
+   "de": "Schlacht von Ellandun"
+  }
+ },
+ {
+  "id": "battle-lalakaon",
+  "qid": "Q1719427",
+  "cid": "Q1719427-battle",
+  "name": "Battle of Lalakaon",
+  "year": 863,
+  "date": "0863-09",
+  "kind": "battle",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Paphlagonia",
+   "qid": "Q622032",
+   "lat": 41.6,
+   "lon": 35.0
+  },
+  "people": [
+   "Q593876",
+   "Q798419",
+   "Q41622"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Arab sources say the emperor himself was there, though his uncle Petronas led the army.",
+   "The invaders had reached the Black Sea before three imperial armies closed around them near a river.",
+   "Umar al-Aqta, emir of Melitene, died on the field, opening an era of Byzantine ascendancy in the East."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Lalakaon (revision 1370447056)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Lalakaon?oldid=1370447056"
+   },
+   {
+    "title": "Foreign Exchanges: Today in Middle Eastern history, the Battle of Lalakaon (863)",
+    "url": "https://www.foreignexchanges.news/p/today-in-middle-eastern-history-the-61d"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Poson",
+   "de": "Schlacht am Lalakaon"
+  }
+ },
+ {
+  "id": "siege-syracuse-877",
+  "qid": "Q815213",
+  "cid": "Q815213-siege",
+  "name": "Fall of Syracuse to the Aghlabids",
+  "year": 877,
+  "date": "0877-08",
+  "kind": "siege",
+  "region": "Sicily",
+  "country": "Italy",
+  "realm": "Byzantine Empire",
+  "end": "0878-05-21",
+  "place": {
+   "name": "Syracuse",
+   "qid": "Q13670",
+   "lat": 37.0692,
+   "lon": 15.2875
+  },
+  "people": [],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The imperial fleet that might have saved it was busy carrying marble for a new church in Constantinople.",
+   "A monk named Theodosios, taken prisoner, wrote an eyewitness account of the famine inside the walls.",
+   "The loss of the Byzantine capital of Sicily left almost the whole island in Muslim hands."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Syracuse (877–878) (revision 1370745578)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Syracuse_(877%E2%80%93878)?oldid=1370745578"
+   },
+   {
+    "title": "Foreign Exchanges: Today in European history, the Siege of Syracuse ends (878)",
+    "url": "https://www.foreignexchanges.news/p/today-in-european-history-the-siege-689"
+   }
+  ],
+  "names": {
+   "fr": "siège de Syracuse",
+   "de": "Belagerung von Syrakus (877–878)"
+  },
+  "note": "Siege began August 877; the city fell on 21 May 878."
+ },
+ {
+  "id": "battle-meretun",
+  "qid": "Q2465037",
+  "cid": "Q2465037-battle",
+  "name": "Battle of Meretun",
+  "year": 871,
+  "date": "0871-03-22",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Wessex",
+  "place": {
+   "name": "Wessex (site unknown)",
+   "qid": "Q105313",
+   "lat": 51.2,
+   "lon": -2.0
+  },
+  "people": [
+   "Q272233",
+   "Q83476",
+   "Q5690147"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "Its site is unknown; Marten in Wiltshire and Merdon near Winchester are both suggested.",
+   "Its day is known only because a bishop killed there is remembered on that date in the calendar of saints.",
+   "Bishop Heahmund of Sherborne died as Æthelred and Alfred lost to the Danes, and the king himself died soon after Easter."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Meretun (revision 1388109493)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Meretun?oldid=1388109493"
+   },
+   {
+    "title": "Dorset Life: Heroic Heahmund, the warrior Bishop of Sherborne who fought the Vikings",
+    "url": "https://dorsetlife.co.uk/heroic-heahmund-the-warrior-bishop-of-sherborne-who-fought-the-vikings/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Meretun",
+   "de": "Schlacht von Meretun"
+  },
+  "note": "Worklist place was 'Great Britain'; placed at the kingdom of Wessex as the site is unknown."
+ },
+ {
+  "id": "battle-fontenoy-841",
+  "qid": "Q1430939",
+  "cid": "Q1430939-battle",
+  "name": "Battle of Fontenoy",
+  "year": 841,
+  "date": "0841-06-25",
+  "kind": "battle",
+  "region": "Burgundy",
+  "country": "France",
+  "realm": "Carolingian Empire",
+  "place": {
+   "name": "Fontenoy, Yonne",
+   "qid": "Q1174659",
+   "lat": 47.6489,
+   "lon": 3.3069
+  },
+  "people": [
+   "Q150735",
+   "Q71231",
+   "Q152463",
+   "Q378702"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "A papal peace mission led by the Archbishop of Ravenna was in one camp on the eve of the fight.",
+   "It was the largest battle of the civil war among Charlemagne's grandsons.",
+   "Charles the Bald and Louis the German defeated their brother Lothair, though the war ended only with the Treaty of Verdun."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Fontenoy (841) (revision 1370440829)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Fontenoy_(841)?oldid=1370440829"
+   },
+   {
+    "title": "WarHistory.org: Battle of Fontenoy, June 25, 841",
+    "url": "https://warhistory.org/article/battle-of-fontenoy-june-25-841"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Fontenoy-en-Puisaye",
+   "de": "Schlacht von Fontenoy"
+  }
+ },
+ {
+  "id": "battle-aclea",
+  "qid": "Q367988",
+  "cid": "Q367988-battle",
+  "name": "Battle of Aclea",
+  "year": 851,
+  "date": "0851",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Wessex",
+  "place": {
+   "name": "Ockley, Surrey (site uncertain)",
+   "qid": "Q1969001",
+   "lat": 51.1477,
+   "lon": -0.3627
+  },
+  "people": [
+   "Q272326",
+   "Q272157"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Its name means 'oak field', and the site has never been identified for certain.",
+   "A great Viking fleet had just stormed Canterbury and London and put the King of Mercia to flight.",
+   "Æthelwulf of Wessex and his son Æthelbald made what the Chronicle called the greatest slaughter of a heathen army yet heard of."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Aclea (revision 1370430931)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Aclea?oldid=1370430931"
+   },
+   {
+    "title": "Encyclopedia.com: Aclea, battle of",
+    "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/aclea-battle"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Aclea"
+  },
+  "note": "Worklist coordinates were Oakley, Bedfordshire; placed at Ockley, Surrey, the site the article discusses."
+ },
+ {
+  "id": "battle-brissarthe",
+  "qid": "Q1542647",
+  "cid": "Q1542647-battle",
+  "name": "Battle of Brissarthe",
+  "year": 866,
+  "date": "0866-07-02",
+  "kind": "battle",
+  "region": "Anjou",
+  "country": "France",
+  "realm": "West Francia",
+  "place": {
+   "name": "Brissarthe",
+   "qid": "Q1104304",
+   "lat": 47.6998,
+   "lon": -0.4537
+  },
+  "people": [
+   "Q433440",
+   "Q2628262",
+   "Q983536"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The raiders took refuge in a church and broke out at night against the men besieging them.",
+   "Ranulf, Duke of Aquitaine, was mortally wounded by an arrow.",
+   "Robert the Strong, ancestor of the Capetian kings, was killed fighting a Breton and Viking army under Salomon and Hastein."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Brissarthe (revision 1370435226)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Brissarthe?oldid=1370435226"
+   },
+   {
+    "title": "HistoryData: Battle of Brissarthe",
+    "url": "https://historydata.com/event/battle-of-brissarthe-866"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Brissarthe",
+   "de": "Schlacht von Brissarthe"
+  },
+  "note": "Some sources give 15 September 866; the article gives 2 July."
+ },
+ {
+  "id": "capture-barcelona-801",
+  "qid": "Q11915297",
+  "cid": "Q11915297-siege",
+  "name": "Frankish capture of Barcelona",
+  "year": 801,
+  "date": "0801-04",
+  "kind": "siege",
+  "region": "Catalonia",
+  "country": "Spain",
+  "realm": "Emirate of Córdoba",
+  "end": "0801-04",
+  "place": {
+   "name": "Barcelona",
+   "qid": "Q1492",
+   "lat": 41.3874,
+   "lon": 2.17
+  },
+  "people": [
+   "Q43974",
+   "Q714931"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Worn out by hunger after a winter-long siege, the Muslim governor accepted terms.",
+   "The army was led in the field by William of Gellone, Count of Toulouse.",
+   "Louis the Pious entered behind clergy singing psalms, and the city became the seat of a county on the Spanish March."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Barcelona (801) (revision 1370739279)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Barcelona_(801)?oldid=1370739279"
+   },
+   {
+    "title": "Museu d'Història de Catalunya: The birth of a nation",
+    "url": "https://www.mhcat.cat/enmhc/exhibitions/the_memory_of_a_country/the_birth_of_a_nation_from_the_8th_to_the_13th_century"
+   }
+  ],
+  "names": {
+   "fr": "siège de Barcelone"
+  },
+  "check": {
+   "prop": "P582"
+  },
+  "note": "Siege began late 800; the city surrendered on 3 or 4 April 801 (article: 4 April). Year is the capture."
+ },
+ {
+  "id": "battle-versinikia",
+  "qid": "Q1048401",
+  "cid": "Q1048401-battle",
+  "name": "Battle of Versinikia",
+  "year": 813,
+  "date": "0813-06-22",
+  "kind": "battle",
+  "region": "Thrace",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "near Adrianople (Edirne)",
+   "qid": "Q43387",
+   "lat": 41.6772,
+   "lon": 26.5556
+  },
+  "people": [
+   "Q192104",
+   "Q41652",
+   "Q41641"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The two armies faced each other for about two weeks before the fighting began.",
+   "The troops of the general Leo the Armenian gave way, and he soon took the throne.",
+   "Krum's Bulgarians routed Michael I Rangabe, who abdicated and became a monk."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Versinikia (revision 1370592419)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Versinikia?oldid=1370592419"
+   },
+   {
+    "title": "Britannica: Battle of Versinikia",
+    "url": "https://www.britannica.com/topic/Battle-of-Versinikia"
+   }
+  ],
+  "names": {
+   "fr": "deuxième bataille d'Andrinople",
+   "de": "Schlacht von Adrianopel"
+  }
+ },
+ {
+  "id": "battle-leuven-891",
+  "qid": "Q2531443",
+  "cid": "Q2531443-battle",
+  "name": "Battle of Leuven",
+  "year": 891,
+  "date": "0891-09",
+  "kind": "battle",
+  "region": "Brabant",
+  "country": "Belgium",
+  "realm": "East Francia",
+  "place": {
+   "name": "Leuven",
+   "qid": "Q118958",
+   "lat": 50.8798,
+   "lon": 4.7005
+  },
+  "people": [
+   "Q154936"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The Vikings' fortified camp had a swamp on one flank and a river on the other.",
+   "With nowhere to retreat, the Danes were cut down or drowned in the Dyle.",
+   "Arnulf of Carinthia's East Franks stormed the Viking camp, largely ending their invasions of the Low Countries."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Leuven (891) (revision 1370447533)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Leuven_(891)?oldid=1370447533"
+   },
+   {
+    "title": "Belgium Battlefield: Slag bij Leuven (891)",
+    "url": "https://belgiumbattlefield.be/en/node/16"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Louvain"
+  }
+ },
+ {
+  "id": "battle-saucourt",
+  "qid": "Q2445761",
+  "cid": "Q2445761-battle",
+  "name": "Battle of Saucourt",
+  "year": 881,
+  "date": "0881-08-03",
+  "kind": "battle",
+  "region": "Picardy",
+  "country": "France",
+  "realm": "West Francia",
+  "place": {
+   "name": "Saucourt-en-Vimeu, near Abbeville",
+   "qid": "Q28520",
+   "lat": 50.0818,
+   "lon": 1.5994
+  },
+  "people": [
+   "Q193112",
+   "Q192846"
+  ],
+  "themes": [
+   "war",
+   "monarchy",
+   "art"
+  ],
+  "facts": [
+   "The Vikings had sacked Amiens and Corbie earlier that year.",
+   "An Old High German poem, the Ludwigslied, celebrates the victory.",
+   "The young kings Louis III and Carloman II beat the raiders in a rare pitched battle, but Louis died in an accident the next year."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Saucourt-en-Vimeu (revision 1307159433)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Saucourt-en-Vimeu?oldid=1307159433"
+   },
+   {
+    "title": "Oxford Reference: Battle of Saucourt",
+    "url": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803100442996"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Saucourt-en-Vimeu",
+   "de": "Schlacht bei Saucourt"
+  },
+  "note": "Place QID is Abbeville (Saucourt has no Wikidata item); coordinates are the battle item's."
+ },
+ {
+  "id": "battle-anzen",
+  "qid": "Q1639273",
+  "cid": "Q1639273-battle",
+  "name": "Battle of Anzen",
+  "year": 838,
+  "date": "0838-07-22",
+  "kind": "battle",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Dazimon (Akçatarla, near Tokat)",
+   "qid": "Q6937608",
+   "lat": 40.4256,
+   "lon": 36.1683
+  },
+  "people": [
+   "Q60199",
+   "Q388748"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "When the emperor left his post to lead an attack, his troops thought he had been killed and panicked.",
+   "Surrounded on a hill, the emperor's guard escaped when sudden rain slackened the Turkish bowstrings.",
+   "Afshin's Turkish horse-archers routed Theophilos, opening the way to the sack of Amorium."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Anzen (revision 1370432202)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Anzen?oldid=1370432202"
+   },
+   {
+    "title": "Oxford Reference: Battle of Anzen",
+    "url": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803095418302"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Anzen",
+   "de": "Schlacht bei Anzen"
+  }
+ },
+ {
+  "id": "battle-englefield",
+  "qid": "Q940959",
+  "cid": "Q940959-battle",
+  "name": "Battle of Englefield",
+  "year": 870,
+  "date": "0870-12-31",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Wessex",
+  "place": {
+   "name": "Englefield, Berkshire",
+   "qid": "Q3854052",
+   "lat": 51.444,
+   "lon": -1.1
+  },
+  "people": [
+   "Q8077403"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The Danes had reached Reading only three days before and sent out a party to forage.",
+   "One of the two Danish earls leading the foragers was killed.",
+   "Ealdorman Æthelwulf's Berkshire levies beat the Vikings, but the main Saxon army was repulsed at Reading days later."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Englefield (revision 1370439994)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Englefield?oldid=1370439994"
+   },
+   {
+    "title": "Ancient Pages: On This Day In History, Battle of Englefield Was Fought",
+    "url": "https://www.ancientpages.com/2016/12/31/on-this-day-in-history-battle-of-englefield-was-fought-on-dec-31-870/"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Englefield",
+   "de": "Schlacht bei Englefield"
+  }
+ },
+ {
+  "id": "battle-buttington",
+  "qid": "Q16822586",
+  "cid": "Q16822586-battle",
+  "name": "Battle of Buttington",
+  "year": 893,
+  "date": "0893",
+  "kind": "battle",
+  "region": "Wales",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Mercia",
+  "place": {
+   "name": "Buttington, near Welshpool",
+   "qid": "Q5003067",
+   "lat": 52.672,
+   "lon": -3.09
+  },
+  "people": [
+   "Q2628262",
+   "Q272209"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Its site is disputed between a village near Welshpool and a mound at the mouth of the Wye.",
+   "Starving inside their fort, the besieged Vikings ate their horses before breaking out.",
+   "Mercians, West Saxons and Welsh under Æthelred, Lord of the Mercians, beat Hastein's raiders on the Severn."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Buttington (revision 1382555283)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Buttington?oldid=1382555283"
+   },
+   {
+    "title": "Clwyd-Powys Archaeological Trust: The Battle of Buttington",
+    "url": "https://www.walesher1974.org/her/app/php/herumd.php?group=CPAT&level=3&docid=301372027"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Buttington"
+  },
+  "note": "Anglo-Saxon Chronicle MS A has 893; MSS B, C, D have 894."
+ },
+ {
+  "id": "battle-roncevaux-824",
+  "qid": "Q4872202",
+  "cid": "Q4872202-battle",
+  "name": "Basque ambush of the Franks at Roncevaux",
+  "year": 824,
+  "date": "0824",
+  "kind": "battle",
+  "region": "Navarre",
+  "country": "Spain",
+  "realm": "Kingdom of Pamplona",
+  "place": {
+   "name": "Roncevaux Pass",
+   "qid": "Q1305618",
+   "lat": 43.02,
+   "lon": -1.324
+  },
+  "people": [
+   "Q291877"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It happened in the same pass where Charlemagne's rearguard had been destroyed two generations before.",
+   "Of the two captured Frankish commanders, Aeblus was sent prisoner to Córdoba, while Aznar Sánchez was freed as a kinsman of his captors.",
+   "Basques allied with the Banu Qasi won, and the independent Kingdom of Pamplona under Íñigo Arista emerged."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Roncevaux Pass (824) (revision 1370587663)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass_(824)?oldid=1370587663"
+   },
+   {
+    "title": "Real Academia de la Historia, Historia Hispánica: 824",
+    "url": "https://historia-hispanica.rah.es/hechos/1435870-824"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Roncevaux"
+  }
+ },
+ {
+  "id": "battle-krasos",
+  "qid": "Q2888966",
+  "cid": "Q2888966-battle",
+  "name": "Battle of Krasos",
+  "year": 804,
+  "date": "0804-08",
+  "kind": "battle",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Phrygia",
+   "qid": "Q32579",
+   "lat": 39.0,
+   "lon": 31.0
+  },
+  "people": [
+   "Q208754",
+   "Q131002"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The new emperor had provoked the war by stopping the tribute that Empress Irene paid the Caliphate.",
+   "Surprised by the raiders, the emperor barely escaped with his life.",
+   "Nikephoros I was routed by an army of Harun al-Rashid, and a truce and prisoner exchange followed."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Krasos (revision 1370446246)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Krasos?oldid=1370446246"
+   },
+   {
+    "title": "History Maps: Battle of Krasos",
+    "url": "https://history-maps.com/story/Abbasid-Caliphate/event/Battle-of-Krasos"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Krasos"
+  }
+ },
+ {
+  "id": "battle-boulgarophygon",
+  "qid": "Q1811747",
+  "cid": "Q1811747-battle",
+  "name": "Battle of Boulgarophygon",
+  "year": 896,
+  "date": "0896",
+  "kind": "battle",
+  "region": "Thrace",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Boulgarophygon (Babaeski)",
+   "qid": "Q268619",
+   "lat": 41.4333,
+   "lon": 27.1
+  },
+  "people": [
+   "Q192264",
+   "Q41618"
+  ],
+  "themes": [
+   "war",
+   "trade",
+   "monarchy"
+  ],
+  "facts": [
+   "The war began when the Bulgarians' market was moved from Constantinople to Thessaloniki, with higher taxes.",
+   "The emperor had paid Magyar horsemen to attack Bulgaria from the north, ferrying them across the Danube.",
+   "Simeon I annihilated the Byzantine army, and the peace that followed confirmed Bulgarian dominance of the Balkans."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Boulgarophygon (revision 1370435018)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Boulgarophygon?oldid=1370435018"
+   },
+   {
+    "title": "EBSCO Research Starters: Bulgarian-Byzantine Wars",
+    "url": "https://www.ebsco.com/research-starters/history/bulgarian-byzantine-wars"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Bulgarophygon",
+   "de": "Schlacht von Bulgarophygon"
+  }
+ },
+ {
+  "id": "battle-brenta",
+  "qid": "Q849323",
+  "cid": "Q849323-battle",
+  "name": "Battle of the Brenta",
+  "year": 899,
+  "date": "0899-09-24",
+  "kind": "battle",
+  "region": "Veneto",
+  "country": "Italy",
+  "realm": "Kingdom of Italy",
+  "place": {
+   "name": "River Brenta",
+   "qid": "Q214551",
+   "lat": 45.75,
+   "lon": 11.75
+  },
+  "people": [
+   "Q274606",
+   "Q154936"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "On their way home the raiders tried to cross the lagoon to Venice and were driven off by Venetian ships.",
+   "The horsemen had been hired by the East Frankish king Arnulf against his Italian rival.",
+   "Hungarian raiders crushed the army of Berengar I, then burned Italian cities and monasteries such as Nonantola."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Brenta (revision 1381994554)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Brenta?oldid=1381994554"
+   },
+   {
+    "title": "Hungarian-Ottoman Wars: 25 September 899, the Hungarian victory over King Berengar in Italy",
+    "url": "https://www.hungarianottomanwars.com/25-september-899-the-hungarian-victory-over-king-berengar-in-italy/"
+   }
+  ],
+  "names": {
+   "de": "Schlacht am Brenta"
+  },
+  "note": "The source gives 25 September; the article 24 September. Worklist coordinates were the river's source; placed on its middle course, the site being unidentified."
+ },
+ {
+  "id": "battle-pancorbo-816",
+  "qid": "Q3751377",
+  "cid": "Q3751377-battle",
+  "name": "Battle of Pancorbo",
+  "year": 816,
+  "date": "0816",
+  "kind": "battle",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Kingdom of Asturias",
+  "place": {
+   "name": "Pancorbo",
+   "qid": "Q1631272",
+   "lat": 42.6333,
+   "lon": -3.1
+  },
+  "people": [
+   "Q284558"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The emir's army was trying to force its way through a narrow mountain pass.",
+   "Its opponent was the pro-Frankish lord of Pamplona, called Balask al-Yalasqi in Arab sources.",
+   "Victory for Al-Hakam I's army helped spark a Basque revolt and the rise of Íñigo Arista in Pamplona."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Pancorbo (816) (revision 1380302920)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Pancorbo_(816)?oldid=1380302920"
+   },
+   {
+    "title": "Condado de Castilla: 816, primera batalla de Pancorbo",
+    "url": "https://www.condadodecastilla.es/historia/batallas/816-batalla-de-pancorbo/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Pancorbo"
+  }
+ },
+ {
+  "id": "battle-monte-laturce",
+  "qid": "Q3752313",
+  "cid": "Q3752313-battle",
+  "name": "Battle of Monte Laturce",
+  "year": 859,
+  "date": "0859",
+  "kind": "battle",
+  "region": "La Rioja",
+  "country": "Spain",
+  "realm": "Kingdom of Asturias",
+  "circa": true,
+  "slack": 1,
+  "place": {
+   "name": "Albelda de Iregua",
+   "qid": "Q1623553",
+   "lat": 42.35,
+   "lon": -2.4667
+  },
+  "people": [
+   "Q223646",
+   "Q2466263"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "In the beaten army's camp were treasures the West Frankish king had recently sent to its leader.",
+   "The new fortress it was meant to protect fell a week later, and its walls were razed.",
+   "Ordoño I of Asturias routed Musa ibn Musa of the Banu Qasi, who was badly wounded and lost his power."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Monte Laturce (revision 1370450315)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Monte_Laturce?oldid=1370450315"
+   },
+   {
+    "title": "Curiosidades de la Historia: Batalla de Albelda (859)",
+    "url": "https://curiosidadesdelahistoriablog.com/2018/06/02/batalla-de-albelda-859-ordono-i-de-asturias-contra-musa-ibn-musa-de-los-banu-qasi/"
+   }
+  ],
+  "note": "Fought in 859 or 860; later merged into the legend of Clavijo. Worklist place QID had no label; placed at Albelda."
+ },
+ {
+  "id": "battle-jengland",
+  "qid": "Q2888864",
+  "cid": "Q2888864-battle",
+  "name": "Battle of Jengland",
+  "year": 851,
+  "date": "0851-08-22",
+  "kind": "battle",
+  "region": "Brittany",
+  "country": "France",
+  "realm": "West Francia",
+  "place": {
+   "name": "Grand-Fougeray",
+   "qid": "Q381743",
+   "lat": 47.7231,
+   "lon": -1.7331
+  },
+  "people": [
+   "Q71231",
+   "Q763516"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The Frankish king put Saxon mercenaries in his front line to break the famous Breton cavalry.",
+   "The Breton leader had taken command only shortly before, when his father Nominoë died suddenly on campaign.",
+   "Erispoe's Bretons beat Charles the Bald, and the Treaty of Angers recognised Erispoe as ruler of Brittany."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Jengland (revision 1370444162)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Jengland?oldid=1370444162"
+   },
+   {
+    "title": "Institut culturel de Bretagne: 22 août 851, bataille de Jengland",
+    "url": "https://www.skoluhelarvro.bzh/date-historique/08-22-851-2/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Jengland"
+  }
+ },
+ {
+  "id": "siege-ragusa",
+  "qid": "Q22158904",
+  "cid": "Q22158904-siege",
+  "name": "Siege of Ragusa",
+  "year": 866,
+  "date": "0866",
+  "kind": "siege",
+  "region": "Dalmatia",
+  "country": "Croatia",
+  "realm": "Byzantine Empire",
+  "end": "0868",
+  "place": {
+   "name": "Ragusa (Dubrovnik)",
+   "qid": "Q1722",
+   "lat": 42.6403,
+   "lon": 18.1083
+  },
+  "people": [
+   "Q41592"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The Saracen fleet came from the emirate of Bari, after plundering Budva and Kotor.",
+   "The city held out for about fifteen months.",
+   "The besiegers fled as a relief fleet sent by Basil I approached, restoring Byzantine power in Dalmatia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Ragusa (866–868) (revision 1370744677)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Ragusa_(866%E2%80%93868)?oldid=1370744677"
+   },
+   {
+    "title": "Byzantine Military: The Arab Siege of the Roman Fortress of Ragusium",
+    "url": "https://byzantinemilitary.blogspot.com/2017/03/the-arab-siege-of-roman-fortress-of.html"
+   }
+  ],
+  "names": {
+   "fr": "siège de Raguse",
+   "de": "Belagerung von Dubrovnik (866–868)"
+  }
+ },
+ {
+  "id": "siege-melite",
+  "qid": "Q28162861",
+  "cid": "Q28162861-siege",
+  "name": "Siege of Melite",
+  "year": 870,
+  "date": "0870-08-29",
+  "kind": "siege",
+  "region": "Malta",
+  "country": "Malta",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Melite (Mdina)",
+   "qid": "Q25352142",
+   "lat": 35.886,
+   "lon": 14.403
+  },
+  "people": [],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The siege was first led by a renowned engineer, who was killed and replaced.",
+   "The cathedral's marble columns were reportedly carried off to decorate a palace.",
+   "The Aghlabids took and sacked the last Byzantine town in the islands around Sicily, on the site of Mdina."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Melite (870) (revision 1370743430)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Melite_(870)?oldid=1370743430"
+   },
+   {
+    "title": "The Historians Magazine: Medieval Muslim Malta",
+    "url": "https://thehistoriansmagazine.com/blogs/medieval/medieval-muslim-malta"
+   }
+  ],
+  "names": {
+   "fr": "siège de Mélite"
+  },
+  "note": "Date is the fall of the city."
+ },
+ {
+  "id": "siege-constantinople-813",
+  "qid": "Q3181408",
+  "cid": "Q3181408-siege",
+  "name": "Krum's siege of Constantinople",
+  "year": 813,
+  "date": "0813-07-17",
+  "kind": "siege",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "people": [
+   "Q192104",
+   "Q41641"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Before the walls the attacker performed a pagan sacrifice of animals and people.",
+   "Lured to a peace meeting, he was ambushed by archers and wounded, but escaped.",
+   "Finding the walls too strong, the Bulgar khan withdrew and took Adrianople, deporting the parents of the future Basil I."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Constantinople (813) (revision 1370740393)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(813)?oldid=1370740393"
+   },
+   {
+    "title": "İstanbul Tarihi: The Non-Muslim Sieges of Byzantine Constantinople",
+    "url": "https://istanbultarihi.ist/422-the-non-muslim-sieges-of-byzantine-constantinople"
+   }
+  ],
+  "names": {
+   "fr": "siège de Constantinople"
+  }
+ },
+ {
+  "id": "siege-syracuse-827",
+  "qid": "Q188148",
+  "cid": "Q188148-siege",
+  "name": "Siege of Syracuse",
+  "year": 827,
+  "date": "0827",
+  "kind": "siege",
+  "region": "Sicily",
+  "country": "Italy",
+  "realm": "Byzantine Empire",
+  "end": "0828",
+  "place": {
+   "name": "Syracuse",
+   "qid": "Q13670",
+   "lat": 37.0692,
+   "lon": 15.2875
+  },
+  "people": [
+   "Q527954",
+   "Q2541827"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The invaders had landed months earlier, claiming to support the rebel Byzantine commander Euphemios.",
+   "Famine and an epidemic ravaged the besiegers' camp and killed their commander, Asad ibn al-Furat.",
+   "Facing Byzantine reinforcements, the Aghlabids withdrew, beginning a slow conquest of Sicily."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Syracuse (827–828) (revision 1370745574)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Syracuse_(827%E2%80%93828)?oldid=1370745574"
+   },
+   {
+    "title": "Byzantine Battles: Siege of Syracuse",
+    "url": "https://byzantium.gr/battle.php?byzbat=b9_07"
+   }
+  ],
+  "names": {
+   "fr": "siège de Syracuse",
+   "de": "Belagerung von Syrakus"
+  }
+ },
+ {
+  "id": "battle-andernach-876",
+  "qid": "Q908101",
+  "cid": "Q908101-battle",
+  "name": "Battle of Andernach",
+  "year": 876,
+  "date": "0876-10-08",
+  "kind": "battle",
+  "region": "Rhineland",
+  "country": "Germany",
+  "realm": "East Francia",
+  "place": {
+   "name": "Kettig, near Andernach",
+   "qid": "Q630879",
+   "lat": 50.4,
+   "lon": 7.4667
+  },
+  "people": [
+   "Q160190",
+   "Q71231"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The Bishop of Paris was among those captured.",
+   "The West Frankish king tried to seize the lands up to the Rhine after his brother's death.",
+   "Louis the Younger defeated his uncle Charles the Bald, keeping the Rhineland in East Francia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Andernach (876) (revision 1370106782)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Andernach_(876)?oldid=1370106782"
+   },
+   {
+    "title": "Rheinische Geschichte (LVR): Zeittafel 876",
+    "url": "https://www.rheinische-geschichte.lvr.de/chronicle/876"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Andernach",
+   "de": "Erste Schlacht bei Andernach"
+  }
+ },
+ {
+  "id": "battle-albelda-851",
+  "qid": "Q3751537",
+  "cid": "Q3751537-battle",
+  "name": "Battle of Albelda",
+  "year": 851,
+  "date": "0851",
+  "kind": "battle",
+  "region": "La Rioja",
+  "country": "Spain",
+  "realm": "Emirate of Córdoba",
+  "place": {
+   "name": "Albelda de Iregua",
+   "qid": "Q1623553",
+   "lat": 42.35,
+   "lon": -2.4667
+  },
+  "people": [
+   "Q2466263"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The Muslim commander is said to have taken dozens of lance blows on the first day.",
+   "It was long confused with a later battle fought at the same place.",
+   "Musa ibn Musa of the Banu Qasi beat an army of Franks and Gascons under the town's walls."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Albelda (851) (revision 1370431452)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Albelda_(851)?oldid=1370431452"
+   },
+   {
+    "title": "Gran Enciclopedia de España: Batalla de Albelda",
+    "url": "https://gee.enciclo.es/articulo/batalla-de-albelda"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Albelda"
+  }
+ },
+ {
+  "id": "battle-mauropotamos",
+  "qid": "Q2028494",
+  "cid": "Q2028494-battle",
+  "name": "Battle of Mauropotamos",
+  "year": 844,
+  "date": "0844",
+  "kind": "battle",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Anatolia (site uncertain)",
+   "qid": "Q51614",
+   "lat": 39.0,
+   "lon": 35.0
+  },
+  "people": [
+   "Q3050857"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "It followed a failed Byzantine attempt to win back Crete.",
+   "Many Byzantine officers defected to the enemy afterwards.",
+   "The regent Theoktistos was heavily defeated by an Abbasid raid, and a truce and prisoner exchange followed."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Mauropotamos (revision 1370449327)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Mauropotamos?oldid=1370449327"
+   },
+   {
+    "title": "Byzantine Battles: Battle of Mavropotamos",
+    "url": "https://byzantium.gr/battle.php?byzbat=b9_13"
+   }
+  ],
+  "names": {
+   "fr": "bataille du Mauropotamos",
+   "de": "Schlacht bei Mauropotamos"
+  }
+ },
+ {
+  "id": "battle-ballon",
+  "qid": "Q2888101",
+  "cid": "Q2888101-battle",
+  "name": "Battle of Ballon",
+  "year": 845,
+  "date": "0845-11-22",
+  "kind": "battle",
+  "region": "Brittany",
+  "country": "France",
+  "realm": "West Francia",
+  "place": {
+   "name": "Bains-sur-Oust",
+   "qid": "Q213584",
+   "lat": 47.7044,
+   "lon": -2.0703
+  },
+  "people": [
+   "Q467708",
+   "Q71231"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It is named after a nearby abbey.",
+   "Rumours that the defeated king had been killed forced him to make a quick public appearance in Maine.",
+   "Nominoë of Brittany defeated Charles the Bald, starting a period of Breton expansion."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Ballon (revision 1370433181)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Ballon?oldid=1370433181"
+   },
+   {
+    "title": "France 3 Régions: Ces grandes batailles de Bretagne, la bataille de Ballon",
+    "url": "https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/rennes/ces-grandes-batailles-de-bretagne-qui-ont-fait-l-histoire-a-la-bataille-de-ballon-le-roi-de-france-affronte-nominoe-2-4-2990648.html"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Ballon"
+  }
+ },
+ {
+  "id": "siege-asselt",
+  "qid": "Q3625448",
+  "cid": "Q3625448-siege",
+  "name": "Siege of Asselt",
+  "year": 882,
+  "date": "0882",
+  "kind": "siege",
+  "region": "Limburg",
+  "country": "Netherlands",
+  "realm": "East Francia",
+  "place": {
+   "name": "Asselt",
+   "qid": "Q2592373",
+   "lat": 51.2261,
+   "lon": 6.0128
+  },
+  "people": [
+   "Q150712",
+   "Q922057",
+   "Q154936"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "The besiegers suffered from disease spread by rotting corpses and a very severe hailstorm.",
+   "The Viking camp lay on the Meuse, and its exact site is still disputed.",
+   "Charles the Fat made peace: the Viking leader Godfrid was baptised with the emperor as godfather and given Frisian lands."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Asselt (revision 1370739023)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Asselt?oldid=1370739023"
+   },
+   {
+    "title": "The Viking Age Archive: Vikings in Asselt",
+    "url": "https://www.thevikingagearchive.com/vikings-in-asselt/"
+   }
+  ],
+  "names": {
+   "fr": "siège d'Asselt"
+  }
+ }
+]

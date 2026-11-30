@@ -1,0 +1,405 @@
+[
+ {
+  "id": "venetian-ghetto",
+  "qid": "Q649030",
+  "name": "Venice confines its Jews to the Ghetto",
+  "year": 1516,
+  "date": "1516-03-29",
+  "kind": "law",
+  "region": "Venice",
+  "country": "Italy",
+  "realm": "Republic of Venice",
+  "place": {
+   "name": "Ghetto Nuovo, Cannaregio, Venice",
+   "qid": "Q52423",
+   "lat": 45.4446,
+   "lon": 12.3263
+  },
+  "people": [
+   "Q250210"
+  ],
+  "themes": [
+   "society",
+   "law"
+  ],
+  "facts": [
+   "The quarter took its name from a disused foundry on the island where the Jews were made to live.",
+   "Its gates were opened at the ringing of the great bell of St Mark's in the morning and locked at night, watched by Christian guards.",
+   "It was ordered by Doge Leonardo Loredan and the Senate.",
+   "It gave the English language the word for such a segregated quarter."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Venetian Ghetto (revision 1386337090)",
+    "url": "https://en.wikipedia.org/wiki/Venetian_Ghetto?oldid=1386337090"
+   },
+   {
+    "title": "Ghetto Venezia: The Jews in Venice",
+    "url": "https://www.ghettovenezia.com/en/the-history/"
+   }
+  ],
+  "note": "Decree of 29 March 1516 (Britannica's 19 March looks like a slip)."
+ },
+ {
+  "id": "wolsey-enclosure-inquiry",
+  "qid": "Q206512",
+  "name": "Wolsey launches a national inquiry into enclosures",
+  "year": 1517,
+  "date": "1517",
+  "kind": "law",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Westminster",
+   "qid": "Q62408",
+   "lat": 51.4995,
+   "lon": -0.1248
+  },
+  "people": [
+   "Q206512",
+   "Q38370"
+  ],
+  "themes": [
+   "society",
+   "law",
+   "trade"
+  ],
+  "facts": [
+   "Landlords were fencing off land and turning ploughland into sheep pasture, which needed far fewer workers.",
+   "Commissioners toured the shires recording villages emptied and farmhouses fallen into decay.",
+   "The cardinal went on to prosecute landowners in Chancery, among them bishops, peers and Oxford colleges.",
+   "He later dropped the campaign so that Parliament would vote taxes for the king's war in France."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Thomas Wolsey (revision 1382416682)",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Wolsey?oldid=1382416682"
+   },
+   {
+    "title": "Leadam, The Inquisitions of Depopulation in 1517 and the Domesday of Inclosures (Transactions of the Royal Historical Society)",
+    "url": "https://cambridge.org/core/journals/transactions-of-the-royal-historical-society/article/inquisitions-of-depopulation-in-1517-and-the-domesday-of-inclosures/A23246A42DFC300FDDDCBF80DF3493C1"
+   }
+  ],
+  "check": {
+   "skip": "the commission has no Wikidata item; qid is Wolsey"
+  },
+  "group": "Q206512-enclosure",
+  "note": "Commission of inquiry into depopulation of 1517; further inquiries followed in 1518 and 1527."
+ },
+ {
+  "id": "roman-inquisition-founded",
+  "qid": "Q3286938",
+  "name": "Paul III founds the Roman Inquisition",
+  "year": 1542,
+  "date": "1542-07-21",
+  "kind": "religion",
+  "region": "Papal States",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8933,
+   "lon": 12.4828
+  },
+  "people": [
+   "Q133001"
+  ],
+  "themes": [
+   "church",
+   "law"
+  ],
+  "facts": [
+   "The pope gave way to the pressing demands of Cardinal Gian Pietro Carafa, a future pope, for a stronger Inquisition.",
+   "It was run by a congregation of cardinals, with assistants drawn from the Dominicans.",
+   "It was set up to stop Protestant ideas spreading in Italy, as part of the Counter-Reformation.",
+   "Giordano Bruno and Galileo would later stand before it."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Roman Inquisition (revision 1366881785)",
+    "url": "https://en.wikipedia.org/wiki/Roman_Inquisition?oldid=1366881785"
+   },
+   {
+    "title": "Encyclopedia.com: Inquisition, Roman",
+    "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/inquisition-roman"
+   }
+  ],
+  "note": "Bull Licet ab initio, 21 July 1542 (one source has 15 July)."
+ },
+ {
+  "id": "cum-nimis-absurdum",
+  "qid": "Q602943",
+  "name": "Cum nimis absurdum creates the Roman Ghetto",
+  "year": 1555,
+  "date": "1555-07",
+  "kind": "law",
+  "region": "Papal States",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8925,
+   "lon": 12.4775
+  },
+  "people": [
+   "Q101430"
+  ],
+  "themes": [
+   "church",
+   "society",
+   "law"
+  ],
+  "facts": [
+   "It was issued by a new pope only two months after his election.",
+   "The quarter was walled, with three gates locked at night, near the Portico of Octavia.",
+   "Jewish men had to wear a pointed yellow hat and women a yellow kerchief, and all had to hear Catholic sermons on their Sabbath.",
+   "Its successors spread such ghettos to most Italian towns."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cum nimis absurdum (revision 1375595766)",
+    "url": "https://en.wikipedia.org/wiki/Cum_nimis_absurdum?oldid=1375595766"
+   },
+   {
+    "title": "Israel & Judaism Studies: Pope Paul IV Orders Jews of Rome Into a Ghetto",
+    "url": "https://israeled.org/rome-ghetto/"
+   }
+  ],
+  "note": "English Wikipedia dates the bull 14 July 1555; Italian and German sources 12 July. Dated to the month."
+ },
+ {
+  "id": "elizabethan-era",
+  "qid": "Q912595",
+  "cid": "Q912595-period",
+  "name": "The Elizabethan era",
+  "year": 1558,
+  "date": "1558-11-17",
+  "end": "1603-03-24",
+  "span": true,
+  "kind": "period",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "London",
+   "qid": "Q84",
+   "lat": 51.5072,
+   "lon": -0.1275
+  },
+  "people": [
+   "Q7207"
+  ],
+  "themes": [
+   "monarchy",
+   "art",
+   "society"
+  ],
+  "facts": [
+   "It was a lull between the Reformation's upheavals and the conflicts between Crown and Parliament that followed.",
+   "England's chief rival was Habsburg Spain, which tried to invade by sea.",
+   "Privateering and transatlantic trade boosted the economy, and England began to explore and expand overseas.",
+   "Its playwrights, Shakespeare among them, made it the high point of the English Renaissance."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Elizabethan era (revision 1386359932)",
+    "url": "https://en.wikipedia.org/wiki/Elizabethan_era?oldid=1386359932"
+   },
+   {
+    "title": "Britannica: Elizabethan Age",
+    "url": "https://www.britannica.com/topic/Elizabethan-Age"
+   }
+  ],
+  "names": {
+   "fr": "Ère élisabéthaine",
+   "de": "Elisabethanisches Zeitalter"
+  },
+  "note": "The reign of Elizabeth I, 17 November 1558 to 24 March 1603 (Britannica: 1558-1603). Included as a period because the pool has no accession event for her; the span ends just past the game's era."
+ },
+ {
+  "id": "index-librorum-prohibitorum",
+  "qid": "Q22765",
+  "cid": "Q22765-treatise",
+  "name": "Paul IV publishes the Index of Forbidden Books",
+  "year": 1559,
+  "date": "1559",
+  "kind": "treatise",
+  "region": "Papal States",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.9029,
+   "lon": 12.4534
+  },
+  "people": [
+   "Q101430"
+  ],
+  "themes": [
+   "church",
+   "learning",
+   "law"
+  ],
+  "facts": [
+   "An earlier list had been printed in Rome a couple of years before, then withdrawn for unclear reasons.",
+   "It banned every work of hundreds of authors, on the reasoning that a heretic's beliefs tainted all his writing.",
+   "Even Catholic scholars found it too severe, and the pope's own Holy Office softened it within months.",
+   "Revised after the Council of Trent, the list was kept up for four centuries; Kepler and Kant would land on it."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Index Librorum Prohibitorum (revision 1386861189)",
+    "url": "https://en.wikipedia.org/wiki/Index_Librorum_Prohibitorum?oldid=1386861189"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Index of Prohibited Books",
+    "url": "https://www.newadvent.org/cathen/07721a.htm"
+   }
+  ],
+  "names": {
+   "fr": "Index Librorum Prohibitorum",
+   "de": "Index Librorum Prohibitorum"
+  },
+  "note": "The Pauline Index of 1559, mitigated by a Holy Office decree of 14 June 1559; the 1557 list was withdrawn, and the Tridentine Index followed in 1564."
+ },
+ {
+  "id": "statute-of-artificers",
+  "qid": "Q7604640",
+  "name": "Statute of Artificers",
+  "year": 1563,
+  "date": "1563",
+  "kind": "law",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Westminster",
+   "qid": "Q62408",
+   "lat": 51.4995,
+   "lon": -0.1248
+  },
+  "people": [
+   "Q7207"
+  ],
+  "themes": [
+   "law",
+   "society",
+   "trade"
+  ],
+  "facts": [
+   "Epidemics had left labour short, while inflation, poverty and disorder were rising.",
+   "Justices were to set wage rates every year, and employers who paid above them could be imprisoned.",
+   "It made a long apprenticeship compulsory before anyone could practise a skilled trade.",
+   "Workers needed permission to leave one master for another, and idle craftsmen could be sent to work in the fields."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Statute of Artificers 1562 (revision 1381496858)",
+    "url": "https://en.wikipedia.org/wiki/Statute_of_Artificers_1562?oldid=1381496858"
+   },
+   {
+    "title": "Britannica: Statute of Artificers",
+    "url": "https://britannica.com/topic/Statute-of-Artificers"
+   }
+  ],
+  "note": "Also called the Statute of Labourers 1562; passed by the Parliament of 1562-63, royal assent April 1563.",
+  "check": {
+   "skip": "Wikidata's 1562 is the old-style legal year of the session (Parliament met January 1563); royal assent April 1563"
+  }
+ },
+ {
+  "id": "vagabonds-act-1572",
+  "qid": "Q18750944",
+  "name": "Elizabeth's Vagabonds Act sets up a poor rate",
+  "year": 1572,
+  "date": "1572",
+  "kind": "law",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Westminster",
+   "qid": "Q62408",
+   "lat": 51.4995,
+   "lon": -0.1248
+  },
+  "people": [
+   "Q7207"
+  ],
+  "themes": [
+   "law",
+   "society"
+  ],
+  "facts": [
+   "Justices of the peace were to register the aged and impotent poor and assess every householder in the parish for their keep.",
+   "Anyone who refused to pay towards poor relief could be jailed.",
+   "Unlicensed vagabonds were to be whipped and burned through the right ear.",
+   "It pushed travelling players to find patrons and a permanent playhouse to escape prosecution."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Vagabonds Act 1572 (revision 1350354503)",
+    "url": "https://en.wikipedia.org/wiki/Vagabonds_Act_1572?oldid=1350354503"
+   },
+   {
+    "title": "UK Parliament: The Vagabonds Act",
+    "url": "https://www.parliament.uk/vagabondact/"
+   }
+  ],
+  "note": "14 Eliz. 1 c. 5. With the Poor Act of 1575/76 it was the basis of the Elizabethan Poor Laws.",
+  "check": {
+   "skip": "Wikidata has no date"
+  }
+ },
+ {
+  "id": "trier-witch-trials",
+  "qid": "Q7841446",
+  "name": "The Trier witch trials",
+  "year": 1581,
+  "end": "1593",
+  "span": true,
+  "kind": "other",
+  "region": "Electorate of Trier",
+  "country": "Germany",
+  "realm": "Electorate of Trier",
+  "place": {
+   "name": "Trier",
+   "qid": "Q3138",
+   "lat": 49.7567,
+   "lon": 6.6414
+  },
+  "people": [
+   "Q67958",
+   "Q1223737"
+  ],
+  "themes": [
+   "society",
+   "church",
+   "law"
+  ],
+  "facts": [
+   "A new archbishop, devoted to the Jesuits, purged first the Protestants, then the Jews, then the witches.",
+   "Nobles and officials burned alongside peasants, and in some villages only one woman was left alive.",
+   "The judge Dietrich Flade, who had sentenced witches himself, was accused, strangled and burned.",
+   "It may have been the largest peacetime mass execution in Europe."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Trier witch trials (revision 1387462462)",
+    "url": "https://en.wikipedia.org/wiki/Trier_witch_trials?oldid=1387462462"
+   },
+   {
+    "title": "Hanover College history texts: The Witch Persecution at Trier",
+    "url": "https://history.hanover.edu/texts/trier.html"
+   }
+  ],
+  "note": "Persecutions in the diocese from 1581 under Archbishop Johann von Schönenberg, reaching the city in 1587, to 1593.",
+  "check": {
+   "skip": "Wikidata has no date"
+  }
+ }
+]

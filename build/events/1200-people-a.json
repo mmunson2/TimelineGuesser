@@ -1,0 +1,2671 @@
+[
+  {
+    "id": "death-thomas-aquinas",
+    "qid": "Q9438",
+    "cid": "Q9438-death",
+    "name": "Death of Thomas Aquinas",
+    "year": 1274,
+    "date": "1274-03-07",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Fossanova Abbey",
+      "qid": "Q1775258",
+      "lat": 41.4381,
+      "lon": 13.1957
+    },
+    "people": [
+      "Q9438"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "On his way to a church council, riding a donkey along the Appian Way, he struck his head on a branch.",
+      "Months earlier he had stopped writing, saying all he had written seemed like straw to him, leaving his great Summa unfinished.",
+      "Cistercian monks nursed him in their abbey, and he died while giving a commentary on the Song of Songs.",
+      "The Dominican theologian who married Aristotle to Christian doctrine was later named the Angelic Doctor."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Thomas Aquinas (revision 1387847784)",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas?oldid=1387847784"
+      },
+      {
+        "title": "Britannica: St. Thomas Aquinas",
+        "url": "https://www.britannica.com/biography/Saint-Thomas-Aquinas"
+      }
+    ],
+    "names": {
+      "fr": "Thomas d’Aquin",
+      "de": "Thomas von Aquin"
+    }
+  },
+  {
+    "id": "birth-thomas-aquinas",
+    "qid": "Q9438",
+    "cid": "Q9438-birth",
+    "name": "Birth of Thomas Aquinas",
+    "year": 1225,
+    "date": "1225",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Kingdom of Sicily",
+    "place": {
+      "name": "castle of the counts of Aquino",
+      "qid": "Q106766784",
+      "lat": 41.5478,
+      "lon": 13.6704
+    },
+    "people": [
+      "Q9438"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "His father was a knight in the service of the emperor Frederick II.",
+      "His family later held him prisoner for almost a year to stop him joining the Dominican friars.",
+      "He was most likely born in his family's castle of Roccasecca, near Aquino, south of Rome.",
+      "He grew up to write the Summa Theologica and became the Angelic Doctor of the Church."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Thomas Aquinas (revision 1387847784)",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas?oldid=1387847784"
+      },
+      {
+        "title": "Britannica: St. Thomas Aquinas",
+        "url": "https://www.britannica.com/biography/Saint-Thomas-Aquinas"
+      }
+    ],
+    "names": {
+      "fr": "Thomas d’Aquin",
+      "de": "Thomas von Aquin"
+    },
+    "note": "Wikipedia gives c. 1225; Britannica 1224/25."
+  },
+  {
+    "id": "death-john-king-of-england",
+    "qid": "Q129308",
+    "cid": "Q129308-death",
+    "name": "Death of King John of England",
+    "year": 1216,
+    "date": "1216-10-19",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Newark Castle",
+      "qid": "Q2970132",
+      "lat": 53.0775,
+      "lon": -0.8124
+    },
+    "people": [
+      "Q129308"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had caught dysentery at Lynn while fighting rebel barons and a French invasion.",
+      "Chroniclers told of his baggage, perhaps even the crown jewels, swallowed by quicksand in the Wash.",
+      "Rumours soon blamed poisoned ale, poisoned plums or a surfeit of peaches.",
+      "The king who had sealed Magna Carta was buried at Worcester before the altar of St Wulfstan, leaving a nine-year-old heir."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: John, King of England (revision 1386781706)",
+        "url": "https://en.wikipedia.org/wiki/John%2C_King_of_England?oldid=1386781706"
+      },
+      {
+        "title": "History Today: Death of King John",
+        "url": "https://www.historytoday.com/archive/history-matters/death-king-john"
+      }
+    ],
+    "names": {
+      "fr": "Jean sans Terre",
+      "de": "Johann Ohneland"
+    },
+    "note": "Died on the night of 18/19 October; 19 October is the usual date."
+  },
+  {
+    "id": "death-louis-ix-of-france",
+    "qid": "Q346",
+    "cid": "Q346-death",
+    "name": "Death of Saint Louis",
+    "year": 1270,
+    "date": "1270-08-25",
+    "kind": "death",
+    "region": "Tunisia",
+    "country": "Tunisia",
+    "realm": "Hafsid Sultanate",
+    "place": {
+      "name": "Tunis",
+      "qid": "Q3572",
+      "lat": 36.8008,
+      "lon": 10.18
+    },
+    "people": [
+      "Q346"
+    ],
+    "themes": [
+      "monarchy",
+      "war",
+      "church"
+    ],
+    "facts": [
+      "He had landed at Carthage hoping that the ruler of Tunis might convert to Christianity.",
+      "Disease swept through his crusading camp in the summer heat.",
+      "His brother Charles took his heart and entrails to Monreale, near Palermo; his bones were carried home across the Alps.",
+      "The only French king to be made a saint died on his second crusade."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis IX of France (revision 1387105769)",
+        "url": "https://en.wikipedia.org/wiki/Louis_IX_of_France?oldid=1387105769"
+      },
+      {
+        "title": "Britannica: Louis IX",
+        "url": "https://www.britannica.com/biography/Louis-IX"
+      }
+    ],
+    "names": {
+      "fr": "Louis IX de France",
+      "de": "Ludwig IX."
+    }
+  },
+  {
+    "id": "death-henry-iii-of-england",
+    "qid": "Q160311",
+    "cid": "Q160311-death",
+    "name": "Death of Henry III of England",
+    "year": 1272,
+    "date": "1272-11-16",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Palace of Westminster",
+      "qid": "Q62408",
+      "lat": 51.4994,
+      "lon": -0.1242
+    },
+    "people": [
+      "Q160311"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "His heir Edward was away on crusade and took almost two years to come home.",
+      "He was buried in the former resting place of Edward the Confessor, in the abbey he had rebuilt.",
+      "When his body was moved to a new tomb, his long beard was found well preserved, taken as a sign of saintliness.",
+      "His heart was later sent to Fontevraud to lie with his Angevin family."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry III of England (revision 1386736407)",
+        "url": "https://en.wikipedia.org/wiki/Henry_III_of_England?oldid=1386736407"
+      },
+      {
+        "title": "Britannica: Henry III: Facts & Related Content",
+        "url": "https://www.britannica.com/facts/Henry-III-king-of-England-1207-1272"
+      }
+    ],
+    "names": {
+      "fr": "Henri III",
+      "de": "Heinrich III."
+    }
+  },
+  {
+    "id": "birth-henry-iii-of-england",
+    "qid": "Q160311",
+    "cid": "Q160311-birth",
+    "name": "Birth of Henry III of England",
+    "year": 1207,
+    "date": "1207-10-01",
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Winchester Castle",
+      "qid": "Q1704670",
+      "lat": 51.0618,
+      "lon": -1.3203
+    },
+    "people": [
+      "Q160311"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the eldest son of King John and Isabella of Angoulême.",
+      "He was looked after by a wet nurse called Ellen, away from his father's travelling court.",
+      "His birthplace gave him the name Henry of Winchester.",
+      "He would become king at nine, in the middle of a civil war."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry III of England (revision 1386736407)",
+        "url": "https://en.wikipedia.org/wiki/Henry_III_of_England?oldid=1386736407"
+      },
+      {
+        "title": "Britannica: Henry III: Facts & Related Content",
+        "url": "https://www.britannica.com/facts/Henry-III-king-of-England-1207-1272"
+      }
+    ],
+    "names": {
+      "fr": "Henri III",
+      "de": "Heinrich III."
+    }
+  },
+  {
+    "id": "death-philip-ii-of-france",
+    "qid": "Q34428",
+    "cid": "Q34428-death",
+    "name": "Death of Philip Augustus",
+    "year": 1223,
+    "date": "1223-07-14",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Mantes-la-Jolie",
+      "qid": "Q207253",
+      "lat": 48.9906,
+      "lon": 1.7167
+    },
+    "people": [
+      "Q34428"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had fallen ill the previous autumn, made a will, and carried on touring his kingdom.",
+      "Against his physician's advice he set out for Paris, and died on the road the next day.",
+      "The king who built the first Louvre and paved the streets of Paris was buried at Saint-Denis.",
+      "He was the first French monarch to call himself King of France rather than King of the Franks."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Philip II of France (revision 1383512681)",
+        "url": "https://en.wikipedia.org/wiki/Philip_II_of_France?oldid=1383512681"
+      },
+      {
+        "title": "Britannica: Philip II (king of France)",
+        "url": "https://www.britannica.com/biography/Philip-II-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Philippe II Auguste",
+      "de": "Philipp II."
+    }
+  },
+  {
+    "id": "death-roger-bacon",
+    "qid": "Q171677",
+    "cid": "Q171677-death",
+    "name": "Death of Roger Bacon",
+    "year": 1292,
+    "date": "1292",
+    "circa": true,
+    "slack": 2,
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Oxford",
+      "qid": "Q34217",
+      "lat": 51.7519,
+      "lon": -1.2578
+    },
+    "people": [
+      "Q171677"
+    ],
+    "themes": [
+      "science",
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "His last datable work was a compendium of theology.",
+      "A story first told long after his death claimed his Franciscan order had imprisoned him for suspected novelties.",
+      "He had sent a pope his Opus Majus, on optics, mathematics, alchemy and astronomy.",
+      "Later ages remembered the Oxford friar as a wizard with a talking brazen head."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Roger Bacon (revision 1385561395)",
+        "url": "https://en.wikipedia.org/wiki/Roger_Bacon?oldid=1385561395"
+      },
+      {
+        "title": "Britannica: Roger Bacon",
+        "url": "https://www.britannica.com/biography/Roger-Bacon"
+      }
+    ],
+    "names": {
+      "fr": "Roger Bacon",
+      "de": "Roger Bacon"
+    },
+    "note": "Year of death is approximate (c. 1292 in Wikipedia; Britannica 1292, Oxford?)."
+  },
+  {
+    "id": "death-celestine-v",
+    "qid": "Q118081",
+    "cid": "Q118081-death",
+    "name": "Death of Pope Celestine V",
+    "year": 1296,
+    "date": "1296-05-19",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Fumone",
+      "qid": "Q116884",
+      "lat": 41.725,
+      "lon": 13.2911
+    },
+    "people": [
+      "Q118081"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He tried to escape across the Adriatic to Dalmatia, but a storm drove his ship back to port.",
+      "His successor kept him in a castle near Ferentino, attended by two monks, for ten months.",
+      "His supporters claimed he had been murdered, though there is no clear evidence of it.",
+      "The hermit had been the first pope to resign of his own will, after only five months."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Celestine V (revision 1366333420)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Celestine_V?oldid=1366333420"
+      },
+      {
+        "title": "Britannica: Saint Celestine V",
+        "url": "https://www.britannica.com/biography/Saint-Celestine-V"
+      }
+    ],
+    "names": {
+      "fr": "Célestin V",
+      "de": "Coelestin V."
+    }
+  },
+  {
+    "id": "death-louis-viii-of-france",
+    "qid": "Q165284",
+    "cid": "Q165284-death",
+    "name": "Death of Louis VIII of France",
+    "year": 1226,
+    "date": "1226-11-08",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Montpensier",
+      "qid": "Q845814",
+      "lat": 46.0356,
+      "lon": 3.2197
+    },
+    "people": [
+      "Q165284"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He was on his way back to Paris from a crusade against the Cathars of the south.",
+      "As a prince he had invaded England and been proclaimed king in London by rebel barons, though never crowned.",
+      "He fell ill with dysentery and died in a castle in the Auvergne.",
+      "The king known as the Lion left the throne to his twelve-year-old son, the future Saint Louis."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis VIII of France (revision 1366398065)",
+        "url": "https://en.wikipedia.org/wiki/Louis_VIII_of_France?oldid=1366398065"
+      },
+      {
+        "title": "Britannica: Louis VIII",
+        "url": "https://www.britannica.com/biography/Louis-VIII"
+      }
+    ],
+    "names": {
+      "fr": "Louis VIII",
+      "de": "Ludwig VIII."
+    }
+  },
+  {
+    "id": "death-philip-iii-of-france",
+    "qid": "Q172203",
+    "cid": "Q172203-death",
+    "name": "Death of Philip III of France",
+    "year": 1285,
+    "date": "1285-10-05",
+    "kind": "death",
+    "region": "Roussillon",
+    "country": "France",
+    "realm": "Kingdom of Majorca",
+    "place": {
+      "name": "Perpignan",
+      "qid": "Q6730",
+      "lat": 42.6975,
+      "lon": 2.8947
+    },
+    "people": [
+      "Q172203"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He had invaded Aragon on a papal crusade one historian called the most calamitous enterprise of the Capetian monarchy.",
+      "He took Girona, but dysentery swept through his camp and the retreating French were beaten in the Pyrenees.",
+      "His flesh, entrails, heart and bones were buried in four different places.",
+      "The king called the Bold was succeeded by his son Philip the Fair."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Philip III of France (revision 1386930034)",
+        "url": "https://en.wikipedia.org/wiki/Philip_III_of_France?oldid=1386930034"
+      },
+      {
+        "title": "Britannica: Philip III",
+        "url": "https://www.britannica.com/facts/Philip-III-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Philippe III de France",
+      "de": "Philipp III."
+    }
+  },
+  {
+    "id": "death-elizabeth-of-hungary",
+    "qid": "Q159862",
+    "cid": "Q159862-death",
+    "name": "Death of Elizabeth of Hungary",
+    "year": 1231,
+    "date": "1231-11-17",
+    "kind": "death",
+    "region": "Hesse",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Marburg",
+      "qid": "Q3869",
+      "lat": 50.8167,
+      "lon": 8.7667
+    },
+    "people": [
+      "Q159862"
+    ],
+    "themes": [
+      "church",
+      "society"
+    ],
+    "facts": [
+      "Widowed when her husband died on his way to crusade, she left the court at the Wartburg.",
+      "Her harsh confessor Konrad had her send away her three children.",
+      "She used her dowry to build a hospital where she nursed the sick herself.",
+      "The Hungarian princess was made a saint only four years after she died, aged twenty-four."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Elizabeth of Hungary (revision 1386535071)",
+        "url": "https://en.wikipedia.org/wiki/Elizabeth_of_Hungary?oldid=1386535071"
+      },
+      {
+        "title": "Britannica: St. Elizabeth of Hungary",
+        "url": "https://www.britannica.com/biography/Saint-Elizabeth-of-Hungary"
+      }
+    ],
+    "names": {
+      "fr": "Élisabeth de Hongrie",
+      "de": "Elisabeth von Thüringen"
+    }
+  },
+  {
+    "id": "birth-elizabeth-of-hungary",
+    "qid": "Q159862",
+    "cid": "Q159862-birth",
+    "name": "Birth of Elizabeth of Hungary",
+    "year": 1207,
+    "date": "1207-07-07",
+    "kind": "birth",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Kingdom of Hungary",
+    "place": {
+      "name": "Sárospatak",
+      "qid": "Q668318",
+      "lat": 48.3189,
+      "lon": 21.5661
+    },
+    "people": [
+      "Q159862"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Her aunt was Saint Hedwig, duchess of Silesia.",
+      "As a small child she was sent to the court of Thuringia, to be betrothed to the landgrave's son.",
+      "She was a daughter of King Andrew II of Hungary.",
+      "She grew up to be the saint of the miracle of the roses."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Elizabeth of Hungary (revision 1386535071)",
+        "url": "https://en.wikipedia.org/wiki/Elizabeth_of_Hungary?oldid=1386535071"
+      },
+      {
+        "title": "Britannica: St. Elizabeth of Hungary",
+        "url": "https://www.britannica.com/biography/Saint-Elizabeth-of-Hungary"
+      }
+    ],
+    "names": {
+      "fr": "Élisabeth de Hongrie",
+      "de": "Elisabeth von Thüringen"
+    },
+    "note": "Tradition names Sárospatak; another tradition and Britannica say Pressburg (Bratislava). Kept Sárospatak from Wikidata."
+  },
+  {
+    "id": "death-rudolf-i-of-germany",
+    "qid": "Q76956",
+    "cid": "Q76956-death",
+    "name": "Death of Rudolf of Habsburg",
+    "year": 1291,
+    "date": "1291-07-15",
+    "kind": "death",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Speyer",
+      "qid": "Q6829",
+      "lat": 49.3166,
+      "lon": 8.4336
+    },
+    "people": [
+      "Q76956"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Only one of his sons, Albert, outlived him.",
+      "Dante placed him outside the gates of purgatory, as one who neglected what he ought to have done.",
+      "He was buried in the cathedral of the Rhineland city where he died, among earlier German kings.",
+      "He was the first of his house to be King of the Romans, founding the power of the Habsburgs."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Rudolf I of Germany (revision 1385897555)",
+        "url": "https://en.wikipedia.org/wiki/Rudolf_I_of_Germany?oldid=1385897555"
+      },
+      {
+        "title": "Britannica: Rudolf I (king of Germany)",
+        "url": "https://www.britannica.com/topic/Rudolf-I-king-of-Germany"
+      }
+    ],
+    "names": {
+      "fr": "Rodolphe Ier",
+      "de": "Rudolf I."
+    }
+  },
+  {
+    "id": "death-alfonso-x-of-castile",
+    "qid": "Q47595",
+    "cid": "Q47595-death",
+    "name": "Death of Alfonso the Wise",
+    "year": 1284,
+    "date": "1284-04-04",
+    "kind": "death",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Seville",
+      "qid": "Q8717",
+      "lat": 37.3886,
+      "lon": -5.995
+    },
+    "people": [
+      "Q47595"
+    ],
+    "themes": [
+      "monarchy",
+      "learning"
+    ],
+    "facts": [
+      "His second son Sancho had rebelled, and only a handful of cities stayed loyal to him.",
+      "His enemies called him a foe of the faith for allying with the Marinid sultan of Morocco.",
+      "He died defeated and deserted, leaving a will that tried to cut Sancho out.",
+      "The king behind the Siete Partidas law code and the Alfonsine astronomical tables died in Seville."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alfonso X of Castile (revision 1385561332)",
+        "url": "https://en.wikipedia.org/wiki/Alfonso_X_of_Castile?oldid=1385561332"
+      },
+      {
+        "title": "Britannica: Alfonso X",
+        "url": "https://www.britannica.com/biography/Alfonso-X"
+      }
+    ],
+    "names": {
+      "fr": "Alphonse X de Castille",
+      "de": "Alfons X."
+    }
+  },
+  {
+    "id": "birth-alfonso-x-of-castile",
+    "qid": "Q47595",
+    "cid": "Q47595-birth",
+    "name": "Birth of Alfonso the Wise",
+    "year": 1221,
+    "date": "1221-11-23",
+    "kind": "birth",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of Castile",
+    "place": {
+      "name": "Toledo",
+      "qid": "Q5836",
+      "lat": 39.8667,
+      "lon": -4.0333
+    },
+    "people": [
+      "Q47595"
+    ],
+    "themes": [
+      "monarchy",
+      "learning"
+    ],
+    "facts": [
+      "His mother was a cousin of the emperor Frederick II, to whom he is often compared.",
+      "He was the eldest son of Ferdinand III, who would unite Castile and León.",
+      "A crater on the Moon is named after him, for the astronomical tables he sponsored.",
+      "He was later chosen king of Germany by one faction of the electors."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alfonso X of Castile (revision 1385561332)",
+        "url": "https://en.wikipedia.org/wiki/Alfonso_X_of_Castile?oldid=1385561332"
+      },
+      {
+        "title": "Britannica: Alfonso X",
+        "url": "https://www.britannica.com/biography/Alfonso-X"
+      }
+    ],
+    "names": {
+      "fr": "Alphonse X de Castille",
+      "de": "Alfons X."
+    },
+    "note": "Wikipedia gives Toledo; Britannica gives Burgos. Kept Toledo."
+  },
+  {
+    "id": "death-dominic",
+    "qid": "Q44091",
+    "cid": "Q44091-death",
+    "name": "Death of Saint Dominic",
+    "year": 1221,
+    "date": "1221-08-06",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Bologna",
+      "qid": "Q1891",
+      "lat": 44.4939,
+      "lon": 11.3428
+    },
+    "people": [
+      "Q44091"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He often travelled barefoot and never allowed himself the luxury of a bed.",
+      "Weary and sick with fever, he had the friars lay him on sacking on the ground.",
+      "He died at noon in the convent of St Nicholas, where his order had held its first general chapters.",
+      "The Castilian priest had founded the Order of Preachers."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Dominic de Guzmán (revision 1386535791)",
+        "url": "https://en.wikipedia.org/wiki/Dominic_de_Guzm%C3%A1n?oldid=1386535791"
+      },
+      {
+        "title": "Britannica: St. Dominic",
+        "url": "https://www.britannica.com/biography/Saint-Dominic"
+      }
+    ],
+    "names": {
+      "fr": "Dominique de Guzmán",
+      "de": "Dominikus"
+    }
+  },
+  {
+    "id": "death-alexander-ii-of-scotland",
+    "qid": "Q237889",
+    "cid": "Q237889-death",
+    "name": "Death of Alexander II of Scotland",
+    "year": 1249,
+    "date": "1249-07-08",
+    "kind": "death",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Kerrera",
+      "qid": "Q501198",
+      "lat": 56.4,
+      "lon": -5.5333
+    },
+    "people": [
+      "Q237889"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "For years he had offered the king of Norway refined silver for the western isles.",
+      "He was leading a fleet against a lord of Argyll who had sworn homage to Norway.",
+      "Already gravely ill, he was carried ashore on a small island near Oban and died there in the afternoon.",
+      "He left the throne to his seven-year-old son, Alexander III."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alexander II of Scotland (revision 1387416370)",
+        "url": "https://en.wikipedia.org/wiki/Alexander_II_of_Scotland?oldid=1387416370"
+      },
+      {
+        "title": "Britannica: Alexander II (king of Scotland)",
+        "url": "https://www.britannica.com/biography/Alexander-II-king-of-Scotland"
+      }
+    ],
+    "names": {
+      "fr": "Alexandre II",
+      "de": "Alexander II."
+    },
+    "note": "Some sources give 6 July; Wikipedia and Britannica give 8 July."
+  },
+  {
+    "id": "death-eleanor-of-provence",
+    "qid": "Q228885",
+    "cid": "Q228885-death",
+    "name": "Death of Eleanor of Provence",
+    "year": 1291,
+    "date": "1291-06-25",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Amesbury",
+      "qid": "Q470299",
+      "lat": 51.173,
+      "lon": -1.78
+    },
+    "people": [
+      "Q228885"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "Two of her granddaughters were already nuns at the priory where she retired.",
+      "Londoners had once pelted her barge with stones, mud and rotten eggs.",
+      "Her grave's site is unknown, making her the only English queen without a marked grave.",
+      "The widow of Henry III and mother of Edward I died as a nun in Wiltshire."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Eleanor of Provence (revision 1380904226)",
+        "url": "https://en.wikipedia.org/wiki/Eleanor_of_Provence?oldid=1380904226"
+      },
+      {
+        "title": "Britannica: Eleanor of Provence",
+        "url": "https://www.britannica.com/biography/Eleanor-of-Provence"
+      }
+    ],
+    "names": {
+      "fr": "Éléonore de Provence",
+      "de": "Eleonore von der Provence"
+    },
+    "note": "Died 24 or 25 June."
+  },
+  {
+    "id": "birth-marco-polo",
+    "qid": "Q6101",
+    "cid": "Q6101-birth",
+    "name": "Birth of Marco Polo",
+    "year": 1254,
+    "date": "1254",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Venice",
+    "country": "Italy",
+    "realm": "Republic of Venice",
+    "place": {
+      "name": "Venice",
+      "qid": "Q641",
+      "lat": 45.4397,
+      "lon": 12.3319
+    },
+    "people": [
+      "Q6101"
+    ],
+    "themes": [
+      "exploration",
+      "trade"
+    ],
+    "facts": [
+      "His father and uncle had set off on a trading voyage to the East before he was born.",
+      "His mother died while he was young, and an aunt and uncle raised him; he learned little or no Latin.",
+      "He first met his father when he was about fifteen, after the brothers returned from the court of Kublai Khan.",
+      "He grew up to describe China and the Mongol Empire to Europe in Il Milione."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Marco Polo (revision 1382615098)",
+        "url": "https://en.wikipedia.org/wiki/Marco_Polo?oldid=1382615098"
+      },
+      {
+        "title": "Britannica: Marco Polo",
+        "url": "https://www.britannica.com/biography/Marco-Polo"
+      }
+    ],
+    "names": {
+      "fr": "Marco Polo",
+      "de": "Marco Polo"
+    },
+    "note": "Exact date and place are archivally unknown; c. 1254 in Venice."
+  },
+  {
+    "id": "birth-william-wallace",
+    "qid": "Q82457",
+    "cid": "Q82457-birth",
+    "name": "Birth of William Wallace",
+    "year": 1270,
+    "date": "1270",
+    "circa": true,
+    "slack": 3,
+    "kind": "birth",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Elderslie",
+      "qid": "Q950200",
+      "lat": 55.8306,
+      "lon": -4.4842
+    },
+    "people": [
+      "Q82457"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "His surname comes from an Old English word meaning foreigner or Welshman.",
+      "His own seal, on a letter to the Hanse city of Lübeck, names his father as Alan Wallace.",
+      "He came from the lesser nobility; a late poem by Blind Harry made him the son of Sir Malcolm of Elderslie.",
+      "He grew up to win the Battle of Stirling Bridge and become Guardian of Scotland."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: William Wallace (revision 1384993300)",
+        "url": "https://en.wikipedia.org/wiki/William_Wallace?oldid=1384993300"
+      },
+      {
+        "title": "Britannica: William Wallace",
+        "url": "https://www.britannica.com/biography/William-Wallace"
+      }
+    ],
+    "names": {
+      "fr": "William Wallace",
+      "de": "William Wallace"
+    },
+    "note": "Year approximate (c. 1270). Birthplace unrecorded: Elderslie, Renfrewshire, is the tradition from Blind Harry; Ellerslie in Ayrshire is also suggested."
+  },
+  {
+    "id": "death-charles-i-of-anjou",
+    "qid": "Q203829",
+    "cid": "Q203829-death",
+    "name": "Death of Charles of Anjou",
+    "year": 1285,
+    "date": "1285-01-07",
+    "kind": "death",
+    "region": "Kingdom of Naples",
+    "country": "Italy",
+    "realm": "Kingdom of Sicily",
+    "place": {
+      "name": "Foggia",
+      "qid": "Q13464",
+      "lat": 41.4584,
+      "lon": 15.5519
+    },
+    "people": [
+      "Q203829"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He had lost Sicily in a rising against his rule, and his son was a prisoner of the Aragonese.",
+      "He fell seriously ill while preparing a new invasion of the island, and made his will the day before he died.",
+      "His heart was sent to Paris, while his body was buried in Naples.",
+      "Saint Louis's youngest brother had ruled lands from Provence to Albania and Achaea."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charles I of Anjou (revision 1381878194)",
+        "url": "https://en.wikipedia.org/wiki/Charles_I_of_Anjou?oldid=1381878194"
+      },
+      {
+        "title": "Britannica: Charles I (king of Naples and Sicily)",
+        "url": "https://www.britannica.com/biography/Charles-I-king-of-Naples-and-Sicily"
+      }
+    ],
+    "names": {
+      "fr": "Charles Ier d’Anjou",
+      "de": "Karl I."
+    }
+  },
+  {
+    "id": "birth-edward-ii-of-england",
+    "qid": "Q5236",
+    "cid": "Q5236-birth",
+    "name": "Birth of Edward II of England",
+    "year": 1284,
+    "date": "1284-04-25",
+    "kind": "birth",
+    "region": "Wales",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Caernarfon Castle",
+      "qid": "Q275128",
+      "lat": 53.1393,
+      "lon": -4.2769
+    },
+    "people": [
+      "Q5236"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Prophets hailed the baby as a new King Arthur.",
+      "His father had conquered the region less than a year before and probably chose the castle as a symbol.",
+      "He was born a fourth son; his last surviving elder brother died that summer, making him heir.",
+      "He was nursed by a woman called Mariota and barely knew his mother, who was away in Gascony."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edward II (revision 1386236556)",
+        "url": "https://en.wikipedia.org/wiki/Edward_II?oldid=1386236556"
+      },
+      {
+        "title": "Britannica: Edward II (king of England)",
+        "url": "https://www.britannica.com/facts/Edward-II-king-of-England"
+      }
+    ],
+    "names": {
+      "fr": "Édouard II",
+      "de": "Eduard II."
+    }
+  },
+  {
+    "id": "death-blanche-of-castile",
+    "qid": "Q353",
+    "cid": "Q353-death",
+    "name": "Death of Blanche of Castile",
+    "year": 1252,
+    "date": "1252-11-27",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Paris",
+      "qid": "Q90",
+      "lat": 48.8567,
+      "lon": 2.3522
+    },
+    "people": [
+      "Q353"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She was ruling France as regent while her son was away on a crusade she had opposed.",
+      "She fell ill at Melun, was taken to Paris and, as monastic custom required, was laid on a bed of straw.",
+      "When her son Louis heard the news in the Holy Land, he reportedly spoke to no one for two days.",
+      "She was buried at Maubuisson, the abbey she had founded."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Blanche of Castile (revision 1387264437)",
+        "url": "https://en.wikipedia.org/wiki/Blanche_of_Castile?oldid=1387264437"
+      },
+      {
+        "title": "Britannica: Blanche of Castile",
+        "url": "https://www.britannica.com/facts/Blanche-of-Castile-wife-of-Louis-VIII"
+      }
+    ],
+    "names": {
+      "fr": "Blanche de Castille",
+      "de": "Blanka von Kastilien"
+    },
+    "note": "Wikidata places the death at Melun; Wikipedia says she fell ill at Melun and died in Paris. Britannica gives 12 November, most others 27 November."
+  },
+  {
+    "id": "death-berengaria-of-navarre",
+    "qid": "Q229807",
+    "cid": "Q229807-death",
+    "name": "Death of Berengaria of Navarre",
+    "year": 1230,
+    "date": "1230-12-23",
+    "kind": "death",
+    "region": "Maine",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Le Mans",
+      "qid": "Q1476",
+      "lat": 48.0042,
+      "lon": 0.1969
+    },
+    "people": [
+      "Q229807"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "She had long struggled to collect the pension owed her by her brother-in-law King John.",
+      "She settled in the city she held as her dower and founded a Cistercian abbey there just before she died.",
+      "A skeleton thought to be hers was found during the abbey's restoration and lies beneath her effigy.",
+      "Richard the Lionheart's widow is traditionally called the only English queen never to set foot in the country."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Berengaria of Navarre (revision 1371938298)",
+        "url": "https://en.wikipedia.org/wiki/Berengaria_of_Navarre?oldid=1371938298"
+      },
+      {
+        "title": "Church Monuments Society: Berengaria of Navarre, Queen of Richard the Lionheart, in L'Épau Abbey",
+        "url": "https://churchmonumentssociety.org/monument-of-the-month/berengaria-of-nevarre-queen-of-richard-the-lionheart-in-lepau-abbey"
+      }
+    ],
+    "names": {
+      "fr": "Bérangère de Navarre",
+      "de": "Berengaria von Navarra"
+    }
+  },
+  {
+    "id": "death-william-marshal",
+    "qid": "Q348911",
+    "cid": "Q348911-death",
+    "name": "Death of William Marshal",
+    "year": 1219,
+    "date": "1219-05-14",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Caversham",
+      "qid": "Q2300996",
+      "lat": 51.467,
+      "lon": -0.973
+    },
+    "people": [
+      "Q348911"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Feeling death coming, he left the Tower of London for his manor on the Thames.",
+      "He refused to hand the regency for the boy king to the bishop of Winchester, giving it to the papal legate instead.",
+      "Keeping a crusader's vow, he was made a Knight Templar on his deathbed and buried in silk shrouds from the Holy Land.",
+      "The knight who served five English kings lies in effigy in London's Temple Church."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: William Marshal, 1st Earl of Pembroke (revision 1387276908)",
+        "url": "https://en.wikipedia.org/wiki/William_Marshal%2C_1st_Earl_of_Pembroke?oldid=1387276908"
+      },
+      {
+        "title": "Britannica: William Marshal, 1st earl of Pembroke",
+        "url": "https://www.britannica.com/biography/William-Marshal-1st-earl-of-Pembroke"
+      }
+    ],
+    "names": {
+      "fr": "Guillaume le Maréchal",
+      "de": "William Marshal, 1. Earl of Pembroke"
+    }
+  },
+  {
+    "id": "death-otto-iv",
+    "qid": "Q151457",
+    "cid": "Q151457-death",
+    "name": "Death of Emperor Otto IV",
+    "year": 1218,
+    "date": "1218-05-19",
+    "kind": "death",
+    "region": "Saxony",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Harzburg",
+      "qid": "Q969181",
+      "lat": 51.8714,
+      "lon": 10.5675
+    },
+    "people": [
+      "Q151457"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Abandoned by most of his supporters, he spent his last years on his estates near Brunswick.",
+      "He left the imperial regalia to his brother, to hand over to the next king elected.",
+      "His defeat alongside the English at Bouvines had ended his power.",
+      "The nephew of Richard the Lionheart was the only emperor of the Welf dynasty."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Otto IV, Holy Roman Emperor (revision 1380491343)",
+        "url": "https://en.wikipedia.org/wiki/Otto_IV%2C_Holy_Roman_Emperor?oldid=1380491343"
+      },
+      {
+        "title": "Britannica: Otto IV",
+        "url": "https://www.britannica.com/biography/Otto-IV"
+      }
+    ],
+    "names": {
+      "fr": "Otton IV de Brunswick",
+      "de": "Otto IV."
+    }
+  },
+  {
+    "id": "death-rumi",
+    "qid": "Q43347",
+    "cid": "Q43347-death",
+    "name": "Death of Rumi",
+    "year": 1273,
+    "date": "1273-12-17",
+    "kind": "death",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Sultanate of Rum",
+    "place": {
+      "name": "Konya",
+      "qid": "Q79857",
+      "lat": 37.8728,
+      "lon": 32.4921
+    },
+    "people": [
+      "Q43347"
+    ],
+    "themes": [
+      "art",
+      "church"
+    ],
+    "facts": [
+      "He fell ill in winter, predicted his own death and wrote a ghazal about it.",
+      "He had spent his last twelve years dictating the six books of the Masnavi to a favourite student.",
+      "Christians and Jews joined the crowds that mourned him.",
+      "The Sufi poet's ghazals had been gathered as the Diwan of Shams Tabrizi, named for his beloved companion."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Rumi (revision 1382808974)",
+        "url": "https://en.wikipedia.org/wiki/Rumi?oldid=1382808974"
+      },
+      {
+        "title": "Britannica: Rumi",
+        "url": "https://www.britannica.com/biography/Rumi"
+      }
+    ],
+    "names": {
+      "fr": "Djalâl ad-Dîn Rûmî",
+      "de": "Dschalal ad-Din ar-Rumi"
+    }
+  },
+  {
+    "id": "death-snorri-sturluson",
+    "qid": "Q102323",
+    "cid": "Q102323-death",
+    "name": "Death of Snorri Sturluson",
+    "year": 1241,
+    "date": "1241-09-23",
+    "kind": "death",
+    "region": "Iceland",
+    "country": "Iceland",
+    "realm": "Icelandic Commonwealth",
+    "place": {
+      "name": "Reykholt",
+      "qid": "Q1584168",
+      "lat": 64.6667,
+      "lon": -21.3
+    },
+    "people": [
+      "Q102323"
+    ],
+    "themes": [
+      "art",
+      "society"
+    ],
+    "facts": [
+      "He had disobeyed the King of Norway's order to stay in Norway; his words 'I will go home' became an Icelandic proverb.",
+      "A warning letter in cipher runes reached him, but he could not read it.",
+      "His rival Gissur raided his farm with seventy men; he fled to the cellar, pleading 'Do not strike!'",
+      "The author of the Prose Edda and Heimskringla was murdered at Reykholt."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Snorri Sturluson (revision 1375528694)",
+        "url": "https://en.wikipedia.org/wiki/Snorri_Sturluson?oldid=1375528694"
+      },
+      {
+        "title": "Store norske leksikon: Snorre Sturlason",
+        "url": "https://snl.no/Snorre_Sturlason"
+      }
+    ],
+    "names": {
+      "fr": "Snorri Sturluson",
+      "de": "Snorri Sturluson"
+    },
+    "note": "Some sources give 22 September; Wikipedia and SNL 23 September."
+  },
+  {
+    "id": "death-eleanor-of-england-queen-of-castile",
+    "qid": "Q232144",
+    "cid": "Q232144-death",
+    "name": "Death of Eleanor of England, Queen of Castile",
+    "year": 1214,
+    "date": "1214-10-31",
+    "kind": "death",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of Castile",
+    "place": {
+      "name": "Burgos",
+      "qid": "Q9580",
+      "lat": 42.3408,
+      "lon": -3.6997
+    },
+    "people": [
+      "Q232144"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Her grief at her husband's death was so great that she could not preside over his burial.",
+      "As regent for her young son she left most affairs to her daughter Berengaria, alarming the nobles.",
+      "She died less than a month after her husband and was buried in the royal abbey of Las Huelgas.",
+      "She was a daughter of Henry II of England and Eleanor of Aquitaine."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Eleanor of England, Queen of Castile (revision 1383692275)",
+        "url": "https://en.wikipedia.org/wiki/Eleanor_of_England%2C_Queen_of_Castile?oldid=1383692275"
+      },
+      {
+        "title": "Encyclopedia.com: Eleanor of Castile (1162–1214)",
+        "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/eleanor-castile-1162-1214"
+      }
+    ],
+    "names": {
+      "fr": "Aliénor d'Angleterre",
+      "de": "Eleonore Plantagenet"
+    }
+  },
+  {
+    "id": "birth-philip-vi-of-france",
+    "qid": "Q170586",
+    "cid": "Q170586-birth",
+    "name": "Birth of Philip VI of France",
+    "year": 1293,
+    "date": "1293",
+    "kind": "birth",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Fontainebleau",
+      "qid": "Q182872",
+      "lat": 48.4089,
+      "lon": 2.7017
+    },
+    "people": [
+      "Q170586"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Little is recorded of his childhood, as he was of minor royal birth.",
+      "His father, Charles of Valois, strove all his life for a throne and never won one.",
+      "He was a nephew of Philip the Fair.",
+      "He became the first Valois king of France, and his claim was disputed by Edward III of England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Philip VI of France (revision 1369999214)",
+        "url": "https://en.wikipedia.org/wiki/Philip_VI_of_France?oldid=1369999214"
+      },
+      {
+        "title": "Britannica: Philip VI",
+        "url": "https://www.britannica.com/biography/Philip-VI"
+      }
+    ],
+    "names": {
+      "fr": "Philippe VI de France",
+      "de": "Philipp VI."
+    },
+    "note": "Wikipedia and Britannica give only the year. Birthplace unrecorded in the article; Fontainebleau from Wikidata."
+  },
+  {
+    "id": "death-isabella-ii-of-jerusalem",
+    "qid": "Q233809",
+    "cid": "Q233809-death",
+    "name": "Death of Isabella II of Jerusalem",
+    "year": 1228,
+    "date": "1228-05",
+    "kind": "death",
+    "region": "Apulia",
+    "country": "Italy",
+    "realm": "Kingdom of Sicily",
+    "place": {
+      "name": "Andria",
+      "qid": "Q13486",
+      "lat": 41.2317,
+      "lon": 16.3083
+    },
+    "people": [
+      "Q233809"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Her mother, too, had died soon after giving birth to her.",
+      "Her father spread rumours, called blatant nonsense by a historian, that her husband had killed her.",
+      "She died aged fifteen, a few days after giving birth to a son, Conrad.",
+      "The queen of Jerusalem was the wife of the emperor Frederick II."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Isabella II of Jerusalem (revision 1384962751)",
+        "url": "https://en.wikipedia.org/wiki/Isabella_II_of_Jerusalem?oldid=1384962751"
+      },
+      {
+        "title": "Britannica: Isabella II (queen of Jerusalem)",
+        "url": "https://www.britannica.com/biography/Isabella-II-queen-of-Jerusalem"
+      }
+    ],
+    "names": {
+      "fr": "Isabelle II de Jérusalem",
+      "de": "Isabella II."
+    },
+    "note": "Britannica gives 1 May at Palermo; Wikipedia gives early May at Andria. Kept Andria; date given to the month."
+  },
+  {
+    "id": "birth-charles-iv-of-france",
+    "qid": "Q174964",
+    "cid": "Q174964-birth",
+    "name": "Birth of Charles IV of France",
+    "year": 1294,
+    "date": "1294-06",
+    "kind": "birth",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Creil",
+      "qid": "Q331087",
+      "lat": 49.2578,
+      "lon": 2.4828
+    },
+    "people": [
+      "Q174964"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the third son of Philip the Fair and Joan of Navarre.",
+      "His first wife was imprisoned in the Tour de Nesle scandal, and he refused to release her.",
+      "Like his father he was called 'the Fair', but in Navarre he was 'the Bald'.",
+      "He grew up to be the last king of the direct Capetian line."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Charles IV of France (revision 1383485609)",
+        "url": "https://en.wikipedia.org/wiki/Charles_IV_of_France?oldid=1383485609"
+      },
+      {
+        "title": "Britannica: Charles IV (king of France)",
+        "url": "https://www.britannica.com/facts/Charles-IV-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Charles IV de France",
+      "de": "Karl IV."
+    },
+    "note": "Wikipedia gives 18/19 June. Birthplace not in the article; Creil from Wikidata."
+  },
+  {
+    "id": "birth-louis-x-of-france",
+    "qid": "Q8384",
+    "cid": "Q8384-birth",
+    "name": "Birth of Louis X of France",
+    "year": 1289,
+    "date": "1289-10-04",
+    "kind": "birth",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Paris",
+      "qid": "Q90",
+      "lat": 48.8567,
+      "lon": 2.3522
+    },
+    "people": [
+      "Q8384"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He inherited Navarre from his mother while still a teenager.",
+      "His first wife was convicted of adultery in the Tour de Nesle affair and died in prison.",
+      "He was known as the Quarrelsome.",
+      "The eldest son of Philip the Fair would free serfs who could buy their liberty and readmit the Jews."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis X of France (revision 1359864399)",
+        "url": "https://en.wikipedia.org/wiki/Louis_X_of_France?oldid=1359864399"
+      },
+      {
+        "title": "Britannica: Louis X",
+        "url": "https://www.britannica.com/biography/Louis-X"
+      }
+    ],
+    "names": {
+      "fr": "Louis X de France",
+      "de": "Ludwig X."
+    }
+  },
+  {
+    "id": "death-richard-of-cornwall",
+    "qid": "Q314527",
+    "cid": "Q314527-death",
+    "name": "Death of Richard of Cornwall",
+    "year": 1272,
+    "date": "1272-04-02",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Berkhamsted Castle",
+      "qid": "Q4892150",
+      "lat": 51.7641,
+      "lon": -0.5588
+    },
+    "people": [
+      "Q314527"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "After losing a battle to rebel barons he had hidden in a windmill, and been found and imprisoned.",
+      "His son was murdered in a church in Viterbo by his own nephews, sons of Simon de Montfort, and he never recovered from the shock.",
+      "A stroke left him paralysed and unable to speak months before he died.",
+      "King John's younger son had been elected King of the Romans."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Richard of Cornwall (revision 1380614560)",
+        "url": "https://en.wikipedia.org/wiki/Richard_of_Cornwall?oldid=1380614560"
+      },
+      {
+        "title": "Britannica: Richard, earl of Cornwall",
+        "url": "https://www.britannica.com/biography/Richard"
+      }
+    ],
+    "names": {
+      "fr": "Richard de Cornouailles",
+      "de": "Richard von Cornwall"
+    }
+  },
+  {
+    "id": "birth-richard-of-cornwall",
+    "qid": "Q314527",
+    "cid": "Q314527-birth",
+    "name": "Birth of Richard of Cornwall",
+    "year": 1209,
+    "date": "1209-01-05",
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q314527"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "At sixteen he was given Cornwall by his brother as a birthday present.",
+      "His Cornish revenues made him one of the richest men in Europe.",
+      "He was born at Winchester Castle, the second son of King John and Isabella of Angoulême.",
+      "He would become King of the Romans."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Richard of Cornwall (revision 1380614560)",
+        "url": "https://en.wikipedia.org/wiki/Richard_of_Cornwall?oldid=1380614560"
+      },
+      {
+        "title": "Britannica: Richard, earl of Cornwall",
+        "url": "https://www.britannica.com/biography/Richard"
+      }
+    ],
+    "names": {
+      "fr": "Richard de Cornouailles",
+      "de": "Richard von Cornwall"
+    },
+    "note": "Britannica gives 6 January; Wikipedia 5 January."
+  },
+  {
+    "id": "death-haakon-iv",
+    "qid": "Q316039",
+    "cid": "Q316039-death",
+    "name": "Death of Haakon IV of Norway",
+    "year": 1263,
+    "date": "1263-12-16",
+    "kind": "death",
+    "region": "Orkney",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Norway",
+    "place": {
+      "name": "Bishop's Palace",
+      "qid": "Q4917434",
+      "lat": 58.9803,
+      "lon": -2.9569
+    },
+    "people": [
+      "Q316039"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He had brought Greenland and Iceland under the Norwegian crown.",
+      "After an indecisive clash with the Scots at Largs, he withdrew to winter in the islands, planning to fight on.",
+      "He fell ill in the bishop's palace and was buried for the winter in St Magnus Cathedral before being taken home to Bergen.",
+      "His reign of forty-six years was the longest of any Norwegian king since Harald Fairhair."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Haakon IV (revision 1384825088)",
+        "url": "https://en.wikipedia.org/wiki/Haakon_IV?oldid=1384825088"
+      },
+      {
+        "title": "Britannica: Haakon IV Haakonsson",
+        "url": "https://www.britannica.com/biography/Haakon-IV-Haakonsson"
+      }
+    ],
+    "names": {
+      "fr": "Håkon IV de Norvège",
+      "de": "Håkon IV."
+    },
+    "note": "Some sources give 15 December; Wikipedia 16 December."
+  },
+  {
+    "id": "birth-haakon-iv",
+    "qid": "Q316039",
+    "cid": "Q316039-birth",
+    "name": "Birth of Haakon IV of Norway",
+    "year": 1204,
+    "date": "1204",
+    "kind": "birth",
+    "region": "Norway",
+    "country": "Norway",
+    "realm": "Kingdom of Norway",
+    "place": {
+      "name": "Folkenborg",
+      "qid": "Q11969373",
+      "lat": 59.5439,
+      "lon": 11.3075
+    },
+    "people": [
+      "Q316039"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His father, King Haakon Sverresson, was already dead, perhaps poisoned by his stepmother.",
+      "He was born in territory held by the rival Bagler faction, which soon hunted him.",
+      "As a baby he was carried over the mountains through a blizzard by two Birkebeiner skiers, a journey still remembered in a ski race.",
+      "He grew up to end Norway's civil wars."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Haakon IV (revision 1384825088)",
+        "url": "https://en.wikipedia.org/wiki/Haakon_IV?oldid=1384825088"
+      },
+      {
+        "title": "Britannica: Haakon IV Haakonsson",
+        "url": "https://www.britannica.com/biography/Haakon-IV-Haakonsson"
+      }
+    ],
+    "names": {
+      "fr": "Håkon IV de Norvège",
+      "de": "Håkon IV."
+    },
+    "note": "Born probably in March or April; Folkenborg per Wikipedia, while Britannica says only Norway."
+  },
+  {
+    "id": "birth-manfred-king-of-sicily",
+    "qid": "Q164889",
+    "cid": "Q164889-birth",
+    "name": "Birth of Manfred of Sicily",
+    "year": 1232,
+    "date": "1232",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Kingdom of Sicily",
+    "place": {
+      "name": "Venosa",
+      "qid": "Q52691",
+      "lat": 40.9667,
+      "lon": 15.8167
+    },
+    "people": [
+      "Q164889"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He at first bore his mother's surname.",
+      "He studied in Paris and Bologna and shared his father's love of poetry and science.",
+      "He was a natural son of the emperor Frederick II, who treated him as legitimate.",
+      "He would be the last Hohenstaufen king of Sicily."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Manfred, King of Sicily (revision 1380687653)",
+        "url": "https://en.wikipedia.org/wiki/Manfred%2C_King_of_Sicily?oldid=1380687653"
+      },
+      {
+        "title": "Britannica: Manfred (king of Sicily)",
+        "url": "https://www.britannica.com/biography/Manfred-king-of-Sicily"
+      }
+    ],
+    "names": {
+      "fr": "Manfred Ier de Sicile",
+      "de": "Manfred"
+    },
+    "note": "Britannica gives c. 1232."
+  },
+  {
+    "id": "death-henry-i-of-castile",
+    "qid": "Q348943",
+    "cid": "Q348943-death",
+    "name": "Death of Henry I of Castile",
+    "year": 1217,
+    "date": "1217-06-06",
+    "kind": "death",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of Castile",
+    "place": {
+      "name": "Palencia",
+      "qid": "Q8378",
+      "lat": 42.0167,
+      "lon": -4.5333
+    },
+    "people": [
+      "Q348943"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Physicians trepanned his skull, and he survived the operation, but died days later.",
+      "His guardian hid the body in a castle tower and ordered witnesses to keep silent, but the news got out within hours.",
+      "He was struck on the head by a tile that a playmate knocked from a tower of the bishop's house.",
+      "The boy king of thirteen was succeeded by his sister Berengaria, who passed the crown to her son Ferdinand III."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry I of Castile (revision 1351418899)",
+        "url": "https://en.wikipedia.org/wiki/Henry_I_of_Castile?oldid=1351418899"
+      },
+      {
+        "title": "Britannica: Henry I (king of Castile)",
+        "url": "https://www.britannica.com/biography/Henry-I-king-of-Castile"
+      }
+    ],
+    "names": {
+      "fr": "Henri Ier de Castille",
+      "de": "Heinrich I."
+    }
+  },
+  {
+    "id": "birth-henry-i-of-castile",
+    "qid": "Q348943",
+    "cid": "Q348943-birth",
+    "name": "Birth of Henry I of Castile",
+    "year": 1204,
+    "date": "1204-04-14",
+    "kind": "birth",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of Castile",
+    "place": {
+      "name": "Valladolid",
+      "qid": "Q8356",
+      "lat": 41.652,
+      "lon": -4.7286
+    },
+    "people": [
+      "Q348943"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His mother was already forty-four.",
+      "He was named after his grandfather, King Henry II of England.",
+      "He was the youngest child of Alfonso VIII and Eleanor of England, born at dawn.",
+      "He became king at ten and died a boy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry I of Castile (revision 1351418899)",
+        "url": "https://en.wikipedia.org/wiki/Henry_I_of_Castile?oldid=1351418899"
+      },
+      {
+        "title": "Britannica: Henry I (king of Castile)",
+        "url": "https://www.britannica.com/biography/Henry-I-king-of-Castile"
+      }
+    ],
+    "names": {
+      "fr": "Henri Ier de Castille",
+      "de": "Heinrich I."
+    },
+    "note": "Britannica gives 1203; Wikipedia 14 April 1204."
+  },
+  {
+    "id": "death-alexander-nevsky",
+    "qid": "Q174044",
+    "cid": "Q174044-death",
+    "name": "Death of Alexander Nevsky",
+    "year": 1263,
+    "date": "1263-11-14",
+    "kind": "death",
+    "region": "Russia",
+    "country": "Russia",
+    "realm": "Grand Principality of Vladimir",
+    "place": {
+      "name": "Gorodets",
+      "qid": "Q134506",
+      "lat": 56.6503,
+      "lon": 43.4703
+    },
+    "people": [
+      "Q174044"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He was on his way home from a mission to Berke, khan of the Golden Horde, at Sarai.",
+      "He fell ill on the Volga and took monastic vows before he died.",
+      "At his funeral the metropolitan said the sun of the Suzdalian land had set.",
+      "The victor of the Neva and the Battle on the Ice was later made a saint."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alexander Nevsky (revision 1386303829)",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Nevsky?oldid=1386303829"
+      },
+      {
+        "title": "Britannica: Saint Alexander Nevsky",
+        "url": "https://www.britannica.com/biography/Saint-Alexander-Nevsky"
+      }
+    ],
+    "names": {
+      "fr": "Alexandre Nevski",
+      "de": "Alexander Jaroslawitsch Newski"
+    }
+  },
+  {
+    "id": "death-afonso-iii-of-portugal",
+    "qid": "Q295850",
+    "cid": "Q295850-death",
+    "name": "Death of Afonso III of Portugal",
+    "year": 1279,
+    "date": "1279-02-16",
+    "kind": "death",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "Kingdom of Portugal",
+    "place": {
+      "name": "Lisbon",
+      "qid": "Q597",
+      "lat": 38.708,
+      "lon": -9.139
+    },
+    "people": [
+      "Q295850"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had taken the throne from his own brother, Sancho II.",
+      "His Cortes at Leiria was the first Portuguese parliament to seat townsmen beside nobles and clergy.",
+      "A treaty with Castile fixed the southern border on the Guadiana, where it still runs.",
+      "The first to style himself King of Portugal and the Algarve had moved the royal seat to Lisbon."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Afonso III of Portugal (revision 1384319689)",
+        "url": "https://en.wikipedia.org/wiki/Afonso_III_of_Portugal?oldid=1384319689"
+      },
+      {
+        "title": "Britannica: Afonso III",
+        "url": "https://www.britannica.com/biography/Afonso-III"
+      }
+    ],
+    "names": {
+      "fr": "Alphonse III de Portugal",
+      "de": "Alfons III."
+    },
+    "note": "Wikipedia says he died at Alcobaça, Coimbra or Lisbon; Britannica and Wikidata give Lisbon."
+  },
+  {
+    "id": "death-peter-iii-of-aragon",
+    "qid": "Q312311",
+    "cid": "Q312311-death",
+    "name": "Death of Peter III of Aragon",
+    "year": 1285,
+    "date": "1285-11-11",
+    "kind": "death",
+    "region": "Catalonia",
+    "country": "Spain",
+    "realm": "Crown of Aragon",
+    "place": {
+      "name": "Vilafranca del Penedès",
+      "qid": "Q835012",
+      "lat": 41.3447,
+      "lon": 1.6994
+    },
+    "people": [
+      "Q312311"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He died just a month after his enemy, the French king who had invaded his lands.",
+      "His will told his heir to give Sicily back to the pope and free his Angevin prisoners; it was ignored.",
+      "He lies in a porphyry sarcophagus in the monastery of Santes Creus.",
+      "Dante saw the king who had seized Sicily after the Vespers singing beside his old rival Charles of Anjou."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Peter III of Aragon (revision 1383987633)",
+        "url": "https://en.wikipedia.org/wiki/Peter_III_of_Aragon?oldid=1383987633"
+      },
+      {
+        "title": "Britannica: Peter III (king of Aragon and Sicily)",
+        "url": "https://www.britannica.com/facts/Peter-III-king-of-Aragon-and-Sicily"
+      }
+    ],
+    "names": {
+      "fr": "Pierre III",
+      "de": "Peter III."
+    }
+  },
+  {
+    "id": "birth-margaret-maid-of-norway",
+    "qid": "Q229159",
+    "cid": "Q229159-birth",
+    "name": "Birth of Margaret, Maid of Norway",
+    "year": 1283,
+    "date": "1283",
+    "kind": "birth",
+    "region": "Norway",
+    "country": "Norway",
+    "realm": "Kingdom of Norway",
+    "place": {
+      "name": "Tønsberg",
+      "qid": "Q10853792",
+      "lat": 59.267,
+      "lon": 10.409
+    },
+    "people": [
+      "Q229159"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Her mother, a Scottish princess, died soon after giving birth to her.",
+      "Her father, King Eric II, was only fifteen.",
+      "She was raised in Bergen in the care of the city's bishop.",
+      "She would be the only descendant left to her grandfather Alexander III of Scotland."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Margaret, Maid of Norway (revision 1383284187)",
+        "url": "https://en.wikipedia.org/wiki/Margaret%2C_Maid_of_Norway?oldid=1383284187"
+      },
+      {
+        "title": "Britannica: Margaret (queen of Scotland)",
+        "url": "https://www.britannica.com/biography/Margaret-queen-of-Scotland"
+      }
+    ],
+    "names": {
+      "fr": "Marguerite de Norvège",
+      "de": "Margarete, Jungfrau von Norwegen"
+    },
+    "note": "Born between March and 9 April 1283; Britannica gives 1282/83."
+  },
+  {
+    "id": "death-llywelyn-ab-iorwerth",
+    "qid": "Q467685",
+    "cid": "Q467685-death",
+    "name": "Death of Llywelyn the Great",
+    "year": 1240,
+    "date": "1240-04-11",
+    "kind": "death",
+    "region": "Wales",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Gwynedd",
+    "place": {
+      "name": "Aberconwy Abbey",
+      "qid": "Q252972",
+      "lat": 53.2807,
+      "lon": -3.8289
+    },
+    "people": [
+      "Q467685"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "A stroke a few years earlier had left his son Dafydd taking a growing share of the rule.",
+      "He took the habit of a monk and died in the Cistercian abbey he had founded; a chronicler called him a second Achilles.",
+      "His stone coffin can now be seen in a church at Llanrwst.",
+      "The prince of Gwynedd had married Joan, a daughter of King John."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Llywelyn ab Iorwerth (revision 1384245364)",
+        "url": "https://en.wikipedia.org/wiki/Llywelyn_ab_Iorwerth?oldid=1384245364"
+      },
+      {
+        "title": "Dictionary of Welsh Biography: Llywelyn ap Iorwerth",
+        "url": "https://biography.wales/article/s-LLYW-API-1173"
+      }
+    ],
+    "names": {
+      "fr": "Llywelyn le Grand",
+      "de": "Llywelyn ab Iorwerth"
+    }
+  },
+  {
+    "id": "birth-james-i-of-aragon",
+    "qid": "Q212052",
+    "cid": "Q212052-birth",
+    "name": "Birth of James I of Aragon",
+    "year": 1208,
+    "date": "1208-02-02",
+    "kind": "birth",
+    "region": "Languedoc",
+    "country": "France",
+    "realm": "Lordship of Montpellier",
+    "place": {
+      "name": "Montpellier",
+      "qid": "Q6441",
+      "lat": 43.6109,
+      "lon": 3.8772
+    },
+    "people": [
+      "Q212052"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "At two he was betrothed to a daughter of Simon de Montfort and sent to be raised in his care.",
+      "After his father fell at Muret, the pope made Montfort hand the boy over.",
+      "He was the only son of Peter II of Aragon and Marie of Montpellier.",
+      "He grew up to be the Conqueror of Majorca and Valencia, reigning longer than any other Iberian king."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: James I of Aragon (revision 1373561089)",
+        "url": "https://en.wikipedia.org/wiki/James_I_of_Aragon?oldid=1373561089"
+      },
+      {
+        "title": "Britannica: James I (king of Aragon)",
+        "url": "https://www.britannica.com/facts/James-I-king-of-Aragon"
+      }
+    ],
+    "names": {
+      "fr": "Jacques Ier d'Aragon",
+      "de": "Jakob I."
+    }
+  },
+  {
+    "id": "birth-simon-de-montfort",
+    "qid": "Q310092",
+    "cid": "Q310092-birth",
+    "name": "Birth of Simon de Montfort",
+    "year": 1208,
+    "date": "1208",
+    "circa": true,
+    "slack": 2,
+    "kind": "birth",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Montfort-l'Amaury",
+      "qid": "Q251655",
+      "lat": 48.7772,
+      "lon": 1.8092
+    },
+    "people": [
+      "Q310092"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "As a younger son he drew little notice; he is first mentioned in a grant from his mother.",
+      "As a boy he was with his mother at Toulouse when his father was killed by a stone from a siege engine.",
+      "His father of the same name led the crusade against the Cathars.",
+      "He grew up to lead the barons against Henry III and summon a parliament with townsmen in it."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Simon de Montfort, 6th Earl of Leicester (revision 1387848329)",
+        "url": "https://en.wikipedia.org/wiki/Simon_de_Montfort%2C_6th_Earl_of_Leicester?oldid=1387848329"
+      },
+      {
+        "title": "Britannica: Simon de Montfort, earl of Leicester",
+        "url": "https://www.britannica.com/biography/Simon-de-Montfort-earl-of-Leicester"
+      }
+    ],
+    "names": {
+      "fr": "Simon V de Montfort",
+      "de": "Simon de Montfort, 6. Earl of Leicester"
+    },
+    "note": "His birth date is unknown; c. 1208 per Wikipedia and Britannica. Montfort-l'Amaury is the family seat (Britannica: Montfort, Île-de-France)."
+  },
+  {
+    "id": "death-margaret-of-provence",
+    "qid": "Q230889",
+    "cid": "Q230889-death",
+    "name": "Death of Margaret of Provence",
+    "year": 1295,
+    "date": "1295-12-20",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Paris",
+      "qid": "Q90",
+      "lat": 48.8567,
+      "lon": 2.3522
+    },
+    "people": [
+      "Q230889"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "Captured on crusade, her husband was ransomed with silver she gathered; she briefly led the crusade herself.",
+      "As a widow she raised troops to defend her rights in Provence against her brother-in-law Charles of Anjou.",
+      "Her unmarked grave at Saint-Denis was the only royal grave there not ransacked in the Revolution.",
+      "The widow of Saint Louis died at a convent of Poor Clares she had founded in Paris."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Margaret of Provence (revision 1387155453)",
+        "url": "https://en.wikipedia.org/wiki/Margaret_of_Provence?oldid=1387155453"
+      },
+      {
+        "title": "Britannica: Margaret of Provence",
+        "url": "https://www.britannica.com/biography/Margaret-of-Provence"
+      }
+    ],
+    "names": {
+      "fr": "Marguerite de Provence",
+      "de": "Margarete von der Provence"
+    },
+    "note": "Britannica gives 21 December; Wikipedia 20 December."
+  },
+  {
+    "id": "death-michael-viii-palaiologos",
+    "qid": "Q200033",
+    "cid": "Q200033-death",
+    "name": "Death of Michael VIII Palaiologos",
+    "year": 1282,
+    "date": "1282-12-11",
+    "kind": "death",
+    "region": "Thrace",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Pachomios, Thrace",
+      "qid": "Q41741",
+      "lat": 40.97,
+      "lon": 27.51
+    },
+    "people": [
+      "Q200033"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "Stripping troops from Anatolia to defend Europe, he left the eastern frontier open to Turkish bands.",
+      "He was refused burial in Constantinople because he had persecuted the Church to force union with Rome.",
+      "He had once reburied the body of Basil II.",
+      "The emperor who won back Constantinople founded the dynasty that ruled Byzantium almost two centuries."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Michael VIII Palaiologos (revision 1383854562)",
+        "url": "https://en.wikipedia.org/wiki/Michael_VIII_Palaiologos?oldid=1383854562"
+      },
+      {
+        "title": "Britannica: Michael VIII Palaeologus",
+        "url": "https://www.britannica.com/biography/Michael-VIII-Palaeologus"
+      }
+    ],
+    "names": {
+      "fr": "Michel VIII Paléologue",
+      "de": "Michael VIII."
+    },
+    "note": "Wikidata gives only Thrace; Wikipedia names the village of Pachomios near Rhaidestos (Tekirdağ). Coordinates approximate, near Tekirdağ."
+  },
+  {
+    "id": "death-valdemar-ii-of-denmark",
+    "qid": "Q157799",
+    "cid": "Q157799-death",
+    "name": "Death of Valdemar the Victorious",
+    "year": 1241,
+    "date": "1241-03-28",
+    "kind": "death",
+    "region": "Denmark",
+    "country": "Denmark",
+    "realm": "Kingdom of Denmark",
+    "place": {
+      "name": "Vordingborg",
+      "qid": "Q2608258",
+      "lat": 55.0083,
+      "lon": 11.9103
+    },
+    "people": [
+      "Q157799"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "A German count had once kidnapped him while he was hunting and held him prisoner for ransom.",
+      "At Bornhöved a German knight carried him to safety on his horse.",
+      "His new law code for Jutland, which banned trial by ordeal and combat, was approved at his castle just before he died there.",
+      "The king who conquered Estonia was buried beside Queen Dagmar at Ringsted."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Valdemar II of Denmark (revision 1370731957)",
+        "url": "https://en.wikipedia.org/wiki/Valdemar_II_of_Denmark?oldid=1370731957"
+      },
+      {
+        "title": "Encyclopædia Universalis: Valdemar II le Victorieux",
+        "url": "https://www.universalis.fr/encyclopedie/valdemar-ii-le-victorieux/"
+      }
+    ],
+    "names": {
+      "fr": "Valdemar II",
+      "de": "Waldemar II."
+    }
+  },
+  {
+    "id": "death-robert-grosseteste",
+    "qid": "Q256541",
+    "cid": "Q256541-death",
+    "name": "Death of Robert Grosseteste",
+    "year": 1253,
+    "date": "1253-10-09",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Buckden",
+      "qid": "Q1951638",
+      "lat": 52.2934,
+      "lon": -0.2524
+    },
+    "people": [
+      "Q256541"
+    ],
+    "themes": [
+      "church",
+      "science",
+      "learning"
+    ],
+    "facts": [
+      "Matthew Paris told how his ghost visited the pope at night and struck him a fatal blow to the heart.",
+      "He was revered as a saint in England, but attempts to have him canonised failed.",
+      "He died at a manor of his diocese and lies in a memorial chapel in Lincoln Cathedral.",
+      "The bishop of Lincoln has been called the founder of scientific thought in medieval Oxford."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Robert Grosseteste (revision 1385631731)",
+        "url": "https://en.wikipedia.org/wiki/Robert_Grosseteste?oldid=1385631731"
+      },
+      {
+        "title": "History Today: Robert Grosseteste Dies",
+        "url": "https://www.historytoday.com/archive/robert-grosseteste-dies"
+      }
+    ],
+    "names": {
+      "fr": "Robert Grossetête",
+      "de": "Robert Grosseteste"
+    },
+    "note": "Wikipedia gives 8 or 9 October."
+  },
+  {
+    "id": "death-tamar-of-georgia",
+    "qid": "Q244007",
+    "cid": "Q244007-death",
+    "name": "Death of Queen Tamar of Georgia",
+    "year": 1213,
+    "date": "1213-01-18",
+    "kind": "death",
+    "region": "Georgia",
+    "country": "Georgia",
+    "realm": "Kingdom of Georgia",
+    "place": {
+      "name": "Agarani Castle, near Tbilisi",
+      "qid": "Q600474",
+      "lat": 41.6511,
+      "lon": 44.7561
+    },
+    "people": [
+      "Q244007"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She fell suddenly ill while discussing state affairs with her ministers at a castle near Gori.",
+      "A French knight in Palestine heard her son was marching on Jerusalem carrying her remains, to bury her by the Holy Sepulchre.",
+      "Her grave has never been found, and legends tell of a secret niche at the Gelati monastery.",
+      "Georgian sources gave the first woman to rule Georgia in her own right the title king."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Tamar of Georgia (revision 1386533721)",
+        "url": "https://en.wikipedia.org/wiki/Tamar_of_Georgia?oldid=1386533721"
+      },
+      {
+        "title": "Britannica: Tamara (queen of Georgia)",
+        "url": "https://www.britannica.com/biography/Tamara-queen-of-Georgia"
+      }
+    ],
+    "names": {
+      "fr": "Tamar Ire",
+      "de": "Tamar"
+    },
+    "note": "1213 is the traditional date; Wikipedia notes hints that she may have died in 1207 or 1210. Wikidata places the death at Tabakhmela; Wikipedia names nearby Agarani castle."
+  },
+  {
+    "id": "birth-joan-i-of-navarre",
+    "qid": "Q229189",
+    "cid": "Q229189-birth",
+    "name": "Birth of Joan I of Navarre",
+    "year": 1273,
+    "date": "1273-01-14",
+    "kind": "birth",
+    "region": "Champagne",
+    "country": "France",
+    "realm": "County of Champagne",
+    "place": {
+      "name": "Bar-sur-Seine",
+      "qid": "Q328309",
+      "lat": 48.1142,
+      "lon": 4.3758
+    },
+    "people": [
+      "Q229189"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Her father died the next year, leaving her a queen and countess as a baby.",
+      "Her mother fled with her to the French court to escape those who hoped to exploit the young heiress.",
+      "She was raised alongside Philip, the French prince she would marry.",
+      "The queen of Navarre and wife of Philip the Fair would be mother to three French kings."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Joan I of Navarre (revision 1368555920)",
+        "url": "https://en.wikipedia.org/wiki/Joan_I_of_Navarre?oldid=1368555920"
+      },
+      {
+        "title": "Britannica: Joan I (queen of France)",
+        "url": "https://www.britannica.com/biography/Joan-I-queen-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Jeanne Ire de Navarre",
+      "de": "Johanna I."
+    }
+  },
+  {
+    "id": "death-afonso-ii-of-portugal",
+    "qid": "Q296463",
+    "cid": "Q296463-death",
+    "name": "Death of Afonso II of Portugal",
+    "year": 1223,
+    "date": "1223-03-25",
+    "kind": "death",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "Kingdom of Portugal",
+    "place": {
+      "name": "Coimbra",
+      "qid": "Q45412",
+      "lat": 40.2111,
+      "lon": -8.4289
+    },
+    "people": [
+      "Q296463"
+    ],
+    "themes": [
+      "monarchy",
+      "law",
+      "church"
+    ],
+    "facts": [
+      "He was excommunicated for trying to turn part of the Church's revenues to the needs of the realm.",
+      "He promised to make amends to the pope but died before making any serious attempt.",
+      "He had kept order only by outlawing and exiling his own brothers and sisters.",
+      "The king called the Fat had issued Portugal's first written laws."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Afonso II of Portugal (revision 1358438559)",
+        "url": "https://en.wikipedia.org/wiki/Afonso_II_of_Portugal?oldid=1358438559"
+      },
+      {
+        "title": "Britannica: Afonso II",
+        "url": "https://www.britannica.com/biography/Afonso-II"
+      }
+    ],
+    "names": {
+      "fr": "Alphonse II de Portugal",
+      "de": "Alfons II."
+    }
+  },
+  {
+    "id": "birth-conradin",
+    "qid": "Q158246",
+    "cid": "Q158246-birth",
+    "name": "Birth of Conradin",
+    "year": 1252,
+    "date": "1252-03-25",
+    "kind": "birth",
+    "region": "Bavaria",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Burgruine Wolfstein",
+      "qid": "Q1015603",
+      "lat": 48.5833,
+      "lon": 12.2633
+    },
+    "people": [
+      "Q158246"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His father, the German king Conrad IV, died when he was two.",
+      "He grew up at the court of his uncle, Duke Louis II of Bavaria.",
+      "Chroniclers recorded only that he was as beautiful as Absalom and spoke good Latin.",
+      "He would be the last of the Hohenstaufen kings, beheaded at sixteen."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Conradin (revision 1384615625)",
+        "url": "https://en.wikipedia.org/wiki/Conradin?oldid=1384615625"
+      },
+      {
+        "title": "Britannica: Conradin",
+        "url": "https://www.britannica.com/biography/Conradin"
+      }
+    ],
+    "names": {
+      "fr": "Conradin",
+      "de": "Konradin"
+    }
+  },
+  {
+    "id": "death-sancho-iv-of-castile",
+    "qid": "Q312110",
+    "cid": "Q312110-death",
+    "name": "Death of Sancho IV of Castile",
+    "year": 1295,
+    "date": "1295-04-25",
+    "kind": "death",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Crown of Castile",
+    "place": {
+      "name": "Toledo",
+      "qid": "Q5836",
+      "lat": 39.8667,
+      "lon": -4.0333
+    },
+    "people": [
+      "Q312110"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had seized the succession from his nephews with the backing of the nobles.",
+      "Chroniclers said he executed thousands of his nephew's followers to secure his throne.",
+      "Dying, perhaps of tuberculosis, he made his wife María de Molina regent for their nine-year-old son.",
+      "The king called the Brave had relieved Tarifa from a Marinid siege."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sancho IV of Castile (revision 1375819020)",
+        "url": "https://en.wikipedia.org/wiki/Sancho_IV_of_Castile?oldid=1375819020"
+      },
+      {
+        "title": "Britannica: Sancho IV (king of Castile and León)",
+        "url": "https://www.britannica.com/biography/Sancho-IV-king-of-Castile-and-Leon"
+      }
+    ],
+    "names": {
+      "fr": "Sanche IV de Castille",
+      "de": "Sancho IV."
+    }
+  },
+  {
+    "id": "death-matthew-paris",
+    "qid": "Q369366",
+    "cid": "Q369366-death",
+    "name": "Death of Matthew Paris",
+    "year": 1259,
+    "date": "1259",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "St Albans",
+      "qid": "Q6226",
+      "lat": 51.755,
+      "lon": -0.336
+    },
+    "people": [
+      "Q369366"
+    ],
+    "themes": [
+      "learning",
+      "art",
+      "church"
+    ],
+    "facts": [
+      "He was once sent to Norway with a message from Louis IX and asked to reform a Benedictine abbey there.",
+      "He illustrated many of his own books with tinted drawings and drew four maps of Great Britain.",
+      "His chronicle, carried on from Roger of Wendover's, ran up to the year he died.",
+      "The monk of St Albans wrote the Chronica Majora."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Matthew Paris (revision 1385562012)",
+        "url": "https://en.wikipedia.org/wiki/Matthew_Paris?oldid=1385562012"
+      },
+      {
+        "title": "Britannica: Matthew Paris",
+        "url": "https://www.britannica.com/biography/Matthew-Paris"
+      }
+    ],
+    "names": {
+      "fr": "Matthieu Paris",
+      "de": "Matthäus Paris"
+    }
+  },
+  {
+    "id": "death-bela-iv-of-hungary",
+    "qid": "Q152370",
+    "cid": "Q152370-death",
+    "name": "Death of Béla IV of Hungary",
+    "year": 1270,
+    "date": "1270-05-03",
+    "kind": "death",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Kingdom of Hungary",
+    "place": {
+      "name": "Rabbits' Island (Margaret Island), Buda",
+      "qid": "Q193478",
+      "lat": 47.5267,
+      "lon": 19.0472
+    },
+    "people": [
+      "Q152370"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His favourite son and his saintly daughter Margaret both died in the months before him.",
+      "On his deathbed he asked the king of Bohemia to protect his wife and daughter from his own son.",
+      "Friars and the archbishop of Esztergom went to law over who should keep his body.",
+      "The king who rebuilt Hungary after the Mongol invasion is called its second founder."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Béla IV of Hungary (revision 1376968429)",
+        "url": "https://en.wikipedia.org/wiki/B%C3%A9la_IV_of_Hungary?oldid=1376968429"
+      },
+      {
+        "title": "Britannica: Bela IV",
+        "url": "https://www.britannica.com/biography/Bela-IV"
+      }
+    ],
+    "names": {
+      "fr": "Béla IV",
+      "de": "Béla IV."
+    },
+    "note": "Wikidata gives Buda; Wikipedia says Rabbits' Island (today's Margaret Island) in the Danube at Buda."
+  }
+]

@@ -1,0 +1,2598 @@
+[
+ {
+  "id": "albigensian-crusade",
+  "qid": "Q51657",
+  "cid": "Q51657-war",
+  "name": "Albigensian Crusade",
+  "year": 1209,
+  "date": "1209",
+  "kind": "war",
+  "region": "Languedoc",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "end": "1229",
+  "place": {
+   "name": "Occitania",
+   "qid": "Q18678265",
+   "lat": 43.7075,
+   "lon": 2.1375
+  },
+  "people": [
+   "Q128076",
+   "Q356564",
+   "Q303703"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "It was called after the murder of a papal legate, which the pope blamed on the Count of Toulouse.",
+   "Northern French nobles were offered the lands of any heretics they could conquer.",
+   "Its target was the Cathars, dualist Christians named after the town of Albi, and it helped give rise to the Dominicans and the Inquisition."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Albigensian Crusade (revision 1386025579)",
+    "url": "https://en.wikipedia.org/wiki/Albigensian_Crusade?oldid=1386025579"
+   },
+   {
+    "title": "Britannica: Albigensian Crusade",
+    "url": "https://www.britannica.com/event/Albigensian-Crusade"
+   }
+  ],
+  "names": {
+   "fr": "croisade des albigeois",
+   "de": "Albigenserkreuzzug"
+  }
+ },
+ {
+  "id": "battle-stirling-bridge",
+  "qid": "Q499626",
+  "cid": "Q499626-battle",
+  "name": "Battle of Stirling Bridge",
+  "year": 1297,
+  "date": "1297-09-11",
+  "kind": "battle",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Stirling",
+   "qid": "Q182923",
+   "lat": 56.13,
+   "lon": -3.935
+  },
+  "people": [
+   "Q82457",
+   "Q472725",
+   "Q976367"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The English treasurer in Scotland talked his commander out of sending cavalry over a ford upstream.",
+   "A chronicle says the Scots flayed the dead treasurer Hugh de Cressingham and made a sword belt from his skin.",
+   "Andrew Moray and William Wallace waited until part of the English army had crossed a narrow wooden bridge over the Forth, then attacked."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Stirling Bridge (revision 1387770804)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Stirling_Bridge?oldid=1387770804"
+   },
+   {
+    "title": "Britannica: Battle of Stirling Bridge",
+    "url": "https://www.britannica.com/event/Battle-of-Stirling-Bridge"
+   }
+  ],
+  "names": {
+   "fr": "bataille du pont de Stirling",
+   "de": "Schlacht von Stirling Bridge"
+  }
+ },
+ {
+  "id": "eighth-crusade",
+  "qid": "Q243684",
+  "cid": "Q243684-siege",
+  "name": "Eighth Crusade",
+  "year": 1270,
+  "date": "1270",
+  "kind": "war",
+  "region": "Tunisia",
+  "country": "Tunisia",
+  "realm": "Hafsid Sultanate",
+  "place": {
+   "name": "Tunis",
+   "qid": "Q3572",
+   "lat": 36.8008,
+   "lon": 10.18
+  },
+  "people": [
+   "Q346"
+  ],
+  "themes": [
+   "war",
+   "church",
+   "monarchy"
+  ],
+  "facts": [
+   "It saw almost no fighting, and ended in a treaty granting Christians trading rights.",
+   "It was aimed at the Hafsid ruler of Ifriqiya rather than at the Holy Land.",
+   "Louis IX of France, on his second crusade, died of dysentery soon after landing near Tunis."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Eighth Crusade (revision 1379989332)",
+    "url": "https://en.wikipedia.org/wiki/Eighth_Crusade?oldid=1379989332"
+   },
+   {
+    "title": "World History Encyclopedia: Eighth Crusade",
+    "url": "https://www.worldhistory.org/Eighth_Crusade/"
+   }
+  ],
+  "names": {
+   "fr": "huitième croisade",
+   "de": "Siebter Kreuzzug"
+  }
+ },
+ {
+  "id": "battle-las-navas-de-tolosa",
+  "qid": "Q219697",
+  "cid": "Q219697-battle",
+  "name": "Battle of Las Navas de Tolosa",
+  "year": 1212,
+  "date": "1212-07-16",
+  "kind": "battle",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Santa Elena",
+   "qid": "Q1774857",
+   "lat": 38.343,
+   "lon": -3.549
+  },
+  "people": [
+   "Q295268",
+   "Q318272",
+   "Q315058",
+   "Q715749"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Muslim historians call it the Battle of Al-Uqab.",
+   "Alfonso VIII of Castile was joined by his rivals, the kings of Navarre and Aragon.",
+   "The Christian kings crushed the Almohad caliph in the Sierra Morena, a turning point of the Reconquista."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Las Navas de Tolosa (revision 1386020948)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Las_Navas_de_Tolosa?oldid=1386020948"
+   },
+   {
+    "title": "Britannica: Battle of Las Navas de Tolosa",
+    "url": "https://www.britannica.com/event/Battle-of-Las-Navas-de-Tolosa"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Las Navas de Tolosa",
+   "de": "Schlacht bei Las Navas de Tolosa"
+  }
+ },
+ {
+  "id": "battle-falkirk",
+  "qid": "Q589318",
+  "cid": "Q589318-battle",
+  "name": "Battle of Falkirk",
+  "year": 1298,
+  "date": "1298-07-22",
+  "kind": "battle",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Falkirk",
+   "qid": "Q623687",
+   "lat": 55.9875,
+   "lon": -3.76
+  },
+  "people": [
+   "Q57798",
+   "Q82457"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The Scots formed great hedgehogs of spearmen called schiltrons, which English knights could not break.",
+   "His partner in victory the year before had died of his wounds, and was not there.",
+   "Edward I beat William Wallace, who soon resigned as Guardian of Scotland."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Falkirk (revision 1387770767)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Falkirk?oldid=1387770767"
+   },
+   {
+    "title": "Britannica: Battle of Falkirk",
+    "url": "https://www.britannica.com/topic/battle-of-Falkirk"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Falkirk",
+   "de": "Schlacht von Falkirk"
+  }
+ },
+ {
+  "id": "battle-legnica",
+  "qid": "Q159512",
+  "cid": "Q159512-battle",
+  "name": "Battle of Legnica",
+  "year": 1241,
+  "date": "1241-04-09",
+  "kind": "battle",
+  "region": "Poland",
+  "country": "Poland",
+  "realm": "Duchy of Silesia",
+  "place": {
+   "name": "Legnickie Pole",
+   "qid": "Q355403",
+   "lat": 51.1453,
+   "lon": 16.2228
+  },
+  "people": [
+   "Q53446"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "German writers call it the Battle of Wahlstatt or of Liegnitz.",
+   "Knights of the military orders, sent by the pope, fought beside Poles and Moravians.",
+   "The Mongols killed Duke Henry the Pious of Silesia two days before their greater victory over the Hungarians."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Legnica (revision 1374130078)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Legnica?oldid=1374130078"
+   },
+   {
+    "title": "Britannica: Battle of Legnica",
+    "url": "https://www.britannica.com/topic/Battle-of-Legnica"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Legnica",
+   "de": "Schlacht bei Liegnitz"
+  }
+ },
+ {
+  "id": "fourth-crusade",
+  "qid": "Q51656",
+  "cid": "Q51656-war",
+  "name": "Fourth Crusade",
+  "year": 1202,
+  "date": "1202",
+  "kind": "war",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "end": "1204",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0083,
+   "lon": 28.9784
+  },
+  "people": [
+   "Q128076",
+   "Q205688",
+   "Q312369"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "Far fewer men turned up in Venice than had been promised, and they could not pay for the fleet built for them.",
+   "Instead of reaching Egypt, it attacked a Catholic city on the Adriatic and was excommunicated by the pope.",
+   "It ended by sacking Constantinople and carving up the Byzantine Empire, deepening the split between the Catholic and Orthodox churches."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Fourth Crusade (revision 1388327980)",
+    "url": "https://en.wikipedia.org/wiki/Fourth_Crusade?oldid=1388327980"
+   },
+   {
+    "title": "Britannica: Crusades - The Fourth Crusade and the Latin empire of Constantinople",
+    "url": "https://www.britannica.com/event/Crusades/The-Fourth-Crusade-and-the-Latin-empire-of-Constantinople"
+   }
+  ],
+  "names": {
+   "fr": "quatrième croisade",
+   "de": "Vierter Kreuzzug"
+  },
+  "note": "Place set to Constantinople, the crusade's final target; the worklist had the Balkans."
+ },
+ {
+  "id": "battle-bouvines",
+  "qid": "Q830626",
+  "cid": "Q830626-battle",
+  "name": "Battle of Bouvines",
+  "year": 1214,
+  "date": "1214-07-27",
+  "kind": "battle",
+  "region": "France",
+  "country": "France",
+  "realm": "County of Flanders",
+  "place": {
+   "name": "Bouvines",
+   "qid": "Q1079414",
+   "lat": 50.58,
+   "lon": 3.225
+  },
+  "people": [
+   "Q34428",
+   "Q151457",
+   "Q129308"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The French captured the imperial eagle standard after the emperor fled the field.",
+   "Defeat left King John of England so weak that his barons forced Magna Carta on him the next year.",
+   "Philip Augustus of France routed a larger allied army under Emperor Otto IV in Flanders."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Bouvines (revision 1377726466)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Bouvines?oldid=1377726466"
+   },
+   {
+    "title": "Britannica: Battle of Bouvines",
+    "url": "https://www.britannica.com/event/Battle-of-Bouvines-1214"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Bouvines",
+   "de": "Schlacht bei Bouvines"
+  }
+ },
+ {
+  "id": "first-barons-war",
+  "qid": "Q2086498",
+  "cid": "Q2086498-war",
+  "name": "First Barons' War",
+  "year": 1215,
+  "date": "1215",
+  "kind": "war",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "end": "1217",
+  "place": {
+   "name": "London",
+   "qid": "Q84",
+   "lat": 51.5074,
+   "lon": -0.1278
+  },
+  "people": [
+   "Q129308",
+   "Q165284",
+   "Q348911"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The rebels invited the French king's son, who was proclaimed King of England in London but never crowned.",
+   "When the king died, most rebels switched sides to his nine-year-old son.",
+   "It began when King John refused to abide by Magna Carta, and ended with the Treaty of Lambeth."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: First Barons' War (revision 1387093409)",
+    "url": "https://en.wikipedia.org/wiki/First_Barons%27_War?oldid=1387093409"
+   },
+   {
+    "title": "EBSCO Research Starters: English Civil War of 1215–1217",
+    "url": "https://www.ebsco.com/research-starters/history/english-civil-war-1215-1217"
+   }
+  ],
+  "names": {
+   "fr": "première guerre des barons",
+   "de": "Erster Krieg der Barone"
+  },
+  "note": "Place set to London, where the rebels proclaimed Louis king; the worklist had the Kingdom of England."
+ },
+ {
+  "id": "sixth-crusade",
+  "qid": "Q51660",
+  "cid": "Q51660-war",
+  "name": "Sixth Crusade",
+  "year": 1228,
+  "date": "1228",
+  "kind": "war",
+  "region": "Holy Land",
+  "country": "Israel",
+  "realm": "Kingdom of Jerusalem",
+  "end": "1229",
+  "place": {
+   "name": "Jerusalem",
+   "qid": "Q1218",
+   "lat": 31.7767,
+   "lon": 35.2345
+  },
+  "people": [
+   "Q130221",
+   "Q293464"
+  ],
+  "themes": [
+   "war",
+   "church",
+   "monarchy"
+  ],
+  "facts": [
+   "Its leader set out while excommunicated by Pope Gregory IX.",
+   "There was very little fighting: the gains came by negotiation with the Sultan of Egypt.",
+   "Emperor Frederick II won back Jerusalem for the crusaders by treaty with al-Kamil."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sixth Crusade (revision 1388328046)",
+    "url": "https://en.wikipedia.org/wiki/Sixth_Crusade?oldid=1388328046"
+   },
+   {
+    "title": "World History Encyclopedia: Sixth Crusade",
+    "url": "https://www.worldhistory.org/Sixth_Crusade/"
+   }
+  ],
+  "names": {
+   "fr": "sixième croisade",
+   "de": "Kreuzzug Friedrichs II."
+  },
+  "note": "Place set to Jerusalem, regained by the treaty; the worklist had Cyprus."
+ },
+ {
+  "id": "fifth-crusade",
+  "qid": "Q51659",
+  "cid": "Q51659-war",
+  "name": "Fifth Crusade",
+  "year": 1217,
+  "date": "1217-09",
+  "kind": "war",
+  "region": "Egypt",
+  "country": "Egypt",
+  "realm": "Ayyubid Sultanate",
+  "end": "1221-08-29",
+  "place": {
+   "name": "Damietta",
+   "qid": "Q189383",
+   "lat": 31.4167,
+   "lon": 31.8167
+  },
+  "people": [
+   "Q271104",
+   "Q703852",
+   "Q293464",
+   "Q332704"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "The papal legate Pelagius several times turned down a sultan's offer to hand back Jerusalem.",
+   "Most of its men came from Germany and the rest of the Holy Roman Empire; few came from France.",
+   "Crusaders took the Nile port of Damietta, then marched on Cairo and were trapped and forced to leave Egypt."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Fifth Crusade (revision 1388422585)",
+    "url": "https://en.wikipedia.org/wiki/Fifth_Crusade?oldid=1388422585"
+   },
+   {
+    "title": "Britannica: Crusades - The Fifth Crusade",
+    "url": "https://www.britannica.com/event/Crusades/The-Fifth-Crusade"
+   }
+  ],
+  "names": {
+   "fr": "cinquième croisade",
+   "de": "Kreuzzug von Damiette"
+  },
+  "note": "Wikipedia dates it September 1217 to August 1221; Wikidata starts it in 1213, when Innocent III called it. Place set to Damietta; the worklist had the Levant.",
+  "check": {
+   "skip": "Wikidata P580 is 1213, when Innocent III called the crusade; the armies reached Acre in September 1217"
+  }
+ },
+ {
+  "id": "first-war-scottish-independence",
+  "qid": "Q3242848",
+  "cid": "Q3242848-war",
+  "name": "First War of Scottish Independence",
+  "year": 1296,
+  "date": "1296",
+  "kind": "war",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "end": "1328",
+  "place": {
+   "name": "Scotland",
+   "qid": "Q22",
+   "lat": 56.8,
+   "lon": -4.2
+  },
+  "people": [
+   "Q57798",
+   "Q82457",
+   "Q187312"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The Scottish king John Balliol had allied with France, an alliance later called the Auld Alliance.",
+   "It was tied up with English and French wars in Gascony and Flanders.",
+   "It began with an English invasion and ended with England recognising Scottish independence, years after Bannockburn."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: First War of Scottish Independence (revision 1386996994)",
+    "url": "https://en.wikipedia.org/wiki/First_War_of_Scottish_Independence?oldid=1386996994"
+   },
+   {
+    "title": "Encyclopedia.com: Scottish Wars of Independence",
+    "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/scottish-wars-independence"
+   }
+  ],
+  "names": {
+   "fr": "première guerre d'indépendance écossaise",
+   "de": "Erster Schottischer Unabhängigkeitskrieg"
+  },
+  "note": "Place set to Scotland; the worklist had the Lordship of Ireland."
+ },
+ {
+  "id": "sack-constantinople",
+  "qid": "Q1750892",
+  "cid": "Q1750892-siege",
+  "name": "Sack of Constantinople",
+  "year": 1204,
+  "date": "1204-04",
+  "kind": "siege",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "end": "1204",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0375,
+   "lon": 28.945
+  },
+  "people": [
+   "Q205688",
+   "Q298896"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "Baldwin of Flanders was crowned emperor in Hagia Sophia afterwards.",
+   "Reports of the looting and brutality horrified the Orthodox world for centuries.",
+   "Crusaders of the Fourth Crusade plundered the Byzantine capital and set up a Latin Empire there."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sack of Constantinople (revision 1388451749)",
+    "url": "https://en.wikipedia.org/wiki/Sack_of_Constantinople?oldid=1388451749"
+   },
+   {
+    "title": "Britannica: Sack of Constantinople",
+    "url": "https://www.britannica.com/event/Sack-of-Constantinople-1204"
+   }
+  ],
+  "names": {
+   "fr": "siège de Constantinople",
+   "de": "Eroberung von Konstantinopel"
+  },
+  "note": "Britannica gives 12 April, Wikipedia April; date kept to the month."
+ },
+ {
+  "id": "battle-on-the-ice",
+  "qid": "Q14689",
+  "cid": "Q14689-battle",
+  "name": "Battle on the Ice",
+  "year": 1242,
+  "date": "1242-04-05",
+  "kind": "battle",
+  "region": "Novgorod",
+  "country": "Estonia",
+  "realm": "Novgorod Republic",
+  "place": {
+   "name": "Lake Peipus",
+   "qid": "Q19253",
+   "lat": 58.2333,
+   "lon": 27.5
+  },
+  "people": [
+   "Q174044"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "Russian historians long saw it as a stand of Orthodoxy against Catholic crusaders.",
+   "The losers were the Livonian Order and the Bishop of Dorpat.",
+   "Alexander Nevsky beat German crusading knights on a frozen lake on the border of modern Estonia and Russia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle on the Ice (revision 1370603346)",
+    "url": "https://en.wikipedia.org/wiki/Battle_on_the_Ice?oldid=1370603346"
+   },
+   {
+    "title": "Britannica: Lake Peipus",
+    "url": "https://www.britannica.com/place/Lake-Peipus"
+   }
+  ],
+  "names": {
+   "fr": "bataille du lac Peïpous",
+   "de": "Schlacht auf dem Peipussee"
+  }
+ },
+ {
+  "id": "battle-kalka-river",
+  "qid": "Q570204",
+  "cid": "Q570204-battle",
+  "name": "Battle of the Kalka River",
+  "year": 1223,
+  "date": "1223-05-31",
+  "kind": "battle",
+  "region": "Kievan Rus'",
+  "country": "Ukraine",
+  "realm": "Kievan Rus'",
+  "place": {
+   "name": "Kalchyk",
+   "qid": "Q776961",
+   "lat": 47.2508,
+   "lon": 37.4957
+  },
+  "people": [
+   "Q162217",
+   "Q1346632",
+   "Q2534903",
+   "Q497107"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The Cuman khan persuaded his son-in-law, a Rus' prince, to help him.",
+   "The Mongols drew the Rus' on with a feigned retreat lasting several days.",
+   "The generals Jebe and Subutai crushed the Rus' princes and Cumans, then killed the Prince of Kiev after he surrendered."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of the Kalka River (revision 1382834688)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Kalka_River?oldid=1382834688"
+   },
+   {
+    "title": "History of War: Battle of the Kalka River, 1223",
+    "url": "https://www.historyofwar.org/articles/battles_kalka.html"
+   }
+  ],
+  "names": {
+   "fr": "bataille de la Kalka",
+   "de": "Schlacht an der Kalka"
+  }
+ },
+ {
+  "id": "siege-zara",
+  "qid": "Q604739",
+  "cid": "Q604739-siege",
+  "name": "Siege of Zara",
+  "year": 1202,
+  "date": "1202-11-10",
+  "kind": "siege",
+  "region": "Croatia",
+  "country": "Croatia",
+  "realm": "Kingdom of Hungary",
+  "end": "1202-11-24",
+  "place": {
+   "name": "Zadar",
+   "qid": "Q3370",
+   "lat": 44.1142,
+   "lon": 15.2278
+  },
+  "people": [
+   "Q205688",
+   "Q128076"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "The pope had written forbidding the attack and threatening excommunication.",
+   "It was the price Venice set for ships the crusaders could not pay for.",
+   "Crusaders took and sacked the Adriatic port of Zadar for Venice, the first attack by Catholic crusaders on a Catholic city."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Zara (revision 1370746568)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Zara?oldid=1370746568"
+   },
+   {
+    "title": "Britannica: Siege of Zara",
+    "url": "https://www.britannica.com/event/Siege-of-Zara"
+   }
+  ],
+  "names": {
+   "fr": "siège de Zara",
+   "de": "Belagerung von Zara"
+  }
+ },
+ {
+  "id": "battle-mohi",
+  "qid": "Q705874",
+  "cid": "Q705874-battle",
+  "name": "Battle of Mohi",
+  "year": 1241,
+  "date": "1241-04-11",
+  "kind": "battle",
+  "region": "Hungary",
+  "country": "Hungary",
+  "realm": "Kingdom of Hungary",
+  "place": {
+   "name": "Muhi",
+   "qid": "Q1013011",
+   "lat": 47.9778,
+   "lon": 20.9131
+  },
+  "people": [
+   "Q152370",
+   "Q175138",
+   "Q162217"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It was fought near the Sajó River.",
+   "The victors' heavy losses fed into the decision to end their European campaign.",
+   "Batu Khan's Mongols destroyed the royal army of King Béla IV of Hungary."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Mohi (revision 1384069468)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Mohi?oldid=1384069468"
+   },
+   {
+    "title": "Britannica: Battle of Mohi",
+    "url": "https://www.britannica.com/event/Battle-of-Mohi"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Mohi",
+   "de": "Schlacht bei Muhi"
+  }
+ },
+ {
+  "id": "second-barons-war",
+  "qid": "Q657967",
+  "cid": "Q657967-war",
+  "name": "Second Barons' War",
+  "year": 1264,
+  "date": "1264",
+  "kind": "war",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "end": "1267",
+  "place": {
+   "name": "England",
+   "qid": "Q21",
+   "lat": 53.0,
+   "lon": -1.0
+  },
+  "people": [
+   "Q310092",
+   "Q160311",
+   "Q57798"
+  ],
+  "themes": [
+   "war",
+   "monarchy",
+   "law"
+  ],
+  "facts": [
+   "Some rebels massacred Jews to destroy the records of the barons' debts.",
+   "The rebel leader widened parliament by calling the commons to it for the first time.",
+   "Barons under Simon de Montfort fought King Henry III to make him rule through a council."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Second Barons' War (revision 1382095247)",
+    "url": "https://en.wikipedia.org/wiki/Second_Barons%27_War?oldid=1382095247"
+   },
+   {
+    "title": "History of War: Second Baron's War, 1264-1267",
+    "url": "https://www.historyofwar.org/articles/wars_secondbarons.html"
+   }
+  ],
+  "names": {
+   "fr": "seconde guerre des barons",
+   "de": "Zweiter Krieg der Barone"
+  }
+ },
+ {
+  "id": "battle-evesham",
+  "qid": "Q1339928",
+  "cid": "Q1339928-battle",
+  "name": "Battle of Evesham",
+  "year": 1265,
+  "date": "1265-08-04",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Evesham",
+   "qid": "Q585963",
+   "lat": 52.1081,
+   "lon": -1.9461
+  },
+  "people": [
+   "Q310092",
+   "Q57798",
+   "Q160311"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "A chronicler called it a murder, \"for battle it was none\".",
+   "The losing leader faced an army twice the size of his own, and his body was mutilated.",
+   "The future Edward I killed Simon de Montfort in Worcestershire, restoring royal power."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Evesham (revision 1370110145)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Evesham?oldid=1370110145"
+   },
+   {
+    "title": "English Heritage Battlefield Report: Evesham 1265",
+    "url": "https://historicengland.org.uk/content/docs/listing/battlefields/evesham"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Evesham",
+   "de": "Schlacht von Evesham"
+  }
+ },
+ {
+  "id": "war-sicilian-vespers",
+  "qid": "Q2599340",
+  "cid": "Q2599340-war",
+  "name": "War of the Sicilian Vespers",
+  "year": 1282,
+  "date": "1282-03-30",
+  "kind": "war",
+  "region": "Sicily",
+  "country": "Italy",
+  "realm": "Kingdom of Sicily",
+  "end": "1302",
+  "place": {
+   "name": "Palermo",
+   "qid": "Q2656",
+   "lat": 38.1157,
+   "lon": 13.3615
+  },
+  "people": [
+   "Q203829",
+   "Q312311"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It outlasted four kings and four popes.",
+   "The King of Aragon intervened to back the rebels and claim the throne for himself.",
+   "It began with a revolt in Sicily against Charles of Anjou, and split the kingdom between Aragon and Naples."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: War of the Sicilian Vespers (revision 1387926171)",
+    "url": "https://en.wikipedia.org/wiki/War_of_the_Sicilian_Vespers?oldid=1387926171"
+   },
+   {
+    "title": "Britannica: War of the Sicilian Vespers",
+    "url": "https://www.britannica.com/topic/War-of-the-Sicilian-Vespers"
+   }
+  ],
+  "names": {
+   "fr": "guerre des Vêpres"
+  },
+  "note": "Place set to Palermo, where the revolt began; the worklist had southern Italy."
+ },
+ {
+  "id": "massacre-beziers",
+  "qid": "Q941312",
+  "cid": "Q941312-siege",
+  "name": "Massacre at Béziers",
+  "year": 1209,
+  "date": "1209-07-22",
+  "kind": "siege",
+  "region": "Languedoc",
+  "country": "France",
+  "realm": "Viscounty of Béziers",
+  "place": {
+   "name": "Béziers",
+   "qid": "Q174019",
+   "lat": 43.3476,
+   "lon": 3.219
+  },
+  "people": [
+   "Q452773"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "The town's bishop had offered it would be spared if it handed over its heretics.",
+   "The papal legate is said to have told the soldiers: \"Kill them all; God will know His own.\"",
+   "Crusaders against the Cathars stormed a town on the Orb and slaughtered Catholics and heretics alike."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Massacre at Béziers (revision 1383038601)",
+    "url": "https://en.wikipedia.org/wiki/Massacre_at_B%C3%A9ziers?oldid=1383038601"
+   },
+   {
+    "title": "Britannica: Massacre at Béziers",
+    "url": "https://www.britannica.com/event/Massacre-at-Beziers"
+   }
+  ],
+  "names": {
+   "fr": "siège de Béziers"
+  }
+ },
+ {
+  "id": "childrens-crusade",
+  "qid": "Q51658",
+  "cid": "Q51658-war",
+  "name": "Children's Crusade",
+  "year": 1212,
+  "date": "1212",
+  "kind": "war",
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Cologne",
+   "qid": "Q365",
+   "lat": 50.9375,
+   "lon": 6.9603
+  },
+  "people": [
+   "Q51658",
+   "Q51658"
+  ],
+  "themes": [
+   "church",
+   "society"
+  ],
+  "facts": [
+   "Its story mixes fact and legend: visions, marches to Italy and children sold as slaves in Tunis.",
+   "The pope never approved it as a real crusade.",
+   "It was led by a French boy, Stephen of Cloyes, and a German boy, Nicholas of Cologne."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Children's Crusade (revision 1381352576)",
+    "url": "https://en.wikipedia.org/wiki/Children%27s_Crusade?oldid=1381352576"
+   },
+   {
+    "title": "Britannica: Children's Crusade",
+    "url": "https://www.britannica.com/event/Childrens-Crusade"
+   }
+  ],
+  "names": {
+   "fr": "Croisade des enfants",
+   "de": "Kinderkreuzzug"
+  },
+  "note": "Wikipedia hedges the year (some sources narrow it to 1212); Britannica gives summer 1212. Place set to Cologne, home of Nicholas; the worklist had none.",
+  "circa": true,
+  "slack": 1
+ },
+ {
+  "id": "battle-kose-dag",
+  "qid": "Q136344",
+  "cid": "Q136344-battle",
+  "name": "Battle of Köse Dağ",
+  "year": 1243,
+  "date": "1243-06-26",
+  "kind": "battle",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Sultanate of Rum",
+  "place": {
+   "name": "Mount Kösedağ",
+   "qid": "Q122875832",
+   "lat": 40.2825,
+   "lon": 39.595
+  },
+  "people": [
+   "Q467001",
+   "Q561440"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The Mongol general passed up the chance to seize the sultan, fearing the empty camp was a trap.",
+   "The defeated army was much larger but lacked discipline, and fled in the night.",
+   "The Mongol general Baiju routed the Seljuk sultan of Rum, who became a Mongol vassal."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Köse Dağ (revision 1370446651)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_K%C3%B6se_Da%C4%9F?oldid=1370446651"
+   },
+   {
+    "title": "Britannica: Battle of Kose Dag",
+    "url": "https://www.britannica.com/topic/Battle-of-Kose-Dag"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Köse Dağ",
+   "de": "Schlacht vom Köse Dağ"
+  }
+ },
+ {
+  "id": "battle-largs",
+  "qid": "Q2097266",
+  "cid": "Q2097266-battle",
+  "name": "Battle of Largs",
+  "year": 1263,
+  "date": "1263-10-02",
+  "kind": "battle",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Largs",
+   "qid": "Q1016169",
+   "lat": 55.7925,
+   "lon": -4.8678
+  },
+  "people": [
+   "Q316039",
+   "Q211109"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The young king dragged out talks so that autumn storms would batter the invaders.",
+   "A storm drove ships aground the night before, and the fighting began as the crews salvaged them.",
+   "Haakon IV's Norwegians were forced into a retreat that ended their long history of invading Scotland."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Largs (revision 1382067286)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Largs?oldid=1382067286"
+   },
+   {
+    "title": "The Scotsman: On this day 1263 - Vikings and Scots clash at Battle of Largs",
+    "url": "https://www.scotsman.com/arts-and-culture/on-this-day-1263-vikings-and-scots-clash-at-battle-of-largs-569374"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Largs",
+   "de": "Schlacht von Largs"
+  }
+ },
+ {
+  "id": "battle-lewes",
+  "qid": "Q2164009",
+  "cid": "Q2164009-battle",
+  "name": "Battle of Lewes",
+  "year": 1264,
+  "date": "1264-05-14",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Lewes",
+   "qid": "Q246884",
+   "lat": 50.8786,
+   "lon": -0.0139
+  },
+  "people": [
+   "Q310092",
+   "Q160311",
+   "Q57798"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The prince routed part of the enemy with a cavalry charge, then chased them off the field.",
+   "The king's infantry was beaten attacking up Offham Hill.",
+   "Simon de Montfort beat Henry III in Sussex and became the \"uncrowned King of England\"."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Lewes (revision 1376128297)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Lewes?oldid=1376128297"
+   },
+   {
+    "title": "Britannica: Battle of Lewes",
+    "url": "https://www.britannica.com/topic/Battle-of-Lewes"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Lewes",
+   "de": "Schlacht von Lewes"
+  }
+ },
+ {
+  "id": "battle-neva",
+  "qid": "Q521799",
+  "cid": "Q521799-battle",
+  "name": "Battle of the Neva",
+  "year": 1240,
+  "date": "1240-07-15",
+  "kind": "battle",
+  "region": "Novgorod",
+  "country": "Russia",
+  "realm": "Novgorod Republic",
+  "place": {
+   "name": "Neva",
+   "qid": "Q645",
+   "lat": 59.8075,
+   "lon": 30.6042
+  },
+  "people": [
+   "Q174044",
+   "Q316828"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "It is known only from Russian sources, and may have been a small raid.",
+   "The losers were Swedes, with Norwegian, Finnish and Tavastian allies.",
+   "It gave Prince Alexander of Novgorod his famous epithet."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of the Neva (revision 1386658077)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Neva?oldid=1386658077"
+   },
+   {
+    "title": "Britannica: Battle of the Neva",
+    "url": "https://www.britannica.com/event/Battle-of-the-Neva"
+   }
+  ],
+  "names": {
+   "fr": "bataille de la Neva",
+   "de": "Schlacht an der Newa"
+  }
+ },
+ {
+  "id": "battle-lincoln-1217",
+  "qid": "Q1855461",
+  "cid": "Q1855461-battle",
+  "name": "Battle of Lincoln",
+  "year": 1217,
+  "date": "1217-05-20",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Lincoln Castle",
+   "qid": "Q727760",
+   "lat": 53.2333,
+   "lon": -0.5387
+  },
+  "people": [
+   "Q348911",
+   "Q165284",
+   "Q2480217"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The looting of the city afterwards was nicknamed the \"Lincoln Fair\".",
+   "The French commander, the Count of Perche, was killed.",
+   "William Marshal relieved a besieged castle and broke the French prince Louis's bid for the English crown."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Lincoln (1217) (revision 1370447654)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Lincoln_(1217)?oldid=1370447654"
+   },
+   {
+    "title": "University of Lincoln, History: The Battle of Lincoln 1217 - The Greatest Knight Saves England?",
+    "url": "https://history.lincoln.ac.uk/?p=311"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Lincoln",
+   "de": "Schlacht von Lincoln"
+  }
+ },
+ {
+  "id": "battle-marchfeld",
+  "qid": "Q700194",
+  "cid": "Q700194-battle",
+  "name": "Battle on the Marchfeld",
+  "year": 1278,
+  "date": "1278-08-26",
+  "kind": "battle",
+  "region": "Austria",
+  "country": "Austria",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Dürnkrut, Lower Austria",
+   "qid": "Q42497",
+   "lat": 48.4815,
+   "lon": 16.8773
+  },
+  "people": [
+   "Q150320",
+   "Q76956",
+   "Q156147"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Cuman horse archers fought in the Hungarian army.",
+   "The winning king was unhorsed and nearly killed; a hidden squadron struck the enemy from behind.",
+   "Rudolf of Habsburg defeated and killed King Ottokar II of Bohemia, starting Habsburg rule in Austria."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle on the Marchfeld (revision 1382481399)",
+    "url": "https://en.wikipedia.org/wiki/Battle_on_the_Marchfeld?oldid=1382481399"
+   },
+   {
+    "title": "Deutschlandmuseum: The Battle of Dürnkrut (26 August 1278)",
+    "url": "https://www.deutschlandmuseum.de/en/history/calendar/1278-08-26-schlacht-bei-duernkrut"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Marchfeld",
+   "de": "Schlacht bei Dürnkrut und Jedenspeigen"
+  }
+ },
+ {
+  "id": "siege-kiev-1240",
+  "qid": "Q815162",
+  "cid": "Q815162-siege",
+  "name": "Siege of Kiev",
+  "year": 1240,
+  "date": "1240-11-28",
+  "kind": "siege",
+  "region": "Kievan Rus'",
+  "country": "Ukraine",
+  "realm": "Kievan Rus'",
+  "end": "1240-12-06",
+  "place": {
+   "name": "Kyiv",
+   "qid": "Q1899",
+   "lat": 50.45,
+   "lon": 30.5236
+  },
+  "people": [
+   "Q175138"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The attackers set up catapults where woods reached almost to the walls.",
+   "Crowds sheltering in the Church of the Tithes died when its balcony collapsed.",
+   "Batu Khan's Mongols stormed the old capital of the Rus', then pushed on into central Europe."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Kiev (1240) (revision 1370742471)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)?oldid=1370742471"
+   },
+   {
+    "title": "Ukrainian Jewish Encounter: The siege of Kyiv in 1240",
+    "url": "https://ukrainianjewishencounter.org/en/the-siege-of-kyiv-in-1240/"
+   }
+  ],
+  "names": {
+   "fr": "siège de Kyiv",
+   "de": "Belagerung von Kiew (1240)"
+  }
+ },
+ {
+  "id": "battle-dunbar-1296",
+  "qid": "Q1509663",
+  "cid": "Q1509663-battle",
+  "name": "Battle of Dunbar",
+  "year": 1296,
+  "date": "1296-04-27",
+  "kind": "battle",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Dunbar",
+   "qid": "Q1002133",
+   "lat": 55.9769,
+   "lon": -2.5212
+  },
+  "people": [
+   "Q976367",
+   "Q310065",
+   "Q57798"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The English commander was the Scottish king's own father-in-law.",
+   "The Scots left a strong position, thinking the English were leaving as they crossed a burn.",
+   "English cavalry beat the Scots near an East Lothian castle, and Edward I overran Scotland."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Dunbar (1296) (revision 1387770179)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Dunbar_(1296)?oldid=1387770179"
+   },
+   {
+    "title": "Historic Environment Scotland: Battle of Dunbar I (BTL31)",
+    "url": "https://portal.historicenvironment.scot/designation/BTL31"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Dunbar",
+   "de": "Schlacht bei Dunbar"
+  }
+ },
+ {
+  "id": "battle-benevento",
+  "qid": "Q283062",
+  "cid": "Q283062-battle",
+  "name": "Battle of Benevento",
+  "year": 1266,
+  "date": "1266-02-26",
+  "kind": "battle",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Kingdom of Sicily",
+  "place": {
+   "name": "Benevento",
+   "qid": "Q13437",
+   "lat": 41.1342,
+   "lon": 14.7733
+  },
+  "people": [
+   "Q203829",
+   "Q164889"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It was part of the struggle between Guelphs and Ghibellines.",
+   "The losing king had Saracen archers in his army.",
+   "Charles of Anjou killed King Manfred and took Sicily, ending Hohenstaufen rule in Italy."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Benevento (revision 1382319910)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Benevento?oldid=1382319910"
+   },
+   {
+    "title": "Britannica: Battle of Benevento",
+    "url": "https://www.britannica.com/topic/Battle-of-Benevento"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Bénévent",
+   "de": "Schlacht bei Benevent"
+  }
+ },
+ {
+  "id": "battle-muret",
+  "qid": "Q1354080",
+  "cid": "Q1354080-battle",
+  "name": "Battle of Muret",
+  "year": 1213,
+  "date": "1213-09-12",
+  "kind": "battle",
+  "region": "Languedoc",
+  "country": "France",
+  "realm": "County of Toulouse",
+  "place": {
+   "name": "Muret",
+   "qid": "Q207593",
+   "lat": 43.4611,
+   "lon": 1.3267
+  },
+  "people": [
+   "Q303703",
+   "Q315058",
+   "Q356564"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Charles Oman called it the most remarkable triumph ever won by cavalry alone over horse and foot.",
+   "A king who had fought the Almohads the year before was killed.",
+   "Simon de Montfort's small crusader army beat Peter II of Aragon and the Count of Toulouse near Toulouse."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Muret (revision 1382679927)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Muret?oldid=1382679927"
+   },
+   {
+    "title": "Britannica: Battle of Muret",
+    "url": "https://www.britannica.com/event/Battle-of-Muret"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Muret",
+   "de": "Schlacht bei Muret"
+  }
+ },
+ {
+  "id": "battle-lyndanisse",
+  "qid": "Q1341824",
+  "cid": "Q1341824-battle",
+  "name": "Battle of Lyndanisse",
+  "year": 1219,
+  "date": "1219-06-15",
+  "kind": "battle",
+  "region": "Estonia",
+  "country": "Estonia",
+  "realm": "Kingdom of Denmark",
+  "place": {
+   "name": "Tallinn",
+   "qid": "Q1770",
+   "lat": 59.4353,
+   "lon": 24.7394
+  },
+  "people": [
+   "Q157799"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "The site's later Estonian name means \"Danish castle\".",
+   "It was fought on a crusade the pope had called against pagan Estonians.",
+   "Legend says the Danish flag fell from the sky as Valdemar II's army was losing."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Lyndanisse (revision 1382406608)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Lyndanisse?oldid=1382406608"
+   },
+   {
+    "title": "Lex.dk (Danish encyclopedia): Lyndanise",
+    "url": "https://lex.dk/Lyndanise"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Lyndanisse",
+   "de": "Schlacht von Lyndanisse"
+  }
+ },
+ {
+  "id": "gascon-war",
+  "qid": "Q16533921",
+  "cid": "Q16533921-war",
+  "name": "Gascon War",
+  "year": 1294,
+  "date": "1294",
+  "kind": "war",
+  "region": "Gascony",
+  "country": "France",
+  "realm": "Duchy of Aquitaine",
+  "end": "1303",
+  "place": {
+   "name": "Bordeaux",
+   "qid": "Q1479",
+   "lat": 44.8378,
+   "lon": -0.5792
+  },
+  "people": [
+   "Q57798",
+   "Q130969"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It began with brawls between sailors in the English Channel.",
+   "The peace provided for the marriage of the English king's son to the French king's daughter Isabella.",
+   "Philip IV of France seized the duchy Edward I held as his vassal, and Edward renounced his homage."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Gascon War (revision 1386759851)",
+    "url": "https://en.wikipedia.org/wiki/Gascon_War?oldid=1386759851"
+   },
+   {
+    "title": "Ancient Origins: Grand Alliances - The Anglo-French War 1294–1303",
+    "url": "https://www.ancient-origins.net/node/20366"
+   }
+  ],
+  "names": {
+   "fr": "guerre de Guyenne",
+   "de": "Französisch-Englischer Krieg von 1294 bis 1298"
+  },
+  "note": "Place set to Bordeaux, capital of Gascony; the worklist had Flanders."
+ },
+ {
+  "id": "battle-adrianople-1205",
+  "qid": "Q1427630",
+  "cid": "Q1427630-battle",
+  "name": "Battle of Adrianople",
+  "year": 1205,
+  "date": "1205-04-14",
+  "kind": "battle",
+  "region": "Thrace",
+  "country": "Turkey",
+  "realm": "Latin Empire",
+  "place": {
+   "name": "Edirne",
+   "qid": "Q43387",
+   "lat": 41.6667,
+   "lon": 26.5667
+  },
+  "people": [
+   "Q294439",
+   "Q298896",
+   "Q205688"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The winners' Cuman horsemen lured the knights into an ambush.",
+   "The captured emperor died in a tower of Tsarevets, and legends grew about how.",
+   "Tsar Kaloyan of Bulgaria beat and captured Baldwin, crowned Latin Emperor only months before."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Adrianople (1205) (revision 1370431016)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Adrianople_(1205)?oldid=1370431016"
+   },
+   {
+    "title": "BTA (Bulgarian News Agency): Battle of Adrianople (1205)",
+    "url": "https://bta.bg/en/news/441274-battle-of-adrianople-1205-"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Andrinople",
+   "de": "Schlacht von Adrianopel"
+  }
+ },
+ {
+  "id": "battle-montaperti",
+  "qid": "Q587095",
+  "cid": "Q587095-battle",
+  "name": "Battle of Montaperti",
+  "year": 1260,
+  "date": "1260-09-04",
+  "kind": "battle",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Siena",
+  "place": {
+   "name": "Siena",
+   "qid": "Q2751",
+   "lat": 43.3153,
+   "lon": 11.4394
+  },
+  "people": [],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Dante wrote about a traitor in it in the Inferno.",
+   "It was the bloodiest battle of medieval Italy.",
+   "Ghibelline Siena routed the Guelphs of Florence."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Montaperti (revision 1379826818)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Montaperti?oldid=1379826818"
+   },
+   {
+    "title": "Britannica: Siena",
+    "url": "https://www.britannica.com/place/Siena-Italy"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Montaperti",
+   "de": "Schlacht von Montaperti"
+  }
+ },
+ {
+  "id": "battle-sandwich-1217",
+  "qid": "Q1136870",
+  "cid": "Q1136870-battle",
+  "name": "Battle of Sandwich",
+  "year": 1217,
+  "date": "1217-08-24",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Dover",
+   "qid": "Q179224",
+   "lat": 51.2703,
+   "lon": 1.42
+  },
+  "people": [
+   "Q1381324",
+   "Q967814"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The French admiral, a notorious pirate, was executed after capture.",
+   "The English attacked from windward and seized the enemy flagship.",
+   "Hubert de Burgh's fleet stopped French reinforcements for Prince Louis, ending his hopes of England."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Sandwich (1217) (revision 1386736907)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Sandwich_(1217)?oldid=1386736907"
+   },
+   {
+    "title": "Britannica: Battle of Sandwich",
+    "url": "https://www.britannica.com/event/Battle-of-Sandwich-1217"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Sandwich",
+   "de": "Schlacht von Sandwich"
+  }
+ },
+ {
+  "id": "battle-taillebourg",
+  "qid": "Q1669489",
+  "cid": "Q1669489-battle",
+  "name": "Battle of Taillebourg",
+  "year": 1242,
+  "date": "1242-07-21",
+  "kind": "battle",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Taillebourg",
+   "qid": "Q669453",
+   "lat": 45.83,
+   "lon": -0.65
+  },
+  "people": [
+   "Q346",
+   "Q160311",
+   "Q257036"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It was fought for a bridge over the Charente, then near Saintes.",
+   "The losers included the English king's stepfather, Hugh of Lusignan.",
+   "Louis IX beat Henry III, ending Henry's hopes of rebuilding the Angevin Empire."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Taillebourg (revision 1370590392)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Taillebourg?oldid=1370590392"
+   },
+   {
+    "title": "Hérodote.net: 21 juillet 1242",
+    "url": "https://www.herodote.net/21_juillet_1242-evenement-12420721.php"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Taillebourg",
+   "de": "Schlacht bei Taillebourg"
+  }
+ },
+ {
+  "id": "siege-antioch-1268",
+  "qid": "Q815112",
+  "cid": "Q815112-siege",
+  "name": "Siege of Antioch",
+  "year": 1268,
+  "date": "1268-05",
+  "kind": "siege",
+  "region": "Syria",
+  "country": "Turkey",
+  "realm": "Principality of Antioch",
+  "end": "1268-05-18",
+  "place": {
+   "name": "Antioch",
+   "qid": "Q200441",
+   "lat": 36.2,
+   "lon": 36.15
+  },
+  "people": [
+   "Q192960",
+   "Q349074"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "The victor mocked the prince for still calling himself Prince of a city he no longer held.",
+   "Its prince was away at his other capital, Tripoli.",
+   "The Mamluk sultan Baybars took the crusader city in Syria with little resistance."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Antioch (1268) (revision 1382957383)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Antioch_(1268)?oldid=1382957383"
+   },
+   {
+    "title": "Britannica: Baybars I",
+    "url": "https://www.britannica.com/biography/Baybars-I"
+   }
+  ],
+  "names": {
+   "fr": "siège d'Antioche",
+   "de": "Belagerung von Antiochia (1268)"
+  }
+ },
+ {
+  "id": "battle-tagliacozzo",
+  "qid": "Q1894062",
+  "cid": "Q1894062-battle",
+  "name": "Battle of Tagliacozzo",
+  "year": 1268,
+  "date": "1268-08-23",
+  "kind": "battle",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Kingdom of Sicily",
+  "place": {
+   "name": "Palentine Plains",
+   "qid": "Q3901948",
+   "lat": 42.0658,
+   "lon": 13.2567
+  },
+  "people": [
+   "Q158246",
+   "Q203829"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The winners lost a man wearing their leader's armour, and the enemy thought the battle won.",
+   "The loser was captured and beheaded at Naples months later.",
+   "Charles of Anjou beat the young Hohenstaufen Conradin, last of his dynasty."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Tagliacozzo (revision 1370590369)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Tagliacozzo?oldid=1370590369"
+   },
+   {
+    "title": "Cambridge Core (Roger of Lauria): Battle of Tagliacozzo, 23 August 1268",
+    "url": "https://www.cambridge.org/core/books/roger-of-lauria-c12501305/battle-of-tagliacozzo-23-august-1268/ECBA8169E2F1C06E9CA4139B5F199A6B"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Tagliacozzo",
+   "de": "Schlacht bei Tagliacozzo"
+  }
+ },
+ {
+  "id": "battle-worringen",
+  "qid": "Q152295",
+  "cid": "Q152295-battle",
+  "name": "Battle of Worringen",
+  "year": 1288,
+  "date": "1288-06-05",
+  "kind": "battle",
+  "region": "Rhineland",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Worringen",
+   "qid": "Q153406",
+   "lat": 51.0425,
+   "lon": 6.8878
+  },
+  "people": [
+   "Q545424",
+   "Q73215"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The dukedom at stake lay on a major trade route to Aachen and Cologne.",
+   "It settled the War of the Limburg Succession.",
+   "Duke John of Brabant beat the Archbishop of Cologne near the city."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Worringen (revision 1370594542)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Worringen?oldid=1370594542"
+   },
+   {
+    "title": "Warhistory.org: The Battle of Worringen, 1288",
+    "url": "https://warhistory.org/es/article/the-battle-of-worringen-1288"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Worringen",
+   "de": "Schlacht von Worringen"
+  }
+ },
+ {
+  "id": "siege-seville",
+  "qid": "Q7510393",
+  "cid": "Q7510393-siege",
+  "name": "Siege of Seville",
+  "year": 1248,
+  "date": "1248-11-28",
+  "kind": "siege",
+  "region": "Andalusia",
+  "country": "Spain",
+  "realm": "Almohad Caliphate",
+  "place": {
+   "name": "Seville",
+   "qid": "Q8717",
+   "lat": 37.3783,
+   "lon": -5.9958
+  },
+  "people": [
+   "Q243122",
+   "Q7290579"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It lasted sixteen months, the most complex operation of the king's career.",
+   "Castile's first admiral, Ramón de Bonifaz, led its new navy.",
+   "Ferdinand III of Castile took the great Muslim city on the Guadalquivir."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Seville (revision 1383334651)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Seville?oldid=1383334651"
+   },
+   {
+    "title": "Britannica: Ferdinand III",
+    "url": "https://www.britannica.com/biography/Ferdinand-III-king-of-Castile-and-Leon"
+   }
+  ],
+  "names": {
+   "fr": "siège de Séville"
+  },
+  "note": "The siege ran from July 1247; the city surrendered on 28 November 1248, the year Wikidata gives."
+ },
+ {
+  "id": "siege-cordoba-1236",
+  "qid": "Q12216248",
+  "cid": "Q12216248-siege",
+  "name": "Siege of Córdoba",
+  "year": 1236,
+  "date": "1236-06",
+  "kind": "siege",
+  "region": "Andalusia",
+  "country": "Spain",
+  "realm": "Taifa of Córdoba",
+  "place": {
+   "name": "Córdoba",
+   "qid": "Q5818",
+   "lat": 37.8833,
+   "lon": -4.7667
+  },
+  "people": [
+   "Q243122"
+  ],
+  "themes": [
+   "war",
+   "monarchy",
+   "church"
+  ],
+  "facts": [
+   "A few raiders scaled a tower one rainy winter night and seized a quarter of the city.",
+   "The king rode through rainstorms and floods to join them.",
+   "Ferdinand III of Castile ended Muslim rule in the old Umayyad capital, whose great mosque became a cathedral."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Córdoba (1236) (revision 1387946030)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_C%C3%B3rdoba_(1236)?oldid=1387946030"
+   },
+   {
+    "title": "National Geographic: Córdoba's mosque-cathedral showcases Spain's Muslim heritage",
+    "url": "https://www.nationalgeographic.com/history/history-magazine/article/cordobas-mosque-cathedral-showcases-spains-muslim-heritage"
+   }
+  ],
+  "names": {
+   "fr": "siège de Cordoue",
+   "de": "Belagerung von Córdoba"
+  },
+  "note": "The first raid came in December 1235 or January 1236; National Geographic dates the king's entry to 30 June 1236.",
+  "check": {
+   "skip": "Wikidata P580 is the surprise raid of December 1235 or January 1236; the siege and surrender were in 1236"
+  }
+ },
+ {
+  "id": "siege-montsegur",
+  "qid": "Q2750233",
+  "cid": "Q2750233-siege",
+  "name": "Siege of Montségur",
+  "year": 1243,
+  "date": "1243-05",
+  "kind": "siege",
+  "region": "Languedoc",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "end": "1244-03-16",
+  "place": {
+   "name": "Château de Montségur",
+   "qid": "Q1013191",
+   "lat": 42.8756,
+   "lon": 1.8325
+  },
+  "people": [
+   "Q346"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "The bishops of Albi and Narbonne joined the royal army.",
+   "The castle surrendered after nine months.",
+   "About two hundred Cathars who would not renounce their faith were burned at the foot of the mountain."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Montségur (revision 1370743654)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Monts%C3%A9gur?oldid=1370743654"
+   },
+   {
+    "title": "Executed Today: 1244 - Two hundred-plus Cathars at Montsegur",
+    "url": "https://www.executedtoday.com/tag/cathars/"
+   }
+  ],
+  "names": {
+   "fr": "siège de Montségur",
+   "de": "Belagerung des Montségur"
+  },
+  "note": "Wikidata dates the start (1243); the burning was on 16 March 1244."
+ },
+ {
+  "id": "battle-meloria",
+  "qid": "Q118951",
+  "cid": "Q118951-battle",
+  "name": "Battle of Meloria",
+  "year": 1284,
+  "date": "1284-08",
+  "kind": "battle",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Pisa",
+  "place": {
+   "name": "Meloria",
+   "qid": "Q955207",
+   "lat": 43.3172,
+   "lon": 9.9756
+  },
+  "people": [
+   "Q706003"
+  ],
+  "themes": [
+   "war",
+   "trade"
+  ],
+  "facts": [
+   "As the archbishop blessed the losers' fleet, the cross fell off his staff.",
+   "One losing commander, Count Ugolino, was later starved to death with his sons and grandsons.",
+   "Genoa destroyed the fleet of Pisa in the Ligurian Sea, and Pisa never recovered as a sea power."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Meloria (1284) (revision 1370449508)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Meloria_(1284)?oldid=1370449508"
+   },
+   {
+    "title": "Britannica: Battle of Meloria",
+    "url": "https://www.britannica.com/event/Battle-of-Meloria"
+   }
+  ],
+  "names": {
+   "fr": "bataille de la Meloria",
+   "de": "Seeschlacht bei Meloria"
+  },
+  "note": "Fought on 5 and 6 August."
+ },
+ {
+  "id": "siege-kenilworth",
+  "qid": "Q3625487",
+  "cid": "Q3625487-siege",
+  "name": "Siege of Kenilworth",
+  "year": 1266,
+  "date": "1266-06",
+  "kind": "siege",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "end": "1266-12",
+  "place": {
+   "name": "Kenilworth Castle",
+   "qid": "Q1738764",
+   "lat": 52.3479,
+   "lon": -1.5925
+  },
+  "people": [
+   "Q57798",
+   "Q160311"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "An artificial lake protected the castle; barges brought from Chester failed to cross it.",
+   "It was the largest siege ever held in England.",
+   "Royal forces besieged a rebel-held castle of Simon de Montfort's war in Warwickshire for six months."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Kenilworth (revision 1370742418)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Kenilworth?oldid=1370742418"
+   },
+   {
+    "title": "English Heritage: The Siege of Kenilworth Castle",
+    "url": "https://www.english-heritage.org.uk/visit/places/kenilworth-castle/history-and-stories/siege-kenilworth-castle/"
+   }
+  ],
+  "names": {
+   "fr": "siège de Kenilworth"
+  },
+  "note": "Wikipedia gives 21 June; English Heritage 25 June to 13 December."
+ },
+ {
+  "id": "battle-campaldino",
+  "qid": "Q2888241",
+  "cid": "Q2888241-battle",
+  "name": "Battle of Campaldino",
+  "year": 1289,
+  "date": "1289-06-11",
+  "kind": "battle",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Campaldino",
+   "qid": "Q72047839",
+   "lat": 43.7376,
+   "lon": 11.7526
+  },
+  "people": [
+   "Q1067"
+  ],
+  "themes": [
+   "war",
+   "art"
+  ],
+  "facts": [
+   "The losing side was led by a fighting bishop, who died in it.",
+   "Florence, known for its fine arms and armour, led the Guelph side.",
+   "The young Dante fought as a cavalryman for Florence against Arezzo."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Campaldino (revision 1370436037)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Campaldino?oldid=1370436037"
+   },
+   {
+    "title": "Medievalists.net: The Battle of Campaldino, 1289",
+    "url": "https://www.medievalists.net/2026/09/the-battle-of-campaldino-1289/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Campaldino"
+  }
+ },
+ {
+  "id": "siege-chateau-gaillard",
+  "qid": "Q7509935",
+  "cid": "Q7509935-siege",
+  "name": "Siege of Château Gaillard",
+  "year": 1203,
+  "date": "1203-08",
+  "kind": "siege",
+  "region": "Normandy",
+  "country": "France",
+  "realm": "Duchy of Normandy",
+  "end": "1204-03-06",
+  "place": {
+   "name": "Château Gaillard",
+   "qid": "Q1090492",
+   "lat": 49.2378,
+   "lon": 1.4033
+  },
+  "people": [
+   "Q34428",
+   "Q129308"
+  ],
+  "themes": [
+   "war",
+   "architecture"
+  ],
+  "facts": [
+   "Attackers got in through a chapel window.",
+   "The castle had walls up to three and a half metres thick and the first stone machicolations in France.",
+   "Philip II took Richard the Lionheart's great castle, and Normandy fell to France."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Château Gaillard (revision 1387702882)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Ch%C3%A2teau_Gaillard?oldid=1387702882"
+   },
+   {
+    "title": "Normandy Tourism: Richard the Lionheart and the Château Gaillard",
+    "url": "https://en.normandie-tourisme.fr/?p=112230"
+   }
+  ],
+  "names": {
+   "fr": "siège de Château-Gaillard",
+   "de": "Belagerung von Château-Gaillard"
+  },
+  "note": "Wikipedia gives the surrender as 6 March 1204; Normandy Tourism gives 8 March."
+ },
+ {
+  "id": "sack-berwick-1296",
+  "qid": "Q5036985",
+  "cid": "Q5036985-siege",
+  "name": "Sack of Berwick",
+  "year": 1296,
+  "date": "1296-03-30",
+  "kind": "siege",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Berwick-upon-Tweed",
+   "qid": "Q504678",
+   "lat": 55.775,
+   "lon": -2.013
+  },
+  "people": [
+   "Q57798"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The town was Scotland's richest trading port, called the \"Alexandria of the North\".",
+   "Chroniclers said mills could be turned by the flow of blood.",
+   "Edward I opened the conquest of Scotland by storming a border port and massacring its people."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sack of Berwick (1296) (revision 1387770144)",
+    "url": "https://en.wikipedia.org/wiki/Sack_of_Berwick_(1296)?oldid=1387770144"
+   },
+   {
+    "title": "History Scotland: King Edward I sacked Berwick-upon-Tweed on this day in history",
+    "url": "https://www.historyscotland.com/history/king-edward-i-sacked-berwick-upon-tweed-on-this-day-in-history"
+   }
+  ],
+  "names": {
+   "fr": "siège de Berwick",
+   "de": "Belagerung von Berwick"
+  }
+ },
+ {
+  "id": "fall-krak-des-chevaliers",
+  "qid": "Q264915",
+  "cid": "Q264915-siege",
+  "name": "Fall of Krak des Chevaliers",
+  "year": 1271,
+  "date": "1271-03",
+  "kind": "siege",
+  "region": "Syria",
+  "country": "Syria",
+  "realm": "County of Tripoli",
+  "end": "1271-04",
+  "place": {
+   "name": "Krak des Chevaliers",
+   "qid": "Q177549",
+   "lat": 34.757,
+   "lon": 36.295
+  },
+  "people": [
+   "Q192960"
+  ],
+  "themes": [
+   "war",
+   "architecture"
+  ],
+  "facts": [
+   "The garrison surrendered on the strength of a forged letter from their Grand Master.",
+   "The sultan turned on it after the death of Louis IX in Tunis.",
+   "Baybars took the great castle of the Knights Hospitaller."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Fall of Krak des Chevaliers (revision 1377041557)",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_Krak_des_Chevaliers?oldid=1377041557"
+   },
+   {
+    "title": "Britannica: Baybars I",
+    "url": "https://www.britannica.com/biography/Baybars-I"
+   }
+  ],
+  "names": {
+   "fr": "Chute du Krak des Chevaliers"
+  }
+ },
+ {
+  "id": "siege-damietta-1218",
+  "qid": "Q742693",
+  "cid": "Q742693-siege",
+  "name": "Siege of Damietta",
+  "year": 1218,
+  "date": "1218",
+  "kind": "siege",
+  "region": "Egypt",
+  "country": "Egypt",
+  "realm": "Ayyubid Sultanate",
+  "end": "1219-11-05",
+  "place": {
+   "name": "Damietta",
+   "qid": "Q189383",
+   "lat": 31.4167,
+   "lon": 31.8167
+  },
+  "people": [
+   "Q703852",
+   "Q293464",
+   "Q676555"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "The attackers first had to take a river tower that anchored a chain across the harbour.",
+   "Francis of Assisi is said to have tried to convert the sultan while it went on.",
+   "Fifth Crusade armies besieged the port at the mouth of the Nile."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Damietta (1218–1219) (revision 1381928214)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Damietta_(1218%E2%80%931219)?oldid=1381928214"
+   },
+   {
+    "title": "World History Encyclopedia: The Siege of Damietta, 1218-19 CE",
+    "url": "https://www.worldhistory.org/image/9184"
+   }
+  ],
+  "names": {
+   "fr": "siège de Damiette",
+   "de": "Belagerung von Damiette"
+  }
+ },
+ {
+  "id": "battle-mansurah-1250",
+  "qid": "Q2528398",
+  "cid": "Q2528398-battle",
+  "name": "Battle of Mansurah",
+  "year": 1250,
+  "date": "1250-02-08",
+  "kind": "battle",
+  "region": "Egypt",
+  "country": "Egypt",
+  "realm": "Ayyubid Sultanate",
+  "end": "1250-02-11",
+  "place": {
+   "name": "Mansoura",
+   "qid": "Q223587",
+   "lat": 31.0456,
+   "lon": 31.3826
+  },
+  "people": [
+   "Q346",
+   "Q192960",
+   "Q375325"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The crusaders were lured into the town, then set upon in its streets.",
+   "The young Baybars, a future sultan, was among the defenders.",
+   "Louis IX's crusaders were beaten in the Nile Delta and fell back towards Damietta."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Mansurah (1250) (revision 1385101119)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Mansurah_(1250)?oldid=1385101119"
+   },
+   {
+    "title": "Hérodote.net: 8 février 1250",
+    "url": "https://www.herodote.net/histoire/evenement.php?jour=12500208"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Mansourah"
+  }
+ },
+ {
+  "id": "siege-acre-1291",
+  "qid": "Q325985",
+  "cid": "Q325985-siege",
+  "name": "Siege of Acre",
+  "year": 1291,
+  "date": "1291-04",
+  "kind": "siege",
+  "region": "Holy Land",
+  "country": "Israel",
+  "realm": "Kingdom of Jerusalem",
+  "end": "1291-05-18",
+  "place": {
+   "name": "Acre",
+   "qid": "Q126084",
+   "lat": 32.9333,
+   "lon": 35.0833
+  },
+  "people": [
+   "Q392815",
+   "Q552712"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "The attackers' final assault went in to drums carried on hundreds of camels.",
+   "The Grand Master of the Templars was mortally wounded defending a gate.",
+   "The Mamluks took the last great crusader stronghold in the Holy Land."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Acre (1291) (revision 1386294640)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Acre_(1291)?oldid=1386294640"
+   },
+   {
+    "title": "World History Encyclopedia: The Siege of Acre, 1291 CE",
+    "url": "https://www.worldhistory.org/article/1267/the-siege-of-acre-1291-ce/"
+   }
+  ],
+  "names": {
+   "fr": "siège de Saint-Jean-d'Acre",
+   "de": "Belagerung von Akkon"
+  }
+ },
+ {
+  "id": "seventh-crusade",
+  "qid": "Q51661",
+  "cid": "Q51661-war",
+  "name": "Seventh Crusade",
+  "year": 1248,
+  "date": "1248",
+  "kind": "war",
+  "region": "Egypt",
+  "country": "Egypt",
+  "realm": "Ayyubid Sultanate",
+  "end": "1254",
+  "place": {
+   "name": "Mansoura",
+   "qid": "Q223587",
+   "lat": 31.05,
+   "lon": 31.3833
+  },
+  "people": [
+   "Q346"
+  ],
+  "themes": [
+   "war",
+   "church",
+   "monarchy"
+  ],
+  "facts": [
+   "The only answer to its leader's calls for help was a disastrous Shepherds' Crusade.",
+   "It was a response to the loss of Jerusalem.",
+   "Louis IX invaded Egypt and was captured with most of his army."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Seventh Crusade (revision 1388328122)",
+    "url": "https://en.wikipedia.org/wiki/Seventh_Crusade?oldid=1388328122"
+   },
+   {
+    "title": "History of War: Seventh Crusade, 1248-1254",
+    "url": "https://www.historyofwar.org/articles/wars_crusade7th.html"
+   }
+  ],
+  "names": {
+   "fr": "septième croisade",
+   "de": "Sechster Kreuzzug"
+  }
+ },
+ {
+  "id": "battle-ain-jalut",
+  "qid": "Q244356",
+  "cid": "Q244356-battle",
+  "name": "Battle of Ain Jalut",
+  "year": 1260,
+  "date": "1260-09-03",
+  "kind": "battle",
+  "region": "Holy Land",
+  "country": "Israel",
+  "realm": "Mamluk Sultanate",
+  "place": {
+   "name": "Well of Harod",
+   "qid": "Q603425",
+   "lat": 32.55,
+   "lon": 35.357
+  },
+  "people": [
+   "Q336471",
+   "Q192960",
+   "Q602993"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The victor had answered a demand to surrender by killing the envoys.",
+   "Most of the invading army had gone home after the death of its emperor.",
+   "The Mamluks of Egypt defeated the Mongols in Galilee and halted their advance."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Ain Jalut (revision 1388326070)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut?oldid=1388326070"
+   },
+   {
+    "title": "Britannica: Battle of ʿAyn Jālūt",
+    "url": "https://www.britannica.com/event/Battle-of-Ayn-Jalut"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Aïn Djalout",
+   "de": "Schlacht bei ʿAin Dschālūt"
+  }
+ },
+ {
+  "id": "siege-baghdad-1258",
+  "qid": "Q369560",
+  "cid": "Q369560-siege",
+  "name": "Siege of Baghdad",
+  "year": 1258,
+  "date": "1258-01-29",
+  "kind": "siege",
+  "region": "Iraq",
+  "country": "Iraq",
+  "realm": "Abbasid Caliphate",
+  "end": "1258-02-10",
+  "place": {
+   "name": "Baghdad",
+   "qid": "Q1530",
+   "lat": 33.3475,
+   "lon": 44.335
+  },
+  "people": [
+   "Q177320",
+   "Q293454"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The attackers routed a sortie by flooding their opponents' camp.",
+   "The caliph surrendered and was put to death.",
+   "Hulagu's Mongols sacked the Abbasid capital, long seen as the end of the Islamic Golden Age."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Baghdad (revision 1384464576)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad?oldid=1384464576"
+   },
+   {
+    "title": "Britannica: Hulegu",
+    "url": "https://www.britannica.com/biography/Hulegu"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Bagdad",
+   "de": "Belagerung von Bagdad"
+  }
+ },
+ {
+  "id": "battle-orewin-bridge",
+  "qid": "Q1488817",
+  "name": "Battle of Orewin Bridge",
+  "year": 1282,
+  "date": "1282-12-11",
+  "kind": "battle",
+  "region": "Wales",
+  "country": "United Kingdom",
+  "realm": "Principality of Wales",
+  "place": {
+   "name": "Cilmeri, near Builth Wells",
+   "qid": "Q3395330",
+   "lat": 52.1506,
+   "lon": -3.4571
+  },
+  "people": [
+   "Q369651",
+   "Q57798"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The details, including where exactly it was fought, are still disputed.",
+   "It is also called the Battle of Irfon Bridge.",
+   "Prince Llywelyn ap Gruffudd was killed, and Edward I soon conquered Wales."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Orewin Bridge (revision 1384320496)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Orewin_Bridge?oldid=1384320496"
+   },
+   {
+    "title": "History of War: Battle of Orewin Bridge, 11 December 1282",
+    "url": "https://www.historyofwar.org/articles/battles_orewinbridge.html"
+   }
+  ]
+ }
+]

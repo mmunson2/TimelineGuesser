@@ -1,0 +1,1246 @@
+[
+  {
+    "id": "birth-muhammad",
+    "qid": "Q9458",
+    "cid": "Q9458-birth",
+    "name": "Birth of Muhammad",
+    "year": 570,
+    "date": "0570",
+    "circa": true,
+    "slack": 2,
+    "kind": "birth",
+    "region": "Arabia",
+    "country": "Saudi Arabia",
+    "realm": "Mecca (Quraysh)",
+    "place": {
+      "name": "Mecca",
+      "qid": "Q5806",
+      "lat": 21.4225,
+      "lon": 39.8261
+    },
+    "people": [
+      "Q9458"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was born into the Banu Hashim clan of the Quraysh, the dominant tribe of western Arabia.",
+      "Islamic tradition ties his birth year to the Year of the Elephant, when the Aksumite viceroy Abraha failed to take his city.",
+      "His father Abdullah died before he was born and his mother Amina when he was six, leaving him to be raised by his grandfather and then his uncle Abu Talib.",
+      "He would later found Islam, after reporting a first revelation from the angel Gabriel in the cave of Hira."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Muhammad (revision 1386456081)",
+        "url": "https://en.wikipedia.org/wiki/Muhammad?oldid=1386456081"
+      },
+      {
+        "title": "Britannica: Muhammad",
+        "url": "https://www.britannica.com/biography/Muhammad"
+      }
+    ],
+    "names": {
+      "fr": "Mahomet",
+      "de": "Mohammed"
+    },
+    "note": "Hand-added. Wikipedia and Britannica give c. 570 (traditional); Wikidata gives 20 April 571. Written as c. 570, slack 2."
+  },
+  {
+    "id": "death-clovis-i",
+    "qid": "Q82339",
+    "cid": "Q82339-death",
+    "name": "Death of Clovis I",
+    "year": 511,
+    "date": "0511-11-27",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Paris",
+      "qid": "Q90",
+      "lat": 48.8567,
+      "lon": 2.3522
+    },
+    "people": [
+      "Q82339"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Shortly before he died he called the bishops of Gaul to a synod at Orléans to bind the Church to the crown.",
+      "He was buried in Paris in the Church of the Holy Apostles, later the Abbey of Saint Genevieve, beside which his wife Clotilde would also lie.",
+      "His kingdom was split among his four sons, starting a habit of partition that dogged the Merovingian dynasty.",
+      "The first king to unite the Franks, he had been baptised a Catholic at Reims at Clotilde's urging."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Clovis I (revision 1388316975)",
+        "url": "https://en.wikipedia.org/wiki/Clovis_I?oldid=1388316975"
+      },
+      {
+        "title": "Britannica: Clovis I",
+        "url": "https://www.britannica.com/biography/Clovis-I"
+      }
+    ],
+    "names": {
+      "fr": "Clovis Ier",
+      "de": "Chlodwig I."
+    }
+  },
+  {
+    "id": "death-boethius",
+    "qid": "Q102851",
+    "cid": "Q102851-death",
+    "name": "Execution of Boethius",
+    "year": 524,
+    "date": "0524",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Pavia",
+      "qid": "Q6259",
+      "lat": 45.1853,
+      "lon": 9.155
+    },
+    "people": [
+      "Q102851"
+    ],
+    "themes": [
+      "learning",
+      "monarchy"
+    ],
+    "facts": [
+      "A Roman senator and consul, he had set out to translate all of Aristotle and Plato from Greek into Latin.",
+      "He fell from power after defending a fellow ex-consul accused of treasonous letters to the emperor in Constantinople.",
+      "Awaiting death in prison he wrote The Consolation of Philosophy, a dialogue with Philosophy personified as a woman.",
+      "Theodoric had him tortured and killed; he was entombed in San Pietro in Ciel d'Oro, the resting place of Augustine."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Boethius (revision 1385557640)",
+        "url": "https://en.wikipedia.org/wiki/Boethius?oldid=1385557640"
+      },
+      {
+        "title": "Britannica: Anicius Manlius Severinus Boethius",
+        "url": "https://www.britannica.com/biography/Anicius-Manlius-Severinus-Boethius"
+      }
+    ],
+    "names": {
+      "fr": "Boèce",
+      "de": "Boethius"
+    },
+    "note": "Britannica: detained probably at Pavia, executed 524."
+  },
+  {
+    "id": "death-brendan-navigator",
+    "qid": "Q208961",
+    "cid": "Q208961-death",
+    "name": "Death of Brendan the Navigator",
+    "year": 577,
+    "date": "0577",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Connacht",
+    "place": {
+      "name": "Annaghdown",
+      "qid": "Q4066569",
+      "lat": 53.39,
+      "lon": -9.073
+    },
+    "people": [
+      "Q208961"
+    ],
+    "themes": [
+      "church",
+      "exploration"
+    ],
+    "facts": [
+      "He spent his last years at a monastery he had founded by Lough Corrib, where he also set up a convent for his sister Briga.",
+      "He founded monasteries at Ardfert and Clonfert, and is said to have studied under Gildas in Wales.",
+      "Later centuries made him patron saint of sailors, travellers and even whales.",
+      "A famous tale tells of his voyage across the ocean in search of the Isle of the Blessed."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Brendan the Navigator (revision 1386534659)",
+        "url": "https://en.wikipedia.org/wiki/Brendan_the_Navigator?oldid=1386534659"
+      },
+      {
+        "title": "Britannica: Saint Brendan",
+        "url": "https://www.britannica.com/print/article/78795"
+      }
+    ],
+    "names": {
+      "fr": "Brendan de Clonfert",
+      "de": "Brendan der Reisende"
+    },
+    "note": "Wikipedia and the Catholic Encyclopedia give c. 577; Britannica gives 578. Written as c. 577, slack 1."
+  },
+  {
+    "id": "death-chlothar-i",
+    "qid": "Q28984",
+    "cid": "Q28984-death",
+    "name": "Death of Chlothar I",
+    "year": 561,
+    "date": "0561",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Compiègne",
+      "qid": "Q180871",
+      "lat": 49.4179,
+      "lon": 2.8261
+    },
+    "people": [
+      "Q28984"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had married his late wife's sister Aregund, and also Radegund, a Thuringian princess later made a saint.",
+      "His rebellious son Chram was captured in Brittany and burned alive with his wife and daughters.",
+      "He tried to tax the churches, and exiled the bishop of Trier who resisted.",
+      "A son of Clovis, he outlived his brothers and reunited all of Francia, only for it to be divided again among his four sons."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Chlothar I (revision 1378884326)",
+        "url": "https://en.wikipedia.org/wiki/Chlothar_I?oldid=1378884326"
+      },
+      {
+        "title": "Britannica: Chlotar I",
+        "url": "https://www.britannica.com/biography/Chlotar-I"
+      }
+    ],
+    "names": {
+      "fr": "Clotaire Ier",
+      "de": "Chlothar I."
+    },
+    "note": "Wikipedia: died c. December 561 of pneumonia, buried at Soissons. Britannica: died late 561 at Compiègne (its facts page also offers c. June). Worklist has 29 November at Soissons; place set to Compiègne, date left at the year."
+  },
+  {
+    "id": "death-dionysius-exiguus",
+    "qid": "Q274091",
+    "cid": "Q274091-death",
+    "name": "Death of Dionysius Exiguus",
+    "year": 544,
+    "date": "0544",
+    "circa": true,
+    "slack": 5,
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q274091"
+    ],
+    "themes": [
+      "church",
+      "learning",
+      "science"
+    ],
+    "facts": [
+      "Born in Scythia Minor, near the Black Sea, he lived in Rome as a monk for over forty years.",
+      "He translated hundreds of church canons from Greek into Latin, a collection that long guided the Western Church.",
+      "At a pope's request he drew up a table of future Easter dates that almost all churches came to adopt.",
+      "He invented the Anno Domini system of numbering years from the birth of Christ."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Dionysius Exiguus (revision 1386534077)",
+        "url": "https://en.wikipedia.org/wiki/Dionysius_Exiguus?oldid=1386534077"
+      },
+      {
+        "title": "OrthodoxWiki: Dionysius Exiguus",
+        "url": "https://orthodoxwiki.org/Dionysius_Exiguus"
+      }
+    ],
+    "names": {
+      "fr": "Denys le Petit",
+      "de": "Dionysius Exiguus"
+    },
+    "note": "Death year uncertain: Wikipedia c. 544, OrthodoxWiki 'about 544'; Encyclopedia.com gives c. 530. Written c. 544 with slack 5. Rome was retaken by the Byzantines in the Gothic War; realm set to the Byzantine Empire. Weak second source."
+  },
+  {
+    "id": "birth-columba",
+    "qid": "Q236326",
+    "cid": "Q236326-birth",
+    "name": "Birth of Saint Columba",
+    "year": 521,
+    "date": "0521",
+    "circa": true,
+    "slack": 2,
+    "kind": "birth",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Tír Chonaill",
+    "place": {
+      "name": "Gartan, County Donegal",
+      "qid": "Q5524318",
+      "lat": 54.92,
+      "lon": -8.0
+    },
+    "people": [
+      "Q236326"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Born to Fedlimid and Eithne of the Cenél Conaill, he was claimed as a descendant of Niall of the Nine Hostages.",
+      "Some Irish sources say his birth name was Crimthann, 'fox'; the name he is known by means 'dove'.",
+      "With twelve companions he would cross to the Hebrides and found an abbey that spread Christianity to the Picts.",
+      "He became the patron saint of Derry and is remembered as the founder of Iona."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Columba (revision 1386533305)",
+        "url": "https://en.wikipedia.org/wiki/Columba?oldid=1386533305"
+      },
+      {
+        "title": "Britannica: Saint Columba",
+        "url": "https://www.britannica.com/print/article/126890"
+      }
+    ],
+    "names": {
+      "fr": "Colomba d'Iona",
+      "de": "Columban von Iona"
+    },
+    "note": "Wikipedia gives 7 December 521 (tradition); Britannica c. 521. History Ireland notes the year is a midpoint estimate (about 518-523) and the Gartan link is first recorded much later. Coordinates are the worklist's County Donegal point."
+  },
+  {
+    "id": "death-gildas",
+    "qid": "Q352995",
+    "cid": "Q352995-death",
+    "name": "Death of Gildas",
+    "year": 570,
+    "date": "0570",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "Brittany",
+    "country": "France",
+    "realm": "Brittany",
+    "place": {
+      "name": "Saint-Gildas-de-Rhuys",
+      "qid": "Q389916",
+      "lat": 47.518,
+      "lon": -2.7816
+    },
+    "people": [
+      "Q352995"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "Tradition makes him a king's son from the Brittonic north, schooled under St Illtud in Glamorgan.",
+      "He claimed to have been born in the year of the Battle of Mount Badon.",
+      "His furious sermon on the sins of British rulers is the only near-contemporary account of the Saxon arrival in Britain.",
+      "He ended his life as a hermit in Brittany, at the monastery he founded on the Rhuys peninsula."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Gildas (revision 1386534020)",
+        "url": "https://en.wikipedia.org/wiki/Gildas?oldid=1386534020"
+      },
+      {
+        "title": "World History Encyclopedia: Gildas",
+        "url": "https://www.worldhistory.org/Gildas/"
+      }
+    ],
+    "names": {
+      "fr": "Gildas le Sage",
+      "de": "Gildas"
+    },
+    "note": "Annales Cambriae give 570, the Annals of Tigernach 569; Wikipedia c. 570. Worklist realm Kingdom of Strathclyde is his birthplace, not where he died."
+  },
+  {
+    "id": "death-chilperic-i",
+    "qid": "Q243118",
+    "cid": "Q243118-death",
+    "name": "Assassination of Chilperic I",
+    "year": 584,
+    "date": "0584-09",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Neustria",
+    "place": {
+      "name": "Chelles",
+      "qid": "Q272916",
+      "lat": 48.8786,
+      "lon": 2.5889
+    },
+    "people": [
+      "Q243118"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He wrote verse, tried to reform the Frankish alphabet and eased Salic law's harshness towards women.",
+      "Gregory of Tours loathed him, calling him the Nero and Herod of his time.",
+      "His second wife Galswintha was found strangled in her bed, and within days he married his mistress Fredegund.",
+      "He was stabbed by an unknown attacker as he returned from hunting at his royal villa near Paris."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Chilperic I (revision 1376368804)",
+        "url": "https://en.wikipedia.org/wiki/Chilperic_I?oldid=1376368804"
+      },
+      {
+        "title": "Britannica: Chilperic I",
+        "url": "https://www.britannica.com/print/article/111525"
+      }
+    ],
+    "names": {
+      "fr": "Chilpéric Ier",
+      "de": "Chilperich I."
+    },
+    "note": "Wikipedia's lead says September 583 but its body says September 584; Britannica gives September or October 584. Written as September 584."
+  },
+  {
+    "id": "death-amalasuntha",
+    "qid": "Q371670",
+    "cid": "Q371670-death",
+    "name": "Murder of Amalasuntha",
+    "year": 535,
+    "date": "0535-04-30",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Martana island, Lake Bolsena",
+      "qid": "Q1674451",
+      "lat": 42.5494,
+      "lon": 11.9524
+    },
+    "people": [
+      "Q371670"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Praised for speaking Greek, Gothic and Latin, she angered Gothic nobles by raising her son in the Roman manner.",
+      "After her son Athalaric died she shared the throne with her cousin Theodahad, hoping to win over her critics.",
+      "Theodahad had her imprisoned on an island in a lake, where she was killed in her bath.",
+      "Emperor Justinian used her death as the pretext to invade Italy and begin the Gothic War."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Amalasuintha (revision 1383734732)",
+        "url": "https://en.wikipedia.org/wiki/Amalasuintha?oldid=1383734732"
+      },
+      {
+        "title": "Britannica: Amalasuntha",
+        "url": "https://www.britannica.com/biography/Amalasuntha"
+      }
+    ],
+    "names": {
+      "fr": "Amalasonte",
+      "de": "Amalasuntha"
+    },
+    "note": "30 April 535 per Agnellus; Vitiello suggests May. Encyclopedia.com allows 534 or 535."
+  },
+  {
+    "id": "death-pope-john-ii",
+    "qid": "Q168736",
+    "cid": "Q168736-death",
+    "name": "Death of Pope John II",
+    "year": 535,
+    "date": "0535-05-08",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q168736"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He had removed the adulterous Bishop Contumeliosus of Riez and had him confined to a monastery.",
+      "He excommunicated the Sleepless Monks of Constantinople at the emperor's request.",
+      "Hundreds of African bishops had asked him whether repentant Arian clergy could keep their rank; he died before replying.",
+      "He was buried in St Peter's Basilica, and his successor Agapetus answered the bishops instead."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope John II (revision 1377319063)",
+        "url": "https://en.wikipedia.org/wiki/Pope_John_II?oldid=1377319063"
+      },
+      {
+        "title": "Britannica: John II (pope)",
+        "url": "https://www.britannica.com/biography/John-II-pope"
+      }
+    ],
+    "names": {
+      "fr": "Jean II",
+      "de": "Johannes II."
+    }
+  },
+  {
+    "id": "accession-pope-john-ii",
+    "qid": "Q168736",
+    "cid": "Q168736-accession-Q19546",
+    "name": "John II becomes Pope",
+    "year": 533,
+    "date": "0533-01-02",
+    "kind": "accession",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q168736"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was born in Rome, the son of Praeiectus, and served as a priest at St Clement's on the Caelian Hill.",
+      "Carved marble screens he gave to St Clement's still bear his monogram.",
+      "Born Mercurius, he took a new name, apparently because his own was that of a pagan god.",
+      "He is usually counted the first pope to adopt a papal name."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope John II (revision 1377319063)",
+        "url": "https://en.wikipedia.org/wiki/Pope_John_II?oldid=1377319063"
+      },
+      {
+        "title": "Britannica: John II (pope)",
+        "url": "https://www.britannica.com/biography/John-II-pope"
+      }
+    ],
+    "names": {
+      "fr": "Jean II",
+      "de": "Johannes II."
+    },
+    "note": "Wikipedia: elected 2 January 533; the worklist has 4 January (likely consecration). Britannica shows only 533-535.",
+    "end": "0535-05-08"
+  },
+  {
+    "id": "death-brigid-kildare",
+    "qid": "Q80979",
+    "cid": "Q80979-death",
+    "name": "Death of Saint Brigid",
+    "year": 525,
+    "date": "0525",
+    "circa": true,
+    "slack": 2,
+    "kind": "death",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Kingdom of Leinster",
+    "place": {
+      "name": "Kildare",
+      "qid": "Q917865",
+      "lat": 53.1569,
+      "lon": -6.909
+    },
+    "people": [
+      "Q80979"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Her lives name her mother as Broicsech, a slave said to have been baptised by Saint Patrick.",
+      "She invited the hermit Conleth to join her, and he became the first bishop of her foundation.",
+      "She shares her name with a Celtic goddess, and some historians see the saint as the goddess Christianised.",
+      "Founder of the abbey of Kildare, she is one of Ireland's three patron saints, with Patrick and Columba."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Brigid of Kildare (revision 1388279593)",
+        "url": "https://en.wikipedia.org/wiki/Brigid_of_Kildare?oldid=1388279593"
+      },
+      {
+        "title": "Britannica: St. Brigid of Ireland",
+        "url": "https://www.britannica.com/biography/Saint-Brigit-of-Ireland"
+      }
+    ],
+    "names": {
+      "fr": "Brigitte d'Irlande",
+      "de": "Brigida von Kildare"
+    },
+    "note": "Wikipedia and Britannica give c. 525; Encyclopedia.com notes early annals put it at 524."
+  },
+  {
+    "id": "death-scholastica",
+    "qid": "Q231300",
+    "cid": "Q231300-death",
+    "name": "Death of Saint Scholastica",
+    "year": 543,
+    "date": "0543-02-10",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "near Monte Cassino",
+      "qid": "Q117602",
+      "lat": 41.5167,
+      "lon": 13.7667
+    },
+    "people": [
+      "Q231300"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "A later tradition made her the twin of her famous brother; Gregory the Great calls her only his sister.",
+      "She lived as a consecrated virgin a few miles from her brother's monastery, and is counted the founder of the Benedictine nuns.",
+      "At their last supper together she prayed up a storm so violent that Benedict could not leave.",
+      "Benedict saw her soul rise to heaven as a white dove, and laid her in the tomb he had made for himself."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Scholastica (revision 1386533936)",
+        "url": "https://en.wikipedia.org/wiki/Scholastica?oldid=1386533936"
+      },
+      {
+        "title": "Vatican News: St. Scholastica, Virgin",
+        "url": "https://www.vaticannews.va/en/saints/02/10/st--scolastica--virgin--sister-di-s--benedetto.print.html"
+      }
+    ],
+    "names": {
+      "fr": "Scolastique",
+      "de": "Scholastika von Nursia"
+    },
+    "check": {
+      "skip": "Wikidata gives 547; Wikipedia, Encyclopedia.com and Vatican News give 543"
+    },
+    "note": "Worklist/Wikidata 10 February 547; Wikipedia (c. 480 - 10 February 543), Encyclopedia.com (c. 480-543) and Vatican News (480-543) agree on 543. Britannica says only that she died shortly before Benedict."
+  },
+  {
+    "id": "death-pope-symmachus",
+    "qid": "Q160935",
+    "cid": "Q160935-death",
+    "name": "Death of Pope Symmachus",
+    "year": 514,
+    "date": "0514-07-19",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Ostrogothic Kingdom",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q160935"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Born a pagan on Sardinia, he was baptised in Rome and rose to archdeacon.",
+      "On the day he was elected, a rival faction elected Laurentius, and the Arian Gothic king Theodoric had to arbitrate.",
+      "Accused of celebrating Easter on the wrong date, among other charges, he fled a royal summons, but a synod refused to judge him.",
+      "He sent money and clothes to Catholic bishops exiled by the Vandals, and was buried in St Peter's."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Symmachus (revision 1379478448)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Symmachus?oldid=1379478448"
+      },
+      {
+        "title": "Britannica: Saint Symmachus",
+        "url": "https://www.britannica.com/biography/Saint-Symmachus"
+      }
+    ],
+    "names": {
+      "fr": "Symmaque",
+      "de": "Symmachus"
+    }
+  },
+  {
+    "id": "death-justin-i",
+    "qid": "Q183445",
+    "cid": "Q183445-death",
+    "name": "Death of Justin I",
+    "year": 527,
+    "date": "0527-08-01",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q183445"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He issued a strict edict against Arianism that alarmed the Arian Gothic king of Italy.",
+      "He changed the law so that repentant actresses could marry senators, clearing the way for his nephew to wed Theodora.",
+      "As his health failed he named his nephew co-emperor only months before he died.",
+      "Unable to write, he was said to sign documents through a wooden stencil; his heir was Justinian."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Justin I (revision 1386781665)",
+        "url": "https://en.wikipedia.org/wiki/Justin_I?oldid=1386781665"
+      },
+      {
+        "title": "Britannica: Justin I",
+        "url": "https://www.britannica.com/biography/Justin-I"
+      }
+    ],
+    "names": {
+      "fr": "Justin Ier",
+      "de": "Justin I."
+    }
+  },
+  {
+    "id": "accession-justin-i",
+    "qid": "Q183445",
+    "cid": "Q183445-accession-Q18577504",
+    "name": "Justin I becomes Byzantine emperor",
+    "year": 518,
+    "date": "0518-07",
+    "end": "0527-08-01",
+    "kind": "accession",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Hippodrome of Constantinople",
+      "qid": "Q387548",
+      "lat": 41.0058,
+      "lon": 28.9753
+    },
+    "people": [
+      "Q183445"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Born a peasant near Naissus, possibly a swineherd, he reached the capital with nothing but ragged clothes and a sack of bread.",
+      "Illiterate on arrival, he joined the palace guard and rose to command the Excubitors.",
+      "The chamberlain Amantius gave him money to win support for another candidate; he spent it on his own.",
+      "Around the age of sixty-eight, he was chosen by the council and proclaimed in the Hippodrome, founding a dynasty that included Justinian."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Justin I (revision 1386781665)",
+        "url": "https://en.wikipedia.org/wiki/Justin_I?oldid=1386781665"
+      },
+      {
+        "title": "Britannica: Justin I",
+        "url": "https://www.britannica.com/biography/Justin-I"
+      }
+    ],
+    "names": {
+      "fr": "Justin Ier",
+      "de": "Justin I."
+    },
+    "note": "Anastasius died in the night of 8-9 July 518 and Justin was proclaimed in the following days; date left at the month."
+  },
+  {
+    "id": "death-anastasius-i",
+    "qid": "Q173470",
+    "cid": "Q173470-death",
+    "name": "Death of Anastasius I",
+    "year": 518,
+    "date": "0518-07-09",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q173470"
+    ],
+    "themes": [
+      "monarchy",
+      "trade"
+    ],
+    "facts": [
+      "His mismatched eyes, one black and one blue, earned him a Greek nickname meaning 'two-pupiled'.",
+      "A palace official in his sixties, he was picked for the throne by the late emperor's widow Ariadne, who then married him.",
+      "His copper coinage reform and abolition of a hated tax on the poor left the treasury hugely in surplus.",
+      "He died childless, aged about eighty-eight, and the guard commander Justin took the throne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Anastasius I Dicorus (revision 1387725385)",
+        "url": "https://en.wikipedia.org/wiki/Anastasius_I_Dicorus?oldid=1387725385"
+      },
+      {
+        "title": "Britannica: Anastasius I",
+        "url": "https://www.britannica.com/biography/Anastasius-I"
+      }
+    ],
+    "names": {
+      "fr": "Anastase Ier",
+      "de": "Anastasios I."
+    }
+  },
+  {
+    "id": "birth-gregory-of-tours",
+    "qid": "Q67841",
+    "cid": "Q67841-birth",
+    "name": "Birth of Gregory of Tours",
+    "year": 538,
+    "date": "0538-11-30",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Auvergne",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Clermont",
+      "qid": "Q42168",
+      "lat": 45.7797,
+      "lon": 3.0869
+    },
+    "people": [
+      "Q67841"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "He was born Georgius Florentius, son of a senator of his city, into a family that held several bishoprics in Gaul.",
+      "After his father died young he was raised by his uncle, the bishop Gallus.",
+      "A pilgrimage to the tomb of St Martin, made during a grave illness, drew him to the city whose bishop he later became.",
+      "His Ten Books of Histories make him the 'father of French history' and the main source for the Merovingian Franks."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Gregory of Tours (revision 1386533851)",
+        "url": "https://en.wikipedia.org/wiki/Gregory_of_Tours?oldid=1386533851"
+      },
+      {
+        "title": "Britannica: Saint Gregory of Tours (summary)",
+        "url": "https://www.britannica.com/summary/Saint-Gregory-of-Tours"
+      }
+    ],
+    "names": {
+      "fr": "Grégoire de Tours",
+      "de": "Gregor von Tours"
+    },
+    "note": "Wikipedia: 30 November c. 538; Britannica: 30 November?, 538/539; EBSCO 539. Written c. 538, slack 1."
+  },
+  {
+    "id": "death-tiberius-ii-constantine",
+    "qid": "Q31491",
+    "cid": "Q31491-death",
+    "name": "Death of Tiberius II Constantine",
+    "year": 582,
+    "date": "0582-08-14",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q31491"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was first made Caesar when Justin II, during a lull in his madness, adopted him as his son.",
+      "He refused to marry Justin's widow Sophia because he already had a wife, Ino.",
+      "He spent freely the treasure his predecessor had hoarded; one later historian called him fiscally irresponsible.",
+      "He fell ill, apparently from badly prepared food, and on his deathbed crowned his general Maurice, who married his daughter."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Tiberius II Constantine (revision 1387354821)",
+        "url": "https://en.wikipedia.org/wiki/Tiberius_II_Constantine?oldid=1387354821"
+      },
+      {
+        "title": "Britannica: Tiberius II Constantinus",
+        "url": "https://www.britannica.com/print/article/594882"
+      }
+    ],
+    "names": {
+      "fr": "Tibère II Constantin",
+      "de": "Tiberios I."
+    }
+  },
+  {
+    "id": "accession-maurice-emperor",
+    "qid": "Q181764",
+    "cid": "Q181764-accession-Q18577504",
+    "name": "Maurice is crowned Byzantine emperor",
+    "year": 582,
+    "date": "0582-08-13",
+    "end": "0602-11-27",
+    "kind": "accession",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q181764",
+      "Q31491"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "Born in Arabissus in Cappadocia, he was the first native Greek speaker on the throne in generations.",
+      "He first came to the capital as a secretary to the commander of the imperial bodyguard.",
+      "Weeks before, he had crushed a Persian army at the Battle of Constantina.",
+      "The dying emperor made him heir, married him to his daughter Constantina and crowned him the day before he died."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Maurice (emperor) (revision 1386533911)",
+        "url": "https://en.wikipedia.org/wiki/Maurice_(emperor)?oldid=1386533911"
+      },
+      {
+        "title": "Britannica: Maurice (Byzantine emperor)",
+        "url": "https://www.britannica.com/biography/Maurice-Byzantine-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Maurice",
+      "de": "Maurikios"
+    },
+    "note": "Crowned Augustus 13 August 582 (Wikipedia, Britannica); sole emperor on Tiberius's death on 14 August (the worklist date)."
+  },
+  {
+    "id": "birth-isidore-of-seville",
+    "qid": "Q166876",
+    "cid": "Q166876-birth",
+    "name": "Birth of Isidore of Seville",
+    "year": 560,
+    "date": "0560",
+    "circa": true,
+    "slack": 3,
+    "kind": "birth",
+    "region": "Spain",
+    "country": "Spain",
+    "realm": "Visigothic Kingdom",
+    "place": {
+      "name": "Cartagena",
+      "qid": "Q162615",
+      "lat": 37.6019,
+      "lon": -0.9842
+    },
+    "people": [
+      "Q166876"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "His parents, Severianus and Theodora, came of a family that helped turn the Arian Visigothic kings Catholic.",
+      "His sister Florentina was a nun said, improbably, to have ruled forty convents.",
+      "He was schooled at the cathedral school of Seville under his elder brother Leander, whom he succeeded as archbishop.",
+      "His encyclopedia, the Etymologiae, preserved extracts of lost classical books and helped standardise the full stop, comma and colon."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Isidore of Seville (revision 1386996061)",
+        "url": "https://en.wikipedia.org/wiki/Isidore_of_Seville?oldid=1386996061"
+      },
+      {
+        "title": "Britannica: St. Isidore of Sevilla",
+        "url": "https://www.britannica.com/biography/Saint-Isidore-of-Sevilla"
+      }
+    ],
+    "names": {
+      "fr": "Isidore de Séville",
+      "de": "Isidor von Sevilla"
+    },
+    "note": "Wikipedia and Britannica give c. 560. Wikipedia says Cartagena; Britannica 'Cartagena or Sevilla', and the Vatican says the family had moved to Seville before his birth. Cartagena was taken into Byzantine Spania in these years; realm kept as the Visigothic Kingdom."
+  },
+  {
+    "id": "death-childebert-i",
+    "qid": "Q212852",
+    "cid": "Q212852-death",
+    "name": "Death of Childebert I",
+    "year": 558,
+    "date": "0558-12-23",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Paris",
+      "qid": "Q90",
+      "lat": 48.8567,
+      "lon": 2.3522
+    },
+    "people": [
+      "Q212852"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "With his brother Chlothar he plotted to keep their dead brother Chlodomer's young sons from inheriting Orléans.",
+      "He marched into Spain to rescue his sister Chrotilda from her Arian husband, the Visigothic king Amalaric.",
+      "From a siege of Zaragoza he brought home the tunic of Saint Vincent.",
+      "He was buried in the abbey he built for the relic outside Paris, later called Saint-Germain-des-Prés."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Childebert I (revision 1376368592)",
+        "url": "https://en.wikipedia.org/wiki/Childebert_I?oldid=1376368592"
+      },
+      {
+        "title": "Britannica: Childebert I",
+        "url": "https://www.britannica.com/biography/Childebert-I"
+      }
+    ],
+    "names": {
+      "fr": "Childebert Ier",
+      "de": "Childebert I."
+    },
+    "note": "Wikipedia's lead says 13 December, its body 23 December; Britannica gives 23 December 558, the 1911 Britannica 13 December. Written as 23 December."
+  },
+  {
+    "id": "death-alboin",
+    "qid": "Q152877",
+    "cid": "Q152877-death",
+    "name": "Assassination of Alboin",
+    "year": 572,
+    "date": "0572-06-28",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Lombard Kingdom",
+    "place": {
+      "name": "Verona",
+      "qid": "Q2028",
+      "lat": 45.4386,
+      "lon": 10.9928
+    },
+    "people": [
+      "Q152877"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Allied with the Avars, he destroyed the Gepids and killed their king Cunimund.",
+      "He took Cunimund's daughter Rosamund as his wife.",
+      "Paul the Deacon tells that at a drunken feast he made Rosamund drink from a cup made of her father's skull.",
+      "His foster brother Helmichis killed him with Rosamund's help, but the Lombards chose Cleph as king and the pair fled to Ravenna."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alboin (revision 1378142884)",
+        "url": "https://en.wikipedia.org/wiki/Alboin?oldid=1378142884"
+      },
+      {
+        "title": "Britannica: Alboin",
+        "url": "https://www.britannica.com/biography/Alboin"
+      }
+    ],
+    "names": {
+      "fr": "Alboïn",
+      "de": "Alboin"
+    },
+    "note": "Britannica allows 572 or 573."
+  },
+  {
+    "id": "accession-khosrow-ii",
+    "qid": "Q212732",
+    "cid": "Q212732-accession-Q28108903",
+    "name": "Khosrow II becomes Shah of Persia",
+    "year": 590,
+    "date": "0590",
+    "end": "0628",
+    "kind": "accession",
+    "region": "Persia",
+    "country": "Iraq",
+    "realm": "Sasanian Empire",
+    "place": {
+      "name": "Ctesiphon",
+      "qid": "Q192541",
+      "lat": 33.0936,
+      "lon": 44.5806
+    },
+    "people": [
+      "Q212732"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His uncles Vistahm and Vinduyih overthrew his father, had him blinded with a red-hot needle and put the young prince on the throne.",
+      "The rebel general Bahram Chobin marched on the capital claiming to avenge the old king, and the new king fled to Roman territory.",
+      "He won back his throne with the help of the emperor Maurice.",
+      "Remembered as 'the Victorious', he is the hero of the romance Khosrow and Shirin."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Khosrow II (revision 1384396488)",
+        "url": "https://en.wikipedia.org/wiki/Khosrow_II?oldid=1384396488"
+      },
+      {
+        "title": "Britannica: Khosrow II",
+        "url": "https://www.britannica.com/biography/Khosrow-II"
+      }
+    ],
+    "names": {
+      "fr": "Khosro II",
+      "de": "Chosrau II."
+    },
+    "note": "Proclaimed in the palace coup of 590 (Britannica: 'proclaimed king in AD 590'); driven out by Bahram Chobin the same summer and restored in 591."
+  },
+  {
+    "id": "death-pope-john-iii",
+    "qid": "Q103260",
+    "cid": "Q103260-death",
+    "name": "Death of Pope John III",
+    "year": 574,
+    "date": "0574-07-13",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q103260"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Born Catelinus to a Roman senatorial family, he took a new name when he became pope.",
+      "His papacy was overshadowed by the Lombard invasion of Italy, during which the Lombards besieged Rome repeatedly.",
+      "He went to Naples to persuade the recalled general Narses to come back and defend Rome.",
+      "The move made him so unpopular that he withdrew to live in the catacombs on the Via Appia outside the city."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope John III (revision 1382997896)",
+        "url": "https://en.wikipedia.org/wiki/Pope_John_III?oldid=1382997896"
+      },
+      {
+        "title": "Britannica: John III (pope)",
+        "url": "https://www.britannica.com/biography/John-III-pope"
+      }
+    ],
+    "names": {
+      "fr": "Jean III",
+      "de": "Johannes III."
+    }
+  },
+  {
+    "id": "death-remigius",
+    "qid": "Q367208",
+    "cid": "Q367208-death",
+    "name": "Death of Saint Remigius",
+    "year": 533,
+    "date": "0533-01-13",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Francia",
+    "place": {
+      "name": "Reims",
+      "qid": "Q41876",
+      "lat": 49.2653,
+      "lon": 4.0286
+    },
+    "people": [
+      "Q367208"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Born into the Gallo-Roman elite near Laon, he was chosen bishop of his city at about twenty-one, while still a layman.",
+      "Sidonius Apollinaris admired his speeches, which are now lost.",
+      "He set up bishoprics at Tournai, Cambrai, Arras and Laon on land granted by the king.",
+      "Called the Apostle of the Franks, he baptised Clovis on Christmas Day along with thousands of his followers."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Saint Remigius (revision 1386538153)",
+        "url": "https://en.wikipedia.org/wiki/Saint_Remigius?oldid=1386538153"
+      },
+      {
+        "title": "Britannica: Saint Remigius of Reims",
+        "url": "https://www.britannica.com/biography/Saint-Remigius-of-Reims"
+      }
+    ],
+    "names": {
+      "fr": "Remi de Reims",
+      "de": "Remigius von Reims"
+    },
+    "note": "Wikipedia and New Advent give 13 January 533; Britannica 13 January, c. 533."
+  }
+]

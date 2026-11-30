@@ -1,0 +1,942 @@
+[
+  {
+    "id": "great-mosque-cordoba-begun",
+    "qid": "Q33200",
+    "cid": "Q33200-building",
+    "name": "Great Mosque of Córdoba begun",
+    "year": 785,
+    "date": "0785",
+    "circa": true,
+    "slack": 1,
+    "kind": "building",
+    "region": "Al-Andalus",
+    "country": "Spain",
+    "realm": "Emirate of Córdoba",
+    "place": {
+      "name": "Córdoba",
+      "qid": "Q5818",
+      "lat": 37.8789,
+      "lon": -4.7793
+    },
+    "people": [
+      "Q29000"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "Its builders reused Roman and Visigothic columns that were too short, so they stacked a second tier of arches on top.",
+      "The site is said to have held a church shared by Christians and Muslims until the emir bought the Christian half and pulled it down.",
+      "It was ordered by Abd al-Rahman I, a Umayyad prince who had escaped the Abbasid revolution and made himself emir in Spain."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Mosque–Cathedral of Córdoba (revision 1387058576)",
+        "url": "https://en.wikipedia.org/wiki/Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba?oldid=1387058576"
+      },
+      {
+        "title": "Smarthistory: The Great Mosque of Córdoba",
+        "url": "https://smarthistory.org/the-great-mosque-of-cordoba"
+      }
+    ],
+    "names": {
+      "fr": "mosquée-cathédrale de Cordoue",
+      "de": "Mezquita-Catedral"
+    },
+    "note": "Wikipedia: built in 785, construction begun 785-786 (169 AH) and finished a year later; Smarthistory gives 786, Cambridge AMES 784."
+  },
+  {
+    "id": "second-council-of-nicaea",
+    "qid": "Q187201",
+    "cid": "Q187201-council",
+    "name": "Second Council of Nicaea",
+    "year": 787,
+    "date": "0787-09-24",
+    "kind": "council",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Hagia Sophia, Nicaea (İznik)",
+      "qid": "Q4430013",
+      "lat": 40.4292,
+      "lon": 29.7202
+    },
+    "people": [
+      "Q206737",
+      "Q1255067",
+      "Q103292"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "A first attempt to meet in Constantinople was broken up by soldiers siding with the iconoclast bishops.",
+      "Pope Adrian I sent two legates, and Patriarch Tarasios presided.",
+      "Called under Empress Irene, it restored the veneration of icons, overturning the iconoclast Council of Hieria."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Second Council of Nicaea (revision 1385639538)",
+        "url": "https://en.wikipedia.org/wiki/Second_Council_of_Nicaea?oldid=1385639538"
+      },
+      {
+        "title": "Britannica: Second Council of Nicaea",
+        "url": "https://www.britannica.com/event/Second-Council-of-Nicaea-787"
+      }
+    ],
+    "names": {
+      "fr": "deuxième concile de Nicée",
+      "de": "Zweites Konzil von Nicäa"
+    },
+    "note": "The council opened on 24 September 787; its last session was held in Constantinople."
+  },
+  {
+    "id": "massacre-of-verden",
+    "qid": "Q820211",
+    "cid": "Q820211-other",
+    "name": "Massacre of Verden",
+    "year": 782,
+    "date": "0782-10",
+    "kind": "other",
+    "region": "Saxony",
+    "country": "Germany",
+    "realm": "Francia",
+    "place": {
+      "name": "Verden",
+      "qid": "Q486551",
+      "lat": 52.9211,
+      "lon": 9.2306
+    },
+    "people": [
+      "Q3044"
+    ],
+    "themes": [
+      "war",
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Some historians think the annalist's figure is exaggerated, and one argues the victims were hanged rather than beheaded.",
+      "It followed a Saxon victory over a Frankish army in the Süntel hills; the rebel leader Widukind escaped to the Danes.",
+      "Charlemagne had thousands of surrendered Saxon rebels put to death where the Aller flows into the Weser."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Massacre of Verden (revision 1360992997)",
+        "url": "https://en.wikipedia.org/wiki/Massacre_of_Verden?oldid=1360992997"
+      },
+      {
+        "title": "Medievalists.net: Charlemagne: Mass Murderer?",
+        "url": "https://www.medievalists.net/2023/07/charlemagne-mass-murderer/"
+      }
+    ],
+    "names": {
+      "fr": "massacre de Verden",
+      "de": "Blutgericht von Verden"
+    }
+  },
+  {
+    "id": "donation-of-pepin",
+    "qid": "Q973573",
+    "cid": "Q973573-treaty",
+    "name": "Donation of Pepin",
+    "year": 756,
+    "date": "0756",
+    "kind": "treaty",
+    "region": "Italy",
+    "country": "Vatican City",
+    "realm": "Papal States",
+    "place": {
+      "name": "Old St. Peter's Basilica, Rome",
+      "qid": "Q810126",
+      "lat": 41.9022,
+      "lon": 12.4533
+    },
+    "people": [
+      "Q81212",
+      "Q211789",
+      "Q312504"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "The keys of the cities were laid on the altar of the apostle's basilica in Rome, with a list of the places given.",
+      "The lands were not really the Frankish king's to give: they had been Byzantine until the Lombards took Ravenna.",
+      "Pepin the Short handed Pope Stephen II the lands he had forced the Lombard king Aistulf to give up, the basis of the Papal States."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Donation of Pepin (revision 1384016993)",
+        "url": "https://en.wikipedia.org/wiki/Donation_of_Pepin?oldid=1384016993"
+      },
+      {
+        "title": "Britannica: Donation of Pippin",
+        "url": "https://www.britannica.com/event/Donation-of-Pippin"
+      }
+    ],
+    "names": {
+      "fr": "donation de Pépin",
+      "de": "Pippinische Schenkung"
+    },
+    "note": "Pepin first promised the lands at Quierzy in 754 (the worklist's place); the written donation was laid in St Peter's in 756, so it is placed there."
+  },
+  {
+    "id": "council-of-frankfurt",
+    "qid": "Q637220",
+    "cid": "Q637220-council",
+    "name": "Council of Frankfurt",
+    "year": 794,
+    "date": "0794-06",
+    "kind": "council",
+    "region": "Francia",
+    "country": "Germany",
+    "realm": "Francia",
+    "place": {
+      "name": "Frankfurt",
+      "qid": "Q1794",
+      "lat": 50.1106,
+      "lon": 8.6822
+    },
+    "people": [
+      "Q3044",
+      "Q458847",
+      "Q1355228",
+      "Q948104"
+    ],
+    "themes": [
+      "church",
+      "law"
+    ],
+    "facts": [
+      "It fixed the prices of grain and bread, and told lords to keep their dependants from famine.",
+      "Duke Tassilo III of Bavaria was brought out of his monastery to give up his duchy for good.",
+      "Called by Charlemagne, it condemned the Adoptionism of Spanish bishops and rejected the Greek council's decrees on icons."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Council of Frankfurt (revision 1365653228)",
+        "url": "https://en.wikipedia.org/wiki/Council_of_Frankfurt?oldid=1365653228"
+      },
+      {
+        "title": "Catholic Encyclopedia: Council of Frankfort",
+        "url": "https://catholic.com/encyclopedia/council-of-frankfort"
+      }
+    ],
+    "names": {
+      "fr": "synode de Francfort",
+      "de": "Synode von Frankfurt 794"
+    },
+    "note": "Wikipedia: held in June 794 (the worklist has 1 June, the opening). Country corrected from Francia to Germany."
+  },
+  {
+    "id": "history-of-the-lombards",
+    "qid": "Q660642",
+    "cid": "Q660642-culture",
+    "name": "Paul the Deacon writes the History of the Lombards",
+    "year": 791,
+    "date": "0791",
+    "circa": true,
+    "slack": 5,
+    "kind": "culture",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Duchy of Benevento",
+    "place": {
+      "name": "Monte Cassino",
+      "qid": "Q154372",
+      "lat": 41.49,
+      "lon": 13.8139
+    },
+    "people": [
+      "Q160424"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "More than a hundred medieval copies of it survive, scattered across western Europe.",
+      "Its author borrowed freely from Bede, Gregory of Tours and Isidore of Seville.",
+      "Left unfinished, it tells a people's story from their mythical origins to the death of King Liutprand, from the viewpoint of a Lombard patriot."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: History of the Lombards (revision 1385984220)",
+        "url": "https://en.wikipedia.org/wiki/History_of_the_Lombards?oldid=1385984220"
+      },
+      {
+        "title": "Austrian Academy of Sciences, Mapping Medieval Peoples: Historia Langobardorum (790-799)",
+        "url": "https://mmp.acdh-dev.oeaw.ac.at/archiv/text/detail/227"
+      }
+    ],
+    "names": {
+      "fr": "Histoire des Lombards",
+      "de": "Historia gentis Langobardorum"
+    },
+    "note": "Wikipedia: written after 787 and no later than 796, maybe at Montecassino; the ÖAW database gives 790-799. Written as c. 791 with slack 5."
+  },
+  {
+    "id": "admonitio-generalis",
+    "qid": "Q359314",
+    "cid": "Q359314-other",
+    "name": "Charlemagne issues the Admonitio generalis",
+    "year": 789,
+    "date": "0789-03-23",
+    "kind": "law",
+    "region": "Francia",
+    "country": "Germany",
+    "realm": "Francia",
+    "place": {
+      "name": "Aachen",
+      "qid": "Q1017",
+      "lat": 50.7756,
+      "lon": 6.0836
+    },
+    "people": [
+      "Q3044"
+    ],
+    "themes": [
+      "law",
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "Copies went out to the king's missi dominici, who enforced it in their own districts.",
+      "In it the king styled himself a new Josiah, answerable for the salvation of his subjects.",
+      "Charlemagne ordered monasteries and cathedrals to set up schools to teach boys to read and write."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Admonitio generalis (revision 1384741966)",
+        "url": "https://en.wikipedia.org/wiki/Admonitio_generalis?oldid=1384741966"
+      },
+      {
+        "title": "HistoryofInformation.com: The Contributions of Charlemagne and Alcuin to the Carolingian Renaissance",
+        "url": "https://historyofinformation.com/detail.php?id=196"
+      }
+    ],
+    "names": {
+      "fr": "Admonitio generalis",
+      "de": "Admonitio generalis"
+    },
+    "note": "Date (23 March 789) from the worklist/Wikidata. The article gives no place; placed at Aachen, the seat of Charlemagne's court."
+  },
+  {
+    "id": "treaty-of-tudmir",
+    "qid": "Q2785411",
+    "cid": "Q2785411-treaty",
+    "name": "Treaty of Tudmir",
+    "year": 713,
+    "date": "0713-04",
+    "kind": "treaty",
+    "region": "Al-Andalus",
+    "country": "Spain",
+    "realm": "Umayyad Caliphate",
+    "place": {
+      "name": "Orihuela",
+      "qid": "Q487786",
+      "lat": 38.0856,
+      "lon": -0.9469
+    },
+    "people": [
+      "Q1236376",
+      "Q307133"
+    ],
+    "themes": [
+      "law",
+      "war"
+    ],
+    "facts": [
+      "It is the only surrender pact from the Muslim conquest of Iberia known to survive.",
+      "The lord's region took his name and was long known as Tudmir.",
+      "The Christians of seven towns could keep their faith if they paid tribute and gave no help to the conquerors' enemies.",
+      "The Visigothic lord Theodemir made terms with Abd al-Aziz, son of the conqueror Musa ibn Nusayr."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Orihuela (revision 1373689456)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Orihuela?oldid=1373689456"
+      },
+      {
+        "title": "Transmediterranean History (Konstanz): D. G. König, The Treaty of Tudmir",
+        "url": "https://ojs.ub.uni-konstanz.de/transmed/index.php/tmh/article/download/24/73"
+      }
+    ],
+    "names": {
+      "fr": "Pacte de Tudmir"
+    },
+    "note": "König: dated Rajab 94 AH (April 713); the worklist has 5 April. The 'only surviving pact' fact is König's."
+  },
+  {
+    "id": "byzantine-bulgarian-treaty-716",
+    "qid": "Q1492048",
+    "cid": "Q1492048-treaty",
+    "name": "Byzantine–Bulgarian treaty",
+    "year": 716,
+    "date": "0716",
+    "kind": "treaty",
+    "region": "Thrace",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0125,
+      "lon": 28.98
+    },
+    "people": [
+      "Q41836",
+      "Q311506"
+    ],
+    "themes": [
+      "trade",
+      "war"
+    ],
+    "facts": [
+      "Each side agreed to hand back refugees accused of plotting against their ruler.",
+      "Bulgarian merchants won access to the great market of Constantinople, as long as their goods bore a state seal.",
+      "Emperor Theodosius III accepted Bulgaria's border in Thrace and kept paying tribute to Khan Tervel, who soon sent help against an Arab siege."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Byzantine–Bulgarian treaty of 716 (revision 1355728849)",
+        "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Bulgarian_treaty_of_716?oldid=1355728849"
+      },
+      {
+        "title": "Prosopography of the Byzantine Empire (King's College London): Tervel 1",
+        "url": "https://pbe.kcl.ac.uk/data/D73/F26.htm"
+      }
+    ],
+    "names": {
+      "fr": "Traité byzantino-bulgare",
+      "de": "Byzantinisch-bulgarischer Vertrag (716)"
+    },
+    "note": "Theophanes names the Bulgar signatory Kormesios; the PBE dates it 715/716. No place recorded; placed at the Byzantine capital."
+  },
+  {
+    "id": "charlemagne-destroys-irminsul",
+    "qid": "Q76386",
+    "name": "Charlemagne destroys the Irminsul",
+    "year": 772,
+    "date": "0772",
+    "kind": "religion",
+    "region": "Saxony",
+    "country": "Germany",
+    "realm": "Francia",
+    "place": {
+      "name": "Eresburg (Obermarsberg)",
+      "qid": "Q1350036",
+      "lat": 51.4503,
+      "lon": 8.8528
+    },
+    "people": [
+      "Q3044"
+    ],
+    "themes": [
+      "church",
+      "war"
+    ],
+    "facts": [
+      "A stone column later dug up nearby was taken to Hildesheim cathedral and used there as a candlestick.",
+      "A later monk described it as a great wooden pillar worshipped under the open sky, its name meaning the universal pillar.",
+      "On his first Saxon campaign the Frankish king took the fortress of Eresburg and destroyed the Saxons' chief sacred pillar."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Irminsul (revision 1386311888)",
+        "url": "https://en.wikipedia.org/wiki/Irminsul?oldid=1386311888"
+      },
+      {
+        "title": "TheCollector: Charlemagne's Brutal Holy War to Convert the Pagan Saxons",
+        "url": "https://www.thecollector.com/charlemagne-30-year-war-pagan-saxons/"
+      }
+    ],
+    "names": {
+      "fr": "Irminsul",
+      "de": "Irminsul"
+    },
+    "check": {
+      "skip": "Wikidata gives only 770 for the pillar's end"
+    },
+    "note": "Royal Frankish Annals, 772. Its site is uncertain: at or near the Eresburg (Obermarsberg); placed at the Eresburg."
+  },
+  {
+    "id": "libri-carolini",
+    "qid": "Q1417553",
+    "name": "Theodulf writes the Libri Carolini",
+    "year": 793,
+    "date": "0793",
+    "circa": true,
+    "slack": 2,
+    "kind": "culture",
+    "region": "Francia",
+    "country": "Germany",
+    "realm": "Francia",
+    "place": {
+      "name": "Saint Emmeram's Abbey, Regensburg",
+      "qid": "Q260633",
+      "lat": 49.0153,
+      "lon": 12.0928
+    },
+    "people": [
+      "Q534814",
+      "Q3044"
+    ],
+    "themes": [
+      "church",
+      "art"
+    ],
+    "facts": [
+      "It stayed unknown until a printed edition appeared at the Reformation, when John Calvin quoted it against images.",
+      "It allowed images as church ornaments and teaching aids, but called it foolish to burn incense or lights before them.",
+      "Written in Charlemagne's name, probably by Theodulf of Orléans, it attacked the Greek council that had restored icons, and was never sent to Rome."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Libri Carolini (revision 1384742115)",
+        "url": "https://en.wikipedia.org/wiki/Libri_Carolini?oldid=1384742115"
+      },
+      {
+        "title": "White Rose eTheses (York/Leeds/Sheffield): thesis on the Opus Caroli regis contra synodum (c. 790-4)",
+        "url": "https://etheses.whiterose.ac.uk/30869/1/Examined%20Thesis.pdf"
+      }
+    ],
+    "names": {
+      "fr": "Libri Carolini",
+      "de": "Libri Carolini"
+    },
+    "check": {
+      "skip": "Wikidata gives only 790"
+    },
+    "note": "Wikipedia (Libri Carolini): mid 790s; Wikipedia (Second Council of Nicaea): most likely summer 793, by Theodulf at St Emmeram's, Regensburg. Written as c. 793 with slack 2."
+  },
+  {
+    "id": "boniface-fells-donars-oak",
+    "qid": "Q256610",
+    "name": "Boniface fells Donar's Oak",
+    "year": 723,
+    "date": "0723",
+    "circa": true,
+    "slack": 1,
+    "kind": "religion",
+    "region": "Hesse",
+    "country": "Germany",
+    "realm": "Francia",
+    "place": {
+      "name": "Geismar, near Fritzlar",
+      "qid": "Q492503",
+      "lat": 51.1333,
+      "lon": 9.2833
+    },
+    "people": [
+      "Q160445"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "The only account is a Life of the saint by Willibald, which gives no date.",
+      "Wood from the fallen tree was reportedly used to build a church dedicated to Saint Peter.",
+      "An Anglo-Saxon missionary cut down a tree sacred to the Germanic thunder god in Hesse."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Donar's Oak (revision 1383656173)",
+        "url": "https://en.wikipedia.org/wiki/Donar%27s_Oak?oldid=1383656173"
+      },
+      {
+        "title": "World History Encyclopedia: Saint Boniface",
+        "url": "https://www.worldhistory.org/Saint_Boniface/"
+      }
+    ],
+    "names": {
+      "fr": "Chêne de Thor",
+      "de": "Donareiche"
+    },
+    "check": {
+      "skip": "Wikidata has no date for the tree"
+    },
+    "note": "Wikipedia: no date given, around 723 or 724. Most scholars place it at Geismar near Fritzlar."
+  },
+  {
+    "id": "reichenau-abbey-founded",
+    "qid": "Q679114",
+    "name": "Pirmin founds Reichenau Abbey",
+    "year": 724,
+    "date": "0724",
+    "kind": "founding",
+    "region": "Alemannia",
+    "country": "Germany",
+    "realm": "Francia",
+    "place": {
+      "name": "Reichenau Abbey",
+      "qid": "Q679114",
+      "lat": 47.6989,
+      "lon": 9.0624
+    },
+    "people": [
+      "Q701046"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "Much of its famous library, scattered when the monks were disbanded, survives in Karlsruhe.",
+      "Its founder left after only a few years, following a quarrel with the local Alemannian duke.",
+      "The wandering monk Pirmin, said to have fled Spain ahead of the Moors, founded it on an island in Lake Constance with Charles Martel's backing."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Reichenau Abbey (revision 1365739460)",
+        "url": "https://en.wikipedia.org/wiki/Reichenau_Abbey?oldid=1365739460"
+      },
+      {
+        "title": "UNESCO World Heritage Centre: Monastic Island of Reichenau",
+        "url": "https://whc.unesco.org/en/list/974"
+      }
+    ],
+    "names": {
+      "fr": "abbaye de Reichenau",
+      "de": "Kloster Reichenau"
+    },
+    "note": "The UNESCO nomination dates the foundation deed to 25 April 724, a monastic tradition attested from the ninth century."
+  },
+  {
+    "id": "fulda-abbey-founded",
+    "qid": "Q661240",
+    "name": "Founding of Fulda Abbey",
+    "year": 744,
+    "date": "0744-03-12",
+    "kind": "founding",
+    "region": "Hesse",
+    "country": "Germany",
+    "realm": "Francia",
+    "place": {
+      "name": "Fulda",
+      "qid": "Q3963",
+      "lat": 50.5508,
+      "lon": 9.6753
+    },
+    "people": [
+      "Q1207662",
+      "Q160445"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "Its library kept Tacitus's Annals, and probably the last surviving copy of Lucretius was found there.",
+      "Its first abbot toured Italian monasteries such as Monte Cassino for ideas.",
+      "Sturm, a disciple of Boniface, chose an empty site by a river; Boniface was later buried there."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Princely Abbey of Fulda (revision 1377121539)",
+        "url": "https://en.wikipedia.org/wiki/Princely_Abbey_of_Fulda?oldid=1377121539"
+      },
+      {
+        "title": "Encyclopedia.com (New Catholic Encyclopedia): Fulda, Abbey of",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/fulda-abbey"
+      }
+    ],
+    "names": {
+      "fr": "abbaye de Fulda",
+      "de": "Benediktinerkloster St. Salvator, Fulda"
+    }
+  },
+  {
+    "id": "concilium-germanicum",
+    "qid": "Q1124015",
+    "name": "Concilium Germanicum",
+    "year": 742,
+    "date": "0742-04-21",
+    "circa": true,
+    "slack": 1,
+    "kind": "council",
+    "region": "Austrasia",
+    "country": "Germany",
+    "realm": "Francia",
+    "place": {
+      "name": "Metz (actual place unknown)",
+      "qid": "Q22690",
+      "lat": 49.1197,
+      "lon": 6.1764
+    },
+    "people": [
+      "Q310440",
+      "Q160445"
+    ],
+    "themes": [
+      "church",
+      "law"
+    ],
+    "facts": [
+      "Clergy were forbidden to carry weapons or to go hunting.",
+      "Boniface had complained to the new pope that the Frankish church had held no synod for generations.",
+      "Carloman, son of Charles Martel, called it and Boniface presided, but the bid to win back church lands from the nobles failed."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Concilium Germanicum (revision 1057654718)",
+        "url": "https://en.wikipedia.org/wiki/Concilium_Germanicum?oldid=1057654718"
+      },
+      {
+        "title": "Deutsche Biographie (NDB): Karlmann",
+        "url": "https://www.deutsche-biographie.de/pnd118560220.html"
+      }
+    ],
+    "names": {
+      "de": "Concilium Germanicum"
+    },
+    "check": {
+      "skip": "Wikidata gives only 740"
+    },
+    "note": "Wikipedia: 21 April 742/743 at an unknown place; the NDB gives 21 April 743. Written as 742 with slack 1. Placed at Metz, the Austrasian capital, for want of a known site."
+  },
+  {
+    "id": "council-clofesho-747",
+    "qid": "Q655645",
+    "name": "Council of Clofesho reforms the English church",
+    "year": 747,
+    "date": "0747",
+    "kind": "council",
+    "region": "Mercia",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Mercia",
+    "place": {
+      "name": "Clofesho (perhaps Brixworth)",
+      "qid": "Q921472",
+      "lat": 52.329,
+      "lon": -0.904
+    },
+    "people": [
+      "Q177896",
+      "Q272148"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Those who knew no Latin were to be taught to pray for the living and the dead in English.",
+      "Two letters from Pope Zachary were read out and translated into the people's own language.",
+      "Archbishop Cuthbert and King Æthelbald of Mercia presided as its canons bound English worship to the usage of Rome."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Councils of Clovesho (revision 1226948009)",
+        "url": "https://en.wikipedia.org/wiki/Councils_of_Clovesho?oldid=1226948009"
+      },
+      {
+        "title": "Catholic Encyclopedia (New Advent): Councils of Clovesho",
+        "url": "https://www.newadvent.org/cathen/04068a.htm"
+      }
+    ],
+    "names": {
+      "fr": "Conciles de Clofesho",
+      "de": "Konzil von Clovesho"
+    },
+    "check": {
+      "skip": "qid covers all the Councils of Clovesho"
+    },
+    "note": "The site of Clofesho is lost; Brixworth is the current favourite. The Catholic Encyclopedia says early September 747."
+  },
+  {
+    "id": "ceolfrith-codex-amiatinus",
+    "qid": "Q2567818",
+    "name": "Ceolfrith sets out for Rome with the Codex Amiatinus",
+    "year": 716,
+    "date": "0716",
+    "kind": "culture",
+    "region": "Northumbria",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Northumbria",
+    "place": {
+      "name": "Jarrow",
+      "qid": "Q782155",
+      "lat": 54.9814,
+      "lon": -1.49
+    },
+    "people": [
+      "Q1054504",
+      "Q103321"
+    ],
+    "themes": [
+      "church",
+      "art"
+    ],
+    "facts": [
+      "It later turned up in a Tuscan abbey whose monks believed it had been written by a pope's own hand.",
+      "It is the earliest complete one-volume Latin Bible to survive, one of three giant Bibles made at the same monastery.",
+      "The old abbot died at Langres in Burgundy on the way, and his companions went on without him.",
+      "Abbot Ceolfrith left Wearmouth–Jarrow to carry a huge Bible as a gift to Pope Gregory II."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Codex Amiatinus (revision 1387369852)",
+        "url": "https://en.wikipedia.org/wiki/Codex_Amiatinus?oldid=1387369852"
+      },
+      {
+        "title": "History Matters (University of Sheffield): From Jarrow to Rome",
+        "url": "https://historymatters.sites.sheffield.ac.uk/blog-archive/2016/from-jarrow-to-rome-celebrating-1300-years-of-an-anglo-saxon-masterpiece"
+      }
+    ],
+    "names": {
+      "fr": "Codex Amiatinus",
+      "de": "Codex Amiatinus"
+    },
+    "check": {
+      "skip": "the item dates the making of the codex (c. 700/710), not the journey"
+    },
+    "note": "Ceolfrith died at Langres on 29 September 716; the British Library has him setting out in June."
+  },
+  {
+    "id": "synod-of-chelsea-lichfield",
+    "qid": "Q7662526",
+    "name": "Synod of Chelsea raises Lichfield to an archbishopric",
+    "year": 787,
+    "date": "0787",
+    "kind": "council",
+    "region": "Mercia",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Mercia",
+    "place": {
+      "name": "Chelsea",
+      "qid": "Q743535",
+      "lat": 51.4875,
+      "lon": -0.1684
+    },
+    "people": [
+      "Q233573",
+      "Q741828",
+      "Q727889",
+      "Q3045779"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "The Anglo-Saxon Chronicle files it under the wrong year and calls it a contentious synod.",
+      "The king vowed a yearly gift of gold coins to the papacy, often seen as the start of Peter's Pence.",
+      "Archbishop Jænberht of Canterbury gave up part of his province, and Offa's son Ecgfrith was consecrated king."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Synod of Chelsea (revision 1294408340)",
+        "url": "https://en.wikipedia.org/wiki/Synod_of_Chelsea?oldid=1294408340"
+      },
+      {
+        "title": "Aspects of History: Lichfield, England's Third Archbishop",
+        "url": "https://aspectsofhistory.com/?p=31307"
+      }
+    ],
+    "names": {
+      "fr": "Conciles de Chelsea"
+    },
+    "check": {
+      "skip": "Wikidata has no date for the synods item"
+    },
+    "note": "The Chronicle puts it under 785; Wikipedia: the events took place in 787. Hygeberht still signed as a bishop."
+  },
+  {
+    "id": "alcuin-joins-charlemagne",
+    "qid": "Q154332",
+    "name": "Alcuin joins Charlemagne's court",
+    "year": 782,
+    "date": "0782",
+    "kind": "other",
+    "group": "Q154332",
+    "region": "Francia",
+    "country": "Germany",
+    "realm": "Francia",
+    "place": {
+      "name": "Aachen",
+      "qid": "Q1017",
+      "lat": 50.7756,
+      "lon": 6.0836
+    },
+    "people": [
+      "Q154332",
+      "Q3044"
+    ],
+    "themes": [
+      "learning"
+    ],
+    "facts": [
+      "At court he was nicknamed Albinus or Flaccus, while the king was called David.",
+      "He brought his assistants with him from York.",
+      "Returning from a mission to Rome for the archbishop of York, the scholar met Charlemagne at Parma and was invited to teach at his court."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alcuin (revision 1386533209)",
+        "url": "https://en.wikipedia.org/wiki/Alcuin?oldid=1386533209"
+      },
+      {
+        "title": "MacTutor (St Andrews): Alcuin, by D. A. Bullough (Oxford DNB)",
+        "url": "https://mathshistory.st-andrews.ac.uk/DNB/Alcuin.html"
+      }
+    ],
+    "names": {
+      "fr": "Alcuin",
+      "de": "Alkuin"
+    },
+    "check": {
+      "skip": "qid is Alcuin; no item for his move to the court"
+    },
+    "note": "Met Charlemagne at Parma in 781; Wikipedia: master of the Palace School from 782. Bullough doubts he headed a palace school. Shares Alcuin's group so it is never dealt with his birth or death."
+  },
+  {
+    "id": "godescalc-evangelistary",
+    "qid": "Q571603",
+    "name": "Godescalc Evangelistary completed",
+    "year": 783,
+    "date": "0783-04-30",
+    "kind": "culture",
+    "region": "Francia",
+    "country": "Germany",
+    "realm": "Francia",
+    "place": {
+      "name": "Aachen",
+      "qid": "Q1017",
+      "lat": 50.7756,
+      "lon": 6.0836
+    },
+    "people": [
+      "Q3044",
+      "Q234410"
+    ],
+    "themes": [
+      "art",
+      "church"
+    ],
+    "facts": [
+      "It is written in gold and silver ink on purple vellum, with its dedication in the new Caroline minuscule.",
+      "It was meant to mark the king's march to Italy, his meeting with Pope Adrian I and the baptism of his son Pepin.",
+      "Charlemagne and Queen Hildegard commissioned it from the scribe Godescalc, the first known book of the court school."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Godescalc Evangelistary (revision 1373102612)",
+        "url": "https://en.wikipedia.org/wiki/Godescalc_Evangelistary?oldid=1373102612"
+      },
+      {
+        "title": "HistoryofInformation.com: The Godescalc Evangelistary",
+        "url": "https://historyofinformation.com/detail.php?entryid=3451"
+      }
+    ],
+    "names": {
+      "fr": "Évangéliaire de Godescalc",
+      "de": "Godescalc-Evangelistar"
+    },
+    "check": {
+      "skip": "Wikidata gives only 780"
+    },
+    "note": "Commissioned 7 October 781, completed 30 April 783. Made at the court school, placed at Aachen."
+  }
+]

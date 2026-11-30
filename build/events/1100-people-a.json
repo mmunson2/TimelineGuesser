@@ -1,0 +1,2473 @@
+[
+  {
+    "id": "death-richard-i",
+    "qid": "Q42305",
+    "cid": "Q42305-death",
+    "name": "Death of Richard the Lionheart",
+    "year": 1199,
+    "date": "1199-04-06",
+    "kind": "death",
+    "region": "Aquitaine",
+    "country": "France",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Châlus",
+      "qid": "Q622720",
+      "lat": 45.655,
+      "lon": 0.9806
+    },
+    "people": [
+      "Q42305"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He was besieging a small, almost unarmed castle in the Limousin during Lent, putting down a viscount's revolt.",
+      "Some chroniclers said a peasant had found a hoard of Roman gold there.",
+      "A crossbow bolt in the shoulder turned gangrenous; he is said to have forgiven the boy who shot it.",
+      "His heart went to Rouen, his entrails stayed where he died, and his body was laid at his father's feet at Fontevraud."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Richard I of England (revision 1387563966)",
+        "url": "https://en.wikipedia.org/wiki/Richard_I_of_England?oldid=1387563966"
+      },
+      {
+        "title": "History Hit: How Did Richard the Lionheart Die?",
+        "url": "https://www.historyhit.com/how-did-richard-the-lionheart-die/"
+      }
+    ],
+    "names": {
+      "fr": "Richard Cœur de Lion",
+      "de": "Richard Löwenherz"
+    }
+  },
+  {
+    "id": "death-hildegard",
+    "qid": "Q70991",
+    "cid": "Q70991-death",
+    "name": "Death of Hildegard of Bingen",
+    "year": 1179,
+    "date": "1179-09-17",
+    "kind": "death",
+    "region": "Rhineland",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Rupertsberg Abbey, Bingen",
+      "qid": "Q557972",
+      "lat": 49.9658,
+      "lon": 7.8892
+    },
+    "people": [
+      "Q70991"
+    ],
+    "themes": [
+      "church",
+      "art",
+      "science"
+    ],
+    "facts": [
+      "In her last months she defied the clergy of Mainz, refusing to dig up an excommunicated man buried in her convent's ground.",
+      "She wrote on plants and medicine, and even invented a language of her own.",
+      "More of her chants survive than those of any other composer of the Middle Ages.",
+      "The abbess and visionary of the Rhine had founded the convent where she died."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Hildegard of Bingen (revision 1388224435)",
+        "url": "https://en.wikipedia.org/wiki/Hildegard_of_Bingen?oldid=1388224435"
+      },
+      {
+        "title": "Britannica: St. Hildegard",
+        "url": "https://www.britannica.com/biography/Saint-Hildegard"
+      }
+    ],
+    "names": {
+      "fr": "Hildegarde de Bingen",
+      "de": "Hildegard von Bingen"
+    }
+  },
+  {
+    "id": "death-william-rufus",
+    "qid": "Q102005",
+    "cid": "Q102005-death",
+    "name": "Death of William Rufus",
+    "year": 1100,
+    "date": "1100-08-02",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "New Forest, Hampshire",
+      "qid": "Q14524921",
+      "lat": 50.8667,
+      "lon": -1.5667
+    },
+    "people": [
+      "Q102005"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "The Anglo-Saxon Chronicle says only that he was shot by one of his own men.",
+      "Later chroniclers named the archer as the nobleman Walter Tirel.",
+      "His younger brother at once seized the treasury and had himself crowned, fuelling suspicion of murder.",
+      "The unmarried king died from an arrow while hunting in the forest his father had made."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: William II of England (revision 1385631238)",
+        "url": "https://en.wikipedia.org/wiki/William_II_of_England?oldid=1385631238"
+      },
+      {
+        "title": "Britannica: William II, king of England",
+        "url": "https://www.britannica.com/biography/William-II-king-of-England"
+      }
+    ],
+    "names": {
+      "fr": "Guillaume le Roux",
+      "de": "Wilhelm II."
+    }
+  },
+  {
+    "id": "death-stephen",
+    "qid": "Q60849",
+    "cid": "Q60849-death",
+    "name": "Death of King Stephen",
+    "year": 1154,
+    "date": "1154-10-25",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Dover",
+      "qid": "Q179224",
+      "lat": 51.1275,
+      "lon": 1.3122
+    },
+    "people": [
+      "Q60849"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was buried beside his wife and son in the Cluniac abbey he had built at Faversham as a family resting place.",
+      "His elder son Eustace, whom he had hoped to have crowned, died the year before him.",
+      "By treaty he had already accepted his rival's son as his heir.",
+      "His reign is remembered as the Anarchy, a long civil war with his cousin the Empress Matilda."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Stephen, King of England (revision 1375940733)",
+        "url": "https://en.wikipedia.org/wiki/Stephen%2C_King_of_England?oldid=1375940733"
+      },
+      {
+        "title": "Westminster Abbey: Stephen",
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/stephen"
+      }
+    ],
+    "names": {
+      "fr": "Étienne d'Angleterre",
+      "de": "Stephan"
+    }
+  },
+  {
+    "id": "death-empress-matilda",
+    "qid": "Q150872",
+    "cid": "Q150872-death",
+    "name": "Death of Empress Matilda",
+    "year": 1167,
+    "date": "1167-09-10",
+    "kind": "death",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Notre-Dame-des-Prés, near Rouen",
+      "qid": "Q30974",
+      "lat": 49.4431,
+      "lon": 1.0993
+    },
+    "people": [
+      "Q150872"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "In her last years she advised her son and tried to mediate in his quarrel with Thomas Becket.",
+      "She founded Cistercian monasteries and was known for her piety.",
+      "She was buried under the high altar of Bec Abbey; her tomb was later moved to Rouen Cathedral.",
+      "She had once been empress to a German emperor, then fought her cousin Stephen for the English crown."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Empress Matilda (revision 1381200325)",
+        "url": "https://en.wikipedia.org/wiki/Empress_Matilda?oldid=1381200325"
+      },
+      {
+        "title": "Encyclopedia.com: Matilda, Empress (1102–1167)",
+        "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/matilda-empress-1102-1167"
+      }
+    ],
+    "names": {
+      "fr": "Mathilde l'Emperesse",
+      "de": "Matilda"
+    },
+    "note": "Worklist place Q2820784 (Notre-Dame des Prés) has coordinates near Douai; she died at the priory of Notre-Dame-des-Prés by Rouen, so the place is Rouen."
+  },
+  {
+    "id": "death-louis-vii",
+    "qid": "Q134259",
+    "cid": "Q134259-death",
+    "name": "Death of Louis VII of France",
+    "year": 1180,
+    "date": "1180-09-18",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Paris",
+      "qid": "Q90",
+      "lat": 48.8567,
+      "lon": 2.3522
+    },
+    "people": [
+      "Q134259"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Already paralysed, he could not attend his own son's coronation.",
+      "He was buried the next day at Barbeau Abbey, which he had founded.",
+      "His first wife, Eleanor of Aquitaine, left him and married the future Henry II of England.",
+      "Only his third marriage gave him the son he wanted: Philip Augustus."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis VII of France (revision 1386732144)",
+        "url": "https://en.wikipedia.org/wiki/Louis_VII_of_France?oldid=1386732144"
+      },
+      {
+        "title": "Britannica: Louis VII",
+        "url": "https://www.britannica.com/biography/Louis-VII"
+      }
+    ],
+    "names": {
+      "fr": "Louis VII",
+      "de": "Ludwig VII."
+    }
+  },
+  {
+    "id": "death-henry-iv-emperor",
+    "qid": "Q60094",
+    "cid": "Q60094-death",
+    "name": "Death of Emperor Henry IV",
+    "year": 1106,
+    "date": "1106-08-07",
+    "kind": "death",
+    "region": "Holy Roman Empire",
+    "country": "Belgium",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Liège",
+      "qid": "Q3992",
+      "lat": 50.6397,
+      "lon": 5.5706
+    },
+    "people": [
+      "Q60094"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He had been forced to abdicate by his own younger son, and fell ill while trying to win back his throne.",
+      "Being excommunicate, he was first buried in Liège Cathedral, then moved to unconsecrated ground.",
+      "Only years later did a pope allow his burial beside his father in Speyer Cathedral.",
+      "Long before, he had stood as a penitent before Pope Gregory VII at Canossa."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry IV, Holy Roman Emperor (revision 1380676146)",
+        "url": "https://en.wikipedia.org/wiki/Henry_IV%2C_Holy_Roman_Emperor?oldid=1380676146"
+      },
+      {
+        "title": "Britannica: Henry IV, Holy Roman emperor",
+        "url": "https://www.britannica.com/biography/Henry-IV-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Henri IV du Saint-Empire",
+      "de": "Heinrich IV."
+    }
+  },
+  {
+    "id": "death-louis-vi",
+    "qid": "Q165883",
+    "cid": "Q165883-death",
+    "name": "Death of Louis VI of France",
+    "year": 1137,
+    "date": "1137-08-01",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Béthisy-Saint-Pierre, near Senlis",
+      "qid": "Q48622322",
+      "lat": 49.302,
+      "lon": 2.8072
+    },
+    "people": [
+      "Q165883"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "By his forties he had grown so heavy he could hardly lead his armies; he was called 'the Fat'.",
+      "He spent much of his reign fighting the robber barons of the Île-de-France and Henry I of England.",
+      "He died of dysentery only a week after marrying his heir to Eleanor of Aquitaine at Bordeaux.",
+      "His son, newly wed, came home to be king of France."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis VI of France (revision 1377728175)",
+        "url": "https://en.wikipedia.org/wiki/Louis_VI_of_France?oldid=1377728175"
+      },
+      {
+        "title": "Britannica: Louis VI",
+        "url": "https://www.britannica.com/biography/Louis-VI"
+      }
+    ],
+    "names": {
+      "fr": "Louis VI",
+      "de": "Ludwig VI."
+    },
+    "note": "Wikipedia gives no place; other sources name the castle of Béthisy-Saint-Pierre, the worklist's Château de la Douye."
+  },
+  {
+    "id": "death-philip-i-france",
+    "qid": "Q58907",
+    "cid": "Q58907-death",
+    "name": "Death of Philip I of France",
+    "year": 1108,
+    "date": "1108-07-29",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Castle of Melun",
+      "qid": "Q41139",
+      "lat": 48.5397,
+      "lon": 2.6592
+    },
+    "people": [
+      "Q58907"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He asked to be buried at the monastery of Saint-Benoît-sur-Loire rather than with his forefathers at Saint-Denis.",
+      "He had put away his queen, claiming she was too fat, to marry a countess, Bertrade.",
+      "That marriage got him excommunicated more than once.",
+      "He had added the Vexin and Bourges to the royal domain over a reign of nearly half a century."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Philip I of France (revision 1377227698)",
+        "url": "https://en.wikipedia.org/wiki/Philip_I_of_France?oldid=1377227698"
+      },
+      {
+        "title": "Britannica: Philip I, king of France",
+        "url": "https://www.britannica.com/facts/Philip-I-king-of-France"
+      }
+    ],
+    "names": {
+      "fr": "Philippe Ier de France",
+      "de": "Philipp I."
+    },
+    "note": "Britannica gives 29 or 30 July; Wikipedia 29 July."
+  },
+  {
+    "id": "death-henry-vi-emperor",
+    "qid": "Q150953",
+    "cid": "Q150953-death",
+    "name": "Death of Emperor Henry VI",
+    "year": 1197,
+    "date": "1197-09-28",
+    "kind": "death",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "Kingdom of Sicily",
+    "place": {
+      "name": "Messina",
+      "qid": "Q13666",
+      "lat": 38.1936,
+      "lon": 15.5542
+    },
+    "people": [
+      "Q150953"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He fell ill with chills while hunting, most likely from malaria caught at the siege of Naples years before.",
+      "Some at once accused his wife Constance of poisoning him.",
+      "He was preparing to join a crusade whose army had already sailed for the Holy Land.",
+      "He was the Hohenstaufen emperor who had held Richard the Lionheart for ransom."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry VI, Holy Roman Emperor (revision 1388221382)",
+        "url": "https://en.wikipedia.org/wiki/Henry_VI%2C_Holy_Roman_Emperor?oldid=1388221382"
+      },
+      {
+        "title": "Britannica: Henry VI, Holy Roman emperor",
+        "url": "https://www.britannica.com/summary/Henry-VI-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Henri VI du Saint-Empire",
+      "de": "Heinrich VI."
+    }
+  },
+  {
+    "id": "death-afonso-i-portugal",
+    "qid": "Q587697",
+    "cid": "Q587697-death",
+    "name": "Death of Afonso Henriques",
+    "year": 1185,
+    "date": "1185-12-06",
+    "kind": "death",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "Kingdom of Portugal",
+    "place": {
+      "name": "Coimbra",
+      "qid": "Q45412",
+      "lat": 40.2111,
+      "lon": -8.4289
+    },
+    "people": [
+      "Q587697"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Portuguese tradition calls him the Conqueror, the Founder and the Great.",
+      "He took Santarém and Lisbon from the Moors with help from crusaders bound for the Holy Land.",
+      "His tomb lies in the Monastery of Santa Cruz in Coimbra; a plan to open it for scientific study was blocked.",
+      "He had been the first king of Portugal, succeeded by his son Sancho."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Afonso I of Portugal (revision 1386250331)",
+        "url": "https://en.wikipedia.org/wiki/Afonso_I_of_Portugal?oldid=1386250331"
+      },
+      {
+        "title": "Britannica: Afonso I, king of Portugal",
+        "url": "https://www.britannica.com/biography/Afonso-I-king-of-Portugal"
+      }
+    ],
+    "names": {
+      "fr": "Alphonse Ier",
+      "de": "Alfons I."
+    }
+  },
+  {
+    "id": "death-rashi",
+    "qid": "Q26456",
+    "cid": "Q26456-death",
+    "name": "Death of Rashi",
+    "year": 1105,
+    "date": "1105-07-13",
+    "kind": "death",
+    "region": "Champagne",
+    "country": "France",
+    "realm": "County of Champagne",
+    "place": {
+      "name": "Troyes",
+      "qid": "Q5489",
+      "lat": 48.2989,
+      "lon": 4.0781
+    },
+    "people": [
+      "Q26456"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "He studied in Worms and Mainz before returning home to head the rabbinical court.",
+      "The site of his grave was forgotten; an old map later placed the cemetery under a square in his home town, where a monument now stands.",
+      "One legend claimed he never died at all, but rose to Heaven alive like the prophet Elijah.",
+      "The great French rabbi's commentaries on the Talmud and the Hebrew Bible are still studied."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Rashi (revision 1388214484)",
+        "url": "https://en.wikipedia.org/wiki/Rashi?oldid=1388214484"
+      },
+      {
+        "title": "Britannica: Rashi",
+        "url": "https://www.britannica.com/biography/Rashi"
+      }
+    ],
+    "names": {
+      "fr": "Rachi",
+      "de": "Raschi"
+    }
+  },
+  {
+    "id": "death-henry-v-emperor",
+    "qid": "Q151707",
+    "cid": "Q151707-death",
+    "name": "Death of Emperor Henry V",
+    "year": 1125,
+    "date": "1125-05-23",
+    "kind": "death",
+    "region": "Holy Roman Empire",
+    "country": "Netherlands",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Utrecht",
+      "qid": "Q803",
+      "lat": 52.0908,
+      "lon": 5.1217
+    },
+    "people": [
+      "Q151707"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His heart and bowels were buried in the city's cathedral of Saint Martin, his bones at Speyer.",
+      "On his deathbed he commended his English wife Matilda to care; she went home and later fought for the English throne.",
+      "Childless, he left his lands to his nephew Frederick of Hohenstaufen.",
+      "With him the Salian line of emperors died out."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry V, Holy Roman Emperor (revision 1381902659)",
+        "url": "https://en.wikipedia.org/wiki/Henry_V%2C_Holy_Roman_Emperor?oldid=1381902659"
+      },
+      {
+        "title": "Britannica: Henry V, Holy Roman emperor",
+        "url": "https://www.britannica.com/facts/Henry-V-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Henri V du Saint-Empire",
+      "de": "Heinrich V."
+    }
+  },
+  {
+    "id": "birth-richard-i",
+    "qid": "Q42305",
+    "cid": "Q42305-birth",
+    "name": "Birth of Richard the Lionheart",
+    "year": 1157,
+    "date": "1157-09-08",
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Beaumont Palace, Oxford",
+      "qid": "Q635084",
+      "lat": 51.755,
+      "lon": -1.2627
+    },
+    "people": [
+      "Q42305"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "As a younger son, he was not expected to inherit the throne.",
+      "His mother had earlier been queen of France.",
+      "He was probably born in a palace his grandfather Henry I had built.",
+      "He was the son of Henry II and Eleanor of Aquitaine, and would become the crusader king."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Richard I of England (revision 1387563966)",
+        "url": "https://en.wikipedia.org/wiki/Richard_I_of_England?oldid=1387563966"
+      },
+      {
+        "title": "History Today: Birth of Richard the Lionheart",
+        "url": "https://www.historytoday.com/archive/months-past/birth-richard-lionheart"
+      }
+    ],
+    "names": {
+      "fr": "Richard Cœur de Lion",
+      "de": "Richard Löwenherz"
+    }
+  },
+  {
+    "id": "birth-king-john",
+    "qid": "Q129308",
+    "cid": "Q129308-birth",
+    "name": "Birth of King John",
+    "year": 1166,
+    "date": "1166-12-24",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Beaumont Palace, Oxford",
+      "qid": "Q635084",
+      "lat": 51.755,
+      "lon": -1.2627
+    },
+    "people": [
+      "Q129308"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was born around Christmas.",
+      "As the youngest son, with no great lands expected, he was nicknamed Lackland.",
+      "He was the last child of Henry II and Eleanor of Aquitaine.",
+      "He would be the king forced to agree to Magna Carta."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: John, King of England (revision 1386781706)",
+        "url": "https://en.wikipedia.org/wiki/John%2C_King_of_England?oldid=1386781706"
+      },
+      {
+        "title": "University of East Anglia: on the date of King John's birth (accepted manuscript)",
+        "url": "https://ueaeprints.uea.ac.uk/75395/1/Accepted_Manuscript.pdf"
+      },
+      {
+        "title": "Britannica: John, king of England",
+        "url": "https://www.britannica.com/summary/John-king-of-England"
+      }
+    ],
+    "names": {
+      "fr": "Jean sans Terre",
+      "de": "Johann Ohneland"
+    },
+    "note": "Wikipedia gives Christmastide 1166/7; Britannica 24 December 1167 (Stubbs's traditional date); recent historians favour Christmas 1166. Year 1166 with slack 1."
+  },
+  {
+    "id": "death-bohemond-i",
+    "qid": "Q220806",
+    "cid": "Q220806-death",
+    "name": "Death of Bohemond of Antioch",
+    "year": 1111,
+    "date": "1111-03",
+    "kind": "death",
+    "region": "Apulia",
+    "country": "Italy",
+    "realm": "Duchy of Apulia",
+    "place": {
+      "name": "Canosa di Puglia",
+      "qid": "Q23187",
+      "lat": 41.2167,
+      "lon": 16.0667
+    },
+    "people": [
+      "Q220806"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "He was christened Mark but nicknamed after a legendary giant.",
+      "He died in Italy without ever returning to the eastern city he ruled.",
+      "He lies in a small domed mausoleum beside the cathedral of Canosa in Apulia.",
+      "Robert Guiscard's son, he led Normans on the First Crusade and made himself prince of Antioch."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bohemond I of Antioch (revision 1380131965)",
+        "url": "https://en.wikipedia.org/wiki/Bohemond_I_of_Antioch?oldid=1380131965"
+      },
+      {
+        "title": "EBSCO Research Starters: Bohemond I",
+        "url": "https://www.ebsco.com/research-starters/biography/bohemond-i"
+      }
+    ],
+    "names": {
+      "fr": "Bohémond de Tarente",
+      "de": "Bohemund von Tarent"
+    },
+    "note": "Wikipedia: 5 or 7 March, at Canosa. Britannica's print article says probably Bari. Date kept to the month."
+  },
+  {
+    "id": "death-matilda-tuscany",
+    "qid": "Q464162",
+    "cid": "Q464162-death",
+    "name": "Death of Matilda of Tuscany",
+    "year": 1115,
+    "date": "1115-07-24",
+    "kind": "death",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "March of Tuscany",
+    "place": {
+      "name": "Bondeno di Roncore, near Mantua",
+      "qid": "Q2198892",
+      "lat": 44.9342,
+      "lon": 10.8381
+    },
+    "people": [
+      "Q464162"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "On her deathbed she was still granting lands to the abbey of Polirone on the Po.",
+      "Childless, she left the House of Canossa to die with her.",
+      "Her remains were later moved from near Mantua to St Peter's in Rome.",
+      "It was at her castle of Canossa that Emperor Henry IV did penance before the pope."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Matilda of Tuscany (revision 1384997779)",
+        "url": "https://en.wikipedia.org/wiki/Matilda_of_Tuscany?oldid=1384997779"
+      },
+      {
+        "title": "Britannica: Matilda of Canossa",
+        "url": "https://www.britannica.com/print/article/369347"
+      }
+    ],
+    "names": {
+      "fr": "Mathilde de Toscane",
+      "de": "Mathilde von Tuszien"
+    }
+  },
+  {
+    "id": "birth-maimonides",
+    "qid": "Q127398",
+    "cid": "Q127398-birth",
+    "name": "Birth of Maimonides",
+    "year": 1138,
+    "date": "1138",
+    "circa": true,
+    "slack": 3,
+    "kind": "birth",
+    "region": "Al-Andalus",
+    "country": "Spain",
+    "realm": "Almoravid dynasty",
+    "place": {
+      "name": "Córdoba",
+      "qid": "Q5818",
+      "lat": 37.89,
+      "lon": -4.78
+    },
+    "people": [
+      "Q127398"
+    ],
+    "themes": [
+      "learning",
+      "science"
+    ],
+    "facts": [
+      "He was born on the eve of Passover.",
+      "His family was driven out of Spain soon after the Almohads conquered it.",
+      "He lived in Fez, Acre, Jerusalem and Alexandria before settling at Fustat in Egypt.",
+      "The philosopher and physician wrote the Mishneh Torah and the Guide for the Perplexed."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Maimonides (revision 1387579490)",
+        "url": "https://en.wikipedia.org/wiki/Maimonides?oldid=1387579490"
+      },
+      {
+        "title": "Britannica: Moses Maimonides",
+        "url": "https://www.britannica.com/biography/Moses-Maimonides"
+      },
+      {
+        "title": "Jewish Virtual Library: Moses Maimonides (Rambam)",
+        "url": "https://www.jewishvirtuallibrary.org/jsource/biography/Maimonides.html"
+      }
+    ],
+    "names": {
+      "fr": "Moïse Maïmonide",
+      "de": "Maimonides"
+    },
+    "note": "Wikipedia: 1135 or 1138. Britannica gives 30 March 1135; JVL and most recent work 1138. Year 1138, slack 3 covers both."
+  },
+  {
+    "id": "birth-anthony-padua",
+    "qid": "Q167477",
+    "cid": "Q167477-birth",
+    "name": "Birth of Anthony of Padua",
+    "year": 1195,
+    "date": "1195-08-15",
+    "kind": "birth",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "Kingdom of Portugal",
+    "place": {
+      "name": "Lisbon",
+      "qid": "Q597",
+      "lat": 38.708,
+      "lon": -9.139
+    },
+    "people": [
+      "Q167477"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was christened Fernando, and his wealthy, noble family had him taught at the cathedral school.",
+      "He took a new name on joining the Friars Minor, moved by the relics of friars martyred in Morocco.",
+      "He is invoked to this day to help find lost things.",
+      "The famous Franciscan preacher is named after an Italian city, though he was Portuguese."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Anthony of Padua (revision 1387861209)",
+        "url": "https://en.wikipedia.org/wiki/Anthony_of_Padua?oldid=1387861209"
+      },
+      {
+        "title": "Britannica: St. Anthony of Padua",
+        "url": "https://www.britannica.com/biography/Saint-Anthony-of-Padua"
+      }
+    ],
+    "names": {
+      "fr": "Antoine de Padoue",
+      "de": "Antonius von Padua"
+    },
+    "note": "Britannica gives only 1195; the day, 15 August, is traditional."
+  },
+  {
+    "id": "birth-philip-ii-augustus",
+    "qid": "Q34428",
+    "cid": "Q34428-birth",
+    "name": "Birth of Philip Augustus",
+    "year": 1165,
+    "date": "1165-08-21",
+    "kind": "birth",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Gonesse",
+      "qid": "Q271659",
+      "lat": 48.9867,
+      "lon": 2.4494
+    },
+    "people": [
+      "Q34428"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was nicknamed 'God-given', a first son born late in his father's life.",
+      "His mother, Adela of Champagne, was his father's third wife.",
+      "A chronicler later gave him the name of a Roman emperor for enlarging the crown lands.",
+      "He would build a great wall around Paris and fight Richard the Lionheart and King John."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Philip II of France (revision 1383512681)",
+        "url": "https://en.wikipedia.org/wiki/Philip_II_of_France?oldid=1383512681"
+      },
+      {
+        "title": "Britannica: Philip II, king of France",
+        "url": "https://www.britannica.com/EBchecked/topic/456030/Philip-II"
+      }
+    ],
+    "names": {
+      "fr": "Philippe II Auguste",
+      "de": "Philipp II."
+    },
+    "note": "Wikipedia: born at Gonesse; Britannica and the worklist say Paris. Gonesse is just north of Paris."
+  },
+  {
+    "id": "birth-averroes",
+    "qid": "Q39837",
+    "cid": "Q39837-birth",
+    "name": "Birth of Averroes",
+    "year": 1126,
+    "date": "1126-04-14",
+    "kind": "birth",
+    "region": "Al-Andalus",
+    "country": "Spain",
+    "realm": "Almoravid dynasty",
+    "place": {
+      "name": "Córdoba",
+      "qid": "Q5818",
+      "lat": 37.89,
+      "lon": -4.78
+    },
+    "people": [
+      "Q39837"
+    ],
+    "themes": [
+      "learning",
+      "science"
+    ],
+    "facts": [
+      "He is sometimes called 'the Grandson', after a grandfather who was chief judge and imam of the Great Mosque.",
+      "He grew up to be a judge himself, first at Seville.",
+      "He wrote more than a hundred books and treatises, on medicine and law as well as philosophy.",
+      "Latin Europe knew him simply as 'The Commentator', for his works on Aristotle."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Averroes (revision 1382265187)",
+        "url": "https://en.wikipedia.org/wiki/Averroes?oldid=1382265187"
+      },
+      {
+        "title": "Britannica: Averroës",
+        "url": "https://www.britannica.com/biography/Averroes"
+      }
+    ],
+    "names": {
+      "fr": "Averroès",
+      "de": "Averroës"
+    }
+  },
+  {
+    "id": "birth-ibn-arabi",
+    "qid": "Q46420",
+    "cid": "Q46420-birth",
+    "name": "Birth of Ibn Arabi",
+    "year": 1165,
+    "date": "1165-07-28",
+    "kind": "birth",
+    "region": "Al-Andalus",
+    "country": "Spain",
+    "realm": "Taifa of Murcia",
+    "place": {
+      "name": "Murcia",
+      "qid": "Q12225",
+      "lat": 37.9833,
+      "lon": -1.1303
+    },
+    "people": [
+      "Q46420"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "His father served in the army of Ibn Mardanish, ruler of Murcia, until the Almohads took the city.",
+      "He was born in the holy month of Ramadan.",
+      "After his death Sufis called him 'the Greatest Shaykh'.",
+      "The Andalusian mystic and poet shaped Sufi metaphysics for centuries."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ibn Arabi (revision 1388123790)",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Arabi?oldid=1388123790"
+      },
+      {
+        "title": "Britannica: Ibn al-ʿArabī",
+        "url": "https://www.britannica.com/summary/Ibn-al-Arabi"
+      }
+    ],
+    "names": {
+      "fr": "Ibn Arabi",
+      "de": "Muhyī d-Dīn Ibn ʿArabī"
+    },
+    "note": "Some sources give 6 August (27 Ramadan) instead of 28 July (17 Ramadan)."
+  },
+  {
+    "id": "birth-louis-vii",
+    "qid": "Q134259",
+    "cid": "Q134259-birth",
+    "name": "Birth of Louis VII of France",
+    "year": 1120,
+    "date": "1120",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Paris",
+      "qid": "Q90",
+      "lat": 48.8567,
+      "lon": 2.3522
+    },
+    "people": [
+      "Q134259"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "As a second son, he was first educated for a career in the Church.",
+      "He spent much of his youth at Saint-Denis, where he befriended the abbot Suger.",
+      "His elder brother's death made him heir, and he was crowned as his father's co-ruler.",
+      "He would marry Eleanor of Aquitaine, then lose her to the future Henry II of England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis VII of France (revision 1386732144)",
+        "url": "https://en.wikipedia.org/wiki/Louis_VII_of_France?oldid=1386732144"
+      },
+      {
+        "title": "Britannica: Louis VII",
+        "url": "https://www.britannica.com/biography/Louis-VII"
+      }
+    ],
+    "names": {
+      "fr": "Louis VII",
+      "de": "Ludwig VII."
+    },
+    "note": "Britannica: c. 1120. Birthplace unrecorded in Wikipedia; Paris, the capital, as in the worklist."
+  },
+  {
+    "id": "birth-clare-assisi",
+    "qid": "Q191107",
+    "cid": "Q191107-birth",
+    "name": "Birth of Clare of Assisi",
+    "year": 1194,
+    "date": "1194-07-16",
+    "kind": "birth",
+    "region": "Umbria",
+    "country": "Italy",
+    "realm": "Duchy of Spoleto",
+    "place": {
+      "name": "Assisi",
+      "qid": "Q20103",
+      "lat": 43.0708,
+      "lon": 12.615
+    },
+    "people": [
+      "Q191107"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Her devout mother, Ortolana, had made pilgrimages to Rome, Santiago and the Holy Land, and later joined her daughter's convent.",
+      "Her family was said to own a large palace in the town and a castle on Mount Subasio.",
+      "Two of her younger sisters followed her into religious life.",
+      "She would found the Poor Ladies as one of the first followers of Francis."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Clare of Assisi (revision 1383629260)",
+        "url": "https://en.wikipedia.org/wiki/Clare_of_Assisi?oldid=1383629260"
+      },
+      {
+        "title": "Britannica: St. Clare of Assisi",
+        "url": "https://britannica.com/biography/Saint-Clare-of-Assisi"
+      }
+    ],
+    "names": {
+      "fr": "Claire d'Assise",
+      "de": "Klara von Assisi"
+    },
+    "note": "Some sources give 1193."
+  },
+  {
+    "id": "birth-louis-viii",
+    "qid": "Q165284",
+    "cid": "Q165284-birth",
+    "name": "Birth of Louis VIII of France",
+    "year": 1187,
+    "date": "1187-09-05",
+    "kind": "birth",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Paris",
+      "qid": "Q90",
+      "lat": 48.8567,
+      "lon": 2.3522
+    },
+    "people": [
+      "Q165284"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was later nicknamed 'the Lion'.",
+      "He was the son of Philip Augustus and Isabella of Hainault.",
+      "As a prince he invaded England, and rebel barons in London proclaimed him its king.",
+      "He was never crowned in England, but held about a third of the kingdom for a time."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Louis VIII of France (revision 1366398065)",
+        "url": "https://en.wikipedia.org/wiki/Louis_VIII_of_France?oldid=1366398065"
+      },
+      {
+        "title": "Britannica: Louis VIII",
+        "url": "https://www.britannica.com/biography/Louis-VIII"
+      }
+    ],
+    "names": {
+      "fr": "Louis VIII",
+      "de": "Ludwig VIII."
+    }
+  },
+  {
+    "id": "death-heloise",
+    "qid": "Q5656",
+    "cid": "Q5656-death",
+    "name": "Death of Héloïse",
+    "year": 1164,
+    "date": "1164-05-16",
+    "circa": true,
+    "slack": 1,
+    "kind": "death",
+    "region": "Champagne",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Paraclete Abbey, near Nogent-sur-Seine",
+      "qid": "Q380385",
+      "lat": 48.467,
+      "lon": 3.5697
+    },
+    "people": [
+      "Q5656"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "She had named her son Astrolabe, after the instrument for reading the stars.",
+      "As abbess she also had a name as a physician.",
+      "Tradition says she died at the same age as her lover had.",
+      "Her letters to Peter Abelard are counted among the foundations of French literature."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Heloise (revision 1385560606)",
+        "url": "https://en.wikipedia.org/wiki/Heloise?oldid=1385560606"
+      },
+      {
+        "title": "Britannica: Héloïse",
+        "url": "https://www.britannica.com/biography/Heloise-French-nun"
+      }
+    ],
+    "names": {
+      "fr": "Héloïse",
+      "de": "Heloisa"
+    },
+    "note": "Wikipedia: 16 May 1163 or 1164; Britannica 15 May 1164."
+  },
+  {
+    "id": "death-edgar-scotland",
+    "qid": "Q332140",
+    "cid": "Q332140-death",
+    "name": "Death of Edgar, King of Scots",
+    "year": 1107,
+    "date": "1107-01-08",
+    "kind": "death",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Edinburgh",
+      "qid": "Q23436",
+      "lat": 55.9533,
+      "lon": -3.1892
+    },
+    "people": [
+      "Q332140"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was buried at Dunfermline Abbey, his mother's foundation.",
+      "He had sought help for that abbey from Anselm of Canterbury.",
+      "Unmarried and childless, he named his brother Alexander to succeed him.",
+      "He was a son of Malcolm III and Saint Margaret."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Edgar, King of Scotland (revision 1378906702)",
+        "url": "https://en.wikipedia.org/wiki/Edgar%2C_King_of_Scotland?oldid=1378906702"
+      },
+      {
+        "title": "The Royal Household: Edgar (r. 1097-1107)",
+        "url": "https://www.royal.uk/edgar-r-1097-1107"
+      }
+    ],
+    "names": {
+      "fr": "Edgar Ier d'Écosse",
+      "de": "Edgar"
+    }
+  },
+  {
+    "id": "death-sigurd-crusader",
+    "qid": "Q313005",
+    "cid": "Q313005-death",
+    "name": "Death of Sigurd the Crusader",
+    "year": 1130,
+    "date": "1130-03-26",
+    "kind": "death",
+    "region": "Norway",
+    "country": "Norway",
+    "realm": "Kingdom of Norway",
+    "place": {
+      "name": "Oslo",
+      "qid": "Q585",
+      "lat": 59.9133,
+      "lon": 10.7389
+    },
+    "people": [
+      "Q313005"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He was buried in Hallvard's church in Oslo.",
+      "His years of rule with his half-brothers are seen as a golden age for Norway.",
+      "On his way home he gave all his ships to the emperor in Constantinople, and many of his men joined the Varangian Guard.",
+      "He is regarded as the first king to take part in a crusade himself."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sigurd the Crusader (revision 1379237985)",
+        "url": "https://en.wikipedia.org/wiki/Sigurd_the_Crusader?oldid=1379237985"
+      },
+      {
+        "title": "Britannica: Sigurd I Magnusson",
+        "url": "https://www.britannica.com/biography/Sigurd-I-Magnusson"
+      },
+      {
+        "title": "Store norske leksikon: Sigurd Jorsalfare",
+        "url": "https://snl.no/Sigurd_Jorsalfare"
+      }
+    ],
+    "names": {
+      "fr": "Sigurd Ier Jorsalafari Magnusson de Norvège",
+      "de": "Sigurd I."
+    }
+  },
+  {
+    "id": "death-bela-iii",
+    "qid": "Q86978",
+    "cid": "Q86978-death",
+    "name": "Death of Béla III of Hungary",
+    "year": 1196,
+    "date": "1196-04-23",
+    "kind": "death",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Kingdom of Hungary",
+    "place": {
+      "name": "Székesfehérvár",
+      "qid": "Q130212",
+      "lat": 47.191,
+      "lon": 18.4108
+    },
+    "people": [
+      "Q86978"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Studies of his bones show he died at about forty-nine.",
+      "As a youth at the Byzantine court he was renamed Alexios and made a despotes.",
+      "Emperor Manuel once named him heir to the Byzantine throne.",
+      "Under him Hungary became the leading power of south-central Europe."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Béla III of Hungary (revision 1361111405)",
+        "url": "https://en.wikipedia.org/wiki/B%C3%A9la_III_of_Hungary?oldid=1361111405"
+      },
+      {
+        "title": "Britannica: Béla III",
+        "url": "https://www.britannica.com/biography/Bela-III"
+      }
+    ],
+    "names": {
+      "fr": "Béla III",
+      "de": "Béla III."
+    },
+    "note": "Place of death unrecorded; Székesfehérvár, the royal seat where he was buried."
+  },
+  {
+    "id": "birth-henry-vi-emperor",
+    "qid": "Q150953",
+    "cid": "Q150953-birth",
+    "name": "Birth of Emperor Henry VI",
+    "year": 1165,
+    "date": "1165-11",
+    "kind": "birth",
+    "region": "Holy Roman Empire",
+    "country": "Netherlands",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Nijmegen",
+      "qid": "Q47887",
+      "lat": 51.8475,
+      "lon": 5.8625
+    },
+    "people": [
+      "Q150953"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He grew up well schooled in Latin and in Roman and canon law, and wrote poetry himself.",
+      "He was made king of the Germans while still a small child.",
+      "He was the second son of Frederick Barbarossa and Beatrice of Burgundy.",
+      "He would win Sicily through his wife Constance, paid for with the Lionheart's ransom."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry VI, Holy Roman Emperor (revision 1388221382)",
+        "url": "https://en.wikipedia.org/wiki/Henry_VI%2C_Holy_Roman_Emperor?oldid=1388221382"
+      },
+      {
+        "title": "Britannica: Henry VI, Holy Roman emperor",
+        "url": "https://www.britannica.com/summary/Henry-VI-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Henri VI du Saint-Empire",
+      "de": "Heinrich VI."
+    },
+    "note": "Wikipedia gives only November; Nijmegen, as in the worklist and Britannica, is not named in the Wikipedia text."
+  },
+  {
+    "id": "birth-afonso-i-portugal",
+    "qid": "Q587697",
+    "cid": "Q587697-birth",
+    "name": "Birth of Afonso Henriques",
+    "year": 1109,
+    "date": "1109",
+    "circa": true,
+    "slack": 3,
+    "kind": "birth",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "County of Portugal",
+    "place": {
+      "name": "Guimarães",
+      "qid": "Q170903",
+      "lat": 41.445,
+      "lon": -8.2908
+    },
+    "people": [
+      "Q587697"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Scholars still argue over whether he was born in Guimarães, Viseu or Coimbra.",
+      "When a historian proposed Coimbra, it caused outrage in Guimarães.",
+      "His mother Theresa called herself queen, but was forced to submit to her half-sister, the queen of León.",
+      "He would become the first king of Portugal."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Afonso I of Portugal (revision 1386250331)",
+        "url": "https://en.wikipedia.org/wiki/Afonso_I_of_Portugal?oldid=1386250331"
+      },
+      {
+        "title": "Britannica: Afonso I, king of Portugal",
+        "url": "https://www.britannica.com/biography/Afonso-I-king-of-Portugal"
+      }
+    ],
+    "names": {
+      "fr": "Alphonse Ier",
+      "de": "Alfons I."
+    },
+    "note": "Wikipedia: 1106, 1109 or 1111; Britannica 1109/11. Year 1109, slack 3. Birthplace disputed; Guimarães, the traditional one."
+  },
+  {
+    "id": "death-alexios-i",
+    "qid": "Q41600",
+    "cid": "Q41600-death",
+    "name": "Death of Alexios I Komnenos",
+    "year": 1118,
+    "date": "1118-08-15",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41600"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Under him the Komnenos family came to full power and began a hereditary succession to the throne.",
+      "His envoys' appeal to Pope Urban II at Piacenza helped set the First Crusade in motion.",
+      "His daughter Anna wrote the story of his reign and named it after him.",
+      "The emperor was succeeded by his son John."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alexios I Komnenos (revision 1371797032)",
+        "url": "https://en.wikipedia.org/wiki/Alexios_I_Komnenos?oldid=1371797032"
+      },
+      {
+        "title": "Britannica: Alexius I Comnenus",
+        "url": "https://www.britannica.com/biography/Alexius-I-Comnenus"
+      }
+    ],
+    "names": {
+      "fr": "Alexis Ier Comnène",
+      "de": "Alexios I."
+    }
+  },
+  {
+    "id": "birth-alexander-ii-scotland",
+    "qid": "Q237889",
+    "cid": "Q237889-birth",
+    "name": "Birth of Alexander II of Scotland",
+    "year": 1198,
+    "date": "1198-08-24",
+    "kind": "birth",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Haddington",
+      "qid": "Q2281658",
+      "lat": 55.9561,
+      "lon": -2.7833
+    },
+    "people": [
+      "Q237889"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "By his birth, succession of the eldest son seemed settled in Scotland.",
+      "As a three-year-old he was recognised as heir by a council of nobles, sidelining his uncle David of Huntingdon.",
+      "His mother was Ermengarde de Beaumont.",
+      "He was the son of William the Lion."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alexander II of Scotland (revision 1387416370)",
+        "url": "https://en.wikipedia.org/wiki/Alexander_II_of_Scotland?oldid=1387416370"
+      },
+      {
+        "title": "The Royal Household: Alexander II (r.1214-1249)",
+        "url": "https://www.royal.uk/alexander-ii-r1214-1249"
+      }
+    ],
+    "names": {
+      "fr": "Alexandre II",
+      "de": "Alexander II."
+    }
+  },
+  {
+    "id": "death-magnus-barefoot",
+    "qid": "Q311996",
+    "cid": "Q311996-death",
+    "name": "Death of Magnus Barefoot",
+    "year": 1103,
+    "date": "1103-08-24",
+    "kind": "death",
+    "region": "Ireland",
+    "country": "United Kingdom",
+    "realm": "Ulaid",
+    "place": {
+      "name": "River Quoile, near Downpatrick",
+      "qid": "Q3332405",
+      "lat": 54.37,
+      "lon": -5.6772
+    },
+    "people": [
+      "Q311996"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "His byname may come from the Gaelic short tunic he wore, which left his legs bare.",
+      "He was waiting for cattle the Irish king had promised for the voyage home, and grew suspicious when it was late.",
+      "Speared through both thighs, he fought on until an axe-wielding Irishman struck his neck.",
+      "The Norwegian king, who had raided the Isles and Man, was killed in an ambush in Ulster."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Magnus Barefoot (revision 1361715225)",
+        "url": "https://en.wikipedia.org/wiki/Magnus_Barefoot?oldid=1361715225"
+      },
+      {
+        "title": "Annals of Ulster (CELT, University College Cork)",
+        "url": "https://celt.ucc.ie/published/T100001A/text674.html"
+      },
+      {
+        "title": "Store norske leksikon: Magnus 3 Berrføtt",
+        "url": "https://snl.no/Magnus_3_Berrf%C3%B8tt"
+      }
+    ],
+    "names": {
+      "fr": "Magnus III de Norvège",
+      "de": "Magnus III."
+    }
+  },
+  {
+    "id": "death-guy-lusignan",
+    "qid": "Q294192",
+    "cid": "Q294192-death",
+    "name": "Death of Guy of Lusignan",
+    "year": 1194,
+    "date": "1194-07-18",
+    "kind": "death",
+    "region": "Cyprus",
+    "country": "Cyprus",
+    "realm": "Lordship of Cyprus",
+    "place": {
+      "name": "Nicosia",
+      "qid": "Q3856",
+      "lat": 35.1725,
+      "lon": 33.365
+    },
+    "people": [
+      "Q294192"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "His wife and children died of an epidemic during a long siege of Acre.",
+      "The nobles of his kingdom chose Conrad of Montferrat as king instead of him.",
+      "Richard the Lionheart compensated him with an island.",
+      "He was the king captured by Saladin at Hattin, before Jerusalem fell."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Guy of Lusignan (revision 1386633886)",
+        "url": "https://en.wikipedia.org/wiki/Guy_of_Lusignan?oldid=1386633886"
+      },
+      {
+        "title": "Britannica: Guy, king of Jerusalem",
+        "url": "https://www.britannica.com/biography/Guy-king-of-Jerusalem"
+      }
+    ],
+    "names": {
+      "fr": "Guy de Lusignan",
+      "de": "Guido von Lusignan"
+    },
+    "note": "Wikidata/infobox 18 July; Wikipedia text gives only the year, some sources May. Succeeded by his brother Aimery."
+  },
+  {
+    "id": "death-manuel-i",
+    "qid": "Q41610",
+    "cid": "Q41610-death",
+    "name": "Death of Manuel I Komnenos",
+    "year": 1180,
+    "date": "1180-09-24",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41610"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He was the last Eastern Roman emperor to try to win back lands in the western Mediterranean, invading Norman Sicily.",
+      "He steered the dangerous Second Crusade through his empire and set up a protectorate over the crusader states.",
+      "His defeat by the Seljuks at Myriokephalon ended hopes of recovering inner Anatolia.",
+      "He left the throne to a boy, Alexios II, opening a struggle for power."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Manuel I Komnenos (revision 1383946748)",
+        "url": "https://en.wikipedia.org/wiki/Manuel_I_Komnenos?oldid=1383946748"
+      },
+      {
+        "title": "Britannica: Manuel I Comnenus",
+        "url": "https://www.britannica.com/biography/Manuel-I-Comnenus"
+      }
+    ],
+    "names": {
+      "fr": "Manuel Ier Comnène",
+      "de": "Manuel I."
+    }
+  },
+  {
+    "id": "death-william-adelin",
+    "qid": "Q362113",
+    "cid": "Q362113-death",
+    "name": "Sinking of the White Ship",
+    "year": 1120,
+    "date": "1120-11-25",
+    "kind": "death",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Barfleur",
+      "qid": "Q211684",
+      "lat": 49.6703,
+      "lon": -1.2647
+    },
+    "people": [
+      "Q362113"
+    ],
+    "themes": [
+      "monarchy",
+      "disaster"
+    ],
+    "facts": [
+      "It was the swiftest and most modern vessel in the royal fleet, setting out in the middle of the night.",
+      "The helmsman was drunk, and the ship struck a rock in the bay.",
+      "Henry I's only legitimate son drowned, leaving the succession open.",
+      "The heir to the English throne was lost crossing the Channel from Normandy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: William Adelin (revision 1337611233)",
+        "url": "https://en.wikipedia.org/wiki/William_Adelin?oldid=1337611233"
+      },
+      {
+        "title": "British Library: 900 years since the White Ship disaster",
+        "url": "https://www.bl.uk/stories/blogs/posts/900-years-since-the-white-ship-disaster"
+      }
+    ],
+    "names": {
+      "fr": "Guillaume Adelin",
+      "de": "William Ætheling"
+    },
+    "note": "Death of William Adelin, named for the disaster itself, which players know better."
+  },
+  {
+    "id": "birth-william-adelin",
+    "qid": "Q362113",
+    "cid": "Q362113-birth",
+    "name": "Birth of William Adelin",
+    "year": 1103,
+    "date": "1103-08-05",
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Winchester",
+      "qid": "Q172157",
+      "lat": 51.0633,
+      "lon": -1.3086
+    },
+    "people": [
+      "Q362113"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His byname comes from the Old English word for a prince of the royal house.",
+      "Through his mother he descended from the old English kings.",
+      "He was the only legitimate son of Henry I.",
+      "He would drown in the White Ship as a teenager."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: William Adelin (revision 1337611233)",
+        "url": "https://en.wikipedia.org/wiki/William_Adelin?oldid=1337611233"
+      },
+      {
+        "title": "National Geographic: How one catastrophic shipwreck sank a medieval dynasty",
+        "url": "https://www.nationalgeographic.com/history/article/white-ship-disaster-shipwreck-king-henry"
+      }
+    ],
+    "names": {
+      "fr": "Guillaume Adelin",
+      "de": "William Ætheling"
+    }
+  },
+  {
+    "id": "death-andronikos-i",
+    "qid": "Q41830",
+    "cid": "Q41830-death",
+    "name": "Death of Andronikos I Komnenos",
+    "year": 1185,
+    "date": "1185-09-12",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41830"
+    ],
+    "themes": [
+      "monarchy",
+      "society"
+    ],
+    "facts": [
+      "Years before, he had escaped prison by digging down into an old passage beneath his cell with his bare hands.",
+      "The Sicilian capture of Thessaloniki turned the capital against him.",
+      "He was seized and brutally killed by a mob, and Isaac Angelos was made emperor.",
+      "He was the last emperor of the Komnenos dynasty."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Andronikos I Komnenos (revision 1387867999)",
+        "url": "https://en.wikipedia.org/wiki/Andronikos_I_Komnenos?oldid=1387867999"
+      },
+      {
+        "title": "Britannica: Andronicus I Comnenus",
+        "url": "https://www.britannica.com/biography/Andronicus-I-Comnenus"
+      }
+    ],
+    "names": {
+      "fr": "Andronic Ier Comnène",
+      "de": "Andronikos I."
+    }
+  },
+  {
+    "id": "accession-andronikos-i",
+    "qid": "Q41830",
+    "cid": "Q41830-accession-Q18577504",
+    "name": "Andronikos I Komnenos becomes Byzantine emperor",
+    "year": 1183,
+    "date": "1183-09",
+    "kind": "accession",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41830"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had some clergy absolve him of his oaths to the previous emperor and his son.",
+      "He had already done away with the boy emperor's mother and regent, Maria of Antioch.",
+      "Crowned co-emperor, he soon had his young colleague murdered.",
+      "The elderly cousin of Manuel I took the throne in his own name."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Andronikos I Komnenos (revision 1387867999)",
+        "url": "https://en.wikipedia.org/wiki/Andronikos_I_Komnenos?oldid=1387867999"
+      },
+      {
+        "title": "Britannica: Andronicus I Comnenus",
+        "url": "https://www.britannica.com/biography/Andronicus-I-Comnenus"
+      }
+    ],
+    "names": {
+      "fr": "Andronic Ier Comnène",
+      "de": "Andronikos I."
+    },
+    "note": "Crowned co-emperor September 1183; sole ruler after Alexios II's murder weeks later."
+  },
+  {
+    "id": "death-alexios-ii",
+    "qid": "Q41849",
+    "cid": "Q41849-death",
+    "name": "Murder of Alexios II Komnenos",
+    "year": 1183,
+    "date": "1183",
+    "kind": "death",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41849"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had been married at ten to an eight-year-old daughter of the French king.",
+      "Earlier that year he had been forced to condemn his own mother to death.",
+      "The young emperor was secretly strangled with a bowstring and his body thrown into the Bosporus.",
+      "His killer was his co-emperor, the elderly Andronikos."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alexios II Komnenos (revision 1383854774)",
+        "url": "https://en.wikipedia.org/wiki/Alexios_II_Komnenos?oldid=1383854774"
+      },
+      {
+        "title": "Britannica: Andronicus I Comnenus",
+        "url": "https://www.britannica.com/biography/Andronicus-I-Comnenus"
+      },
+      {
+        "title": "De Imperatoribus Romanis: Andronicus I Comnenus",
+        "url": "https://roman-emperors.sites.luc.edu/andycomn.htm"
+      }
+    ],
+    "names": {
+      "fr": "Alexis II Comnène",
+      "de": "Alexios II."
+    },
+    "note": "Wikipedia: probably end of September 1183; Britannica: about two months after Andronikos's coronation in September."
+  },
+  {
+    "id": "death-alfonso-ii-aragon",
+    "qid": "Q299156",
+    "cid": "Q299156-death",
+    "name": "Death of Alfonso II of Aragon",
+    "year": 1196,
+    "date": "1196-04-25",
+    "kind": "death",
+    "region": "Aragon",
+    "country": "France",
+    "realm": "Crown of Aragon",
+    "place": {
+      "name": "Perpignan",
+      "qid": "Q6730",
+      "lat": 42.6975,
+      "lon": 2.8947
+    },
+    "people": [
+      "Q299156"
+    ],
+    "themes": [
+      "monarchy",
+      "art"
+    ],
+    "facts": [
+      "Troubadours such as Peire Vidal and Guillem de Berguedà wrote about his love affairs.",
+      "In his last year he founded the first Carthusian house at Scala Dei.",
+      "He was called both 'the Chaste' and 'the Troubadour'.",
+      "King of Aragon and Count of Barcelona, he died in Roussillon, a county he had inherited."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alfonso II of Aragon (revision 1384994748)",
+        "url": "https://en.wikipedia.org/wiki/Alfonso_II_of_Aragon?oldid=1384994748"
+      },
+      {
+        "title": "Britannica: Alfonso II, king of Aragon",
+        "url": "https://britannica.com/biography/Alfonso-II-king-of-Aragon"
+      }
+    ],
+    "names": {
+      "fr": "Alphonse II",
+      "de": "Alfons II."
+    },
+    "note": "Some scholars give 24 April."
+  },
+  {
+    "id": "birth-fibonacci",
+    "qid": "Q8763",
+    "cid": "Q8763-birth",
+    "name": "Birth of Fibonacci",
+    "year": 1170,
+    "date": "1170",
+    "circa": true,
+    "slack": 3,
+    "kind": "birth",
+    "region": "Tuscany",
+    "country": "Italy",
+    "realm": "Republic of Pisa",
+    "place": {
+      "name": "Pisa",
+      "qid": "Q13375",
+      "lat": 43.7167,
+      "lon": 10.4
+    },
+    "people": [
+      "Q8763"
+    ],
+    "themes": [
+      "science",
+      "trade"
+    ],
+    "facts": [
+      "His father was a merchant and customs official who ran a Pisan trading post at Bugia, in today's Algeria.",
+      "The name he is known by means 'son of Bonacci', and became common only in modern times.",
+      "His Book of Calculation spread the Hindu-Arabic numerals in Europe.",
+      "A famous number sequence is named after him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Fibonacci (revision 1386412183)",
+        "url": "https://en.wikipedia.org/wiki/Fibonacci?oldid=1386412183"
+      },
+      {
+        "title": "Britannica: Fibonacci",
+        "url": "https://www.britannica.com/biography/Fibonacci"
+      },
+      {
+        "title": "MacTutor: Leonardo Pisano Fibonacci",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/"
+      }
+    ],
+    "names": {
+      "fr": "Leonardo Fibonacci",
+      "de": "Leonardo Fibonacci"
+    },
+    "note": "Born around 1170, probably in Pisa."
+  },
+  {
+    "id": "death-john-ii-komnenos",
+    "qid": "Q41628",
+    "cid": "Q41628-death",
+    "name": "Death of John II Komnenos",
+    "year": 1143,
+    "date": "1143-04-08",
+    "kind": "death",
+    "region": "Cilicia",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Mount Taurus, Cilicia",
+      "qid": "Q620864",
+      "lat": 36.985,
+      "lon": 35.12
+    },
+    "people": [
+      "Q41628"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was called 'John the Beautiful', though the name referred to his character rather than his looks.",
+      "He was preparing a new attack on Antioch when he went boar hunting in the mountains.",
+      "He cut his hand on a poisoned arrow and died days later, probably of blood poisoning.",
+      "On his deathbed he passed over an elder son and named Manuel emperor."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: John II Komnenos (revision 1371676352)",
+        "url": "https://en.wikipedia.org/wiki/John_II_Komnenos?oldid=1371676352"
+      },
+      {
+        "title": "Britannica: John II Comnenus",
+        "url": "https://www.britannica.com/biography/John-II-Comnenus"
+      }
+    ],
+    "names": {
+      "fr": "Jean II Comnène",
+      "de": "Johannes II."
+    }
+  },
+  {
+    "id": "death-william-ii-sicily",
+    "qid": "Q367387",
+    "cid": "Q367387-death",
+    "name": "Death of William the Good of Sicily",
+    "year": 1189,
+    "date": "1189-11",
+    "kind": "death",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "Kingdom of Sicily",
+    "place": {
+      "name": "Palermo",
+      "qid": "Q2656",
+      "lat": 38.1157,
+      "lon": 13.3613
+    },
+    "people": [
+      "Q367387"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was given his flattering nickname only in the decades after his death.",
+      "His English queen Joan, daughter of Henry II, gave him no surviving heir.",
+      "He had married his aunt Constance to the German emperor's son, opening the way to German rule.",
+      "Officials crowned his illegitimate cousin Tancred instead of Constance."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: William II of Sicily (revision 1347628770)",
+        "url": "https://en.wikipedia.org/wiki/William_II_of_Sicily?oldid=1347628770"
+      },
+      {
+        "title": "Britannica: William II, king of Sicily",
+        "url": "https://www.britannica.com/biography/William-II-king-of-Sicily"
+      }
+    ],
+    "names": {
+      "fr": "Guillaume II de Sicile",
+      "de": "Wilhelm II."
+    },
+    "note": "Wikipedia: 11 November; Britannica and Wikidata: 18 November. Date kept to the month."
+  },
+  {
+    "id": "accession-innocent-iii",
+    "qid": "Q128076",
+    "cid": "Q128076-accession-Q19546",
+    "name": "Lotario de' Conti becomes Pope Innocent III",
+    "year": 1198,
+    "date": "1198-01-08",
+    "kind": "accession",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Septizodium, Rome",
+      "qid": "Q220",
+      "lat": 41.8866,
+      "lon": 12.4887
+    },
+    "people": [
+      "Q128076"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "The cardinals met in the ruins of an ancient Roman monument beside the Circus Maximus.",
+      "He was chosen after only two ballots, on the very day his predecessor died, against the dying pope's wishes.",
+      "His name may recall an earlier pope who had asserted papal authority over the emperor.",
+      "He would call the Fourth Crusade and the Fourth Lateran Council."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Innocent III (revision 1388074845)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Innocent_III?oldid=1388074845"
+      },
+      {
+        "title": "Britannica: Innocent III",
+        "url": "https://www.britannica.com/biography/Innocent-III-pope"
+      }
+    ],
+    "names": {
+      "fr": "Innocent III",
+      "de": "Innozenz III."
+    },
+    "note": "Elected 8 January; ordained priest 21 February and consecrated 22 February."
+  },
+  {
+    "id": "death-william-i-sicily",
+    "qid": "Q367415",
+    "cid": "Q367415-death",
+    "name": "Death of William the Bad of Sicily",
+    "year": 1166,
+    "date": "1166-05-07",
+    "kind": "death",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "Kingdom of Sicily",
+    "place": {
+      "name": "Palermo",
+      "qid": "Q2656",
+      "lat": 38.1157,
+      "lon": 13.3613
+    },
+    "people": [
+      "Q367415"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His harsh nickname reflects the bias of the chronicler Hugo Falcandus and the barons, and seems little deserved.",
+      "He was first buried in Palermo Cathedral.",
+      "His son later moved him to the new cathedral of Monreale.",
+      "He was the second Norman king of Sicily, son of Roger II."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: William I of Sicily (revision 1347615270)",
+        "url": "https://en.wikipedia.org/wiki/William_I_of_Sicily?oldid=1347615270"
+      },
+      {
+        "title": "Britannica: William I, king of Sicily",
+        "url": "https://britannica.com/facts/William-I-king-of-Sicily"
+      }
+    ],
+    "names": {
+      "fr": "Guillaume Ier de Sicile",
+      "de": "Wilhelm I."
+    }
+  },
+  {
+    "id": "birth-william-i-sicily",
+    "qid": "Q367415",
+    "cid": "Q367415-birth",
+    "name": "Birth of William the Bad of Sicily",
+    "year": 1120,
+    "date": "1120",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "County of Sicily",
+    "place": {
+      "name": "Palermo",
+      "qid": "Q2656",
+      "lat": 38.1157,
+      "lon": 13.3613
+    },
+    "people": [
+      "Q367415"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was a younger son, with three older brothers ahead of him.",
+      "When those brothers all died young, he was left poorly prepared to rule.",
+      "His father was Roger II, the first Norman king of Sicily.",
+      "He would be remembered, perhaps unfairly, as 'the Bad'."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: William I of Sicily (revision 1347615270)",
+        "url": "https://en.wikipedia.org/wiki/William_I_of_Sicily?oldid=1347615270"
+      },
+      {
+        "title": "Britannica: William I, king of Sicily",
+        "url": "https://britannica.com/facts/William-I-king-of-Sicily"
+      }
+    ],
+    "names": {
+      "fr": "Guillaume Ier de Sicile",
+      "de": "Wilhelm I."
+    },
+    "note": "Wikipedia: 1120 or 1121. Birthplace unrecorded; Palermo, his father's capital."
+  },
+  {
+    "id": "death-matilda-boulogne",
+    "qid": "Q229592",
+    "cid": "Q229592-death",
+    "name": "Death of Queen Matilda of Boulogne",
+    "year": 1152,
+    "date": "1152-05-03",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Hedingham Castle, Essex",
+      "qid": "Q1146583",
+      "lat": 51.9925,
+      "lon": 0.6015
+    },
+    "people": [
+      "Q229592"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She founded the abbeys of Coggeshall and Faversham and the hospital of St Katharine's by the Tower.",
+      "When her husband was captured at Lincoln, she raised an army and retook London from the empress.",
+      "She had pushed for her son Eustace to inherit; after her death her husband accepted Henry of Anjou instead.",
+      "She was Stephen's queen through the Anarchy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Matilda of Boulogne (revision 1369352453)",
+        "url": "https://en.wikipedia.org/wiki/Matilda_of_Boulogne?oldid=1369352453"
+      },
+      {
+        "title": "Encyclopedia.com: Matilda of Boulogne (c. 1103–1152)",
+        "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/matilda-boulogne-c-1103-1152"
+      }
+    ],
+    "names": {
+      "fr": "Mathilde de Boulogne",
+      "de": "Mathilda von Boulogne"
+    }
+  },
+  {
+    "id": "death-albert-the-bear",
+    "qid": "Q156041",
+    "cid": "Q156041-death",
+    "name": "Death of Albert the Bear",
+    "year": 1170,
+    "date": "1170-11-18",
+    "kind": "death",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Margraviate of Brandenburg",
+    "place": {
+      "name": "Stendal (possibly)",
+      "qid": "Q7082",
+      "lat": 52.6,
+      "lon": 11.85
+    },
+    "people": [
+      "Q156041"
+    ],
+    "themes": [
+      "monarchy",
+      "society"
+    ],
+    "facts": [
+      "He was buried at Ballenstedt.",
+      "He gained the Brandenburg lands by agreement with the last Wendish prince of the Hevelli.",
+      "He brought Dutch and German settlers to the Elbe and Havel and founded bishoprics.",
+      "He was the first margrave of Brandenburg."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Albert the Bear (revision 1384288111)",
+        "url": "https://en.wikipedia.org/wiki/Albert_the_Bear?oldid=1384288111"
+      },
+      {
+        "title": "Britannica: Albert I, margrave of Brandenburg",
+        "url": "https://www.britannica.com/biography/Albert-I-margrave-of-Brandenburg"
+      }
+    ],
+    "names": {
+      "fr": "Albert Ier",
+      "de": "Albrecht I."
+    },
+    "note": "Wikipedia: died possibly at Stendal."
+  },
+  {
+    "id": "death-peter-lombard",
+    "qid": "Q315347",
+    "cid": "Q315347-death",
+    "name": "Death of Peter Lombard",
+    "year": 1160,
+    "date": "1160-08",
+    "kind": "death",
+    "region": "France",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Paris",
+      "qid": "Q90",
+      "lat": 48.8567,
+      "lon": 2.3522
+    },
+    "people": [
+      "Q315347"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "Bernard of Clairvaux had recommended him to the canons of Saint-Victor when he arrived in Paris.",
+      "His tomb in the church of Saint-Marcel was destroyed in the French Revolution; only his epitaph survives in copy.",
+      "He had been bishop of the city for only about a year.",
+      "Universities knew him as the 'Master of the Sentences', after his textbook of theology."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Peter Lombard (revision 1385560814)",
+        "url": "https://en.wikipedia.org/wiki/Peter_Lombard?oldid=1385560814"
+      },
+      {
+        "title": "Britannica: Peter Lombard",
+        "url": "https://www.britannica.com/biography/Peter-Lombard"
+      }
+    ],
+    "names": {
+      "fr": "Pierre Lombard",
+      "de": "Petrus Lombardus"
+    },
+    "note": "Died 21 or 22 August."
+  },
+  {
+    "id": "death-strongbow",
+    "qid": "Q437952",
+    "cid": "Q437952-death",
+    "name": "Death of Strongbow",
+    "year": 1176,
+    "date": "1176",
+    "kind": "death",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Lordship of Ireland",
+    "place": {
+      "name": "Dublin",
+      "qid": "Q1761",
+      "lat": 53.3497,
+      "lon": -6.2603
+    },
+    "people": [
+      "Q437952"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "He died of an infection in his leg or foot.",
+      "He was buried in Holy Trinity, Dublin, beside the archbishop Laurence O'Toole.",
+      "His daughter Isabel's marriage carried his earldom to William Marshal.",
+      "He had married Aoife, daughter of Dermot MacMurrough, as his price for leading the Anglo-Norman invasion of Ireland."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Richard de Clare, 2nd Earl of Pembroke (revision 1386536450)",
+        "url": "https://en.wikipedia.org/wiki/Richard_de_Clare%2C_2nd_Earl_of_Pembroke?oldid=1386536450"
+      },
+      {
+        "title": "Royal Irish Academy, Dictionary of Irish Biography: Richard de Clare ('Strongbow')",
+        "url": "https://www.ria.ie/ga/node/98015"
+      }
+    ],
+    "names": {
+      "fr": "Richard FitzGilbert de Clare",
+      "de": "Richard de Clare, 2. Earl of Pembroke"
+    },
+    "note": "Wikipedia lead: 20 April; its text: June; DIB: late May 1176. Year only."
+  },
+  {
+    "id": "accession-baldwin-i-jerusalem",
+    "qid": "Q51717",
+    "cid": "Q51717-accession-Q693614",
+    "name": "Baldwin of Boulogne crowned King of Jerusalem",
+    "year": 1100,
+    "date": "1100-12-25",
+    "kind": "accession",
+    "region": "Holy Land",
+    "country": "Palestine",
+    "realm": "Kingdom of Jerusalem",
+    "place": {
+      "name": "Church of the Nativity, Bethlehem",
+      "qid": "Q5776",
+      "lat": 31.7054,
+      "lon": 35.2024
+    },
+    "people": [
+      "Q51717"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "He had already founded the first crusader state, seizing Edessa after a riot against its ruler.",
+      "The patriarch would not crown him in Jerusalem itself.",
+      "He was crowned on Christmas Day.",
+      "He succeeded his brother Godfrey of Bouillon, the first crusader ruler of the city."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Baldwin I of Jerusalem (revision 1383284612)",
+        "url": "https://en.wikipedia.org/wiki/Baldwin_I_of_Jerusalem?oldid=1383284612"
+      },
+      {
+        "title": "Encyclopedia.com: Baldwin I",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/baldwin-i"
+      },
+      {
+        "title": "Britannica: Baldwin I, king of Jerusalem",
+        "url": "https://www.britannica.com/biography/Baldwin-I-king-of-Jerusalem"
+      }
+    ],
+    "names": {
+      "fr": "Baudouin Ier de Jérusalem",
+      "de": "Balduin I."
+    }
+  },
+  {
+    "id": "accession-isaac-ii",
+    "qid": "Q37135",
+    "cid": "Q37135-accession-Q18577504",
+    "name": "Isaac II Angelos becomes Byzantine emperor",
+    "year": 1185,
+    "date": "1185-09-12",
+    "kind": "accession",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Hagia Sophia, Constantinople",
+      "qid": "Q12506",
+      "lat": 41.0086,
+      "lon": 28.98
+    },
+    "people": [
+      "Q37135"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He killed the official sent to arrest him and took refuge in the great church.",
+      "The crowd proclaimed him emperor while the ruling emperor was away from the capital.",
+      "He handed his predecessor over to the people of the city to be killed.",
+      "His accession began the rule of the Angelos dynasty."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Isaac II Angelos (revision 1387516486)",
+        "url": "https://en.wikipedia.org/wiki/Isaac_II_Angelos?oldid=1387516486"
+      },
+      {
+        "title": "Britannica: Andronicus I Comnenus",
+        "url": "https://www.britannica.com/biography/Andronicus-I-Comnenus"
+      }
+    ],
+    "names": {
+      "fr": "Isaac II Ange",
+      "de": "Isaak II."
+    }
+  }
+]

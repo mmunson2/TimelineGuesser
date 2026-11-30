@@ -1,0 +1,2034 @@
+[
+  {
+    "id": "battle-lechfeld",
+    "qid": "Q273069",
+    "cid": "Q273069-battle",
+    "name": "Battle of Lechfeld",
+    "year": 955,
+    "date": "0955-08-10",
+    "kind": "battle",
+    "region": "Bavaria",
+    "country": "Germany",
+    "realm": "Kingdom of Germany",
+    "end": "0955-08-12",
+    "place": {
+      "name": "Lechfeld, near Augsburg",
+      "qid": "Q897240",
+      "lat": 48.35,
+      "lon": 10.92
+    },
+    "people": [
+      "Q43915",
+      "Q851793",
+      "Q455559"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The invaders had laid siege to Augsburg on the river Lech before the king's army came to relieve it.",
+      "Heavy rain and floods slowed the beaten horsemen's retreat, and their captured leaders were hanged at Augsburg.",
+      "Otto I's victory over the Hungarians ended their great raids into western Europe and helped him win the imperial crown."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Lechfeld (revision 1371676552)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Lechfeld?oldid=1371676552"
+      },
+      {
+        "title": "Britannica: Battle of Lechfeld",
+        "url": "https://www.britannica.com/topic/Battle-of-Lechfeld"
+      }
+    ],
+    "names": {
+      "fr": "bataille du Lechfeld",
+      "de": "Schlacht auf dem Lechfeld"
+    }
+  },
+  {
+    "id": "battle-brunanburh",
+    "qid": "Q2246615",
+    "cid": "Q2246615-battle",
+    "name": "Battle of Brunanburh",
+    "year": 937,
+    "date": "0937",
+    "kind": "battle",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Bromborough, Wirral",
+      "qid": "Q2338272",
+      "lat": 53.336,
+      "lon": -2.978
+    },
+    "people": [
+      "Q170017",
+      "Q934558",
+      "Q333748",
+      "Q2316342"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "An Old English poem about it was copied into the Anglo-Saxon Chronicle.",
+      "The site was long debated; most historians now place it on the Wirral.",
+      "Æthelstan defeated an alliance of the kings of Dublin, Scotland and Strathclyde, preserving a united England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Brunanburh (revision 1381807124)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Brunanburh?oldid=1381807124"
+      },
+      {
+        "title": "Britannica: The Battle of Brunanburh",
+        "url": "https://www.britannica.com/topic/The-Battle-of-Brunanburh"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Brunanburh",
+      "de": "Schlacht bei Brunanburh"
+    },
+    "note": "Worklist coordinates pointed to Lancashire; placed at Bromborough on the Wirral, the site the article says is generally agreed."
+  },
+  {
+    "id": "battle-maldon",
+    "qid": "Q1442050",
+    "cid": "Q1442050-battle",
+    "name": "Battle of Maldon",
+    "year": 991,
+    "date": "0991-08",
+    "kind": "battle",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Maldon, Essex",
+      "qid": "Q1011062",
+      "lat": 51.7153,
+      "lon": 0.7008
+    },
+    "people": [
+      "Q583761",
+      "Q183499"
+    ],
+    "themes": [
+      "war",
+      "society"
+    ],
+    "facts": [
+      "Three English warriors held a tidal causeway against the raiders until their leader let the enemy cross to fight on open ground.",
+      "Some English fled when a man rode away on their leader's horse, and others mistook him for the earl himself.",
+      "Earl Byrhtnoth died fighting Vikings beside the Blackwater, and afterwards Æthelred's England paid them to leave."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Maldon (revision 1370268885)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Maldon?oldid=1370268885"
+      },
+      {
+        "title": "Battlefields Trust: The Battle of Maldon",
+        "url": "https://www.battlefieldstrust.com/resource-centre/battleview.asp?BattleFieldId=23"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Maldon",
+      "de": "Schlacht von Maldon"
+    },
+    "note": "Fought on 10 or 11 August; date kept to the month."
+  },
+  {
+    "id": "battle-pressburg",
+    "qid": "Q697722",
+    "cid": "Q697722-battle",
+    "name": "Battle of Pressburg",
+    "year": 907,
+    "date": "0907-07-04",
+    "kind": "battle",
+    "region": "Hungary",
+    "country": "Slovakia",
+    "realm": "East Francia",
+    "end": "0907-07-06",
+    "place": {
+      "name": "Bratislava (Brezalauspurc)",
+      "qid": "Q1780",
+      "lat": 48.1517,
+      "lon": 17.1093
+    },
+    "people": [
+      "Q510535",
+      "Q157099"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Contemporary annals name the site Brezalauspurc, which may be Bratislava or Zalavár.",
+      "The archbishop of Salzburg and the Bavarian margrave were among the dead.",
+      "A Bavarian army was annihilated by the Hungarians, securing their new home in the Carpathian Basin."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Pressburg (revision 1381600025)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Pressburg?oldid=1381600025"
+      },
+      {
+        "title": "War Atlas: Battle of Pressburg",
+        "url": "https://www.war-atlas.org/battles/battle-of-pressburg"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Bratislava",
+      "de": "Schlacht von Pressburg"
+    }
+  },
+  {
+    "id": "battle-tettenhall",
+    "qid": "Q2253682",
+    "cid": "Q2253682-battle",
+    "name": "Battle of Tettenhall",
+    "year": 910,
+    "date": "0910-08-05",
+    "kind": "battle",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Mercia",
+    "place": {
+      "name": "Tettenhall, Staffordshire",
+      "qid": "Q1794588",
+      "lat": 52.5833,
+      "lon": -2.1333
+    },
+    "people": [
+      "Q187114",
+      "Q235250"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The raiders struck while they believed the king was waiting in Kent for his fleet.",
+      "They had plundered as far as the Avon near Bristol before being caught on their way home.",
+      "A joint army of Mercia and Wessex destroyed a Northumbrian Viking force, killing its kings."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Tettenhall (revision 1370590904)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Tettenhall?oldid=1370590904"
+      },
+      {
+        "title": "HistoryofWar.org: Battle of Tettenhall",
+        "url": "https://www.historyofwar.org/articles/battles_tettenhall.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Tettenhall"
+    }
+  },
+  {
+    "id": "siege-chartres",
+    "qid": "Q7509925",
+    "cid": "Q7509925-siege",
+    "name": "Siege of Chartres",
+    "year": 911,
+    "date": "0911-07",
+    "kind": "siege",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Chartres",
+      "qid": "Q130272",
+      "lat": 48.4467,
+      "lon": 1.4883
+    },
+    "people": [
+      "Q273773",
+      "Q187519"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "Legend says the bishop displayed the Virgin's tunic on the ramparts and the besiegers were struck blind.",
+      "A Frankish relief army caught the Norsemen against the walls while the garrison sallied out behind them.",
+      "Rollo's defeat led Charles the Simple to grant him land around Rouen, the beginning of Normandy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Chartres (911) (revision 1386586151)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Chartres_(911)?oldid=1386586151"
+      },
+      {
+        "title": "Medievalists.net: Chartres Cathedral: Relics, Vikings and Sacred Music",
+        "url": "https://www.medievalists.net/2026/11/chartres-cathedral-relics-vikings-and-sacred-music/"
+      }
+    ],
+    "names": {
+      "fr": "siège de Chartres"
+    }
+  },
+  {
+    "id": "battle-hjorungavagr",
+    "qid": "Q1267571",
+    "cid": "Q1267571-battle",
+    "name": "Battle of Hjörungavágr",
+    "year": 986,
+    "date": "0986",
+    "circa": true,
+    "slack": 3,
+    "kind": "battle",
+    "region": "Norway",
+    "country": "Norway",
+    "realm": "Norway",
+    "place": {
+      "name": "Sunnmøre",
+      "qid": "Q1753666",
+      "lat": 62.3583,
+      "lon": 6.1
+    },
+    "people": [
+      "Q31704"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Sagas describe the jarl's patron goddesses shooting arrows at the enemy from their fingers.",
+      "The invaders were the Jomsvikings, a fabled band of warriors from the southern Baltic.",
+      "Haakon Jarl's Norwegian fleet beat a Danish-backed invasion, freeing Norway from Danish overlordship."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Hjörungavágr (revision 1370443092)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Hj%C3%B6rungav%C3%A1gr?oldid=1370443092"
+      },
+      {
+        "title": "Scandinavism: I Hjørungavåg",
+        "url": "https://scandinavism.com/2018/11/15/i-hjorungavag-1879/"
+      }
+    ],
+    "names": {
+      "fr": "bataille du détroit de Hjörung",
+      "de": "Schlacht bei Hjørungavåg"
+    },
+    "note": "Semi-legendary; scholarly tradition sets it in 986, Wikidata/worklist say 984, others 994. Year 986 with slack 3."
+  },
+  {
+    "id": "battle-stilo",
+    "qid": "Q703523",
+    "cid": "Q703523-battle",
+    "name": "Battle of Stilo",
+    "year": 982,
+    "date": "0982-07",
+    "kind": "battle",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Capo Colonna, near Crotone",
+      "qid": "Q868332",
+      "lat": 39.0254,
+      "lon": 17.2022
+    },
+    "people": [
+      "Q150512",
+      "Q335628",
+      "Q2587822"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The emperor escaped only by swimming out to a Byzantine merchant ship.",
+      "The emir was killed early on, but a hidden reserve of his cavalry surrounded the German knights.",
+      "Otto II's army was crushed in Calabria by the Kalbid emir of Sicily."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Stilo (revision 1383454793)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Stilo?oldid=1383454793"
+      },
+      {
+        "title": "Transmed (Univ. Konstanz): Thietmar of Merseburg on the Battle at Capo Colonna",
+        "url": "https://ojs.ub.uni-konstanz.de/transmed/index.php/tmh/en/article/view/71"
+      }
+    ],
+    "names": {
+      "fr": "bataille du cap Colonne",
+      "de": "Schlacht am Kap Colonna"
+    },
+    "note": "Fought on 13 or 14 July; kept to the month."
+  },
+  {
+    "id": "battle-cedynia",
+    "qid": "Q645905",
+    "cid": "Q645905-battle",
+    "name": "Battle of Cedynia",
+    "year": 972,
+    "date": "0972-06-24",
+    "kind": "battle",
+    "region": "Poland",
+    "country": "Poland",
+    "realm": "Duchy of Poland",
+    "place": {
+      "name": "Cedynia",
+      "qid": "Q954143",
+      "lat": 53.25,
+      "lon": 14.483
+    },
+    "people": [
+      "Q53435",
+      "Q551419"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Its only near-contemporary account is three sentences by a chronicler whose father fought there.",
+      "After the Second World War the town passed to Poland and the clash was made a symbol of Polish-German enmity.",
+      "Mieszko I defeated the Saxon margrave Hodo near the Oder."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Cedynia (revision 1370436617)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Cedynia?oldid=1370436617"
+      },
+      {
+        "title": "Twoja Historia: Bitwa pod Cedynią (24 czerwca 972)",
+        "url": "https://twojahistoria.pl/encyklopedia/leksykon-bitew/bitwa-pod-cedynia-24-czerwca-972/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Cedynia",
+      "de": "Schlacht bei Zehden"
+    }
+  },
+  {
+    "id": "sviatoslav-invasion-bulgaria",
+    "qid": "Q2991800",
+    "cid": "Q2991800-war",
+    "name": "Sviatoslav's invasion of Bulgaria",
+    "year": 967,
+    "date": "0967",
+    "circa": true,
+    "slack": 1,
+    "kind": "war",
+    "region": "Bulgaria",
+    "country": "Bulgaria",
+    "realm": "First Bulgarian Empire",
+    "end": "0971",
+    "place": {
+      "name": "Veliki Preslav",
+      "qid": "Q243616",
+      "lat": 43.1605,
+      "lon": 26.812
+    },
+    "people": [
+      "Q1058572",
+      "Q41625",
+      "Q41603",
+      "Q441182"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The Byzantines first paid the invader to attack, then had to fight him themselves.",
+      "The Bulgarian tsar Boris II was captured and ruled the country as a puppet.",
+      "The Rus' prince Sviatoslav overran Bulgaria until John Tzimiskes drove him out and annexed its east to Byzantium."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sviatoslav's invasion of Bulgaria (revision 1378365020)",
+        "url": "https://en.wikipedia.org/wiki/Sviatoslav's_invasion_of_Bulgaria?oldid=1378365020"
+      },
+      {
+        "title": "De Re Militari: The Infamous Svjatoslav: Master of Duplicity in War and Peace?",
+        "url": "https://deremilitari.org/2014/05/the-infamous-svjatoslav-master-of-duplicity-in-war-and-peace/"
+      }
+    ],
+    "names": {
+      "fr": "guerre entre Rus' et Byzantins"
+    },
+    "note": "Began 967 or 968."
+  },
+  {
+    "id": "battle-andrassos",
+    "qid": "Q2237307",
+    "cid": "Q2237307-battle",
+    "name": "Battle of Andrassos",
+    "year": 960,
+    "date": "0960-11-08",
+    "kind": "battle",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Taurus Mountains",
+      "qid": "Q172556",
+      "lat": 36.9964,
+      "lon": 33.0019
+    },
+    "people": [
+      "Q211644",
+      "Q2544585"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The emir raided Cappadocia while much of the imperial army was away attacking Crete.",
+      "He was ambushed in a mountain pass on his way home and barely escaped, but his army was annihilated.",
+      "Leo Phokas's victory over Sayf al-Dawla broke the power of the Hamdanid emirate of Aleppo."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Andrassos (revision 1370432026)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Andrassos?oldid=1370432026"
+      },
+      {
+        "title": "Foreign Exchanges: Today in Middle Eastern history: the Battle of Andrassos (960)",
+        "url": "https://www.foreignexchanges.news/p/today-in-middle-eastern-history-the-fa0"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Andrassos",
+      "de": "Schlacht von Andrassos"
+    }
+  },
+  {
+    "id": "battle-achelous",
+    "qid": "Q658731",
+    "cid": "Q658731-battle",
+    "name": "Battle of Achelous",
+    "year": 917,
+    "date": "0917-08-20",
+    "kind": "battle",
+    "region": "Bulgaria",
+    "country": "Bulgaria",
+    "realm": "First Bulgarian Empire",
+    "place": {
+      "name": "Achelous river, near Pomorie",
+      "qid": "Q407372",
+      "lat": 42.6431,
+      "lon": 27.6367
+    },
+    "people": [
+      "Q192264",
+      "Q1281522"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "It was fought by a river near the Black Sea coast, close to the fortress of Anchialus.",
+      "It was one of the bloodiest battles of the European Middle Ages and a disaster for the imperial army.",
+      "Simeon I's Bulgarians crushed the Byzantines, making him master of almost the whole Balkans."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Achelous (917) (revision 1370430905)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Achelous_(917)?oldid=1370430905"
+      },
+      {
+        "title": "Greek History and Prehistory: The tragic defeat of the Byzantines in the battle of Achelous (917)",
+        "url": "http://greekhistoryandprehistory.blogspot.com/2017/05/the-tragic-defeat-of-byzantines-in.html"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Anchialos",
+      "de": "Schlacht von Anchialos"
+    },
+    "note": "Second source is a blog."
+  },
+  {
+    "id": "siege-chandax",
+    "qid": "Q43085092",
+    "cid": "Q43085092-siege",
+    "name": "Siege of Chandax",
+    "year": 960,
+    "date": "0960",
+    "kind": "siege",
+    "region": "Crete",
+    "country": "Greece",
+    "realm": "Emirate of Crete",
+    "end": "0961-03-07",
+    "place": {
+      "name": "Chandax (Heraklion)",
+      "qid": "Q160544",
+      "lat": 35.3386,
+      "lon": 25.1331
+    },
+    "people": [
+      "Q41625"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Earlier expeditions to retake the island had failed again and again over more than a century.",
+      "A deacon wrote a poem celebrating the capture and presented it to the victorious general.",
+      "Nikephoros Phokas won back Crete for Byzantium, ending its use as a base for Muslim corsairs."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Chandax (revision 1377665310)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Chandax?oldid=1377665310"
+      },
+      {
+        "title": "Britannica: Nicephorus II Phocas",
+        "url": "https://www.britannica.com/biography/Nicephorus-II-Phocas"
+      }
+    ],
+    "names": {
+      "fr": "siège de Chandax"
+    },
+    "note": "Siege from autumn 960 to spring 961; end date from Britannica."
+  },
+  {
+    "id": "battle-garigliano",
+    "qid": "Q2061304",
+    "cid": "Q2061304-battle",
+    "name": "Battle of the Garigliano",
+    "year": 915,
+    "date": "0915-08",
+    "kind": "battle",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Garigliano river",
+      "qid": "Q287568",
+      "lat": 41.2167,
+      "lon": 13.75
+    },
+    "people": [
+      "Q227976",
+      "Q433400",
+      "Q274606"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "The pope himself led the troops of Lazio, Tuscany and Rome.",
+      "Lombard princes, the dukes of Naples and Gaeta and a Byzantine contingent joined the alliance.",
+      "The destruction of the Arab fortress on the river freed central Italy from decades of raids."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Garigliano (revision 1370441313)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Garigliano?oldid=1370441313"
+      },
+      {
+        "title": "Britannica: John X",
+        "url": "https://www.britannica.com/biography/John-X"
+      }
+    ],
+    "names": {
+      "fr": "bataille du Garigliano",
+      "de": "Schlacht am Garigliano"
+    },
+    "note": "The siege ran June to August; Britannica dates the victory August 915 (Catholic Encyclopedia: 916)."
+  },
+  {
+    "id": "battle-arcadiopolis",
+    "qid": "Q777332",
+    "cid": "Q777332-battle",
+    "name": "Battle of Arcadiopolis",
+    "year": 970,
+    "date": "0970",
+    "kind": "battle",
+    "region": "Thrace",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Arcadiopolis (Lüleburgaz)",
+      "qid": "Q214670",
+      "lat": 41.4,
+      "lon": 27.35
+    },
+    "people": [
+      "Q744590",
+      "Q1058572"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Outnumbered, the Byzantine general feigned a retreat to lure part of the enemy into an ambush.",
+      "The invading army included Bulgarian, Pecheneg and Hungarian contingents.",
+      "Bardas Skleros stopped Sviatoslav's Rus' on their march towards Constantinople."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Arcadiopolis (970) (revision 1370432363)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Arcadiopolis_(970)?oldid=1370432363"
+      },
+      {
+        "title": "Oxford Reference: Battle of Arcadiopolis",
+        "url": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803095421645"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Arcadiopolis",
+      "de": "Schlacht von Arkadiopolis (970)"
+    }
+  },
+  {
+    "id": "battle-riade",
+    "qid": "Q164697",
+    "cid": "Q164697-battle",
+    "name": "Battle of Riade",
+    "year": 933,
+    "date": "0933-03-15",
+    "kind": "battle",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "East Francia",
+    "place": {
+      "name": "Unstrut river, Thuringia",
+      "qid": "Q168390",
+      "lat": 51.3161,
+      "lon": 10.2764
+    },
+    "people": [
+      "Q150620"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The king is said to have had a dead dog thrown before the envoys who came for tribute.",
+      "He had used a nine-year truce to build castles and train mounted troops.",
+      "Henry the Fowler's army routed the Magyars after he stopped paying them tribute."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Riade (revision 1375974475)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Riade?oldid=1375974475"
+      },
+      {
+        "title": "Britannica: Henry I (king of Germany)",
+        "url": "https://www.britannica.com/biography/Henry-I-king-of-Germany"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Riade",
+      "de": "Schlacht bei Riade"
+    },
+    "note": "Exact site unknown; placed on the Unstrut."
+  },
+  {
+    "id": "battle-holme",
+    "qid": "Q4872931",
+    "cid": "Q4872931-battle",
+    "name": "Battle of the Holme",
+    "year": 902,
+    "date": "0902",
+    "circa": true,
+    "slack": 1,
+    "kind": "battle",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "East Anglia",
+    "place": {
+      "name": "Holme, Cambridgeshire",
+      "qid": "Q2497688",
+      "lat": 52.476,
+      "lon": -0.248
+    },
+    "people": [
+      "Q2518450",
+      "Q1410638",
+      "Q187114"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The men of Kent fought it after disobeying the king's order to withdraw.",
+      "The Danes held the field but lost their king and the rebel prince they backed.",
+      "Edward the Elder's cousin Æthelwold died there, ending his revolt for the throne of Wessex."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the Holme (revision 1370600197)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Holme?oldid=1370600197"
+      },
+      {
+        "title": "Aubrey Research: Battle of the Holme 902",
+        "url": "https://www.aubreyresearch.com/battlefields/battle-of-the-holme-902-2"
+      }
+    ],
+    "names": {
+      "fr": "bataille de la Holme"
+    },
+    "note": "Probably 13 December 902; some historians prefer 903."
+  },
+  {
+    "id": "battle-gates-trajan",
+    "qid": "Q2292026",
+    "cid": "Q2292026-battle",
+    "name": "Battle of the Gates of Trajan",
+    "year": 986,
+    "date": "0986-08",
+    "kind": "battle",
+    "region": "Bulgaria",
+    "country": "Bulgaria",
+    "realm": "First Bulgarian Empire",
+    "place": {
+      "name": "Gate of Trajan pass",
+      "qid": "Q2568141",
+      "lat": 42.3561,
+      "lon": 23.9183
+    },
+    "people": [
+      "Q41833",
+      "Q270740"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The emperor was retreating after a failed siege of Sofia when he was trapped in a mountain pass.",
+      "The historian Leo the Deacon took part in the campaign and wrote about it.",
+      "Samuel of Bulgaria annihilated the army of Basil II, who barely escaped."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the Gates of Trajan (revision 1370599674)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Gates_of_Trajan?oldid=1370599674"
+      },
+      {
+        "title": "Medievalists.net: Defeat at the Gates: How Inexperience Crushed Byzantium's Army in 986",
+        "url": "https://www.medievalists.net/2024/09/defeat-byzantium-986/"
+      }
+    ],
+    "names": {
+      "fr": "bataille des Portes de Trajan"
+    },
+    "note": "Oxford Dictionary of Byzantium: 16/17 August."
+  },
+  {
+    "id": "battle-simancas",
+    "qid": "Q1518266",
+    "cid": "Q1518266-battle",
+    "name": "Battle of Simancas",
+    "year": 939,
+    "date": "0939",
+    "kind": "battle",
+    "region": "León",
+    "country": "Spain",
+    "realm": "Kingdom of León",
+    "place": {
+      "name": "Simancas",
+      "qid": "Q986572",
+      "lat": 41.6,
+      "lon": -4.8167
+    },
+    "people": [
+      "Q225113",
+      "Q190418",
+      "Q443034"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Chroniclers on both sides recorded a terrifying eclipse of the sun before the fighting began.",
+      "Castile's count Fernán González and Navarrese troops fought alongside the king of León.",
+      "Ramiro II routed the caliph Abd al-Rahman III, who never again led a campaign in person."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Simancas (revision 1370589401)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Simancas?oldid=1370589401"
+      },
+      {
+        "title": "Britannica: Ramiro II",
+        "url": "https://www.britannica.com/biography/Ramiro-II-king-of-Leon-and-Asturias"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Simancas",
+      "de": "Schlacht von Simancas"
+    },
+    "note": "Start date given as 19 July (Wikipedia), 1 or 6 August (other sources); kept to the year."
+  },
+  {
+    "id": "siege-dorostolon",
+    "qid": "Q737655",
+    "cid": "Q737655-siege",
+    "name": "Siege of Dorostolon",
+    "year": 971,
+    "date": "0971-04",
+    "kind": "siege",
+    "region": "Bulgaria",
+    "country": "Bulgaria",
+    "realm": "First Bulgarian Empire",
+    "end": "0971-07",
+    "place": {
+      "name": "Dorostolon (Silistra)",
+      "qid": "Q182428",
+      "lat": 44.1186,
+      "lon": 27.2603
+    },
+    "people": [
+      "Q41603",
+      "Q1058572"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The Byzantines were astonished to find armed women among the fallen defenders.",
+      "A fleet carrying Greek fire sailed up the Danube to cut off the fortress.",
+      "John Tzimiskes besieged Sviatoslav's Rus' until they agreed to leave Bulgaria."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Siege of Dorostolon (revision 1373354929)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Dorostolon?oldid=1373354929"
+      },
+      {
+        "title": "Oxford Reference: Battle of Dorostolon",
+        "url": "https://oxfordreference.com/view/10.1093/oi/authority.20110803095727446"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Dorystolon",
+      "de": "Belagerung von Dorostolon"
+    },
+    "note": "Wikidata starts it 25 April 971; the siege lasted about 65 days."
+  },
+  {
+    "id": "battle-lechfeld-910",
+    "qid": "Q17515491",
+    "cid": "Q17515491-battle",
+    "name": "First Battle of Lechfeld",
+    "year": 910,
+    "date": "0910-06-12",
+    "kind": "battle",
+    "region": "Bavaria",
+    "country": "Germany",
+    "realm": "East Francia",
+    "place": {
+      "name": "Lechfeld, south of Augsburg",
+      "qid": "Q897240",
+      "lat": 48.17,
+      "lon": 10.81
+    },
+    "people": [
+      "Q157099"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Hungarian historians call it the first Battle of Augsburg.",
+      "The victors used feigned retreats and backwards-shooting archers to break the heavy horsemen.",
+      "The Hungarians defeated the army of the boy-king Louis the Child, then beat a second army in Franconia."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Lechfeld (910) (revision 1383472491)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Lechfeld_(910)?oldid=1383472491"
+      },
+      {
+        "title": "Fordham Medieval Sourcebook: Liudprand of Cremona on the Lechfeld",
+        "url": "https://sourcebooks.fordham.edu/source/910Liudprand-lechfeld1.asp"
+      }
+    ],
+    "names": {
+      "de": "Schlacht auf dem Lechfeld (910)"
+    }
+  },
+  {
+    "id": "rus-byzantine-war-907",
+    "qid": "Q2707090",
+    "cid": "Q2707090-war",
+    "name": "Oleg's campaign against Constantinople",
+    "year": 907,
+    "date": "0907",
+    "kind": "war",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q6131983"
+    ],
+    "themes": [
+      "war",
+      "trade"
+    ],
+    "facts": [
+      "The chronicle says the boats were put on wheels and rolled overland towards the walls.",
+      "The prince is said to have fixed his shield to the gates of the imperial capital.",
+      "Oleg of Kiev's Rus' raid won tribute and a treaty from the Byzantines."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Rus'–Byzantine War (907) (revision 1370729066)",
+        "url": "https://en.wikipedia.org/wiki/Rus'%E2%80%93Byzantine_War_(907)?oldid=1370729066"
+      },
+      {
+        "title": "Britannica: Oleg",
+        "url": "https://www.britannica.com/biography/Oleg"
+      }
+    ],
+    "names": {
+      "fr": "guerre entre Rus' et Byzantins"
+    },
+    "note": "Known only from the Primary Chronicle; some historians date the raid to 904."
+  },
+  {
+    "id": "battle-tourtour",
+    "qid": "Q1784087",
+    "cid": "Q1784087-battle",
+    "name": "Battle of Tourtour",
+    "year": 973,
+    "date": "0973",
+    "slack": 1,
+    "kind": "battle",
+    "region": "Provence",
+    "country": "France",
+    "realm": "County of Provence",
+    "place": {
+      "name": "Tourtour",
+      "qid": "Q598006",
+      "lat": 43.59,
+      "lon": 6.3015
+    },
+    "people": [
+      "Q465555"
+    ],
+    "themes": [
+      "war",
+      "church"
+    ],
+    "facts": [
+      "The campaign was provoked by the kidnapping of the abbot of Cluny, who was held for ransom.",
+      "The count earned the titles 'the Liberator' and 'father of the fatherland'.",
+      "William of Provence's victory led to the fall of Fraxinetum, the Saracen stronghold at La Garde-Freinet."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Tourtour (revision 1340674707)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Tourtour?oldid=1340674707"
+      },
+      {
+        "title": "The Muslim Times: France: Arab history: Fraxinet",
+        "url": "https://themuslimtimes.info/2016/06/12/france-arab-history-fraxinet/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Tourtour",
+      "de": "Schlacht von Tourtour"
+    },
+    "note": "Some sources give 972. Second source is weak."
+  },
+  {
+    "id": "sack-thessalonica-904",
+    "qid": "Q1109261",
+    "cid": "Q1109261-siege",
+    "name": "Sack of Thessalonica",
+    "year": 904,
+    "date": "0904-07-29",
+    "kind": "siege",
+    "region": "Greece",
+    "country": "Greece",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Thessalonica",
+      "qid": "Q17151",
+      "lat": 40.65,
+      "lon": 22.9
+    },
+    "people": [
+      "Q662404",
+      "Q41618"
+    ],
+    "themes": [
+      "war",
+      "disaster"
+    ],
+    "facts": [
+      "The attackers' commander was a Greek-born renegade who had converted to Islam.",
+      "A priest taken captive, John Kaminiates, wrote an eyewitness account.",
+      "Arab raiders stormed the empire's second city from the sea and carried off thousands of captives."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sack of Thessalonica (904) (revision 1387365458)",
+        "url": "https://en.wikipedia.org/wiki/Sack_of_Thessalonica_(904)?oldid=1387365458"
+      },
+      {
+        "title": "Medievalists.net: The Sack of Thessaloniki in 904",
+        "url": "https://www.medievalists.net/2022/12/sack-thessaloniki/"
+      }
+    ],
+    "names": {
+      "fr": "sac de Thessalonique",
+      "de": "Plünderung von Thessalonike"
+    },
+    "note": "Catholic Encyclopedia gives 31 July."
+  },
+  {
+    "id": "battle-fitjar",
+    "qid": "Q738768",
+    "cid": "Q738768-battle",
+    "name": "Battle of Fitjar",
+    "year": 961,
+    "date": "0961",
+    "kind": "battle",
+    "region": "Norway",
+    "country": "Norway",
+    "realm": "Norway",
+    "place": {
+      "name": "Fitjar, Stord",
+      "qid": "Q113491",
+      "lat": 59.9189,
+      "lon": 5.3714
+    },
+    "people": [
+      "Q314477",
+      "Q182680"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The king is remembered for wearing a golden helmet, shown today on the local coat of arms.",
+      "A skald's poem tells of the king being welcomed by the gods in Valhalla.",
+      "Haakon the Good beat the sons of Eric Bloodaxe but died of his wounds, and Harald Greycloak took the throne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Fitjar (revision 1370110284)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Fitjar?oldid=1370110284"
+      },
+      {
+        "title": "Xplore Norway: Fitjar - Battle of 961",
+        "url": "https://app.xplorenorway.com/poi/fitjar-battle-of-961"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Fitjar",
+      "de": "Schlacht bei Fitjar"
+    }
+  },
+  {
+    "id": "battle-straits",
+    "qid": "Q87402517",
+    "cid": "Q87402517-battle",
+    "name": "Battle of the Straits",
+    "year": 965,
+    "date": "0965",
+    "kind": "battle",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "Fatimid Caliphate",
+    "place": {
+      "name": "Strait of Messina",
+      "qid": "Q134705",
+      "lat": 38.2458,
+      "lon": 15.6325
+    },
+    "people": [
+      "Q41625",
+      "Q78494975",
+      "Q105095431"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Divers swam to the enemy ships and slid pots of Greek fire along ropes tied to their rudders.",
+      "The captured admiral copied religious homilies during his captivity, and the manuscript survives in Paris.",
+      "A Fatimid fleet destroyed Nikephoros II's attempt to win back Sicily."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of the Straits (revision 1370602423)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Straits?oldid=1370602423"
+      },
+      {
+        "title": "Medieval Chronicles: Battle of the Straits",
+        "url": "https://www.medievalchronicles.com/medieval-battles-wars/famous-naval-battles/battle-of-the-straits/"
+      }
+    ],
+    "names": {
+      "fr": "bataille du Détroit"
+    }
+  },
+  {
+    "id": "battle-soissons-923",
+    "qid": "Q945396",
+    "cid": "Q945396-battle",
+    "name": "Battle of Soissons",
+    "year": 923,
+    "date": "0923-06-15",
+    "kind": "battle",
+    "region": "France",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Soissons",
+      "qid": "Q167152",
+      "lat": 49.3817,
+      "lon": 3.3236
+    },
+    "people": [
+      "Q208082",
+      "Q187519",
+      "Q513843"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The rebels had elected their leader king the year before, crowning him at Reims.",
+      "The king who lost was then held prisoner by Herbert of Vermandois until his death.",
+      "Robert I was killed fighting Charles the Simple, but his side won and his son-in-law Rudolph became king."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Soissons (923) (revision 1370589642)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Soissons_(923)?oldid=1370589642"
+      },
+      {
+        "title": "Medievalists.net: After Soissons: The Last Years of Charles the Simple",
+        "url": "https://www.medievalists.net/2018/01/soissons-last-years-charles-simple-923-929/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Soissons",
+      "de": "Schlacht von Soissons"
+    }
+  },
+  {
+    "id": "rus-byzantine-war-941",
+    "qid": "Q1837308",
+    "cid": "Q1837308-war",
+    "name": "Igor's attack on Constantinople",
+    "year": 941,
+    "date": "0941",
+    "kind": "war",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "end": "0944",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q203501",
+      "Q41646"
+    ],
+    "themes": [
+      "war",
+      "trade"
+    ],
+    "facts": [
+      "Old ships fitted with fire-throwers were enough to scatter the invading fleet.",
+      "A chronicler wrote that the raiders jumped overboard, preferring water to fire.",
+      "Igor of Kiev's Rus' fleet was burned with Greek fire; a second campaign ended in a trade treaty."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Rus'–Byzantine War (941–944) (revision 1370729068)",
+        "url": "https://en.wikipedia.org/wiki/Rus'%E2%80%93Byzantine_War_(941%E2%80%93944)?oldid=1370729068"
+      },
+      {
+        "title": "Britannica: Byzantine Empire, From 867 to the Ottoman conquest",
+        "url": "https://www.britannica.com/place/Byzantine-Empire/From-867-to-the-Ottoman-conquest"
+      }
+    ],
+    "names": {
+      "fr": "guerre entre Rus' et Byzantins"
+    }
+  },
+  {
+    "id": "byzantine-bulgarian-war-913",
+    "qid": "Q20747555",
+    "cid": "Q20747555-war",
+    "name": "Simeon's war with Byzantium",
+    "year": 913,
+    "date": "0913",
+    "kind": "war",
+    "region": "Balkans",
+    "country": "Bulgaria",
+    "realm": "First Bulgarian Empire",
+    "end": "0927",
+    "place": {
+      "name": "Balkans",
+      "qid": "Q23522",
+      "lat": 42.0,
+      "lon": 22.0
+    },
+    "people": [
+      "Q192264",
+      "Q41646",
+      "Q294425"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "It began when an emperor refused to keep paying an annual tribute.",
+      "Seeking a fleet for an attack on the capital, the Bulgarians negotiated with the Fatimid caliph.",
+      "Simeon I demanded to be recognised as tsar; the peace after his death granted the title and a Bulgarian patriarchate."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Byzantine–Bulgarian war of 913–927 (revision 1371087545)",
+        "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Bulgarian_war_of_913%E2%80%93927?oldid=1371087545"
+      },
+      {
+        "title": "Britannica: Simeon I",
+        "url": "https://www.britannica.com/biography/Simeon-I"
+      }
+    ],
+    "names": {
+      "fr": "guerre byzantino-bulgare de 913-927"
+    }
+  },
+  {
+    "id": "battle-spercheios",
+    "qid": "Q2712928",
+    "cid": "Q2712928-battle",
+    "name": "Battle of Spercheios",
+    "year": 997,
+    "date": "0997",
+    "slack": 1,
+    "kind": "battle",
+    "region": "Greece",
+    "country": "Greece",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Spercheios river, near Lamia",
+      "qid": "Q426309",
+      "lat": 38.8639,
+      "lon": 22.5764
+    },
+    "people": [
+      "Q270740",
+      "Q3118581"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The invaders camped by a flooded river, sure the enemy could not cross it.",
+      "The tsar and his son escaped by lying among the dead and pretending to be slain.",
+      "Nikephoros Ouranos found a ford by night and destroyed Samuel's Bulgarian army in central Greece."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Spercheios (revision 1370589775)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Spercheios?oldid=1370589775"
+      },
+      {
+        "title": "Encyclopedia.com: World Events: Selected Occurrences Outside West Africa",
+        "url": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/world-events-selected-occurrences-outside-west-africa"
+      }
+    ],
+    "names": {
+      "fr": "bataille du Sperchiós"
+    },
+    "note": "Wikipedia 997; the Encyclopedia.com timeline gives 996."
+  },
+  {
+    "id": "battle-bosnian-highlands",
+    "qid": "Q854523",
+    "cid": "Q854523-battle",
+    "name": "Battle of the Bosnian Highlands",
+    "year": 926,
+    "date": "0926",
+    "kind": "battle",
+    "region": "Bosnia",
+    "country": "Bosnia and Herzegovina",
+    "realm": "Kingdom of Croatia",
+    "place": {
+      "name": "Drina valley, eastern Bosnia",
+      "qid": "Q186901",
+      "lat": 43.3486,
+      "lon": 18.8394
+    },
+    "people": [
+      "Q319638",
+      "Q192264"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Our main account comes from a book of advice written by a Byzantine emperor for his son.",
+      "The Bulgarians had just annexed Serbia, whose refugees Croatia sheltered.",
+      "Tomislav, the first king of Croatia, overwhelmingly defeated an army sent by Simeon of Bulgaria."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Croatian–Bulgarian battle of 926 (revision 1370614145)",
+        "url": "https://en.wikipedia.org/wiki/Croatian%E2%80%93Bulgarian_battle_of_926?oldid=1370614145"
+      },
+      {
+        "title": "Facts.net: 25 Facts About Croatian-Bulgarian Battle Of 926",
+        "url": "https://facts.net/history/historical-events/25-facts-about-croatian-bulgarian-battle-of-926/"
+      }
+    ],
+    "names": {
+      "fr": "bataille des montagnes bosniaques"
+    },
+    "note": "Worklist label says 927; article and Wikidata give 926. Second source is weak."
+  },
+  {
+    "id": "battle-lenzen",
+    "qid": "Q1787252",
+    "cid": "Q1787252-battle",
+    "name": "Battle of Lenzen",
+    "year": 929,
+    "date": "0929-09-04",
+    "kind": "battle",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "East Francia",
+    "place": {
+      "name": "Lenzen",
+      "qid": "Q625768",
+      "lat": 53.0911,
+      "lon": 11.4733
+    },
+    "people": [
+      "Q150620"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The Saxons had been besieging a Slavic fortress for days when scouts spotted a relief army.",
+      "A flank charge by the cavalry broke the Slavs' infantry phalanx, and the fortress surrendered next morning.",
+      "A Saxon army crushed the Redarii, ending Slavic resistance to Henry the Fowler on the Elbe."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Lenzen (revision 1376567890)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Lenzen?oldid=1376567890"
+      },
+      {
+        "title": "The Medieval Elbe (University of Oregon): Incursions",
+        "url": "https://themedievalelbe.uoregon.edu/text/raids/154"
+      }
+    ],
+    "names": {
+      "de": "Schlacht bei Lenzen"
+    }
+  },
+  {
+    "id": "sack-barcelona-985",
+    "qid": "Q4110440",
+    "cid": "Q4110440-siege",
+    "name": "Sack of Barcelona",
+    "year": 985,
+    "date": "0985-07-01",
+    "kind": "siege",
+    "region": "Catalonia",
+    "country": "Spain",
+    "realm": "County of Barcelona",
+    "end": "0985-07-06",
+    "place": {
+      "name": "Barcelona",
+      "qid": "Q1492",
+      "lat": 41.4019,
+      "lon": 2.1667
+    },
+    "people": [
+      "Q334861",
+      "Q509228"
+    ],
+    "themes": [
+      "war",
+      "disaster"
+    ],
+    "facts": [
+      "A fleet from Cartagena supported the army that marched up the coast.",
+      "The count slipped out of the besieged city by sea at night.",
+      "Almanzor's army razed Barcelona and carried off many of its people as captives."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sack of Barcelona (985) (revision 1370729479)",
+        "url": "https://en.wikipedia.org/wiki/Sack_of_Barcelona_(985)?oldid=1370729479"
+      },
+      {
+        "title": "Enciclopèdia Catalana: La Catalunya musulmana",
+        "url": "https://www.enciclopedia.cat/historia.-politica-societat-i-cultura-dels-paisos-catalans/la-catalunya-musulmana"
+      }
+    ],
+    "names": {
+      "fr": "sac de Barcelone"
+    }
+  },
+  {
+    "id": "battle-islandbridge",
+    "qid": "Q19611623",
+    "cid": "Q19611623-battle",
+    "name": "Battle of Islandbridge",
+    "year": 919,
+    "date": "0919-09-14",
+    "kind": "battle",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Kingdom of Dublin",
+    "place": {
+      "name": "Islandbridge, Dublin",
+      "qid": "Q6083631",
+      "lat": 53.3473,
+      "lon": -6.3083
+    },
+    "people": [
+      "Q1274033",
+      "Q3106272"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The annals record the high king's call to arms: whoever wants a speckled shield-boss should go to Áth Cliath early in the morning.",
+      "Six Irish kings died in a single day.",
+      "Sitric Cáech's Dublin Vikings defeated and killed the high king Niall Glúndub."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Islandbridge (revision 1370443861)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Islandbridge?oldid=1370443861"
+      },
+      {
+        "title": "History and Headlines: 6 Irish Kings Die in a Single Battle!",
+        "url": "https://www.historyandheadlines.com/6-irish-kings-die-in-a-single-battle/"
+      }
+    ],
+    "names": {
+      "fr": "bataille d'Islandbridge"
+    }
+  },
+  {
+    "id": "battle-valdejunquera",
+    "qid": "Q1511005",
+    "cid": "Q1511005-battle",
+    "name": "Battle of Valdejunquera",
+    "year": 920,
+    "date": "0920-07-26",
+    "kind": "battle",
+    "region": "Navarre",
+    "country": "Spain",
+    "realm": "Kingdom of Pamplona",
+    "place": {
+      "name": "Valdejunquera, near Muez",
+      "qid": "Q959913",
+      "lat": 42.7544,
+      "lon": -1.9333
+    },
+    "people": [
+      "Q333676",
+      "Q914160",
+      "Q190418"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "Two bishops were carried off as captives to Córdoba.",
+      "The king of León had marched to help Pamplona against the raiders.",
+      "Abd al-Rahman III routed the armies of León and Pamplona."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Valdejunquera (revision 1370276159)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Valdejunquera?oldid=1370276159"
+      },
+      {
+        "title": "Enciclonet: Valdejunquera, Batalla de (920)",
+        "url": "https://www.enciclonet.com/articulo/valdejunquera-batalla-de/"
+      }
+    ],
+    "names": {
+      "de": "Schlacht von Valdejunquera"
+    },
+    "note": "Exact site unknown; placed in Guesálaz (Muez)."
+  },
+  {
+    "id": "battle-constantinople-922",
+    "qid": "Q25247871",
+    "cid": "Q25247871-battle",
+    "name": "Battle of Constantinople",
+    "year": 922,
+    "date": "0922-06",
+    "kind": "battle",
+    "region": "Byzantium",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Outskirts of Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0083,
+      "lon": 28.975
+    },
+    "people": [
+      "Q41646",
+      "Q192264"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The imperial troops stormed an enemy camp, then met the main army returning from plunder.",
+      "Their commander was wounded in the flight and died the following night.",
+      "Simeon's Bulgarians beat a Byzantine army at the capital's walls but lacked ships to besiege it."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Constantinople (922) (revision 1370437570)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Constantinople_(922)?oldid=1370437570"
+      },
+      {
+        "title": "New World Encyclopedia: Battle of Constantinople (922)",
+        "url": "https://www.newworldencyclopedia.org/entry/Battle_of_Constantinople_(922)"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Constantinople"
+    }
+  },
+  {
+    "id": "battle-corbridge",
+    "qid": "Q1991963",
+    "cid": "Q1991963-battle",
+    "name": "Battle of Corbridge",
+    "year": 918,
+    "date": "0918",
+    "kind": "battle",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Northumbria",
+    "place": {
+      "name": "Corbridge, Northumberland",
+      "qid": "Q122953",
+      "lat": 54.9741,
+      "lon": -2.0171
+    },
+    "people": [
+      "Q2416063",
+      "Q333748",
+      "Q931900"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The Norse army split into four columns, one of them hidden behind a hill.",
+      "Historians long believed there were two battles at the same place.",
+      "Constantine II's Scots fought Ragnall's Norse on the Tyne, and Ragnall went on to take York."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Corbridge (revision 1370437631)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Corbridge?oldid=1370437631"
+      },
+      {
+        "title": "North East Lore: The Battle of Corbridge, 918",
+        "url": "https://northeastlore.com/2020/11/24/the-battle-of-corbridge-918/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Corbridge"
+    }
+  },
+  {
+    "id": "battle-raxa",
+    "qid": "Q453870",
+    "cid": "Q453870-battle",
+    "name": "Battle on the Raxa",
+    "year": 955,
+    "date": "0955-10-16",
+    "kind": "battle",
+    "region": "Mecklenburg",
+    "country": "Germany",
+    "realm": "Kingdom of Germany",
+    "place": {
+      "name": "Recknitz river",
+      "qid": "Q696745",
+      "lat": 54.2519,
+      "lon": 12.4564
+    },
+    "people": [
+      "Q43915",
+      "Q5101510",
+      "Q63166"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The river is identified with either the Recknitz or the Elde.",
+      "The Slav prince's head was displayed on the battlefield after the victory.",
+      "Otto I defeated the Obotrites a few weeks after his great victory over the Magyars."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle on the Raxa (revision 1370603388)",
+        "url": "https://en.wikipedia.org/wiki/Battle_on_the_Raxa?oldid=1370603388"
+      },
+      {
+        "title": "Visit Mecklenburg-Vorpommern: Slavonic castle Pantlitz",
+        "url": "https://www.visit-mv.com/destinations/a-slavenburg-pantlitz"
+      }
+    ],
+    "names": {
+      "de": "Schlacht an der Raxa"
+    },
+    "note": "Second source is a tourism page."
+  },
+  {
+    "id": "battle-andernach-939",
+    "qid": "Q619049",
+    "cid": "Q619049-battle",
+    "name": "Battle of Andernach",
+    "year": 939,
+    "date": "0939-10-02",
+    "kind": "battle",
+    "region": "Rhineland",
+    "country": "Germany",
+    "realm": "Kingdom of Germany",
+    "place": {
+      "name": "Andernach",
+      "qid": "Q490058",
+      "lat": 50.4397,
+      "lon": 7.4017
+    },
+    "people": [
+      "Q687115",
+      "Q505005",
+      "Q43915"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Two loyal counts attacked when most of the rebel army had already crossed the river with its loot.",
+      "One rebel duke drowned in the Rhine trying to escape.",
+      "Eberhard of Franconia and Gilbert of Lorraine died, ending the rebellion against Otto I."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Andernach (939) (revision 1370432011)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Andernach_(939)?oldid=1370432011"
+      },
+      {
+        "title": "European Royal History: October 2, 939: The Battle of Andernach",
+        "url": "https://europeanroyalhistory.wordpress.com/2023/10/02/october-2-939-the-battle-of-andernach/"
+      }
+    ],
+    "names": {
+      "de": "Schlacht von Andernach"
+    }
+  },
+  {
+    "id": "day-of-zamora",
+    "qid": "Q5242957",
+    "cid": "Q5242957-battle",
+    "name": "Day of Zamora",
+    "year": 901,
+    "date": "0901-07",
+    "kind": "battle",
+    "region": "León",
+    "country": "Spain",
+    "realm": "Kingdom of Asturias",
+    "place": {
+      "name": "Zamora",
+      "qid": "Q15696",
+      "lat": 41.5033,
+      "lon": -5.7556
+    },
+    "people": [
+      "Q311138"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The attackers' leader, an Umayyad, claimed to be a prophet.",
+      "The defenders set the heads of the Muslim leaders on spikes on the walls.",
+      "Alfonso III's city on the Duero held out against a four-day assault."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Day of Zamora (revision 1379587954)",
+        "url": "https://en.wikipedia.org/wiki/Day_of_Zamora?oldid=1379587954"
+      },
+      {
+        "title": "Memorias Hispánicas: El reinado de Alfonso III de Asturias",
+        "url": "https://lahistoriaespana.com/el-reinado-de-alfonso-iii-de-asturias/"
+      }
+    ]
+  },
+  {
+    "id": "battle-san-esteban-917",
+    "qid": "Q4872270",
+    "cid": "Q4872270-battle",
+    "name": "Battle of San Esteban de Gormaz",
+    "year": 917,
+    "date": "0917",
+    "kind": "battle",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of León",
+    "place": {
+      "name": "San Esteban de Gormaz",
+      "qid": "Q487352",
+      "lat": 41.5833,
+      "lon": -3.2
+    },
+    "people": [
+      "Q333676"
+    ],
+    "themes": [
+      "war"
+    ],
+    "facts": [
+      "The king had resettled the frontier town only a few years before it was besieged.",
+      "The enemy commander was captured and his head displayed on the ramparts.",
+      "Ordoño II of León relieved the town and routed an army of the emirate of Córdoba."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of San Esteban de Gormaz (917) (revision 1370273533)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_San_Esteban_de_Gormaz_(917)?oldid=1370273533"
+      },
+      {
+        "title": "La Región Leonesa: Ordoño II, Rey de León",
+        "url": "https://laregionleonesa.com/ordono-ii"
+      }
+    ],
+    "names": {
+      "fr": "bataille de San Esteban de Gormaz",
+      "de": "Schlacht von San Esteban de Gormaz"
+    }
+  },
+  {
+    "id": "war-three-henries",
+    "qid": "Q3660954",
+    "cid": "Q3660954-war",
+    "name": "War of the Three Henries",
+    "year": 976,
+    "date": "0976",
+    "kind": "war",
+    "region": "Bavaria",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "end": "0978",
+    "place": {
+      "name": "Passau",
+      "qid": "Q4190",
+      "lat": 48.5748,
+      "lon": 13.461
+    },
+    "people": [
+      "Q150512",
+      "Q454304",
+      "Q697382",
+      "Q322359"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "One of the rebels was nicknamed 'the Wrangler'.",
+      "The emperor took the rebels' stronghold with the help of a bridge of boats.",
+      "Otto II put down a revolt by two dukes and a bishop who shared one name, and split Carinthia from Bavaria."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: War of the Three Henries (976–978) (revision 1324442599)",
+        "url": "https://en.wikipedia.org/wiki/War_of_the_Three_Henries_(976%E2%80%93978)?oldid=1324442599"
+      },
+      {
+        "title": "Deutsche Biographie: Otto II.",
+        "url": "https://www.deutsche-biographie.de/pnd118738747.html?language=en"
+      }
+    ],
+    "names": {
+      "fr": "guerre des Trois Henri"
+    }
+  },
+  {
+    "id": "battle-rueda",
+    "qid": "Q4872212",
+    "cid": "Q4872212-battle",
+    "name": "Battle of Rueda",
+    "year": 981,
+    "date": "0981",
+    "kind": "battle",
+    "region": "León",
+    "country": "Spain",
+    "realm": "Kingdom of León",
+    "place": {
+      "name": "Rueda, Valladolid",
+      "qid": "Q987366",
+      "lat": 41.4139,
+      "lon": -4.9597
+    },
+    "people": [
+      "Q334861",
+      "Q325880",
+      "Q381250",
+      "Q439138"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "Historians still argue whether it was fought at Rueda or at Roa.",
+      "The kings of León and Pamplona and the count of Castile fought on the same side.",
+      "Almanzor's victory led to a revolt in Galicia and the fall of Ramiro III."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Rueda (revision 1370587767)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Rueda?oldid=1370587767"
+      },
+      {
+        "title": "Historia del Condado de Castilla: La 13ª campaña de Almanzor (981)",
+        "url": "https://www.condadodecastilla.es/blog/la-13a-campana-de-almanzor-la-de-la-victoria-o-calatayud-981/"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Rueda"
+    },
+    "note": "Site disputed (Rueda or Roa); placed at Rueda."
+  },
+  {
+    "id": "battle-rastarkalv",
+    "qid": "Q2453421",
+    "cid": "Q2453421-battle",
+    "name": "Battle of Rastarkalv",
+    "year": 955,
+    "date": "0955",
+    "kind": "battle",
+    "region": "Norway",
+    "country": "Norway",
+    "realm": "Norway",
+    "place": {
+      "name": "Rastarkalv, Frei",
+      "qid": "Q12714795",
+      "lat": 63.0625,
+      "lon": 7.8031
+    },
+    "people": [
+      "Q314477",
+      "Q182680"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "A chain of beacon fires warned the king that a war fleet was coming.",
+      "A small force with many banners was made to look like a great army; the enemy fled to find their ships gone.",
+      "Haakon the Good defeated the Danish-backed sons of Eric Bloodaxe."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Rastarkalv (revision 1370272774)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Rastarkalv?oldid=1370272774"
+      },
+      {
+        "title": "Store norske leksikon: slaget på Rastarkalv",
+        "url": "https://snl.no/slaget_p%C3%A5_Rastarkalv"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Rastarkalv",
+      "de": "Schlacht von Rastarkalv"
+    }
+  },
+  {
+    "id": "battle-glenmama",
+    "qid": "Q1992706",
+    "name": "Battle of Glenmama",
+    "year": 999,
+    "date": "0999-12-30",
+    "kind": "battle",
+    "region": "Ireland",
+    "country": "Ireland",
+    "realm": "Kingdom of Leinster",
+    "place": {
+      "name": "Glenmama, near Ardclough",
+      "qid": "Q2073251",
+      "lat": 53.28,
+      "lon": -6.525
+    },
+    "people": [
+      "Q272498",
+      "Q1292723",
+      "Q3140134",
+      "Q2535985"
+    ],
+    "themes": [
+      "war",
+      "monarchy"
+    ],
+    "facts": [
+      "The defeated king of Leinster is said to have been dragged out of a yew tree where he was hiding.",
+      "The victors marched straight on and occupied Dublin.",
+      "Brian Boru crushed a Leinster revolt, and the king of Dublin, Sigtrygg Silkbeard, submitted to him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Battle of Glenmama (revision 1387427991)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Glenmama?oldid=1387427991"
+      },
+      {
+        "title": "Dictionary of Irish Biography: Máel-Mórda",
+        "url": "https://www.dib.ie/biography/mael-morda-a5313"
+      }
+    ],
+    "names": {
+      "fr": "bataille de Glenmama"
+    },
+    "note": "Hand-added (not in the worklist)."
+  }
+]

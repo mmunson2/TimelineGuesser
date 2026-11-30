@@ -1,0 +1,3174 @@
+[
+ {
+  "id": "hundred-years-war",
+  "qid": "Q12551",
+  "cid": "Q12551-war",
+  "name": "Hundred Years' War",
+  "year": 1337,
+  "date": "1337-05-24",
+  "kind": "war",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "end": "1453",
+  "place": {
+   "name": "France",
+   "qid": "Q142",
+   "lat": 47.0,
+   "lon": 2.0
+  },
+  "people": [
+   "Q129247",
+   "Q170586"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It began as a feud over the English king's lands in Aquitaine, sharpened by his claim to the French crown.",
+   "It was not one war but a string of campaigns broken by long truces and by the Black Death.",
+   "Five generations of English and French kings fought over the French throne; the name was invented by later historians."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Hundred Years' War (revision 1387631873)",
+    "url": "https://en.wikipedia.org/wiki/Hundred_Years%27_War?oldid=1387631873"
+   },
+   {
+    "title": "Britannica: Hundred Years' War",
+    "url": "https://www.britannica.com/event/Hundred-Years-War"
+   }
+  ],
+  "names": {
+   "fr": "guerre de Cent Ans",
+   "de": "Hundertjähriger Krieg"
+  }
+ },
+ {
+  "id": "peasants-revolt",
+  "qid": "Q498871",
+  "cid": "Q498871-revolt",
+  "name": "Peasants' Revolt",
+  "year": 1381,
+  "date": "1381",
+  "kind": "revolt",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "London",
+   "qid": "Q84",
+   "lat": 51.50722222,
+   "lon": -0.1275
+  },
+  "people": [
+   "Q311820",
+   "Q81000",
+   "Q505824"
+  ],
+  "themes": [
+   "society",
+   "war"
+  ],
+  "facts": [
+   "Its causes included the upheaval left by the Black Death and taxes raised to pay for the war with France.",
+   "It is also called Wat Tyler's Rebellion or the Great Uprising.",
+   "The young King Richard II faced the rebels himself, and their leader was killed at Smithfield."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Peasants' Revolt (revision 1382665419)",
+    "url": "https://en.wikipedia.org/wiki/Peasants%27_Revolt?oldid=1382665419"
+   },
+   {
+    "title": "The History Press: Richard II and the Peasants' Revolt of 1381",
+    "url": "https://thehistorypress.co.uk/article/richard-ii-and-the-peasants-revolt-of-1381/"
+   }
+  ],
+  "names": {
+   "fr": "révolte des paysans",
+   "de": "Bauernaufstand von 1381 in England"
+  },
+  "note": "Place: London, where the revolt came to its head; it spread across much of south-east England."
+ },
+ {
+  "id": "battle-of-bannockburn",
+  "qid": "Q222520",
+  "cid": "Q222520-battle",
+  "name": "Battle of Bannockburn",
+  "year": 1314,
+  "date": "1314-06-23",
+  "kind": "battle",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Bannockburn",
+   "qid": "Q806906",
+   "lat": 56.0933,
+   "lon": -3.9378
+  },
+  "people": [
+   "Q187312",
+   "Q5236"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Edward II marched north to relieve the English garrison of Stirling Castle, which the Scots were besieging.",
+   "On the first day, Robert the Bruce killed the English knight Sir Henry de Bohun in single combat.",
+   "This decisive Scottish victory over Edward II is one of the most celebrated in Scotland's history."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Bannockburn (revision 1383211470)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Bannockburn?oldid=1383211470"
+   },
+   {
+    "title": "Britannica: Battle of Bannockburn",
+    "url": "https://www.britannica.com/event/Battle-of-Bannockburn"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Bannockburn",
+   "de": "Schlacht von Bannockburn"
+  },
+  "note": "Fought over two days, 23-24 June 1314."
+ },
+ {
+  "id": "battle-of-crecy",
+  "qid": "Q27759",
+  "cid": "Q27759-battle",
+  "name": "Battle of Crécy",
+  "year": 1346,
+  "date": "1346-08-26",
+  "kind": "battle",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Crécy-en-Ponthieu",
+   "qid": "Q61765",
+   "lat": 50.2564,
+   "lon": 1.8878
+  },
+  "people": [
+   "Q129247",
+   "Q170586",
+   "Q184854"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The English had landed in the Cotentin and burned their way to within a few miles of Paris before turning north.",
+   "Genoese crossbowmen in French pay were routed by Welsh and English longbowmen before the French knights charged uphill.",
+   "Edward III's army crushed Philip VI's knights near a village in Ponthieu, then went on to besiege Calais."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Crécy (revision 1386444151)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Cr%C3%A9cy?oldid=1386444151"
+   },
+   {
+    "title": "Britannica: Battle of Crécy",
+    "url": "https://www.britannica.com/event/Battle-of-Crecy"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Crécy",
+   "de": "Schlacht bei Crécy"
+  }
+ },
+ {
+  "id": "battle-of-poitiers",
+  "qid": "Q201692",
+  "cid": "Q201692-battle",
+  "name": "Battle of Poitiers",
+  "year": 1356,
+  "date": "1356-09-19",
+  "kind": "battle",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Nouaillé-Maupertuis",
+   "qid": "Q646530",
+   "lat": 46.5222,
+   "lon": 0.4033
+  },
+  "people": [
+   "Q184854",
+   "Q169992"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "An Anglo-Gascon raiding army, unable to cross the Loire, was caught by a larger and unusually mobile French army.",
+   "The Anglo-Gascons fought entirely on foot and beat back four French attacks.",
+   "The Black Prince's victory ended with King John II of France taken prisoner."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Poitiers (revision 1384379272)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Poitiers?oldid=1384379272"
+   },
+   {
+    "title": "Britannica: Battle of Poitiers",
+    "url": "https://www.britannica.com/event/Battle-of-Poitiers-French-history-1356"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Poitiers",
+   "de": "Schlacht von Poitiers"
+  }
+ },
+ {
+  "id": "battle-of-the-golden-spurs",
+  "qid": "Q44732",
+  "cid": "Q44732-battle",
+  "name": "Battle of the Golden Spurs",
+  "year": 1302,
+  "date": "1302-07-11",
+  "kind": "battle",
+  "region": "Flanders",
+  "country": "Belgium",
+  "realm": "County of Flanders",
+  "place": {
+   "name": "Kortrijk",
+   "qid": "Q12995",
+   "lat": 50.8289,
+   "lon": 3.2758
+  },
+  "people": [
+   "Q130969",
+   "Q262726"
+  ],
+  "themes": [
+   "war",
+   "society"
+  ],
+  "facts": [
+   "It followed a night when the townspeople of Bruges massacred the French garrison.",
+   "Flemish town militias on foot, armed with pikes, routed the mounted knights of the French king near Kortrijk.",
+   "Its name comes from the hundreds of spurs taken from fallen French horsemen; it is also called the Battle of Courtrai."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of the Golden Spurs (revision 1386446148)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Golden_Spurs?oldid=1386446148"
+   },
+   {
+    "title": "Britannica: Battle of the Golden Spurs",
+    "url": "https://www.britannica.com/event/Battle-of-the-Golden-Spurs"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Courtrai",
+   "de": "Sporenschlacht"
+  }
+ },
+ {
+  "id": "battle-of-kosovo",
+  "qid": "Q179288",
+  "cid": "Q179288-battle",
+  "name": "Battle of Kosovo",
+  "year": 1389,
+  "date": "1389-06-15",
+  "kind": "battle",
+  "region": "Serbia",
+  "country": "Kosovo",
+  "realm": "Moravian Serbia",
+  "place": {
+   "name": "Kosovo Field",
+   "qid": "Q20988473",
+   "lat": 42.63,
+   "lon": 21.12
+  },
+  "people": [
+   "Q310197",
+   "Q96261"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Reliable accounts are scarce; both armies were largely wiped out.",
+   "Tradition credits the Serbian knight Miloš Obilić with killing the sultan - the only Ottoman sultan ever to die in battle.",
+   "Prince Lazar and Sultan Murad I were both killed on the field near Pristina, and the battle became central to Serbian legend."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Kosovo (revision 1382317670)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Kosovo?oldid=1382317670"
+   },
+   {
+    "title": "Britannica: Battle of Kosovo (1389)",
+    "url": "https://www.britannica.com/event/Battle-of-Kosovo-1389-Balkans"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Kosovo Polje",
+   "de": "Schlacht auf dem Amselfeld"
+  }
+ },
+ {
+  "id": "battle-of-nicopolis",
+  "qid": "Q212220",
+  "cid": "Q212220-battle",
+  "name": "Battle of Nicopolis",
+  "year": 1396,
+  "date": "1396-09-25",
+  "kind": "battle",
+  "region": "Bulgaria",
+  "country": "Bulgaria",
+  "realm": "Ottoman Empire",
+  "place": {
+   "name": "Nikopol",
+   "qid": "Q409102",
+   "lat": 43.7058,
+   "lon": 24.8958
+  },
+  "people": [
+   "Q57124",
+   "Q128358",
+   "Q298901"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "It is often counted among the last major crusades of the Middle Ages.",
+   "French and Burgundian knights charged ahead alone, against the advice of the Hungarian king.",
+   "Sultan Bayezid I routed a crusader army besieging a fortress on the Danube; thousands of prisoners were executed."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Nicopolis (revision 1382477516)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Nicopolis?oldid=1382477516"
+   },
+   {
+    "title": "Britannica: Battle of Nicopolis (1396)",
+    "url": "https://www.britannica.com/event/Battle-of-Nicopolis"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Nicopolis",
+   "de": "Schlacht von Nikopolis"
+  }
+ },
+ {
+  "id": "battle-of-aljubarrota",
+  "qid": "Q1341972",
+  "cid": "Q1341972-battle",
+  "name": "Battle of Aljubarrota",
+  "year": 1385,
+  "date": "1385-08-14",
+  "kind": "battle",
+  "region": "Portugal",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Leiria",
+   "qid": "Q206933",
+   "lat": 39.6394,
+   "lon": -8.8444
+  },
+  "people": [
+   "Q201575",
+   "Q374056",
+   "Q310421"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "English archers fought on the Portuguese side against a much larger army with French allies.",
+   "The victory founded the House of Aviz and ended Castile's bid for the Portuguese throne.",
+   "To give thanks, King John I of Portugal founded the great monastery of Batalha nearby."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Aljubarrota (revision 1387926156)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Aljubarrota?oldid=1387926156"
+   },
+   {
+    "title": "Britannica: Battle of Aljubarrota",
+    "url": "https://www.britannica.com/event/Battle-of-Aljubarrota"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Aljubarrota",
+   "de": "Schlacht von Aljubarrota"
+  }
+ },
+ {
+  "id": "battle-of-kulikovo",
+  "qid": "Q210354",
+  "cid": "Q210354-battle",
+  "name": "Battle of Kulikovo",
+  "year": 1380,
+  "date": "1380-09-08",
+  "kind": "battle",
+  "region": "Russia",
+  "country": "Russia",
+  "realm": "Grand Duchy of Moscow",
+  "place": {
+   "name": "Kulikovo Field",
+   "qid": "Q2074297",
+   "lat": 53.6525,
+   "lon": 38.6535
+  },
+  "people": [
+   "Q188995",
+   "Q333218"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It was fought on a field near the upper Don, south of Moscow.",
+   "The Russian prince who won took the name 'Donskoy', 'of the Don'.",
+   "Dmitry of Moscow beat the Golden Horde's warlord Mamai, a traditional turning point in Moscow's rise against Mongol rule."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Kulikovo (revision 1386044857)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Kulikovo?oldid=1386044857"
+   },
+   {
+    "title": "Britannica: Battle of Kulikovo (1380)",
+    "url": "https://www.britannica.com/event/Battle-of-Kulikovo-1380"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Koulikovo",
+   "de": "Schlacht auf dem Kulikowo Pole"
+  }
+ },
+ {
+  "id": "battle-of-sluys",
+  "qid": "Q871366",
+  "cid": "Q871366-battle",
+  "name": "Battle of Sluys",
+  "year": 1340,
+  "date": "1340-06-24",
+  "kind": "battle",
+  "region": "Flanders",
+  "country": "Netherlands",
+  "realm": "County of Flanders",
+  "place": {
+   "name": "Sluis",
+   "qid": "Q2065987",
+   "lat": 51.35,
+   "lon": 3.375
+  },
+  "people": [
+   "Q129247",
+   "Q592036",
+   "Q518953"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "It was fought in a since-silted inlet on the coast between Zeeland and Flanders.",
+   "The French lashed their ships together into floating platforms, which the English picked apart.",
+   "Edward III's fleet destroyed the French navy, winning England control of the Channel early in the Hundred Years' War."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Sluys (revision 1387158847)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Sluys?oldid=1387158847"
+   },
+   {
+    "title": "Britannica: Battle of Sluys (1340)",
+    "url": "https://www.britannica.com/topic/Battle-of-Sluys"
+   }
+  ],
+  "names": {
+   "fr": "bataille de L'Écluse",
+   "de": "Seeschlacht von Sluis"
+  }
+ },
+ {
+  "id": "war-of-the-breton-succession",
+  "qid": "Q550172",
+  "cid": "Q550172-war",
+  "name": "War of the Breton Succession",
+  "year": 1341,
+  "date": "1341",
+  "kind": "war",
+  "region": "Brittany",
+  "country": "France",
+  "realm": "Duchy of Brittany",
+  "end": "1365-04-12",
+  "place": {
+   "name": "Brittany",
+   "qid": "Q327",
+   "lat": 48.0,
+   "lon": -3.0
+  },
+  "people": [
+   "Q454063",
+   "Q544055",
+   "Q131903770"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It is also called the War of the Two Joans, after the two rival duchesses.",
+   "France backed the claimant through the female line, England the male one - each the opposite of its own claim to the French throne.",
+   "The houses of Blois and Montfort fought over the duchy of Brittany until Montfort's victory at Auray."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: War of the Breton Succession (revision 1376907046)",
+    "url": "https://en.wikipedia.org/wiki/War_of_the_Breton_Succession?oldid=1376907046"
+   },
+   {
+    "title": "Britannica: War of the Breton Succession",
+    "url": "https://www.britannica.com/event/War-of-the-Breton-Succession"
+   }
+  ],
+  "names": {
+   "fr": "guerre de Succession de Bretagne",
+   "de": "Bretonischer Erbfolgekrieg"
+  }
+ },
+ {
+  "id": "war-of-the-bucket",
+  "qid": "Q7968673",
+  "cid": "Q7968673-war",
+  "name": "War of the Bucket",
+  "year": 1325,
+  "date": "1325",
+  "kind": "war",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Commune of Bologna",
+  "place": {
+   "name": "Valsamoggia",
+   "qid": "Q15528921",
+   "lat": 44.5,
+   "lon": 11.0833
+  },
+  "people": [],
+  "themes": [
+   "war",
+   "society"
+  ],
+  "facts": [
+   "It was one episode in the long struggle between Guelphs and Ghibellines.",
+   "Its only battle, at Zappolino, was a victory for the smaller side.",
+   "Legend says it began when Modena stole a bucket from a Bolognese well; really the bucket was a trophy taken afterwards."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: War of the Bucket (revision 1388354830)",
+    "url": "https://en.wikipedia.org/wiki/War_of_the_Bucket?oldid=1388354830"
+   },
+   {
+    "title": "History Collection: The War of the Oaken Bucket",
+    "url": "https://historycollection.com/war-of-the-oaken-bucket-1325-modena-bologna/"
+   }
+  ],
+  "names": {
+   "fr": "guerre du seau volé",
+   "de": "Eimerkrieg"
+  },
+  "note": "Place: Zappolino, the war's only battle."
+ },
+ {
+  "id": "battle-of-the-maritsa",
+  "qid": "Q939570",
+  "cid": "Q939570-battle",
+  "name": "Battle of the Maritsa",
+  "year": 1371,
+  "date": "1371-09-26",
+  "kind": "battle",
+  "region": "Thrace",
+  "country": "Greece",
+  "realm": "Ottoman Empire",
+  "place": {
+   "name": "Ormenio",
+   "qid": "Q1786624",
+   "lat": 40.7306,
+   "lon": 26.035
+  },
+  "people": [
+   "Q380071",
+   "Q700889",
+   "Q1531115"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "It is also called the Battle of Chernomen, after a village now in Greece.",
+   "Two Serbian brothers, a king and a despot, tried to halt the Ottoman advance westwards and were both killed.",
+   "The Ottoman victory by the Maritsa river opened Macedonia and the central Balkans to the Turks."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Maritsa (revision 1380736962)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Maritsa?oldid=1380736962"
+   },
+   {
+    "title": "Atlas znanja: Battle of Maritsa",
+    "url": "https://atlasznanja.rs/en/history/event/maricka-bitka/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de la Maritsa",
+   "de": "Schlacht an der Mariza"
+  }
+ },
+ {
+  "id": "battle-of-visby",
+  "qid": "Q624937",
+  "cid": "Q624937-battle",
+  "name": "Battle of Visby",
+  "year": 1361,
+  "date": "1361-07",
+  "kind": "battle",
+  "region": "Sweden",
+  "country": "Sweden",
+  "realm": "Kingdom of Sweden",
+  "place": {
+   "name": "Visby",
+   "qid": "Q54757",
+   "lat": 57.6333,
+   "lon": 18.2833
+  },
+  "people": [
+   "Q216630"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Visby had joined the Hanseatic League, and its townsmen were at odds with the island's country farmers.",
+   "Mass graves outside the town walls later yielded hundreds of skeletons, many still in mail armour.",
+   "King Valdemar IV of Denmark landed on Gotland and beat the island's peasant levies outside the town."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Visby (revision 1385185890)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Visby?oldid=1385185890"
+   },
+   {
+    "title": "Atlas Obscura: The Battle of Gotland 1361 exhibit",
+    "url": "https://www.atlasobscura.com/places/medieval-massacre-the-battle-of-gotland-1361"
+   }
+  ],
+  "names": {
+   "fr": "Bataille de Visby",
+   "de": "Schlacht von Visby"
+  },
+  "note": "Article lead gives 1361; the Danes landed on 22 July and the battle is usually dated 27 July."
+ },
+ {
+  "id": "battle-of-morgarten",
+  "qid": "Q326989",
+  "cid": "Q326989-battle",
+  "name": "Battle of Morgarten",
+  "year": 1315,
+  "date": "1315-11-15",
+  "kind": "battle",
+  "region": "Switzerland",
+  "country": "Switzerland",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Oberägeri",
+   "qid": "Q65017",
+   "lat": 47.09,
+   "lon": 8.633
+  },
+  "people": [
+   "Q223421"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "It followed a raid by the men of Schwyz on the Habsburg-protected abbey of Einsiedeln.",
+   "The Austrians were caught in a narrow pass and many drowned in the lake beside it.",
+   "Men of Schwyz, Uri and Unterwalden ambushed Duke Leopold of Austria by Lake Ägeri, strengthening the young Swiss Confederacy."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Morgarten (revision 1370450499)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Morgarten?oldid=1370450499"
+   },
+   {
+    "title": "Britannica: Battle of Morgarten",
+    "url": "https://www.britannica.com/event/Battle-of-Morgarten"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Morgarten",
+   "de": "Schlacht am Morgarten"
+  }
+ },
+ {
+  "id": "second-war-of-scottish-independence",
+  "qid": "Q3310304",
+  "cid": "Q3310304-war",
+  "name": "Second War of Scottish Independence",
+  "year": 1332,
+  "date": "1332",
+  "kind": "war",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "end": "1357",
+  "place": {
+   "name": "Scotland",
+   "qid": "Q22",
+   "lat": 57.0,
+   "lon": -5.0
+  },
+  "people": [
+   "Q471796",
+   "Q239486",
+   "Q129247"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It broke out when the son of a deposed king invaded with English backing to claim the Scottish crown.",
+   "Scotland's king was a boy of eight, and his supporters had covert French support through the Auld Alliance.",
+   "Edward Balliol won at Dupplin Moor and Edward III at Halidon Hill, but David II's side outlasted them."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Second War of Scottish Independence (revision 1379587171)",
+    "url": "https://en.wikipedia.org/wiki/Second_War_of_Scottish_Independence?oldid=1379587171"
+   },
+   {
+    "title": "Cambridge University Press: Scotland's Second War of Independence, 1332–1357",
+    "url": "https://www.cambridge.org/core/books/scotlands-second-war-of-independence-13321357/D90AB48C06EE1198C035F5F5FD9B933E/listing"
+   }
+  ],
+  "names": {
+   "de": "Zweiter Schottischer Unabhängigkeitskrieg"
+  }
+ },
+ {
+  "id": "combat-of-the-thirty",
+  "qid": "Q2297338",
+  "cid": "Q2297338-battle",
+  "name": "Combat of the Thirty",
+  "year": 1351,
+  "date": "1351-03-26",
+  "kind": "battle",
+  "region": "Brittany",
+  "country": "France",
+  "realm": "Duchy of Brittany",
+  "place": {
+   "name": "Guillac",
+   "qid": "Q127183",
+   "lat": 47.9375,
+   "lon": -2.4869
+  },
+  "people": [
+   "Q2379913",
+   "Q7342016"
+  ],
+  "themes": [
+   "war",
+   "society"
+  ],
+  "facts": [
+   "It was an arranged fight at a spot midway between the castles of Josselin and Ploërmel.",
+   "Chroniclers celebrated it as a model of chivalry; Froissart likened the fighters to Roland and Oliver.",
+   "Picked champions of the Blois and Montfort sides fought it out, and the Franco-Breton Blois team won."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Combat of the Thirty (revision 1375113864)",
+    "url": "https://en.wikipedia.org/wiki/Combat_of_the_Thirty?oldid=1375113864"
+   },
+   {
+    "title": "Britannica: Battle of the Thirty (1351)",
+    "url": "https://www.britannica.com/event/Combat-of-the-Thirty"
+   }
+  ],
+  "names": {
+   "fr": "combat des Trente",
+   "de": "Turnier der Dreißig"
+  }
+ },
+ {
+  "id": "battle-of-loudoun-hill",
+  "qid": "Q4590555",
+  "cid": "Q4590555-battle",
+  "name": "Battle of Loudoun Hill",
+  "year": 1307,
+  "date": "1307-05-10",
+  "kind": "battle",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Loudoun Hill",
+   "qid": "Q4588903",
+   "lat": 55.6093,
+   "lon": -4.2107
+  },
+  "people": [
+   "Q187312",
+   "Q1247422"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Only months earlier the king who won it had been a hunted fugitive, hiding out in the islands.",
+   "He dug ditches across the boggy ground so the English cavalry could only attack on a narrow front.",
+   "Robert the Bruce beat the Earl of Pembroke beneath an Ayrshire crag - his first major victory."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Loudoun Hill (revision 1387771819)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Loudoun_Hill?oldid=1387771819"
+   },
+   {
+    "title": "Historic Environment Scotland: Battle of Loudoun Hill (BTL36)",
+    "url": "https://portal.historicenvironment.scot/apex/f?p=1505:300:::::VIEWTYPE,VIEWREF:designation,BTL36"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Loudoun Hill",
+   "de": "Schlacht bei Loudoun Hill"
+  }
+ },
+ {
+  "id": "jacquerie",
+  "qid": "Q7126013",
+  "cid": "Q7126013-revolt",
+  "name": "Jacquerie",
+  "year": 1358,
+  "date": "1358-05",
+  "kind": "revolt",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Compiègne",
+   "qid": "Q180871",
+   "lat": 49.4149,
+   "lon": 2.8231
+  },
+  "people": [
+   "Q596460",
+   "Q43082"
+  ],
+  "themes": [
+   "society",
+   "war"
+  ],
+  "facts": [
+   "Nobles mocked peasants as 'Jacques Bonhomme', and the name of the rising came from that.",
+   "Its 'great captain' was Guillaume Cale; it was crushed after a few weeks of violence.",
+   "This peasant revolt in the Oise valley north of Paris gave the French language a word for any peasant uprising."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Jacquerie (revision 1387086219)",
+    "url": "https://en.wikipedia.org/wiki/Jacquerie?oldid=1387086219"
+   },
+   {
+    "title": "Britannica: Jacquerie",
+    "url": "https://www.britannica.com/event/Jacquerie"
+   }
+  ],
+  "names": {
+   "fr": "Grande Jacquerie",
+   "de": "Jacquerie"
+  },
+  "note": "Britannica dates it 21 May to 10 June 1358; others give a start of 28 May. Place: Compiègne, near where it broke out."
+ },
+ {
+  "id": "battle-of-neville-s-cross",
+  "qid": "Q2204399",
+  "cid": "Q2204399-battle",
+  "name": "Battle of Neville's Cross",
+  "year": 1346,
+  "date": "1346-10-17",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Neville's Cross",
+   "qid": "Q15041225",
+   "lat": 54.7725,
+   "lon": -1.5933
+  },
+  "people": [
+   "Q239486",
+   "Q4389604"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The Scots invaded at France's request, after the English had crushed the French earlier that year.",
+   "It is named after an Anglo-Saxon stone cross on the hill where the Scots stood.",
+   "Fought just west of Durham, it ended with King David II of Scotland captured and held for eleven years."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Neville's Cross (revision 1380795613)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Neville%27s_Cross?oldid=1380795613"
+   },
+   {
+    "title": "Britannica: Battle of Neville's Cross",
+    "url": "https://www.britannica.com/event/Battle-of-Nevilles-Cross"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Neville's Cross",
+   "de": "Schlacht von Neville’s Cross"
+  }
+ },
+ {
+  "id": "siege-of-hennebont",
+  "qid": "Q3485824",
+  "cid": "Q3485824-siege",
+  "name": "Siege of Hennebont",
+  "year": 1342,
+  "date": "1342-05",
+  "kind": "siege",
+  "region": "Brittany",
+  "country": "France",
+  "realm": "Duchy of Brittany",
+  "end": "1342-06",
+  "place": {
+   "name": "Hennebont",
+   "qid": "Q71503",
+   "lat": 47.8039,
+   "lon": -3.28
+  },
+  "people": [
+   "Q131903770",
+   "Q454063"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The defender's husband had been captured, so she took up his cause herself.",
+   "A sortie set fire to the besiegers' camp, earning the defender the name 'Jeanne la Flamme'.",
+   "Joanna of Flanders held a Breton port against Charles of Blois until an English force arrived by sea."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Hennebont (revision 1370741839)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Hennebont?oldid=1370741839"
+   },
+   {
+    "title": "Medievalists.net: Fiery Joanna and the Siege of Hennebont in 1342",
+    "url": "https://www.medievalists.net/2023/11/fiery-joanna-siege-hennebont/"
+   }
+  ],
+  "names": {
+   "fr": "siège d'Hennebont"
+  }
+ },
+ {
+  "id": "battle-of-rio-salado",
+  "qid": "Q1792643",
+  "cid": "Q1792643-battle",
+  "name": "Battle of Río Salado",
+  "year": 1340,
+  "date": "1340-10-30",
+  "kind": "battle",
+  "region": "Andalusia",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Tarifa",
+   "qid": "Q222702",
+   "lat": 36.045,
+   "lon": -5.615
+  },
+  "people": [
+   "Q298808",
+   "Q272903",
+   "Q335620",
+   "Q2141886"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Months earlier the Muslim fleet had destroyed the Castilian fleet in the straits and killed its admiral.",
+   "It is also called the Battle of Tarifa.",
+   "The kings of Castile and Portugal routed the Marinid sultan and the emir of Granada - the last great invasion of Iberia from North Africa."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Río Salado (revision 1372883161)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_R%C3%ADo_Salado?oldid=1372883161"
+   },
+   {
+    "title": "Hidden Kingdoms of Spain: Battle of Río Salado (1340)",
+    "url": "https://hiddenkingdomsofspain.com/battles/battle-of-rio-salado"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Tarifa",
+   "de": "Schlacht am Salado"
+  },
+  "note": "Second source is a popular site; the year is undisputed."
+ },
+ {
+  "id": "battle-of-halidon-hill",
+  "qid": "Q1887057",
+  "cid": "Q1887057-battle",
+  "name": "Battle of Halidon Hill",
+  "year": 1333,
+  "date": "1333-07-19",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Berwick-upon-Tweed",
+   "qid": "Q504678",
+   "lat": 55.7875,
+   "lon": -2.05
+  },
+  "people": [
+   "Q129247",
+   "Q528206"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The English were besieging Berwick, and a large Scottish army came to relieve it.",
+   "The Scots had to cross marshy ground and climb the slope under English arrows.",
+   "Edward III's victory near Berwick-upon-Tweed let Edward Balliol take control of most of Scotland."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Halidon Hill (revision 1376845321)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Halidon_Hill?oldid=1376845321"
+   },
+   {
+    "title": "Historic England: The Site of the Battle of Halidon Hill 1333",
+    "url": "https://historicengland.org.uk/listing/the-list/list-entry/1000012"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Halidon Hill",
+   "de": "Schlacht bei Halidon Hill"
+  }
+ },
+ {
+  "id": "second-palaiologan-civil-war",
+  "qid": "Q2658255",
+  "cid": "Q2658255-war",
+  "name": "Second Palaiologan Civil War",
+  "year": 1341,
+  "date": "1341",
+  "kind": "war",
+  "region": "Byzantium",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "end": "1347-02",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0125,
+   "lon": 28.98
+  },
+  "people": [
+   "Q37084",
+   "Q240407",
+   "Q930358",
+   "Q37070"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It began over who would guard a nine-year-old emperor after his father's death.",
+   "It split society along class lines: the aristocracy against the poorer townspeople.",
+   "John Kantakouzenos fought the regency of Empress Anna of Savoy, and won the throne as co-emperor."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Byzantine civil war of 1341–1347 (revision 1382229734)",
+    "url": "https://en.wikipedia.org/wiki/Byzantine_civil_war_of_1341%E2%80%931347?oldid=1382229734"
+   },
+   {
+    "title": "EBSCO Research Starters: Byzantine Civil War of 1321–1357",
+    "url": "https://www.ebsco.com/research-starters/history/byzantine-civil-war-1321-1357/"
+   }
+  ],
+  "names": {
+   "fr": "Deuxième guerre civile de Byzance",
+   "de": "Byzantinischer Bürgerkrieg"
+  },
+  "note": "Named by its alternative name, to keep the years out of the title."
+ },
+ {
+  "id": "battle-of-sempach",
+  "qid": "Q661759",
+  "cid": "Q661759-battle",
+  "name": "Battle of Sempach",
+  "year": 1386,
+  "date": "1386-07-09",
+  "kind": "battle",
+  "region": "Switzerland",
+  "country": "Switzerland",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Sempach",
+   "qid": "Q7151",
+   "lat": 47.1456,
+   "lon": 8.2133
+  },
+  "people": [
+   "Q275651",
+   "Q42717"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Lucerne's alliances with towns under Austrian rule provoked the war.",
+   "Legend says Arnold Winkelried gathered Austrian spears into his own body to open a gap.",
+   "Duke Leopold III of Austria and many of his nobles were killed by the Swiss near Lucerne."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Sempach (revision 1380143024)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Sempach?oldid=1380143024"
+   },
+   {
+    "title": "Britannica: Battle of Sempach",
+    "url": "https://www.britannica.com/event/Battle-of-Sempach"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Sempach",
+   "de": "Schlacht bei Sempach"
+  }
+ },
+ {
+  "id": "siege-of-caffa",
+  "qid": "Q96506039",
+  "cid": "Q96506039-siege",
+  "name": "Siege of Caffa",
+  "year": 1346,
+  "date": "1346",
+  "kind": "siege",
+  "region": "Crimea",
+  "country": "Ukraine",
+  "realm": "Republic of Genoa",
+  "place": {
+   "name": "Feodosiia",
+   "qid": "Q158491",
+   "lat": 45.0333,
+   "lon": 35.3667
+  },
+  "people": [
+   "Q735288"
+  ],
+  "themes": [
+   "war",
+   "disaster"
+  ],
+  "facts": [
+   "The siege followed a quarrel over a Venetian who had murdered a Mongol official.",
+   "The town was a Genoese trading colony on the Black Sea.",
+   "A notary's story that Jani Beg's army catapulted plague-ridden corpses over the walls makes it an early case of biological warfare."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Caffa (revision 1388207679)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Caffa?oldid=1388207679"
+   },
+   {
+    "title": "Wheelis, Biological Warfare at the 1346 Siege of Caffa (Emerging Infectious Diseases)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2732530/"
+   }
+  ],
+  "names": {
+   "fr": "siège de Caffa"
+  },
+  "note": "The Golden Horde besieged Caffa in two periods in the 1340s; 1346 is the plague episode."
+ },
+ {
+  "id": "battle-of-methven",
+  "qid": "Q1968883",
+  "cid": "Q1968883-battle",
+  "name": "Battle of Methven",
+  "year": 1306,
+  "date": "1306-06-19",
+  "kind": "battle",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Perth",
+   "qid": "Q203000",
+   "lat": 56.4201,
+   "lon": -3.582
+  },
+  "people": [
+   "Q187312",
+   "Q1247422"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The losing king had been crowned at Scone only a few months before.",
+   "He challenged the English to battle outside Perth; they declined, then fell on his camp at dusk.",
+   "Robert the Bruce's army was routed by the Earl of Pembroke, and he was unhorsed and nearly captured."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Methven (revision 1387771366)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Methven?oldid=1387771366"
+   },
+   {
+    "title": "Battlefields of Britain: Battle of Methven (1306)",
+    "url": "http://www.battlefieldsofbritain.co.uk/battle_methven_1306.html"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Methven",
+   "de": "Schlacht bei Methven"
+  }
+ },
+ {
+  "id": "battle-of-morlaix",
+  "qid": "Q1887009",
+  "cid": "Q1887009-battle",
+  "name": "Battle of Morlaix",
+  "year": 1342,
+  "date": "1342-09-30",
+  "kind": "battle",
+  "region": "Brittany",
+  "country": "France",
+  "realm": "Duchy of Brittany",
+  "place": {
+   "name": "Morlaix",
+   "qid": "Q202368",
+   "lat": 48.63,
+   "lon": -3.74
+  },
+  "people": [
+   "Q3120286",
+   "Q454063"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The English were besieging a Breton port when a much larger army marched to relieve it.",
+   "After a night march the English dug in near Lanmeur, with a hidden ditch in front.",
+   "The Earl of Northampton's longbowmen shot down Charles of Blois's levies, an early show of English archery in France."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Morlaix (revision 1378057652)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Morlaix?oldid=1378057652"
+   },
+   {
+    "title": "Seven Swords: Battle of Morlaix, 1342",
+    "url": "https://sevenswords.uk/battle-of-morlaix/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Morlaix",
+   "de": "Schlacht von Morlaix"
+  }
+ },
+ {
+  "id": "battle-of-la-rochelle",
+  "qid": "Q518005",
+  "cid": "Q518005-battle",
+  "name": "Battle of La Rochelle",
+  "year": 1372,
+  "date": "1372-06-22",
+  "kind": "battle",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "La Rochelle",
+   "qid": "Q82185",
+   "lat": 46.1667,
+   "lon": -1.15
+  },
+  "people": [
+   "Q1700394",
+   "Q336365"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The English ships were carrying a fortune in silver to raise an army in Aquitaine.",
+   "Castile had sided with France, and its galleys were sent against an English fleet.",
+   "The Earl of Pembroke was captured off a besieged French port, and the English lost the money with the fleet."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of La Rochelle (revision 1383731593)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_La_Rochelle?oldid=1383731593"
+   },
+   {
+    "title": "Three Decks: Battle of La Rochelle, 22nd June 1372",
+    "url": "https://threedecks.org/index.php?display_type=show_battle&id=1126"
+   }
+  ],
+  "names": {
+   "fr": "bataille de La Rochelle",
+   "de": "Seeschlacht von La Rochelle"
+  }
+ },
+ {
+  "id": "battle-of-najera",
+  "qid": "Q1631158",
+  "cid": "Q1631158-battle",
+  "name": "Battle of Nájera",
+  "year": 1367,
+  "date": "1367-04-03",
+  "kind": "battle",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Nájera",
+   "qid": "Q776113",
+   "lat": 42.4275,
+   "lon": -2.7
+  },
+  "people": [
+   "Q310963",
+   "Q262363",
+   "Q184854",
+   "Q314905"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It is also called the Battle of Navarrete.",
+   "Two half-brothers fought for the throne, and England and France each backed one to win the Castilian fleet.",
+   "The Black Prince's army restored Peter of Castile, but the campaign ruined the prince's health and finances."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Nájera (revision 1370452001)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_N%C3%A1jera?oldid=1370452001"
+   },
+   {
+    "title": "Britannica: Battle of Najera",
+    "url": "https://www.britannica.com/topic/Battle-of-Najera"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Nájera",
+   "de": "Schlacht von Nájera"
+  }
+ },
+ {
+  "id": "siege-of-calais",
+  "qid": "Q676340",
+  "cid": "Q676340-siege",
+  "name": "Siege of Calais",
+  "year": 1346,
+  "date": "1346-09-04",
+  "kind": "siege",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "end": "1347-08-03",
+  "place": {
+   "name": "Calais",
+   "qid": "Q6454",
+   "lat": 50.958,
+   "lon": 1.853
+  },
+  "people": [
+   "Q129247",
+   "Q1398338",
+   "Q229279"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "It came straight after the English army's great victory a week earlier.",
+   "The town held out for eleven months while the French ran in supplies by sea.",
+   "When the town surrendered to Edward III, six burghers offered their lives - a scene later sculpted by Rodin."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Calais (1346–1347) (revision 1377405442)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Calais_(1346%E2%80%931347)?oldid=1377405442"
+   },
+   {
+    "title": "Britannica: Who were the burghers of Calais during the English siege of 1347?",
+    "url": "https://www.britannica.com/biography/Who-were-the-burghers-of-Calais-during-the-English-siege-of-1347"
+   }
+  ],
+  "names": {
+   "fr": "siège de Calais",
+   "de": "Belagerung von Calais"
+  }
+ },
+ {
+  "id": "battle-of-pontvallain",
+  "qid": "Q2889660",
+  "cid": "Q2889660-battle",
+  "name": "Battle of Pontvallain",
+  "year": 1370,
+  "date": "1370-12-04",
+  "kind": "battle",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Pontvallain",
+   "qid": "Q769338",
+   "lat": 47.7689,
+   "lon": 0.2069
+  },
+  "people": [
+   "Q314905",
+   "Q3435589"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The English had plundered their way from Calais to Paris, then quarrelled and split up for the winter.",
+   "The French made a forced march overnight and surprised the English at dawn.",
+   "The new constable of France, Bertrand du Guesclin, wiped out part of Robert Knolles's army in Maine."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Pontvallain (revision 1384999805)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Pontvallain?oldid=1384999805"
+   },
+   {
+    "title": "France Histoire Espérance: 4 décembre 1370, victoire de du Guesclin à Pontvallain",
+    "url": "https://www.france-histoire-esperance.com/4-decembre-1370-victoire-de-du-guesclin-clisson-et-vienne-a-pontvallain/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Pontvallain"
+  }
+ },
+ {
+  "id": "despenser-war",
+  "qid": "Q3778609",
+  "cid": "Q3778609-war",
+  "name": "Despenser War",
+  "year": 1321,
+  "date": "1321",
+  "kind": "war",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "end": "1322",
+  "place": {
+   "name": "Welsh Marches",
+   "qid": "Q427862",
+   "lat": 52,
+   "lon": -3
+  },
+  "people": [
+   "Q5236",
+   "Q711383",
+   "Q312990",
+   "Q2527958"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It was named after the hated royal favourite the rebels wanted gone.",
+   "It was led by Marcher lords from the Welsh border.",
+   "The barons' revolt against Edward II ended in royal victory at Boroughbridge."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Despenser War (revision 1380934035)",
+    "url": "https://en.wikipedia.org/wiki/Despenser_War?oldid=1380934035"
+   },
+   {
+    "title": "The Despenser War - tempusfugit UK",
+    "url": "https://tempusfugit.me.uk/despenser_war.html"
+   }
+  ],
+  "names": {
+   "fr": "Guerre des Despenser",
+   "de": "Despenser War"
+  },
+  "note": "Second source is a small history site; Wikidata and the article agree on the years."
+ },
+ {
+  "id": "war-of-chioggia",
+  "qid": "Q1074467",
+  "cid": "Q1074467-war",
+  "name": "War of Chioggia",
+  "year": 1378,
+  "date": "1378",
+  "kind": "war",
+  "region": "Venice",
+  "country": "Italy",
+  "realm": "Republic of Venice",
+  "end": "1381-08-08",
+  "place": {
+   "name": "Chioggia",
+   "qid": "Q55416",
+   "lat": 45.219643,
+   "lon": 12.278885
+  },
+  "people": [
+   "Q1122181",
+   "Q2257817"
+  ],
+  "themes": [
+   "war",
+   "trade"
+  ],
+  "facts": [
+   "It was fought over trade routes and an Aegean island the Byzantines had given to one side.",
+   "The Genoese seized a town in the Venetian lagoon, and were then trapped there themselves.",
+   "It was the last great war between Venice and Genoa, ended by the Treaty of Turin."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: War of Chioggia (revision 1381135133)",
+    "url": "https://en.wikipedia.org/wiki/War_of_Chioggia?oldid=1381135133"
+   },
+   {
+    "title": "Britannica: Battle of Chioggia",
+    "url": "https://www.britannica.com/topic/Battle-of-Chioggia"
+   }
+  ],
+  "names": {
+   "fr": "guerre de Chioggia",
+   "de": "Chioggia-Krieg"
+  }
+ },
+ {
+  "id": "battle-of-pelekanon",
+  "qid": "Q964226",
+  "cid": "Q964226-battle",
+  "name": "Battle of Pelekanon",
+  "year": 1329,
+  "date": "1329-06-10",
+  "kind": "battle",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Nicomedia",
+   "qid": "Q209349",
+   "lat": 41.01,
+   "lon": 29.1503
+  },
+  "people": [
+   "Q37063",
+   "Q133168",
+   "Q37084"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The emperor marched to relieve two besieged cities in Bithynia.",
+   "Rumours that the emperor was dead turned a retreat into a rout.",
+   "Orhan's Ottomans beat Andronikos III, and the Byzantines made no further attempt to save their cities in Anatolia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Pelekanon (revision 1370453009)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Pelekanon?oldid=1370453009"
+   },
+   {
+    "title": "Islamic Chronicles: Battle of Pelekanon, 10-11 June 1329",
+    "url": "https://islamicchronicles.com/islamic-history/ottoman-empire/battle-of-pelekanon-10-11-june-1329/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Pélékanon",
+   "de": "Schlacht von Pelekanon"
+  }
+ },
+ {
+  "id": "siege-of-limoges",
+  "qid": "Q4823757",
+  "cid": "Q4823757-siege",
+  "name": "Siege of Limoges",
+  "year": 1370,
+  "date": "1370-09-19",
+  "kind": "siege",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Limoges",
+   "qid": "Q45656",
+   "lat": 45.8353,
+   "lon": 1.2625
+  },
+  "people": [
+   "Q184854",
+   "Q346761"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The town had opened its gates to the French only a month earlier.",
+   "The prince who led it was so ill he was carried in a litter.",
+   "The Black Prince stormed and sacked the city, ruining its famous enamel industry for a century."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Limoges (revision 1371195804)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Limoges?oldid=1371195804"
+   },
+   {
+    "title": "Professor Moriarty: Sack of Limoges 1370",
+    "url": "https://www.professor-moriarty.com/info/thisday/sack-limoges-1370"
+   }
+  ],
+  "names": {
+   "fr": "sac de Limoges"
+  }
+ },
+ {
+  "id": "battle-of-posada",
+  "qid": "Q1076246",
+  "cid": "Q1076246-battle",
+  "name": "Battle of Posada",
+  "year": 1330,
+  "date": "1330-11-09",
+  "kind": "battle",
+  "region": "Wallachia",
+  "country": "Romania",
+  "realm": "Wallachia",
+  "place": {
+   "name": "Wallachia",
+   "qid": "Q171393",
+   "lat": 44.43,
+   "lon": 26.1
+  },
+  "people": [
+   "Q324748",
+   "Q213061"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "The king had refused an offer of money and a hostage son to end the war.",
+   "A small army of horsemen, archers and peasants ambushed the invaders in a mountain pass.",
+   "Basarab I's victory over King Charles Robert of Hungary is seen as the birth of an independent Wallachia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Posada (revision 1370272188)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Posada?oldid=1370272188"
+   },
+   {
+    "title": "Romania Battles: Battle of Posada (1330)",
+    "url": "https://romaniabattles.com/battles/posada-1330"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Posada",
+   "de": "Schlacht bei Posada"
+  },
+  "note": "The exact site is disputed (Loviștea or Prahova valley); place given as Wallachia."
+ },
+ {
+  "id": "caroline-war",
+  "qid": "Q3778613",
+  "cid": "Q3778613-war",
+  "name": "Caroline War",
+  "year": 1369,
+  "date": "1369",
+  "kind": "war",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "end": "1389",
+  "place": {
+   "name": "France",
+   "qid": "Q142",
+   "lat": 47.0,
+   "lon": 2.0
+  },
+  "people": [
+   "Q167782",
+   "Q184854",
+   "Q314905"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It began after Gascon lords complained to the French king about the Black Prince's taxes.",
+   "Castile came in on the French side.",
+   "Named after Charles V of France, this phase of the Hundred Years' War saw France win back most of its losses."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Hundred Years' War, 1369–1389 (revision 1387628720)",
+    "url": "https://en.wikipedia.org/wiki/Hundred_Years%27_War,_1369%E2%80%931389?oldid=1387628720"
+   },
+   {
+    "title": "History Atlas: 1369, the resumption of the Hundred Years' War",
+    "url": "https://www.historyatlas.com/events/war-breaks-out-again-and-edward-iii-resumes-t/"
+   }
+  ],
+  "names": {
+   "fr": "guerre caroline"
+  }
+ },
+ {
+  "id": "battle-of-otterburn",
+  "qid": "Q1648673",
+  "cid": "Q1648673-battle",
+  "name": "Battle of Otterburn",
+  "year": 1388,
+  "date": "1388-08",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Otterburn",
+   "qid": "Q1009668",
+   "lat": 55.2369,
+   "lon": -2.1947
+  },
+  "people": [
+   "Q586953",
+   "Q471421"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Scottish and English sources disagree on its date by two weeks.",
+   "The Scottish commander was killed but his army won, and Harry Hotspur was taken prisoner.",
+   "It is also called the Battle of Chevy Chase, after a famous ballad."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Otterburn (revision 1384362342)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Otterburn?oldid=1384362342"
+   },
+   {
+    "title": "English Heritage Battlefield Report: Otterburn 1388",
+    "url": "https://historicengland.org.uk/content/docs/listing/battlefields/otterburn/"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Otterburn",
+   "de": "Schlacht von Otterburn"
+  },
+  "note": "Scottish sources give 5 August, English 19 August; date kept to the month."
+ },
+ {
+  "id": "battle-of-dupplin-moor",
+  "qid": "Q281648",
+  "cid": "Q281648-battle",
+  "name": "Battle of Dupplin Moor",
+  "year": 1332,
+  "date": "1332-08-11",
+  "kind": "battle",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Forteviot",
+   "qid": "Q3776543",
+   "lat": 56.339436,
+   "lon": -3.535103
+  },
+  "people": [
+   "Q471796",
+   "Q1237391",
+   "Q645900"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "A small, largely English force defeated a Scottish army many times its size.",
+   "Its winners were 'the Disinherited', nobles who had lost Scottish lands.",
+   "Edward Balliol's victory south-west of Perth opened the Second War of Scottish Independence, and he was soon crowned."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Dupplin Moor (revision 1387861277)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Dupplin_Moor?oldid=1387861277"
+   },
+   {
+    "title": "Historic Environment Scotland: Battle of Dupplin Moor (BTL8)",
+    "url": "https://portal.historicenvironment.scot/apex/f?p=1505:300:::::VIEWTYPE,VIEWREF:designation,BTL8"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Dupplin Moor",
+   "de": "Schlacht von Dupplin Moor"
+  },
+  "note": "Place: Forteviot, by the battlefield; the exact site is uncertain."
+ },
+ {
+  "id": "battle-of-old-byland",
+  "qid": "Q2737232",
+  "cid": "Q2737232-battle",
+  "name": "Battle of Old Byland",
+  "year": 1322,
+  "date": "1322-10",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Yorkshire",
+   "qid": "Q163",
+   "lat": 54.227,
+   "lon": -1.159
+  },
+  "people": [
+   "Q187312",
+   "Q5236",
+   "Q628561"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Archaeology suggests the fighting was at Sutton Bank, where a track climbs the Hambleton Hills.",
+   "It was the Scots' greatest victory since Bannockburn.",
+   "Edward II came close to being captured in Yorkshire, and fled leaving his baggage behind."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Old Byland (revision 1384644068)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Old_Byland?oldid=1384644068"
+   },
+   {
+    "title": "Battlefields Trust: Battle of Byland",
+    "url": "https://www.battlefieldstrust.com/resource-centre/battleview.asp?BattleFieldId=98"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Old Byland",
+   "de": "Schlacht bei Byland"
+  },
+  "note": "Battlefields Trust gives 14 October 1322; the article gives October."
+ },
+ {
+  "id": "ottomans-capture-bursa",
+  "qid": "Q1099263",
+  "cid": "Q1099263-siege",
+  "name": "Ottomans capture Bursa",
+  "year": 1326,
+  "date": "1326-04-06",
+  "kind": "siege",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Bursa",
+   "qid": "Q40738",
+   "lat": 40.1833,
+   "lon": 29.0667
+  },
+  "people": [
+   "Q133168",
+   "Q83100"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The Ottomans had never taken a city before, and lacked siege engines.",
+   "The siege had dragged on for years, and the city fell by starvation.",
+   "Orhan took the Byzantine city of Prusa, and it became the first Ottoman capital."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Bursa (revision 1384520747)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Bursa?oldid=1384520747"
+   },
+   {
+    "title": "Britannica: Osman I",
+    "url": "https://www.britannica.com/biography/Osman-I"
+   }
+  ],
+  "names": {
+   "fr": "siège de Bursa",
+   "de": "Belagerung von Bursa"
+  },
+  "check": {
+   "skip": "Wikidata dates the siege's start (1317); this event is the city's fall, which Britannica and the article give as 6 April 1326"
+  },
+  "note": "The siege ran from 1317; this event is the capture."
+ },
+ {
+  "id": "battle-of-boroughbridge",
+  "qid": "Q2657536",
+  "cid": "Q2657536-battle",
+  "name": "Battle of Boroughbridge",
+  "year": 1322,
+  "date": "1322-03-16",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Boroughbridge",
+   "qid": "Q2569056",
+   "lat": 54.0969,
+   "lon": -1.3958
+  },
+  "people": [
+   "Q249183",
+   "Q1786825",
+   "Q5236"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Royal troops held a bridge over the River Ure against the rebels.",
+   "Tactics learned against the Scots - foot soldiers and longbows - were used in an English civil fight.",
+   "Thomas, Earl of Lancaster lost to the forces of Edward II and was beheaded days later."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Boroughbridge (revision 1370434911)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Boroughbridge?oldid=1370434911"
+   },
+   {
+    "title": "History of War: Battle of Boroughbridge, 16 March 1322",
+    "url": "https://www.historyofwar.org/articles/battles_boroughbridge.html"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Boroughbridge",
+   "de": "Schlacht bei Boroughbridge"
+  }
+ },
+ {
+  "id": "battle-of-auray",
+  "qid": "Q1062615",
+  "cid": "Q1062615-battle",
+  "name": "Battle of Auray",
+  "year": 1364,
+  "date": "1364-09-29",
+  "kind": "battle",
+  "region": "Brittany",
+  "country": "France",
+  "realm": "Duchy of Brittany",
+  "place": {
+   "name": "Auray",
+   "qid": "Q62958",
+   "lat": 47.6686,
+   "lon": -2.9814
+  },
+  "people": [
+   "Q449008",
+   "Q454063",
+   "Q948191",
+   "Q314905"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It began as a siege of a castle that had agreed to surrender if not relieved by Michaelmas.",
+   "Bertrand du Guesclin was taken prisoner.",
+   "Charles of Blois was killed, ending the War of the Breton Succession in favour of John de Montfort."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Auray (revision 1372246845)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Auray?oldid=1372246845"
+   },
+   {
+    "title": "Seven Swords: Battle of Auray (1364)",
+    "url": "https://sevenswords.uk/battle-of-auray/"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Auray",
+   "de": "Schlacht von Auray"
+  }
+ },
+ {
+  "id": "battle-of-rovine",
+  "qid": "Q2237751",
+  "cid": "Q2237751-battle",
+  "name": "Battle of Rovine",
+  "year": 1395,
+  "date": "1395-05-17",
+  "kind": "battle",
+  "region": "Wallachia",
+  "country": "Romania",
+  "realm": "Wallachia",
+  "place": {
+   "name": "Argeș (river)",
+   "qid": "Q214811",
+   "lat": 44.05916667,
+   "lon": 26.61694444
+  },
+  "people": [
+   "Q322043",
+   "Q128358",
+   "Q316462"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Legend says the prince visited the sultan's camp in disguise the night before.",
+   "Serbian vassals fought on the Ottoman side, and Prince Marko was killed.",
+   "Mircea the Elder's Wallachians met Sultan Bayezid I's invading army; both sides withdrew with heavy losses."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Rovine (revision 1385367051)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Rovine?oldid=1385367051"
+   },
+   {
+    "title": "Literary Encyclopedia: Battle of Rovine",
+    "url": "https://www.litencyc.com/php/stopics.php?rec=true&UID=7135"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Rovine",
+   "de": "Schlacht von Rovine"
+  },
+  "note": "Outcome disputed: a Wallachian tactical win or an Ottoman strategic one. Place: the Argeș river, where most sources put it."
+ },
+ {
+  "id": "smyrniote-crusades",
+  "qid": "Q638850",
+  "cid": "Q638850-war",
+  "name": "Smyrniote crusades",
+  "year": 1343,
+  "date": "1343",
+  "kind": "war",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Beylik of Aydin",
+  "end": "1351",
+  "place": {
+   "name": "İzmir",
+   "qid": "Q35997",
+   "lat": 38.4,
+   "lon": 27.1
+  },
+  "people": [
+   "Q170863",
+   "Q717084"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "A league of the papacy, Venice, Cyprus and the Hospitallers sent a joint fleet.",
+   "Their aim was to stop Turkish piracy from a port on the Aegean coast.",
+   "Pope Clement VI's crusaders took Smyrna from Umur Bey, who was later killed there."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Smyrniote crusades (revision 1370747610)",
+    "url": "https://en.wikipedia.org/wiki/Smyrniote_crusades?oldid=1370747610"
+   },
+   {
+    "title": "WarHistory.org: Smyrna Crusade (1344)",
+    "url": "https://warhistory.org/article/smyrna-crusade-1344"
+   }
+  ],
+  "names": {
+   "fr": "Croisades Smyrniotes",
+   "de": "Kreuzzug von Smyrna"
+  }
+ },
+ {
+  "id": "war-of-the-eight-saints",
+  "qid": "Q2288424",
+  "cid": "Q2288424-war",
+  "name": "War of the Eight Saints",
+  "year": 1375,
+  "date": "1375",
+  "kind": "war",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Papal States",
+  "end": "1378",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.77138889,
+   "lon": 11.25416667
+  },
+  "people": [
+   "Q169594"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "Florence feared the pope would turn his mercenary army on Tuscany, and paid John Hawkwood not to attack.",
+   "The 'saints' were Florence's war council, who carried on despite being excommunicated.",
+   "Florence led Italian cities against Pope Gregory XI, and the war helped end the papacy's stay at Avignon."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: War of the Eight Saints (revision 1370749997)",
+    "url": "https://en.wikipedia.org/wiki/War_of_the_Eight_Saints?oldid=1370749997"
+   },
+   {
+    "title": "Britannica: War of the Eight Saints",
+    "url": "https://www.britannica.com/event/War-of-the-Eight-Saints"
+   }
+  ],
+  "names": {
+   "fr": "guerre des Huit Saints",
+   "de": "Krieg der Acht Heiligen"
+  }
+ },
+ {
+  "id": "battle-of-the-vorskla-river",
+  "qid": "Q597478",
+  "cid": "Q597478-battle",
+  "name": "Battle of the Vorskla River",
+  "year": 1399,
+  "date": "1399-08-12",
+  "kind": "battle",
+  "region": "Ukraine",
+  "country": "Ukraine",
+  "realm": "Golden Horde",
+  "place": {
+   "name": "Vorskla",
+   "qid": "Q844041",
+   "lat": 48.9042,
+   "lon": 34.1217
+  },
+  "people": [
+   "Q218186",
+   "Q559146",
+   "Q309585"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "A deposed khan of the Golden Horde had fled to Lithuania and offered his lands for help.",
+   "The Lithuanian army included Poles, Ruthenians, Moldavians and Wallachians.",
+   "Edigu's Tatars crushed Grand Duke Vytautas's army, ending Lithuania's push to the Black Sea."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of the Vorskla River (revision 1370602670)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Vorskla_River?oldid=1370602670"
+   },
+   {
+    "title": "War Atlas: Battle of the Vorskla River (1399)",
+    "url": "https://waratlas.org/c/battle-of-the-vorskla-river"
+   }
+  ],
+  "names": {
+   "fr": "bataille de la Vorskla",
+   "de": "Schlacht an der Worskla"
+  },
+  "note": "Second source is a small war-atlas site."
+ },
+ {
+  "id": "siege-of-constantinople",
+  "qid": "Q3485863",
+  "cid": "Q3485863-siege",
+  "name": "Siege of Constantinople",
+  "year": 1394,
+  "date": "1394",
+  "kind": "siege",
+  "region": "Byzantium",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "end": "1402",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "people": [
+   "Q128358",
+   "Q37097"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The besiegers built a fortress on the Asian shore of the Bosporus to control the strait.",
+   "The emperor left his city to tour western courts begging for help.",
+   "Sultan Bayezid I tried to starve the Byzantine capital into surrender over eight years; it was saved by Timur."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Constantinople (1394–1402) (revision 1385367093)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(1394%E2%80%931402)?oldid=1385367093"
+   },
+   {
+    "title": "Istoriya: Ottoman Siege of Constantinople in 1394–1402, its economic aspect",
+    "url": "https://history.jes.su/s207987840031539-1-1/?sl=en"
+   }
+  ],
+  "names": {
+   "fr": "siège de Constantinople"
+  }
+ },
+ {
+  "id": "siege-of-moscow",
+  "qid": "Q2618099",
+  "cid": "Q2618099-siege",
+  "name": "Siege of Moscow",
+  "year": 1382,
+  "date": "1382-08",
+  "kind": "siege",
+  "region": "Russia",
+  "country": "Russia",
+  "realm": "Grand Duchy of Moscow",
+  "place": {
+   "name": "Moscow",
+   "qid": "Q649",
+   "lat": 55.7558,
+   "lon": 37.6178
+  },
+  "people": [
+   "Q309585",
+   "Q188995"
+  ],
+  "themes": [
+   "war",
+   "disaster"
+  ],
+  "facts": [
+   "The grand prince was away gathering help, leaving the townspeople to defend the city.",
+   "The attackers promised to spare the city, then massacred the people once the gates were opened.",
+   "Khan Tokhtamysh burned Moscow two years after Kulikovo, restoring the Golden Horde's rule."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Moscow (1382) (revision 1384808016)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Moscow_(1382)?oldid=1384808016"
+   },
+   {
+    "title": "Britannica: Tokhtamysh",
+    "url": "https://www.britannica.com/biography/Tokhtamysh"
+   }
+  ],
+  "names": {
+   "fr": "siège de Moscou"
+  }
+ },
+ {
+  "id": "battle-of-nafels",
+  "qid": "Q667460",
+  "cid": "Q667460-battle",
+  "name": "Battle of Näfels",
+  "year": 1388,
+  "date": "1388-04-09",
+  "kind": "battle",
+  "region": "Switzerland",
+  "country": "Switzerland",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Näfels",
+   "qid": "Q182806",
+   "lat": 47.1011,
+   "lon": 9.0661
+  },
+  "people": [],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The valley had declared itself free of Habsburg rule the year before.",
+   "The defenders came down out of snow and fog while the Austrians were plundering farms.",
+   "The men of Glarus beat the Habsburgs, and still commemorate it with a yearly procession."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Näfels (revision 1370452004)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_N%C3%A4fels?oldid=1370452004"
+   },
+   {
+    "title": "Kanton Glarus: Näfelser Fahrt",
+    "url": "https://www.gl.ch/portrait/naefelser-fahrt.html/207"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Näfels",
+   "de": "Schlacht bei Näfels"
+  }
+ },
+ {
+  "id": "battle-of-faughart",
+  "qid": "Q2011697",
+  "cid": "Q2011697-battle",
+  "name": "Battle of Faughart",
+  "year": 1318,
+  "date": "1318-10-14",
+  "kind": "battle",
+  "region": "Ireland",
+  "country": "Ireland",
+  "realm": "Lordship of Ireland",
+  "place": {
+   "name": "Faughart",
+   "qid": "Q5438072",
+   "lat": 54.04,
+   "lon": -6.38
+  },
+  "people": [
+   "Q385362",
+   "Q6265490"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Its loser had been proclaimed High King of Ireland.",
+   "It is also called the Battle of Dundalk.",
+   "Edward Bruce, brother of Robert the Bruce, was killed, ending the Scottish invasion of Ireland."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Faughart (revision 1374407528)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Faughart?oldid=1374407528"
+   },
+   {
+    "title": "Oxford Reference: Battle of Faughart",
+    "url": "https://www.oxfordreference.com/view/10.1093/oi/authority.20110803095812247"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Faughart",
+   "de": "Schlacht bei Faughart"
+  }
+ },
+ {
+  "id": "battle-of-caen",
+  "qid": "Q2076444",
+  "cid": "Q2076444-siege",
+  "name": "Battle of Caen",
+  "year": 1346,
+  "date": "1346-07-26",
+  "kind": "siege",
+  "region": "Normandy",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Caen",
+   "qid": "Q41185",
+   "lat": 49.1822,
+   "lon": -0.3706
+  },
+  "people": [
+   "Q129247",
+   "Q2007274"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The French main army was far away in Gascony, so the English landing in Normandy met little resistance.",
+   "Part of the English army attacked early, ignoring the king's order to pull back.",
+   "Edward III's men stormed and sacked the Norman town and captured the Constable of France."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Caen (1346) (revision 1377402667)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Caen_(1346)?oldid=1377402667"
+   },
+   {
+    "title": "History Atlas: 1346, Edward III's invasion of Normandy",
+    "url": "https://www.historyatlas.com/events/king-edward-accompanied-by-his-son-edward-of/"
+   }
+  ],
+  "names": {
+   "fr": "siège de Caen",
+   "de": "Schlacht von Caen"
+  }
+ },
+ {
+  "id": "portuguese-interregnum",
+  "qid": "Q2105495",
+  "cid": "Q2105495-war",
+  "name": "Portuguese Interregnum",
+  "year": 1383,
+  "date": "1383",
+  "kind": "war",
+  "region": "Portugal",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "end": "1385",
+  "place": {
+   "name": "Lisbon",
+   "qid": "Q597",
+   "lat": 38.72527778,
+   "lon": -9.15
+  },
+  "people": [
+   "Q201575",
+   "Q233745",
+   "Q310421",
+   "Q374056"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It began when King Ferdinand I died leaving only a daughter, married to the king of Castile.",
+   "Portuguese see it as their first national resistance against Castile.",
+   "John of Aviz was acclaimed king, and his victory at Aljubarrota ended it."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: 1383–1385 Portuguese interregnum (revision 1384360009)",
+    "url": "https://en.wikipedia.org/wiki/1383%E2%80%931385_Portuguese_interregnum?oldid=1384360009"
+   },
+   {
+    "title": "The European Middle Ages: The Portuguese Interregnum",
+    "url": "https://theeuropeanmiddleages.com/historical-events/the-portuguese-interregnum/"
+   }
+  ],
+  "names": {
+   "fr": "crise portugaise de 1383-1385",
+   "de": "Portugiesische Revolution von 1383"
+  },
+  "note": "Place: Lisbon, the capital."
+ },
+ {
+  "id": "battle-of-roslin",
+  "qid": "Q1613521",
+  "cid": "Q1613521-battle",
+  "name": "Battle of Roslin",
+  "year": 1303,
+  "date": "1303-02-24",
+  "kind": "battle",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Roslin",
+   "qid": "Q2037998",
+   "lat": 55.85,
+   "lon": -3.1667
+  },
+  "people": [
+   "Q1351307",
+   "Q7518796",
+   "Q7528055"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The English force was a large reconnaissance sent ahead of an invasion by Edward I.",
+   "The English camped in three divisions miles apart, and the Scots fell on them after a night march.",
+   "John Comyn and Simon Fraser captured the English commander John Segrave, though he was later freed."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Roslin (revision 1387771028)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Roslin?oldid=1387771028"
+   },
+   {
+    "title": "Scottish History Society: Battle of Roslin (on this day)",
+    "url": "https://www.scottishhistory.org/on-this-day/battle-of-roslin/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Roslin",
+   "de": "Schlacht von Roslin"
+  }
+ },
+ {
+  "id": "battle-of-roosebeke",
+  "qid": "Q1651134",
+  "cid": "Q1651134-battle",
+  "name": "Battle of Roosebeke",
+  "year": 1382,
+  "date": "1382-11-27",
+  "kind": "battle",
+  "region": "Flanders",
+  "country": "Belgium",
+  "realm": "County of Flanders",
+  "place": {
+   "name": "Westrozebeke",
+   "qid": "Q1023246",
+   "lat": 50.93,
+   "lon": 3.0136
+  },
+  "people": [
+   "Q572303",
+   "Q160349",
+   "Q469648"
+  ],
+  "themes": [
+   "war",
+   "society"
+  ],
+  "facts": [
+   "The men of Ghent had refused to surrender with halters round their necks, and beaten their count.",
+   "French nobles marched against Flemish commoners while fearing peasant revolt at home.",
+   "Philip van Artevelde was killed fighting the young King Charles VI's army, and his body put on display."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Roosebeke (revision 1377725753)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Roosebeke?oldid=1377725753"
+   },
+   {
+    "title": "Britannica: Louis II, count of Flanders",
+    "url": "https://www.britannica.com/biography/Louis-II-count-of-Flanders"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Roosebeke",
+   "de": "Schlacht bei Roosebeke"
+  }
+ },
+ {
+  "id": "fall-of-ruad",
+  "qid": "Q815114",
+  "cid": "Q815114-siege",
+  "name": "Fall of Ruad",
+  "year": 1302,
+  "date": "1302",
+  "kind": "siege",
+  "region": "Levant",
+  "country": "Syria",
+  "realm": "Kingdom of Jerusalem",
+  "place": {
+   "name": "Arwad",
+   "qid": "Q377802",
+   "lat": 34.85611111,
+   "lon": 35.85833333
+  },
+  "people": [],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "facts": [
+   "The island had been a staging post for a planned joint attack with the Mongols, who never came.",
+   "The Knights Templar kept a permanent garrison there, a few miles off the Syrian coast.",
+   "The Mamluks took the crusaders' last foothold in the Levant, an island off Tortosa."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Fall of Ruad (revision 1376076564)",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_Ruad?oldid=1376076564"
+   },
+   {
+    "title": "AramcoWorld: Arwad, Fortress at Sea",
+    "url": "https://www.aramcoworld.com/Articles/January-2016/Arwad-Fortress-at-Sea"
+   }
+  ],
+  "names": {
+   "fr": "Chute de Ruad",
+   "de": "Belagerung von Aruad"
+  },
+  "note": "Second source (AramcoWorld) is a magazine feature on the island."
+ },
+ {
+  "id": "battle-of-arnemuiden",
+  "qid": "Q1523324",
+  "cid": "Q1523324-battle",
+  "name": "Battle of Arnemuiden",
+  "year": 1338,
+  "date": "1338-09-23",
+  "kind": "battle",
+  "region": "Zeeland",
+  "country": "Netherlands",
+  "realm": "County of Flanders",
+  "place": {
+   "name": "Arnemuiden",
+   "qid": "Q81183",
+   "lat": 51.645,
+   "lon": 3.373
+  },
+  "people": [
+   "Q592036",
+   "Q518953"
+  ],
+  "themes": [
+   "war",
+   "science"
+  ],
+  "facts": [
+   "Five English cogs loaded with wool for sale in Antwerp were caught by a vast French fleet.",
+   "The great English ship Christopher carried three cannon and a handgun - the first recorded naval battle with artillery.",
+   "It was the first naval battle of the Hundred Years' War, and the French captured the ships and killed the crews."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Arnemuiden (revision 1375565477)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Arnemuiden?oldid=1375565477"
+   },
+   {
+    "title": "History and Headlines: September 23, 1338, Arnemuiden, history's first naval battle with cannons",
+    "url": "https://www.historyandheadlines.com/history-september-23-1338-arnemuiden-historys-first-naval-battle-with-cannons/"
+   }
+  ],
+  "names": {
+   "fr": "bataille d'Arnemuiden",
+   "de": "Seeschlacht von Arnemuiden"
+  },
+  "note": "Second source is a popular history site."
+ },
+ {
+  "id": "battle-of-blanchetaque",
+  "qid": "Q611827",
+  "cid": "Q611827-battle",
+  "name": "Battle of Blanchetaque",
+  "year": 1346,
+  "date": "1346-08-24",
+  "kind": "battle",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Saint-Valery-sur-Somme",
+   "qid": "Q473842",
+   "lat": 50.1667,
+   "lon": 1.6833
+  },
+  "people": [
+   "Q129247",
+   "Q60792090"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The French had held every bridge over the Somme, trapping the English army.",
+   "English longbowmen waded into the river at low tide to fight crossbowmen on the far bank.",
+   "Edward III forced a ford of the Somme, two days before his great victory at Crécy."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Blanchetaque (revision 1377402886)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Blanchetaque?oldid=1377402886"
+   },
+   {
+    "title": "The Hundred Years War: Battle or Skirmish of Blanchetaque",
+    "url": "https://thehundredyearswar.co.uk/battle-or-skirmish-of-blanchetaque/"
+   }
+  ],
+  "names": {
+   "fr": "bataille du gué de Blanquetaque",
+   "de": "Schlacht von Blanchetaque"
+  },
+  "note": "Second source is a popular Hundred Years' War site."
+ },
+ {
+  "id": "battle-of-velbazhd",
+  "qid": "Q1400440",
+  "cid": "Q1400440-battle",
+  "name": "Battle of Velbazhd",
+  "year": 1330,
+  "date": "1330-07-28",
+  "kind": "battle",
+  "region": "Bulgaria",
+  "country": "Bulgaria",
+  "realm": "Second Bulgarian Empire",
+  "place": {
+   "name": "Kyustendil",
+   "qid": "Q189305",
+   "lat": 42.2797,
+   "lon": 22.687
+  },
+  "people": [
+   "Q314346",
+   "Q453491",
+   "Q207303"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Bulgaria and Byzantium had agreed to act together against the rising power of Serbia.",
+   "The Bulgarian tsar died after the battle, and Serbian sources argue over who killed him.",
+   "Serbia's victory near today's Kyustendil opened the way for its conquest of Macedonia."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Velbazhd (revision 1370592298)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Velbazhd?oldid=1370592298"
+   },
+   {
+    "title": "Medieval Bulgaria: Battle of Velbazhd",
+    "url": "https://medievalbulgaria.com/battles/battle-velbazhd"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Velbajd",
+   "de": "Schlacht bei Welbaschd"
+  }
+ },
+ {
+  "id": "battle-of-winchelsea",
+  "qid": "Q1985934",
+  "cid": "Q1985934-battle",
+  "name": "Battle of Winchelsea",
+  "year": 1350,
+  "date": "1350-08-29",
+  "kind": "battle",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Winchelsea",
+   "qid": "Q1026871",
+   "lat": 50.88,
+   "lon": 0.81
+  },
+  "people": [
+   "Q129247",
+   "Q1066628"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The French had hired Castilian ships to blockade English ports.",
+   "It is also called 'Les Espagnols sur Mer', the Spaniards on the Sea.",
+   "Edward III led an English fleet in person off the Sussex coast and captured many larger Castilian ships."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Winchelsea (revision 1370594123)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Winchelsea?oldid=1370594123"
+   },
+   {
+    "title": "Historic England Heritage Gateway: Battle of Winchelsea 1350",
+    "url": "https://historicengland.org.uk/listing/heritage-gateway/results/record/0d636742-8028-4a8c-8b7c-e1f9aaf2d338/8778cec6-3212-443a-ad47-149ed5de04c7"
+   }
+  ],
+  "names": {
+   "fr": "bataille de L'Espagnols sur Mer",
+   "de": "Seeschlacht von Winchelsea"
+  }
+ },
+ {
+  "id": "battle-of-dalrigh",
+  "qid": "Q4870837",
+  "cid": "Q4870837-battle",
+  "name": "Battle of Dalrigh",
+  "year": 1306,
+  "date": "1306",
+  "kind": "battle",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Dalrigh",
+   "qid": "Q5211606",
+   "lat": 56.4236,
+   "lon": -4.6878
+  },
+  "people": [
+   "Q187312"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "Its name means 'the King's Field' in Gaelic.",
+   "The losers were still reeling from an English surprise attack weeks earlier.",
+   "Robert the Bruce's army was all but destroyed by the MacDougalls of Lorn near Tyndrum, and he barely escaped."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Dalrigh (revision 1387771415)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Dalrigh?oldid=1387771415"
+   },
+   {
+    "title": "Britannica: Robert the Bruce",
+    "url": "https://www.britannica.com/biography/Robert-the-Bruce"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Dalrigh",
+   "de": "Gefecht bei Dalry"
+  },
+  "note": "Article: sometime between July and early August; Britannica gives 11 August 1306."
+ },
+ {
+  "id": "castilian-civil-war",
+  "qid": "Q1205962",
+  "cid": "Q1205962-war",
+  "name": "Castilian Civil War",
+  "year": 1351,
+  "date": "1351",
+  "kind": "war",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "end": "1369",
+  "place": {
+   "name": "Montiel",
+   "qid": "Q1610078",
+   "lat": 38.6996,
+   "lon": -2.8645
+  },
+  "people": [
+   "Q310963",
+   "Q262363"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "It began after the death of King Alfonso XI.",
+   "England and France joined in on opposite sides, making it part of the Hundred Years' War.",
+   "King Peter fought his illegitimate half-brother Henry of Trastámara, who finally killed him."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Castilian Civil War of 1351–1369 (revision 1384361158)",
+    "url": "https://en.wikipedia.org/wiki/Castilian_Civil_War_of_1351%E2%80%931369?oldid=1384361158"
+   },
+   {
+    "title": "Britannica: Battle of Montiel",
+    "url": "https://www.britannica.com/topic/Battle-of-Montiel"
+   }
+  ],
+  "names": {
+   "fr": "première guerre civile de Castille",
+   "de": "Erster kastilischer Bürgerkrieg"
+  },
+  "note": "Britannica (Battle of Montiel) shows only the end, 1369. Some date the open war from 1366. Place: Montiel, where it ended."
+ },
+ {
+  "id": "battle-of-bileca",
+  "qid": "Q700874",
+  "cid": "Q700874-battle",
+  "name": "Battle of Bileća",
+  "year": 1388,
+  "date": "1388-08",
+  "kind": "battle",
+  "region": "Bosnia",
+  "country": "Bosnia and Herzegovina",
+  "realm": "Kingdom of Bosnia",
+  "place": {
+   "name": "Bileća",
+   "qid": "Q861772",
+   "lat": 42.8667,
+   "lon": 18.4333
+  },
+  "people": [
+   "Q2790626",
+   "Q1531115"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The raiders had been looting the kingdom's southern region of Hum for days.",
+   "The fighting was near a town north-east of Dubrovnik, whose merchants passed on news of the result.",
+   "Vlatko Vuković's Bosnians beat an Ottoman raiding army, a year before Kosovo."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Bileća (revision 1370107841)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Bile%C4%87a?oldid=1370107841"
+   },
+   {
+    "title": "Historija.info: Bitka kod Bileće 1388",
+    "url": "https://historija.info/bitka-kod-bilece-1388-grandiozna-pobjeda-bosanaca-nad-osmanlijama/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Bileća",
+   "de": "Schlacht bei Bileća"
+  },
+  "note": "Second source is a Bosnian popular-history site."
+ },
+ {
+  "id": "st-george-s-night-uprising",
+  "qid": "Q627656",
+  "cid": "Q627656-revolt",
+  "name": "St. George's Night Uprising",
+  "year": 1343,
+  "date": "1343-04-23",
+  "kind": "revolt",
+  "region": "Estonia",
+  "country": "Estonia",
+  "realm": "Duchy of Estonia",
+  "end": "1345",
+  "place": {
+   "name": "Harju County",
+   "qid": "Q180200",
+   "lat": 59.33333333,
+   "lon": 25
+  },
+  "people": [],
+  "themes": [
+   "war",
+   "society"
+  ],
+  "facts": [
+   "It began with a signal fire lit on a hilltop.",
+   "The rebels wanted to drive out German and Danish lords and the foreign church.",
+   "After the Estonian rising was crushed, the Danish king sold northern Estonia to the Teutonic Order."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Saint George's Night Uprising (revision 1370729819)",
+    "url": "https://en.wikipedia.org/wiki/Saint_George%27s_Night_Uprising?oldid=1370729819"
+   },
+   {
+    "title": "Kaljundi, A Portable Fatherland: Afterlives of the St. George's Night Uprising (1343) (ResearchGate)",
+    "url": "https://www.researchgate.net/publication/387291681_A_Portable_Fatherland_Afterlives_of_the_St_George's_Night_Uprising_1343_in_Estonian_Cultural_Memory"
+   }
+  ],
+  "names": {
+   "fr": "soulèvement de la nuit de la Saint-George",
+   "de": "Aufstand in der Georgsnacht"
+  }
+ },
+ {
+  "id": "battle-of-mons-en-pevele",
+  "qid": "Q2007565",
+  "cid": "Q2007565-battle",
+  "name": "Battle of Mons-en-Pévèle",
+  "year": 1304,
+  "date": "1304-08-18",
+  "kind": "battle",
+  "region": "Flanders",
+  "country": "France",
+  "realm": "County of Flanders",
+  "place": {
+   "name": "Mons-en-Pévèle",
+   "qid": "Q744082",
+   "lat": 50.4794,
+   "lon": 3.1022
+  },
+  "people": [
+   "Q130969"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The French king wanted revenge for a humiliating defeat two years earlier.",
+   "After a day's fighting the Flemish broke into the royal camp, and the king barely escaped.",
+   "Philip IV led the French against the Flemish in person; both sides claimed victory."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Mons-en-Pévèle (revision 1383928339)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Mons-en-P%C3%A9v%C3%A8le?oldid=1383928339"
+   },
+   {
+    "title": "Weapons and Warfare: Battle of Mons-en-Pévèle",
+    "url": "https://weaponsandwarfare.com/2021/04/13/battle-of-mons-en-pevele/"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Mons-en-Pévèle",
+   "de": "Schlacht von Mons-en-Pévèle"
+  }
+ },
+ {
+  "id": "battle-of-cocherel",
+  "qid": "Q2602904",
+  "cid": "Q2602904-battle",
+  "name": "Battle of Cocherel",
+  "year": 1364,
+  "date": "1364-05-16",
+  "kind": "battle",
+  "region": "Normandy",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Hardencourt-Cocherel",
+   "qid": "Q1072952",
+   "lat": 49.059,
+   "lon": 1.342
+  },
+  "people": [
+   "Q314905",
+   "Q934645",
+   "Q43082"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "England was at peace with France, so the English who fought used mercenary companies.",
+   "A feigned retreat drew the Navarrese down from their hill.",
+   "Bertrand du Guesclin beat the army of Charles the Bad of Navarre, a rival for the French succession."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Cocherel (revision 1377132978)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Cocherel?oldid=1377132978"
+   },
+   {
+    "title": "FranceArchives: Avènement de Charles V, bataille de Cocherel",
+    "url": "https://francearchives.gouv.fr/fr/commemo/recueil-2014/39355"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Cocherel",
+   "de": "Schlacht von Cocherel"
+  }
+ },
+ {
+  "id": "ottomans-capture-nicaea",
+  "qid": "Q2422839",
+  "cid": "Q2422839-siege",
+  "name": "Ottomans capture Nicaea",
+  "year": 1331,
+  "date": "1331",
+  "kind": "siege",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "İznik",
+   "qid": "Q217125",
+   "lat": 40.42916667,
+   "lon": 29.72111111
+  },
+  "people": [
+   "Q133168",
+   "Q37063"
+  ],
+  "themes": [
+   "war"
+  ],
+  "facts": [
+   "The besiegers could not stop supplies coming in across the lake.",
+   "A relief army under the emperor was beaten on the way.",
+   "Orhan's capture of the key Byzantine city was an important step in the growth of the Ottoman state."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siege of Nicaea (1328–1331) (revision 1370743988)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Nicaea_(1328%E2%80%931331)?oldid=1370743988"
+   },
+   {
+    "title": "Britannica: Which Byzantine cities in northwestern Anatolia did Orhan capture?",
+    "url": "https://www.britannica.com/place/Which-Byzantine-cities-in-northwestern-Anatolia-did-Orhan-capture"
+   }
+  ],
+  "names": {
+   "fr": "siège de Nicée"
+  },
+  "check": {
+   "skip": "Wikidata dates the siege's start (1328); this event is the city's fall in 1331"
+  },
+  "note": "The siege ran from 1328; Britannica and the article give the capture as 1331."
+ },
+ {
+  "id": "battle-of-muhldorf",
+  "qid": "Q688081",
+  "cid": "Q688081-battle",
+  "name": "Battle of Mühldorf",
+  "year": 1322,
+  "date": "1322-09-28",
+  "kind": "battle",
+  "region": "Bavaria",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Ampfing",
+   "qid": "Q386360",
+   "lat": 48.2764,
+   "lon": 12.5597
+  },
+  "people": [
+   "Q57161",
+   "Q124950"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "facts": [
+   "Two cousins had both been chosen King of the Romans in a split election.",
+   "It is also called the Battle of Ampfing.",
+   "Louis of Bavaria beat and captured Frederick of Habsburg, settling the double election."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Battle of Mühldorf (revision 1382479309)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_M%C3%BChldorf?oldid=1382479309"
+   },
+   {
+    "title": "1911 Encyclopædia Britannica: Louis IV (emperor) (Wikisource)",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Louis_IV._(emperor)"
+   }
+  ],
+  "names": {
+   "fr": "bataille de Mühldorf",
+   "de": "Schlacht bei Mühldorf"
+  },
+  "note": "Second source is the 1911 Britannica text on Wikisource."
+ }
+]

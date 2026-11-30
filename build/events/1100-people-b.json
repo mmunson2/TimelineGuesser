@@ -1,0 +1,2423 @@
+[
+  {
+    "id": "death-henry-ii-of-england",
+    "qid": "Q102140",
+    "cid": "Q102140-death",
+    "name": "Death of Henry II of England",
+    "year": 1189,
+    "date": "1189-07-06",
+    "kind": "death",
+    "region": "Anjou",
+    "country": "France",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Chinon Castle",
+      "qid": "Q912447",
+      "lat": 47.1681,
+      "lon": 0.2361
+    },
+    "people": [
+      "Q102140"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His legal reforms are generally seen as laying the foundations of English common law.",
+      "In his last campaign he was beaten by the French king Philip II, fighting alongside his own son Richard.",
+      "Suffering from a bleeding ulcer, he retreated to his castle at Chinon in Anjou and died there soon afterwards.",
+      "He was succeeded by Richard, the son who had just turned against him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry II of England (revision 1384531191)",
+        "url": "https://en.wikipedia.org/wiki/Henry_II_of_England?oldid=1384531191"
+      },
+      {
+        "title": "World History Encyclopedia: Henry II of England",
+        "url": "https://www.worldhistory.org/Henry_II_of_England/"
+      }
+    ],
+    "names": {
+      "fr": "Henri II d'Angleterre",
+      "de": "Heinrich II."
+    },
+    "note": "Sources differ on the cause: illness (bleeding ulcer, dysentery) is usual; one account mentions a riding accident."
+  },
+  {
+    "id": "death-henry-i-of-england",
+    "qid": "Q101384",
+    "cid": "Q101384-death",
+    "name": "Death of Henry I of England",
+    "year": 1135,
+    "date": "1135-12-01",
+    "kind": "death",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Lyons-la-Forêt",
+      "qid": "Q115476",
+      "lat": 49.399,
+      "lon": 1.476
+    },
+    "people": [
+      "Q101384"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was known as Beauclerc and, unusually for a prince of his day, had been taught Latin and the liberal arts.",
+      "His only legitimate son had drowned when the White Ship sank, so he named his daughter Matilda as heir.",
+      "He died after a week of illness while hunting in Normandy; a chronicler blamed a surfeit of lampreys.",
+      "Despite his plans, his nephew Stephen of Blois took the throne, and civil war - the Anarchy - followed."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry I of England (revision 1382486195)",
+        "url": "https://en.wikipedia.org/wiki/Henry_I_of_England?oldid=1382486195"
+      },
+      {
+        "title": "BBC History Magazine: King Henry I dies after eating too many lampreys",
+        "url": "https://www.pressreader.com/uk/bbc-history-magazine/20221027/281745568295092"
+      }
+    ],
+    "names": {
+      "fr": "Henri Ier Beauclerc",
+      "de": "Heinrich I."
+    },
+    "note": "Worklist place Saint-Denis-le-Ferment is the neighbouring village; sources name the royal hunting lodge at Lyons-la-Forêt."
+  },
+  {
+    "id": "death-bernard-of-clairvaux",
+    "qid": "Q188411",
+    "cid": "Q188411-death",
+    "name": "Death of Bernard of Clairvaux",
+    "year": 1153,
+    "date": "1153-08-20",
+    "kind": "death",
+    "region": "Champagne",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Clairvaux Abbey",
+      "qid": "Q647070",
+      "lat": 48.1472,
+      "lon": 4.7889
+    },
+    "people": [
+      "Q188411"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He helped trace the outlines of the Rule of the Knights Templar at the Council of Troyes.",
+      "In a papal schism he argued for Innocent II against the antipope Anacletus II.",
+      "His famous sermon at Vézelay drew many into the Second Crusade, which went on to fail.",
+      "He died at the Cistercian abbey he had been sent to found, and was made a saint only a couple of decades later."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bernard of Clairvaux (revision 1386533287)",
+        "url": "https://en.wikipedia.org/wiki/Bernard_of_Clairvaux?oldid=1386533287"
+      },
+      {
+        "title": "Britannica: St. Bernard of Clairvaux",
+        "url": "https://www.britannica.com/biography/Saint-Bernard-of-Clairvaux"
+      }
+    ],
+    "names": {
+      "fr": "Bernard de Clairvaux",
+      "de": "Bernhard von Clairvaux"
+    }
+  },
+  {
+    "id": "death-thomas-becket",
+    "qid": "Q192236",
+    "cid": "Q192236-death",
+    "name": "Murder of Thomas Becket",
+    "year": 1170,
+    "date": "1170-12-29",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Canterbury Cathedral",
+      "qid": "Q29265",
+      "lat": 51.2798,
+      "lon": 1.083
+    },
+    "people": [
+      "Q192236"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "Before becoming archbishop he had served the king as Lord Chancellor and was his close friend.",
+      "He fell out with Henry II over the rights and privileges of the Church.",
+      "He was cut down inside his own cathedral by four knights who believed they were doing the king's will.",
+      "He was quickly made a saint, and his shrine at Canterbury became a great pilgrimage site."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Thomas Becket (revision 1387778462)",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Becket?oldid=1387778462"
+      },
+      {
+        "title": "EBSCO Research Starters: Murder of Thomas Becket",
+        "url": "https://www.ebsco.com/research-starters/history/murder-thomas-becket"
+      }
+    ],
+    "names": {
+      "fr": "Thomas Becket",
+      "de": "Thomas Becket"
+    }
+  },
+  {
+    "id": "death-anselm-of-canterbury",
+    "qid": "Q43939",
+    "cid": "Q43939-death",
+    "name": "Death of Anselm of Canterbury",
+    "year": 1109,
+    "date": "1109-04-21",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Canterbury",
+      "qid": "Q29303",
+      "lat": 51.2783,
+      "lon": 1.0775
+    },
+    "people": [
+      "Q43939"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "Born in Aosta, he made his name as a monk and abbot at Bec in Normandy.",
+      "His treatises, mystical and rational at once, later earned him the title of father of Scholasticism.",
+      "He was exiled twice for resisting the English kings William II and Henry I.",
+      "He died as Archbishop of Canterbury, having asserted his see's primacy over York."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Anselm of Canterbury (revision 1385559628)",
+        "url": "https://en.wikipedia.org/wiki/Anselm_of_Canterbury?oldid=1385559628"
+      },
+      {
+        "title": "Britannica: St. Anselm of Canterbury",
+        "url": "https://www.britannica.com/biography/Saint-Anselm-of-Canterbury"
+      }
+    ],
+    "names": {
+      "fr": "Anselme de Cantorbéry",
+      "de": "Anselm von Canterbury"
+    },
+    "note": "Britannica says 'possibly' Canterbury; POMS and Wikipedia give Canterbury."
+  },
+  {
+    "id": "death-peter-abelard",
+    "qid": "Q4295",
+    "cid": "Q4295-death",
+    "name": "Death of Peter Abelard",
+    "year": 1142,
+    "date": "1142-04-21",
+    "kind": "death",
+    "region": "Burgundy",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Priory of Saint-Marcel, near Chalon-sur-Saône",
+      "qid": "Q203645",
+      "lat": 46.7811,
+      "lon": 4.8539
+    },
+    "people": [
+      "Q4295"
+    ],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "He has been called the 'Descartes' of his age and was celebrated for his treatment of the problem of universals.",
+      "He was a popular lecturer in Paris until his love affair with his student Héloïse ended his career.",
+      "He spent his last days under the protection of Peter the Venerable of Cluny.",
+      "He now lies beside Héloïse in Père-Lachaise cemetery in Paris."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Peter Abelard (revision 1377313470)",
+        "url": "https://en.wikipedia.org/wiki/Peter_Abelard?oldid=1377313470"
+      },
+      {
+        "title": "Britannica: Peter Abelard",
+        "url": "https://www.britannica.com/biography/Peter-Abelard"
+      }
+    ],
+    "names": {
+      "fr": "Pierre Abélard",
+      "de": "Petrus Abaelardus"
+    }
+  },
+  {
+    "id": "death-pope-adrian-iv",
+    "qid": "Q132845",
+    "cid": "Q132845-death",
+    "name": "Death of Pope Adrian IV",
+    "year": 1159,
+    "date": "1159-09-01",
+    "kind": "death",
+    "region": "Papal States",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Anagni",
+      "qid": "Q116404",
+      "lat": 41.75,
+      "lon": 13.15
+    },
+    "people": [
+      "Q132845"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Born Nicholas Breakspear in Hertfordshire, he remains the only English-born pope.",
+      "Before his election he had been abbot of Saint-Ruf near Avignon.",
+      "He died at Anagni while weighing whether to excommunicate the emperor Frederick Barbarossa.",
+      "His death led to a contested election and a long papal schism."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Adrian IV (revision 1385812785)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Adrian_IV?oldid=1385812785"
+      },
+      {
+        "title": "Britannica: Adrian IV",
+        "url": "https://www.britannica.com/EBchecked/topic/6509/Adrian-IV"
+      }
+    ],
+    "names": {
+      "fr": "Adrien IV",
+      "de": "Hadrian IV."
+    }
+  },
+  {
+    "id": "death-robert-curthose",
+    "qid": "Q220994",
+    "cid": "Q220994-death",
+    "name": "Death of Robert Curthose",
+    "year": 1134,
+    "date": "1134-02",
+    "kind": "death",
+    "region": "Wales",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Cardiff Castle",
+      "qid": "Q1035742",
+      "lat": 51.4823,
+      "lon": -3.1811
+    },
+    "people": [
+      "Q220994"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His nickname came from the Norman French for 'short stockings'; his father mocked him as 'short boot'.",
+      "He mortgaged his duchy of Normandy to go on the First Crusade, where he was an important commander.",
+      "Beaten by his brother Henry I at Tinchebray, he spent the rest of his life a prisoner.",
+      "He died in captivity at Cardiff, and a painted wooden effigy of him lies in Gloucester Cathedral."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Robert Curthose (revision 1386676453)",
+        "url": "https://en.wikipedia.org/wiki/Robert_Curthose?oldid=1386676453"
+      },
+      {
+        "title": "Historic England: The effigy and chest tomb of Robert Curthose, Gloucester Cathedral",
+        "url": "https://historicengland.org.uk/images-books/photos/item/AA48/08703"
+      }
+    ],
+    "names": {
+      "fr": "Robert II de Normandie",
+      "de": "Robert II."
+    },
+    "note": "Wikipedia gives c. 3 February 1134, Wikidata 10 February; month only."
+  },
+  {
+    "id": "death-henry-the-young-king",
+    "qid": "Q235238",
+    "cid": "Q235238-death",
+    "name": "Death of Henry the Young King",
+    "year": 1183,
+    "date": "1183-06-11",
+    "kind": "death",
+    "region": "Aquitaine",
+    "country": "France",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Martel",
+      "qid": "Q732788",
+      "lat": 44.9369,
+      "lon": 1.6089
+    },
+    "people": [
+      "Q235238"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He was the only English king since the Norman Conquest to be crowned in his father's lifetime.",
+      "Frustrated at being given no real power, he rebelled against his father Henry II.",
+      "He died of dysentery in the Limousin, campaigning against his father and his brother Richard.",
+      "He died six years before his father, so the crown later went to Richard."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry the Young King (revision 1383639091)",
+        "url": "https://en.wikipedia.org/wiki/Henry_the_Young_King?oldid=1383639091"
+      },
+      {
+        "title": "Britannica: Henry the Young King",
+        "url": "https://britannica.com/biography/Henry-the-Young-King"
+      }
+    ],
+    "names": {
+      "fr": "Henri le Jeune",
+      "de": "Heinrich der Jüngere"
+    }
+  },
+  {
+    "id": "death-david-i-of-scotland",
+    "qid": "Q216787",
+    "cid": "Q216787-death",
+    "name": "Death of David I of Scotland",
+    "year": 1153,
+    "date": "1153-05-24",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Carlisle",
+      "qid": "Q192896",
+      "lat": 54.8947,
+      "lon": -2.9364
+    },
+    "people": [
+      "Q216787"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "The youngest son of Malcolm III and Queen Margaret, he spent his youth at the court of Henry I of England.",
+      "He backed his niece Empress Matilda against King Stephen and expanded his power into northern England.",
+      "He died at Carlisle, in the English lands he had taken during the Anarchy.",
+      "He outlived his son Henry, so the throne passed to his young grandson Malcolm."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: David I of Scotland (revision 1379050083)",
+        "url": "https://en.wikipedia.org/wiki/David_I_of_Scotland?oldid=1379050083"
+      },
+      {
+        "title": "Britannica: David I",
+        "url": "https://www.britannica.com/biography/David-I"
+      }
+    ],
+    "names": {
+      "fr": "David Ier d'Écosse",
+      "de": "David I."
+    }
+  },
+  {
+    "id": "death-roger-ii-of-sicily",
+    "qid": "Q193901",
+    "cid": "Q193901-death",
+    "name": "Death of Roger II of Sicily",
+    "year": 1154,
+    "date": "1154-02-26",
+    "kind": "death",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "Kingdom of Sicily",
+    "place": {
+      "name": "Palermo",
+      "qid": "Q2656",
+      "lat": 38.1157,
+      "lon": 13.3613
+    },
+    "people": [
+      "Q193901"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He began as a boy count of Sicily after his elder brother Simon died.",
+      "He later added Apulia and Calabria and was crowned the first king of Sicily.",
+      "He even styled himself King of Africa after his conquests along the North African coast.",
+      "He died in Palermo and was succeeded by his son William."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Roger II of Sicily (revision 1380652304)",
+        "url": "https://en.wikipedia.org/wiki/Roger_II_of_Sicily?oldid=1380652304"
+      },
+      {
+        "title": "Britannica: Roger II",
+        "url": "https://www.britannica.com/biography/Roger-II"
+      }
+    ],
+    "names": {
+      "fr": "Roger II de Sicile",
+      "de": "Roger II."
+    }
+  },
+  {
+    "id": "death-pope-alexander-iii",
+    "qid": "Q160116",
+    "cid": "Q160116-death",
+    "name": "Death of Pope Alexander III",
+    "year": 1181,
+    "date": "1181-08-30",
+    "kind": "death",
+    "region": "Papal States",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Civita Castellana",
+      "qid": "Q160954",
+      "lat": 42.2961,
+      "lon": 12.41
+    },
+    "people": [
+      "Q160116"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "A native of Siena, he became pope after a contested election and spent much of his reign outside Rome.",
+      "Several rival popes were backed against him by the emperor Frederick Barbarossa.",
+      "He canonised both Thomas Becket and Bernard of Clairvaux, and held the Third Lateran Council.",
+      "The Piedmontese city of Alessandria is named after him."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Alexander III (revision 1379162971)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Alexander_III?oldid=1379162971"
+      },
+      {
+        "title": "Sede Vacante 1181 (California State University, Northridge)",
+        "url": "https://www.csun.edu/~hcfll004/SV1181.html"
+      }
+    ],
+    "names": {
+      "fr": "Alexandre III",
+      "de": "Alexander III."
+    }
+  },
+  {
+    "id": "death-henry-the-lion",
+    "qid": "Q105378",
+    "cid": "Q105378-death",
+    "name": "Death of Henry the Lion",
+    "year": 1195,
+    "date": "1195-08-06",
+    "kind": "death",
+    "region": "Saxony",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Brunswick",
+      "qid": "Q2773",
+      "lat": 52.2692,
+      "lon": 10.5211
+    },
+    "people": [
+      "Q105378"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "A member of the Welf dynasty, he was at once Duke of Saxony and Duke of Bavaria.",
+      "He set up a bronze lion at Dankwarderode Castle as the emblem of his capital.",
+      "He helped his cousin Frederick Barbarossa to the throne, but later lost both his duchies.",
+      "He died in Brunswick and was buried beside his wife in the cathedral he had built there."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry the Lion (revision 1386107087)",
+        "url": "https://en.wikipedia.org/wiki/Henry_the_Lion?oldid=1386107087"
+      },
+      {
+        "title": "Britannica: Henry III, duke of Bavaria and Saxony",
+        "url": "https://www.britannica.com/biography/Henry-III-duke-of-Bavaria-and-Saxony"
+      }
+    ],
+    "names": {
+      "fr": "Henri XII de Bavière",
+      "de": "Heinrich der Löwe"
+    }
+  },
+  {
+    "id": "birth-francis-of-assisi",
+    "qid": "Q676555",
+    "cid": "Q676555-birth",
+    "name": "Birth of Francis of Assisi",
+    "year": 1181,
+    "date": "1181",
+    "circa": true,
+    "slack": 1,
+    "kind": "birth",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Duchy of Spoleto",
+    "place": {
+      "name": "Assisi",
+      "qid": "Q20103",
+      "lat": 43.0708,
+      "lon": 12.615
+    },
+    "people": [
+      "Q676555"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was baptised Giovanni while his father, a cloth merchant, was away on business in France.",
+      "Born into a wealthy family, he gave it all up for a life of poverty and caring for the sick.",
+      "He founded the Order of Friars Minor with the approval of Pope Innocent III.",
+      "He is credited with arranging the first live nativity scene, at Greccio."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Francis of Assisi (revision 1388340472)",
+        "url": "https://en.wikipedia.org/wiki/Francis_of_Assisi?oldid=1388340472"
+      },
+      {
+        "title": "Britannica: St. Francis of Assisi",
+        "url": "https://www.britannica.com/biography/Saint-Francis-of-Assisi"
+      }
+    ],
+    "names": {
+      "fr": "François d'Assise",
+      "de": "Franz von Assisi"
+    },
+    "note": "Britannica gives 1181/82, Wikipedia c. 1181, Wikidata 1182; slack 1 covers both."
+  },
+  {
+    "id": "death-matilda-of-scotland",
+    "qid": "Q232761",
+    "cid": "Q232761-death",
+    "name": "Death of Matilda of Scotland",
+    "year": 1118,
+    "date": "1118-05-01",
+    "kind": "death",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Palace of Westminster",
+      "qid": "Q62408",
+      "lat": 51.4994,
+      "lon": -0.1242
+    },
+    "people": [
+      "Q232761"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Christened Edith, she was a daughter of Malcolm III of Scotland and descended from the old English royal house.",
+      "A council had to rule that she had never become a nun before she could marry Henry I.",
+      "She acted as regent while the king was away, and was remembered as 'Good Queen Maud'.",
+      "She was buried in Westminster Abbey near Edward the Confessor, at the king's wish."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Matilda of Scotland (revision 1375964987)",
+        "url": "https://en.wikipedia.org/wiki/Matilda_of_Scotland?oldid=1375964987"
+      },
+      {
+        "title": "Westminster Abbey: Matilda (Maud), wife of Henry I",
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/matilda-maud-wife-of-henry-i"
+      }
+    ],
+    "names": {
+      "fr": "Mathilde d'Écosse",
+      "de": "Edith von Schottland"
+    }
+  },
+  {
+    "id": "birth-henry-ii-of-england",
+    "qid": "Q102140",
+    "cid": "Q102140-birth",
+    "name": "Birth of Henry II of England",
+    "year": 1133,
+    "date": "1133-03-05",
+    "kind": "birth",
+    "region": "Maine",
+    "country": "France",
+    "realm": "County of Anjou",
+    "place": {
+      "name": "Le Mans",
+      "qid": "Q1476",
+      "lat": 48.0042,
+      "lon": 0.1969
+    },
+    "people": [
+      "Q102140"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the eldest son of Geoffrey Plantagenet, Count of Anjou, and Empress Matilda.",
+      "By his early teens he was already fighting for his mother's claim to the English throne.",
+      "His marriage to Eleanor of Aquitaine would bring him most of France.",
+      "He became the first Plantagenet king of England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry II of England (revision 1384531191)",
+        "url": "https://en.wikipedia.org/wiki/Henry_II_of_England?oldid=1384531191"
+      },
+      {
+        "title": "World History Encyclopedia: Henry II of England",
+        "url": "https://www.worldhistory.org/Henry_II_of_England/"
+      }
+    ],
+    "names": {
+      "fr": "Henri II d'Angleterre",
+      "de": "Heinrich II."
+    }
+  },
+  {
+    "id": "birth-frederick-barbarossa",
+    "qid": "Q79789",
+    "cid": "Q79789-birth",
+    "name": "Birth of Frederick Barbarossa",
+    "year": 1122,
+    "date": "1122-12",
+    "kind": "birth",
+    "region": "Alsace",
+    "country": "France",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Haguenau",
+      "qid": "Q22730",
+      "lat": 48.8167,
+      "lon": 7.7878
+    },
+    "people": [
+      "Q79789"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the son of Frederick II, Duke of Swabia, and Judith of Bavaria.",
+      "His Italian nickname was coined by Florentines long after his death; Germans called him Emperor Redbeard.",
+      "His hair was in fact described as blond, though a contemporary called his beard reddish.",
+      "He would be crowned emperor by the only English pope, Adrian IV."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Frederick Barbarossa (revision 1385357421)",
+        "url": "https://en.wikipedia.org/wiki/Frederick_Barbarossa?oldid=1385357421"
+      },
+      {
+        "title": "Store norske leksikon: Fredrik 1 Barbarossa",
+        "url": "https://snl.no/Fredrik_1_Barbarossa"
+      }
+    ],
+    "names": {
+      "fr": "Frédéric Barberousse",
+      "de": "Friedrich I. Barbarossa"
+    },
+    "note": "Birthplace (Haguenau) is traditional; no primary record survives."
+  },
+  {
+    "id": "birth-frederick-ii-holy-roman-emperor",
+    "qid": "Q130221",
+    "cid": "Q130221-birth",
+    "name": "Birth of Frederick II, Holy Roman Emperor",
+    "year": 1194,
+    "date": "1194-12-26",
+    "kind": "birth",
+    "region": "Italy",
+    "country": "Italy",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Jesi",
+      "qid": "Q13144",
+      "lat": 43.5238,
+      "lon": 13.2462
+    },
+    "people": [
+      "Q130221"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His father was the emperor Henry VI and his mother Constance, heiress of the Norman kings of Sicily.",
+      "A legend says his mother gave birth in a tent in the town square so that no one could doubt the child was hers.",
+      "He was born at Jesi, near Ancona, where the square now bears his name.",
+      "He grew up to be called one of the most brilliant figures of the Middle Ages, ruling from Sicily to Germany."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Frederick II, Holy Roman Emperor (revision 1385594431)",
+        "url": "https://en.wikipedia.org/wiki/Frederick_II,_Holy_Roman_Emperor?oldid=1385594431"
+      },
+      {
+        "title": "Turismo Jesi: Jesi and the birth of Frederick II",
+        "url": "https://www.turismojesi.it/en/article/Jesi-00001/"
+      }
+    ],
+    "names": {
+      "fr": "Frédéric II du Saint-Empire",
+      "de": "Friedrich II."
+    }
+  },
+  {
+    "id": "death-alfonso-vi-of-leon-and-castile",
+    "qid": "Q235080",
+    "cid": "Q235080-death",
+    "name": "Death of Alfonso VI of León and Castile",
+    "year": 1109,
+    "date": "1109-07-01",
+    "kind": "death",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of León and Castile",
+    "place": {
+      "name": "Toledo",
+      "qid": "Q5836",
+      "lat": 39.8667,
+      "lon": -4.0333
+    },
+    "people": [
+      "Q235080"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He was nicknamed the Brave and called himself 'most victorious king of Toledo, and of Spain and Galicia'.",
+      "His capture of Toledo provoked an Almoravid invasion that he spent the rest of his reign resisting.",
+      "His only son and heir was killed in battle against the Almoravids at Uclés.",
+      "He died at Toledo and left his realm to his daughter Urraca."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alfonso VI of León and Castile (revision 1388080846)",
+        "url": "https://en.wikipedia.org/wiki/Alfonso_VI_of_Le%C3%B3n_and_Castile?oldid=1388080846"
+      },
+      {
+        "title": "Britannica: Alfonso VI",
+        "url": "https://britannica.com/print/article/14679"
+      }
+    ],
+    "names": {
+      "fr": "Alphonse VI",
+      "de": "Alfons VI."
+    },
+    "note": "Britannica gives the year and Toledo only; Wikipedia gives 1 July (some genealogies 29 June)."
+  },
+  {
+    "id": "death-roger-i-of-sicily",
+    "qid": "Q315297",
+    "cid": "Q315297-death",
+    "name": "Death of Roger I of Sicily",
+    "year": 1101,
+    "date": "1101-06-22",
+    "kind": "death",
+    "region": "Calabria",
+    "country": "Italy",
+    "realm": "County of Sicily",
+    "place": {
+      "name": "Mileto",
+      "qid": "Q54720",
+      "lat": 38.6078,
+      "lon": 16.0675
+    },
+    "people": [
+      "Q315297"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "Nicknamed 'Roger Bosso', he was a younger brother of Robert Guiscard, of the House of Hauteville.",
+      "Over three decades he conquered the whole of Sicily from its emirs, and Malta too.",
+      "He died at Mileto in Calabria and was buried in its abbey, later destroyed by an earthquake.",
+      "His young son Roger, under his mother's regency, would go on to become the first King of Sicily."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Roger I of Sicily (revision 1381246308)",
+        "url": "https://en.wikipedia.org/wiki/Roger_I_of_Sicily?oldid=1381246308"
+      },
+      {
+        "title": "Britannica: Roger I",
+        "url": "https://www.britannica.com/biography/Roger-I"
+      }
+    ],
+    "names": {
+      "fr": "Roger Ier de Sicile",
+      "de": "Roger I."
+    }
+  },
+  {
+    "id": "death-alexander-i-of-scotland",
+    "qid": "Q60843",
+    "cid": "Q60843-death",
+    "name": "Death of Alexander I of Scotland",
+    "year": 1124,
+    "date": "1124-04-23",
+    "kind": "death",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Stirling Castle",
+      "qid": "Q756268",
+      "lat": 56.1239,
+      "lon": -3.9478
+    },
+    "people": [
+      "Q60843"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was nicknamed 'the Fierce' only after his death.",
+      "He founded a priory on the island of Inchcolm in thanks for surviving a storm at sea nearby.",
+      "His wife Sybilla was an illegitimate daughter of Henry I of England; they had no children.",
+      "He died at his court at Stirling and was succeeded by his brother David."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alexander I of Scotland (revision 1364246682)",
+        "url": "https://en.wikipedia.org/wiki/Alexander_I_of_Scotland?oldid=1364246682"
+      },
+      {
+        "title": "World History Encyclopedia: Alexander I of Scotland",
+        "url": "https://www.worldhistory.org/Alexander_I_of_Scotland/"
+      }
+    ],
+    "names": {
+      "fr": "Alexandre Ier d'Écosse",
+      "de": "Alexander I."
+    }
+  },
+  {
+    "id": "death-frederick-barbarossa",
+    "qid": "Q79789",
+    "cid": "Q79789-death",
+    "name": "Death of Frederick Barbarossa",
+    "year": 1190,
+    "date": "1190-06-10",
+    "kind": "death",
+    "region": "Anatolia",
+    "country": "Turkey",
+    "realm": "Armenian Kingdom of Cilicia",
+    "place": {
+      "name": "River Saleph (Göksu), near Silifke",
+      "qid": "Q732201",
+      "lat": 36.2967,
+      "lon": 34.0467
+    },
+    "people": [
+      "Q79789"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "His Italian nickname means 'Red Beard'.",
+      "Long before, he had been crowned emperor in Rome by Pope Adrian IV.",
+      "He was leading a great German army on the Third Crusade when he died.",
+      "He drowned in the River Saleph in Cilicia, apparently thrown from his horse while crossing."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Frederick Barbarossa (revision 1385357421)",
+        "url": "https://en.wikipedia.org/wiki/Frederick_Barbarossa?oldid=1385357421"
+      },
+      {
+        "title": "Britannica: Frederick I, Holy Roman emperor (summary)",
+        "url": "https://www.britannica.com/summary/Frederick-I-Holy-Roman-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Frédéric Barberousse",
+      "de": "Friedrich I. Barbarossa"
+    }
+  },
+  {
+    "id": "death-conrad-iii-of-germany",
+    "qid": "Q157133",
+    "cid": "Q157133-death",
+    "name": "Death of Conrad III of Germany",
+    "year": 1152,
+    "date": "1152-02-15",
+    "kind": "death",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Bamberg",
+      "qid": "Q3936",
+      "lat": 49.8917,
+      "lon": 10.8917
+    },
+    "people": [
+      "Q157133"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He had been anti-king against his predecessor Lothair III before winning the throne himself.",
+      "He was the first king of the Hohenstaufen family.",
+      "On the Second Crusade he was beaten at Dorylaeum and fell ill.",
+      "On his deathbed he named his nephew Frederick Barbarossa as successor instead of his own young son."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Conrad III of Germany (revision 1386793412)",
+        "url": "https://en.wikipedia.org/wiki/Conrad_III_of_Germany?oldid=1386793412"
+      },
+      {
+        "title": "Britannica: Conrad III",
+        "url": "https://www.britannica.com/biography/Conrad-III"
+      }
+    ],
+    "names": {
+      "fr": "Conrad III de Hohenstaufen",
+      "de": "Konrad III."
+    }
+  },
+  {
+    "id": "birth-henry-the-young-king",
+    "qid": "Q235238",
+    "cid": "Q235238-birth",
+    "name": "Birth of Henry the Young King",
+    "year": 1155,
+    "date": "1155-02-28",
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Bermondsey Abbey",
+      "qid": "Q822030",
+      "lat": 51.4975,
+      "lon": -0.0808
+    },
+    "people": [
+      "Q235238"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was the son of Henry II and Eleanor of Aquitaine; an elder brother had died as a small child.",
+      "His parents had been crowned only weeks before and were holding court at Bermondsey.",
+      "He would be crowned while his father was still alive, the only English king since the Conquest to be so.",
+      "He never truly ruled, and died before his father."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry the Young King (revision 1383639091)",
+        "url": "https://en.wikipedia.org/wiki/Henry_the_Young_King?oldid=1383639091"
+      },
+      {
+        "title": "Britannica: Henry the Young King",
+        "url": "https://www.britannica.com/biography/Henry-the-Young-King"
+      }
+    ],
+    "names": {
+      "fr": "Henri le Jeune",
+      "de": "Heinrich der Jüngere"
+    },
+    "note": "Britannica and Wikipedia say London; Bermondsey (where the court was) per Wikidata and other accounts."
+  },
+  {
+    "id": "death-constance-i-of-sicily",
+    "qid": "Q170335",
+    "cid": "Q170335-death",
+    "name": "Death of Constance I of Sicily",
+    "year": 1198,
+    "date": "1198-11-27",
+    "kind": "death",
+    "region": "Sicily",
+    "country": "Italy",
+    "realm": "Kingdom of Sicily",
+    "place": {
+      "name": "Palermo",
+      "qid": "Q2656",
+      "lat": 38.1157,
+      "lon": 13.3613
+    },
+    "people": [
+      "Q170335"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She was a posthumous daughter of Roger II of Sicily.",
+      "Legend said a prophecy kept her unmarried until she was thirty, since her marriage would destroy Sicily.",
+      "She was once captured during the war with her nephew Tancred over the Sicilian crown.",
+      "Dying in Palermo, she entrusted her small son, the future Frederick II, to Pope Innocent III."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Constance I of Sicily (revision 1358632060)",
+        "url": "https://en.wikipedia.org/wiki/Constance_I_of_Sicily?oldid=1358632060"
+      },
+      {
+        "title": "Britannica: Constance, queen of Sicily",
+        "url": "https://www.britannica.com/biography/Constance-queen-of-Sicily"
+      }
+    ],
+    "names": {
+      "fr": "Constance de Hauteville",
+      "de": "Konstanze von Sizilien"
+    }
+  },
+  {
+    "id": "death-adela-of-normandy",
+    "qid": "Q237886",
+    "cid": "Q237886-death",
+    "name": "Death of Adela of Normandy",
+    "year": 1137,
+    "date": "1137-03-08",
+    "kind": "death",
+    "region": "Burgundy",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Marcigny",
+      "qid": "Q279310",
+      "lat": 46.2747,
+      "lon": 4.0414
+    },
+    "people": [
+      "Q237886"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "She was a daughter of William the Conqueror and Matilda of Flanders.",
+      "She ruled Blois as regent while her husband was on crusade, even commanding knights in war.",
+      "She retired to the Cluniac priory of Marcigny, where she died.",
+      "Her son Stephen took the English throne from her niece Matilda, starting the Anarchy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Adela of Normandy (revision 1380743626)",
+        "url": "https://en.wikipedia.org/wiki/Adela_of_Normandy?oldid=1380743626"
+      },
+      {
+        "title": "Encyclopedia.com: Adela of Blois",
+        "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/adela-blois-1062-c-1137"
+      }
+    ],
+    "names": {
+      "fr": "Adèle de Normandie",
+      "de": "Adela von Blois"
+    },
+    "note": "Most sources give 8 March 1137; Werner gives 1138."
+  },
+  {
+    "id": "death-alfonso-vii-of-leon-and-castile",
+    "qid": "Q312767",
+    "cid": "Q312767-death",
+    "name": "Death of Alfonso VII of León and Castile",
+    "year": 1157,
+    "date": "1157-08-21",
+    "kind": "death",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of León and Castile",
+    "place": {
+      "name": "Fresneda, near the Despeñaperros pass",
+      "qid": "Q111575109",
+      "lat": 38.4018,
+      "lon": -3.4998
+    },
+    "people": [
+      "Q312767"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He was called the Emperor and claimed the title Emperor of All Spain.",
+      "In his time Portugal broke away and was recognised as an independent kingdom.",
+      "He led a crusading army that took the port of Almería with Genoese and Pisan ships.",
+      "He died in the Sierra Morena, on his way back from a campaign against the Almohads."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alfonso VII of León and Castile (revision 1382899471)",
+        "url": "https://en.wikipedia.org/wiki/Alfonso_VII_of_Le%C3%B3n_and_Castile?oldid=1382899471"
+      },
+      {
+        "title": "Britannica: Alfonso VII",
+        "url": "https://www.britannica.com/biography/Alfonso-VII"
+      }
+    ],
+    "names": {
+      "fr": "Alphonse VII de León et Castille",
+      "de": "Alfons VII."
+    },
+    "note": "Britannica gives August 1157 at Fresneda; Wikipedia 21 August (EcuRed 29 August)."
+  },
+  {
+    "id": "death-pope-paschal-ii",
+    "qid": "Q227967",
+    "cid": "Q227967-death",
+    "name": "Death of Pope Paschal II",
+    "year": 1118,
+    "date": "1118-01-21",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q227967"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was a monk of Cluny, made a cardinal by Gregory VII.",
+      "His reign of almost twenty years was exceptionally long for a medieval pope.",
+      "He fought the Investiture Controversy against the emperors Henry IV and Henry V.",
+      "He died in Rome, sheltering in the Castel Sant'Angelo."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Paschal II (revision 1360837256)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Paschal_II?oldid=1360837256"
+      },
+      {
+        "title": "Britannica: Paschal II",
+        "url": "https://www.britannica.com/biography/Paschal-II"
+      }
+    ],
+    "names": {
+      "fr": "Pascal II",
+      "de": "Paschalis II."
+    }
+  },
+  {
+    "id": "death-urraca-of-leon-and-castile",
+    "qid": "Q128701",
+    "cid": "Q128701-death",
+    "name": "Death of Urraca of León and Castile",
+    "year": 1126,
+    "date": "1126-03-08",
+    "kind": "death",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of León and Castile",
+    "place": {
+      "name": "Castle of Saldaña",
+      "qid": "Q5757750",
+      "lat": 42.5269,
+      "lon": -4.7367
+    },
+    "people": [
+      "Q128701"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She was nicknamed the Reckless.",
+      "She inherited her father Alfonso VI's kingdoms after her brother was killed at Uclés.",
+      "She is considered the first western European queen to reign in her own right.",
+      "She died at Saldaña, and her son Alfonso VII succeeded her."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Urraca of León and Castile (revision 1387540293)",
+        "url": "https://en.wikipedia.org/wiki/Urraca_of_Le%C3%B3n_and_Castile?oldid=1387540293"
+      },
+      {
+        "title": "Britannica: Urraca",
+        "url": "https://www.britannica.com/biography/Urraca"
+      }
+    ],
+    "names": {
+      "fr": "Urraque Ire de León",
+      "de": "Urraca I."
+    }
+  },
+  {
+    "id": "death-lothair-iii-holy-roman-emperor",
+    "qid": "Q77189",
+    "cid": "Q77189-death",
+    "name": "Death of Lothair III",
+    "year": 1137,
+    "date": "1137-12",
+    "kind": "death",
+    "region": "Tyrol",
+    "country": "Austria",
+    "realm": "Holy Roman Empire",
+    "place": {
+      "name": "Breitenwang",
+      "qid": "Q656017",
+      "lat": 47.4889,
+      "lon": 10.7278
+    },
+    "people": [
+      "Q77189"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Before becoming king he was Duke of Saxony, the richest noble in his land.",
+      "He was crowned emperor in Rome by Pope Innocent II, whom he backed against a rival pope.",
+      "He died in the Alps, returning from a campaign against the Norman kingdom of Sicily.",
+      "His body was boiled to preserve it, and his bones were buried at Königslutter."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Lothair III, Holy Roman Emperor (revision 1370940184)",
+        "url": "https://en.wikipedia.org/wiki/Lothair_III,_Holy_Roman_Emperor?oldid=1370940184"
+      },
+      {
+        "title": "Britannica: Lothar II, Holy Roman emperor",
+        "url": "https://www.britannica.com/print/article/348497"
+      }
+    ],
+    "names": {
+      "fr": "Lothaire de Supplinbourg",
+      "de": "Lothar III."
+    },
+    "note": "Britannica gives 3/4 December, Wikipedia both 3 and 4 December; month only."
+  },
+  {
+    "id": "death-valdemar-i-of-denmark",
+    "qid": "Q297194",
+    "cid": "Q297194-death",
+    "name": "Death of Valdemar I of Denmark",
+    "year": 1182,
+    "date": "1182-05-12",
+    "kind": "death",
+    "region": "Denmark",
+    "country": "Denmark",
+    "realm": "Kingdom of Denmark",
+    "place": {
+      "name": "Vordingborg Castle",
+      "qid": "Q2608258",
+      "lat": 55.0083,
+      "lon": 11.9103
+    },
+    "people": [
+      "Q297194"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He was raised alongside Absalon, the future archbishop who became his chief adviser.",
+      "He strengthened the Danevirke and revived Viking-style raids against the Wends.",
+      "He was later called 'the Great', and his reign began Denmark's medieval high point.",
+      "He died at Vordingborg, the castle he had built as a base for raids on the German coast."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Valdemar I of Denmark (revision 1381529105)",
+        "url": "https://en.wikipedia.org/wiki/Valdemar_I_of_Denmark?oldid=1381529105"
+      },
+      {
+        "title": "Britannica: Valdemar I",
+        "url": "https://www.britannica.com/biography/Valdemar-I"
+      }
+    ],
+    "names": {
+      "fr": "Valdemar Ier",
+      "de": "Waldemar I."
+    },
+    "note": "Britannica says only 'Denmark'; Wikipedia gives Vordingborg Castle."
+  },
+  {
+    "id": "death-bela-ii-of-hungary",
+    "qid": "Q82686",
+    "cid": "Q82686-death",
+    "name": "Death of Béla II of Hungary",
+    "year": 1141,
+    "date": "1141-02-13",
+    "kind": "death",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Kingdom of Hungary",
+    "place": {
+      "name": "Székesfehérvár",
+      "qid": "Q130212",
+      "lat": 47.191,
+      "lon": 18.4108
+    },
+    "people": [
+      "Q82686"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "As a child he was blinded with his rebellious father Álmos on the orders of his uncle, King Coloman.",
+      "He grew up hidden in monasteries; the childless king who followed was delighted to learn he was alive.",
+      "Chroniclers say that in his last years he became a drunkard, ordering executions in his stupor.",
+      "He was buried at Székesfehérvár and succeeded by his young son Géza."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Béla II of Hungary (revision 1361114531)",
+        "url": "https://en.wikipedia.org/wiki/B%C3%A9la_II_of_Hungary?oldid=1361114531"
+      },
+      {
+        "title": "Britannica: Bela II",
+        "url": "https://www.britannica.com/biography/Bela-II"
+      }
+    ],
+    "names": {
+      "fr": "Béla II de Hongrie",
+      "de": "Béla II."
+    }
+  },
+  {
+    "id": "birth-blanche-of-castile",
+    "qid": "Q353",
+    "cid": "Q353-birth",
+    "name": "Birth of Blanche of Castile",
+    "year": 1188,
+    "date": "1188-03-04",
+    "kind": "birth",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of Castile",
+    "place": {
+      "name": "Palencia",
+      "qid": "Q8378",
+      "lat": 42.0167,
+      "lon": -4.5333
+    },
+    "people": [
+      "Q353"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She was a daughter of Alfonso VIII of Castile and Eleanor of England, granddaughter of Henry II.",
+      "She was chosen to marry the heir of Philip Augustus under the Treaty of Le Goulet.",
+      "She backed her husband Louis's invasion of England, sending reinforcements.",
+      "She twice ruled France as regent for her son, Saint Louis."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Blanche of Castile (revision 1387264437)",
+        "url": "https://en.wikipedia.org/wiki/Blanche_of_Castile?oldid=1387264437"
+      },
+      {
+        "title": "Britannica: Blanche of Castile",
+        "url": "https://www.britannica.com/print/article/68868"
+      }
+    ],
+    "names": {
+      "fr": "Blanche de Castille",
+      "de": "Blanka von Kastilien"
+    },
+    "note": "Britannica gives the year and Palencia; Wikipedia 4 March."
+  },
+  {
+    "id": "birth-empress-matilda",
+    "qid": "Q150872",
+    "cid": "Q150872-birth",
+    "name": "Birth of Empress Matilda",
+    "year": 1102,
+    "date": "1102",
+    "kind": "birth",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of England",
+    "place": {
+      "name": "Sutton Courtenay",
+      "qid": "Q1006998",
+      "lat": 51.642,
+      "lon": -1.276
+    },
+    "people": [
+      "Q150872"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She was the daughter of Henry I of England and Matilda of Scotland.",
+      "As a child she was sent to Germany to marry the future emperor Henry V.",
+      "Her brother's death in the White Ship made her heir to the English throne.",
+      "Her cousin Stephen took the crown instead, and their struggle became the Anarchy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Empress Matilda (revision 1381200325)",
+        "url": "https://en.wikipedia.org/wiki/Empress_Matilda?oldid=1381200325"
+      },
+      {
+        "title": "Reading Museum: Matilda - an Empress in the Thames Valley",
+        "url": "https://www.readingmuseum.org.uk/node/3971"
+      }
+    ],
+    "names": {
+      "fr": "Mathilde l'Emperesse",
+      "de": "Matilda"
+    },
+    "note": "Wikipedia: c. 7 February 1102, possibly at Winchester or Sutton Courtenay; Wikidata's Sutton Courtenay kept."
+  },
+  {
+    "id": "death-marie-of-france-countess-of-champagne",
+    "qid": "Q236293",
+    "cid": "Q236293-death",
+    "name": "Death of Marie of France, Countess of Champagne",
+    "year": 1198,
+    "date": "1198-03-11",
+    "kind": "death",
+    "region": "Champagne",
+    "country": "France",
+    "realm": "County of Champagne",
+    "place": {
+      "name": "Meaux",
+      "qid": "Q207620",
+      "lat": 48.9594,
+      "lon": 2.8878
+    },
+    "people": [
+      "Q236293"
+    ],
+    "themes": [
+      "art",
+      "monarchy"
+    ],
+    "facts": [
+      "She was the elder daughter of Eleanor of Aquitaine and Louis VII of France.",
+      "She ruled Champagne as regent for her husband and then her son.",
+      "Her court drew poets such as Andreas Capellanus and the troubadour Bernart de Ventadorn.",
+      "Chrétien de Troyes credited her with the idea for his Lancelot, the Knight of the Cart."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Marie of France, Countess of Champagne (revision 1381759018)",
+        "url": "https://en.wikipedia.org/wiki/Marie_of_France,_Countess_of_Champagne?oldid=1381759018"
+      },
+      {
+        "title": "Encyclopedia.com: Marie de Champagne",
+        "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/marie-de-champagne-1145-1198"
+      }
+    ],
+    "names": {
+      "fr": "Marie de France",
+      "de": "Marie de Champagne"
+    }
+  },
+  {
+    "id": "death-bruno-of-cologne",
+    "qid": "Q312314",
+    "cid": "Q312314-death",
+    "name": "Death of Bruno of Cologne",
+    "year": 1101,
+    "date": "1101-10-06",
+    "kind": "death",
+    "region": "Calabria",
+    "country": "Italy",
+    "realm": "Kingdom of Sicily",
+    "place": {
+      "name": "Serra San Bruno",
+      "qid": "Q1775991",
+      "lat": 38.566,
+      "lon": 16.3186
+    },
+    "people": [
+      "Q312314"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was a celebrated teacher at Reims, and one of his pupils became Pope Urban II.",
+      "He founded the Carthusian order and started its first two monasteries himself.",
+      "He died at his hermitage in Calabria, soon after his patron Count Roger.",
+      "Because the Carthusians prize humility, he was never formally canonised."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bruno of Cologne (revision 1386535593)",
+        "url": "https://en.wikipedia.org/wiki/Bruno_of_Cologne?oldid=1386535593"
+      },
+      {
+        "title": "Britannica: Saint Bruno the Carthusian",
+        "url": "https://www.britannica.com/facts/Saint-Bruno-the-Carthusian"
+      }
+    ],
+    "names": {
+      "fr": "Bruno le Chartreux",
+      "de": "Bruno von Köln"
+    }
+  },
+  {
+    "id": "death-pope-innocent-ii",
+    "qid": "Q170386",
+    "cid": "Q170386-death",
+    "name": "Death of Pope Innocent II",
+    "year": 1143,
+    "date": "1143-09-24",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q170386"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "His election was disputed, and for years he struggled against the supporters of Anacletus II.",
+      "Bernard of Clairvaux championed his cause.",
+      "He crowned Lothair III emperor in return for his support, and presided over the Second Lateran Council.",
+      "He was laid in a porphyry sarcophagus said to have been the emperor Hadrian's."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Innocent II (revision 1376230968)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Innocent_II?oldid=1376230968"
+      },
+      {
+        "title": "Britannica: Innocent II",
+        "url": "https://www.britannica.com/EBchecked/topic/288620/Innocent-II"
+      }
+    ],
+    "names": {
+      "fr": "Innocent II",
+      "de": "Innozenz II."
+    }
+  },
+  {
+    "id": "death-henry-count-of-portugal",
+    "qid": "Q319625",
+    "cid": "Q319625-death",
+    "name": "Death of Henry of Burgundy",
+    "year": 1112,
+    "date": "1112-05-22",
+    "kind": "death",
+    "region": "León",
+    "country": "Spain",
+    "realm": "Kingdom of León",
+    "place": {
+      "name": "Astorga",
+      "qid": "Q465078",
+      "lat": 42.4575,
+      "lon": -6.0569
+    },
+    "people": [
+      "Q319625"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "A member of the Capetian House of Burgundy, he came to Spain and married a daughter of Alfonso VI.",
+      "He was given the County of Portugal to rule.",
+      "He died of wounds taken while besieged at Astorga by the King of Aragon.",
+      "His son Afonso Henriques became the first King of Portugal."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Henry, Count of Portugal (revision 1384545600)",
+        "url": "https://en.wikipedia.org/wiki/Henry,_Count_of_Portugal?oldid=1384545600"
+      },
+      {
+        "title": "Britannica: Henry, king of Portugal",
+        "url": "https://www.britannica.com/biography/Henry-king-of-Portugal-1057-1112"
+      }
+    ],
+    "names": {
+      "fr": "Henri de Bourgogne",
+      "de": "Heinrich von Burgund"
+    },
+    "note": "Britannica styles him king; he was count. Wikipedia gives 22 May 1112."
+  },
+  {
+    "id": "death-coloman-king-of-hungary",
+    "qid": "Q83066",
+    "cid": "Q83066-death",
+    "name": "Death of Coloman of Hungary",
+    "year": 1116,
+    "date": "1116-02-03",
+    "kind": "death",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Kingdom of Hungary",
+    "place": {
+      "name": "Székesfehérvár",
+      "qid": "Q130212",
+      "lat": 47.191,
+      "lon": 18.4108
+    },
+    "people": [
+      "Q83066"
+    ],
+    "themes": [
+      "monarchy",
+      "learning"
+    ],
+    "facts": [
+      "Hungarians called him the Learned or the Book-Lover because of the books he owned.",
+      "Chronicles describe him as half-blind and humpbacked, and he was first trained for the Church.",
+      "He conquered Croatia, whose last native king died fighting his army.",
+      "He had his brother Álmos and nephew Béla blinded to secure his own son's succession."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Coloman, King of Hungary (revision 1386427008)",
+        "url": "https://en.wikipedia.org/wiki/Coloman,_King_of_Hungary?oldid=1386427008"
+      },
+      {
+        "title": "Britannica: Coloman",
+        "url": "https://www.britannica.com/biography/Coloman"
+      }
+    ],
+    "names": {
+      "fr": "Coloman de Hongrie",
+      "de": "Koloman"
+    }
+  },
+  {
+    "id": "birth-geoffrey-v-of-anjou",
+    "qid": "Q111490",
+    "cid": "Q111490-birth",
+    "name": "Birth of Geoffrey Plantagenet",
+    "year": 1113,
+    "date": "1113-08-24",
+    "kind": "birth",
+    "region": "Anjou",
+    "country": "France",
+    "realm": "County of Anjou",
+    "place": {
+      "name": "Angers",
+      "qid": "Q38380",
+      "lat": 47.4711,
+      "lon": -0.5519
+    },
+    "people": [
+      "Q111490"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was called Geoffrey the Fair.",
+      "His nickname Plantagenet was later taken as the name of a whole royal dynasty.",
+      "He married Empress Matilda, daughter of Henry I, and won Normandy by conquest.",
+      "His son became Henry II of England."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Geoffrey V of Anjou (revision 1388343201)",
+        "url": "https://en.wikipedia.org/wiki/Geoffrey_V_of_Anjou?oldid=1388343201"
+      },
+      {
+        "title": "Britannica: Geoffrey IV, count of Anjou",
+        "url": "https://www.britannica.com/biography/Geoffrey-IV-count-of-Anjou"
+      }
+    ],
+    "names": {
+      "fr": "Geoffroy V d'Anjou",
+      "de": "Gottfried V."
+    },
+    "note": "Birthplace not given by Wikipedia or Britannica; Angers, the comital seat, from Wikidata."
+  },
+  {
+    "id": "birth-snorri-sturluson",
+    "qid": "Q102323",
+    "cid": "Q102323-birth",
+    "name": "Birth of Snorri Sturluson",
+    "year": 1179,
+    "date": "1179",
+    "kind": "birth",
+    "region": "Iceland",
+    "country": "Iceland",
+    "realm": "Icelandic Commonwealth",
+    "place": {
+      "name": "Hvammur",
+      "qid": "Q1367073",
+      "lat": 65.218,
+      "lon": -21.8298
+    },
+    "people": [
+      "Q102323"
+    ],
+    "themes": [
+      "learning",
+      "art"
+    ],
+    "facts": [
+      "He was twice elected lawspeaker of the Althing.",
+      "He is thought to have written the Prose Edda, a key source on Norse mythology.",
+      "His Heimskringla tells the history of the kings of Norway.",
+      "He was murdered by men claiming to act for the King of Norway."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Snorri Sturluson (revision 1375528694)",
+        "url": "https://en.wikipedia.org/wiki/Snorri_Sturluson?oldid=1375528694"
+      },
+      {
+        "title": "Britannica: Snorri Sturluson",
+        "url": "https://www.britannica.com/print/article/550523"
+      }
+    ],
+    "names": {
+      "fr": "Snorri Sturluson",
+      "de": "Snorri Sturluson"
+    },
+    "note": "Most sources give 1179; a few say 1178."
+  },
+  {
+    "id": "birth-alfonso-viii-of-castile",
+    "qid": "Q295268",
+    "cid": "Q295268-birth",
+    "name": "Birth of Alfonso VIII of Castile",
+    "year": 1155,
+    "date": "1155-11-11",
+    "kind": "birth",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of Castile",
+    "place": {
+      "name": "Soria",
+      "qid": "Q12155",
+      "lat": 41.7667,
+      "lon": -2.4667
+    },
+    "people": [
+      "Q295268"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was named after his grandfather, the self-styled Emperor Alfonso VII.",
+      "He became king as a small child, when his father Sancho III died.",
+      "He was beaten by the Almohads at Alarcos.",
+      "He later led the Christian coalition that broke Almohad power at Las Navas de Tolosa."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Alfonso VIII of Castile (revision 1379367522)",
+        "url": "https://en.wikipedia.org/wiki/Alfonso_VIII_of_Castile?oldid=1379367522"
+      },
+      {
+        "title": "Britannica: Alfonso VIII",
+        "url": "https://www.britannica.com/EBchecked/topic/14711/Alfonso-VIII"
+      }
+    ],
+    "names": {
+      "fr": "Alphonse VIII de Castille",
+      "de": "Alfons VIII."
+    }
+  },
+  {
+    "id": "death-suger",
+    "qid": "Q137934",
+    "cid": "Q137934-death",
+    "name": "Death of Abbot Suger",
+    "year": 1151,
+    "date": "1151-01-13",
+    "kind": "death",
+    "region": "Paris",
+    "country": "France",
+    "realm": "Kingdom of France",
+    "place": {
+      "name": "Saint-Denis",
+      "qid": "Q160506",
+      "lat": 48.9356,
+      "lon": 2.3539
+    },
+    "people": [
+      "Q137934"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "Given to the abbey as an oblate as a boy, he claimed humble origins.",
+      "He was chief adviser to Louis VI and to his son Louis VII.",
+      "He ruled France as regent while Louis VII was away on the Second Crusade.",
+      "His rebuilding of his abbey church at Saint-Denis is credited with creating the Gothic style."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Suger (revision 1386932922)",
+        "url": "https://en.wikipedia.org/wiki/Suger?oldid=1386932922"
+      },
+      {
+        "title": "Britannica: Suger",
+        "url": "https://www.britannica.com/biography/Suger"
+      }
+    ],
+    "names": {
+      "fr": "Suger",
+      "de": "Suger von Saint-Denis"
+    }
+  },
+  {
+    "id": "death-adeliza-of-louvain",
+    "qid": "Q236994",
+    "cid": "Q236994-death",
+    "name": "Death of Adeliza of Louvain",
+    "year": 1151,
+    "date": "1151",
+    "kind": "death",
+    "region": "Brabant",
+    "country": "Belgium",
+    "realm": "Duchy of Lower Lorraine",
+    "place": {
+      "name": "Affligem Abbey",
+      "qid": "Q175033",
+      "lat": 50.9244,
+      "lon": 4.1139
+    },
+    "people": [
+      "Q236994"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She married Henry I of England as his second wife, after his son drowned in the White Ship.",
+      "The hoped-for heir never came, and the king named his daughter Matilda instead.",
+      "As a widow she married William d'Aubigny, Earl of Arundel, and had seven children.",
+      "She left her husband to retire to Affligem Abbey in Brabant, where she died."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Adeliza of Louvain (revision 1358614284)",
+        "url": "https://en.wikipedia.org/wiki/Adeliza_of_Louvain?oldid=1358614284"
+      },
+      {
+        "title": "Encyclopedia.com: Adelicia of Louvain",
+        "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/adelicia-louvain-c-1102-1151"
+      }
+    ],
+    "names": {
+      "fr": "Adélaïde de Louvain",
+      "de": "Adelheid von Löwen"
+    },
+    "note": "Wikipedia: March/April 1151; other sources 23 April or 24-26 March."
+  },
+  {
+    "id": "accession-adrian-iv-pope",
+    "qid": "Q132845",
+    "cid": "Q132845-accession-Q19546",
+    "name": "Adrian IV becomes Pope",
+    "year": 1154,
+    "date": "1154-12-04",
+    "kind": "accession",
+    "region": "Rome",
+    "country": "Vatican City",
+    "realm": "Papal States",
+    "end": "1159-09-01",
+    "place": {
+      "name": "St. Peter's Basilica",
+      "qid": "Q12512",
+      "lat": 41.9022,
+      "lon": 12.4533
+    },
+    "people": [
+      "Q132845"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "He was born Nicholas Breakspear in Hertfordshire.",
+      "Before his election he was sent on a papal mission to Catalonia, during the Reconquista.",
+      "He was elected only weeks after the death of Anastasius IV and crowned the next day.",
+      "He is the only Englishman ever to have been pope."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Adrian IV (revision 1385812785)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Adrian_IV?oldid=1385812785"
+      },
+      {
+        "title": "Catholic Bishops' Conference of England and Wales: Adrian IV - the only English Pope",
+        "url": "https://cbcew.org.uk/adrian-iv-the-only-english-pope"
+      }
+    ],
+    "names": {
+      "fr": "Adrien IV",
+      "de": "Hadrian IV."
+    },
+    "note": "Elected 4 December, crowned 5 December 1154 (Wikidata 11 December)."
+  },
+  {
+    "id": "death-gerard-of-cremona",
+    "qid": "Q367240",
+    "cid": "Q367240-death",
+    "name": "Death of Gerard of Cremona",
+    "year": 1187,
+    "date": "1187",
+    "kind": "death",
+    "region": "Castile",
+    "country": "Spain",
+    "realm": "Kingdom of Castile",
+    "place": {
+      "name": "Toledo",
+      "qid": "Q5836",
+      "lat": 39.8667,
+      "lon": -4.0333
+    },
+    "people": [
+      "Q367240"
+    ],
+    "themes": [
+      "learning",
+      "science"
+    ],
+    "facts": [
+      "He went to Toledo to learn Arabic so he could read Ptolemy's Almagest, then unknown in Latin.",
+      "He became the most important translator of the Toledo School.",
+      "He put Arabic and ancient Greek works on astronomy, medicine and mathematics into Latin, including Avicenna's Canon.",
+      "There seem to have been two translators of the same name, making his works hard to untangle."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Gerard of Cremona (revision 1385560473)",
+        "url": "https://en.wikipedia.org/wiki/Gerard_of_Cremona?oldid=1385560473"
+      },
+      {
+        "title": "Britannica: Gerard of Cremona",
+        "url": "https://www.britannica.com/biography/Gerard-of-Cremona"
+      }
+    ],
+    "names": {
+      "fr": "Gérard de Crémone",
+      "de": "Gerhard von Cremona"
+    },
+    "note": "Britannica and Wikidata: died Toledo; the 1911 Britannica says Cremona."
+  },
+  {
+    "id": "death-pope-eugene-iii",
+    "qid": "Q167610",
+    "cid": "Q167610-death",
+    "name": "Death of Pope Eugene III",
+    "year": 1153,
+    "date": "1153-07-08",
+    "kind": "death",
+    "region": "Papal States",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Tivoli",
+      "qid": "Q159605",
+      "lat": 41.9667,
+      "lon": 12.8
+    },
+    "people": [
+      "Q167610"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Born Bernardo da Pisa, he was the first Cistercian to become pope.",
+      "He had been a monk under Bernard of Clairvaux.",
+      "When Edessa fell to the Muslims, he proclaimed the Second Crusade.",
+      "He died at Tivoli, near Rome, and was beatified long afterwards."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Eugene III (revision 1379529847)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Eugene_III?oldid=1379529847"
+      },
+      {
+        "title": "Britannica: Blessed Eugenius III",
+        "url": "https://www.britannica.com/biography/Blessed-Eugenius-III"
+      }
+    ],
+    "names": {
+      "fr": "Eugène III",
+      "de": "Eugen III."
+    }
+  },
+  {
+    "id": "birth-baldwin-i-latin-emperor",
+    "qid": "Q298896",
+    "cid": "Q298896-birth",
+    "name": "Birth of Baldwin I, Latin Emperor",
+    "year": 1172,
+    "date": "1172-07",
+    "kind": "birth",
+    "region": "Flanders",
+    "country": "France",
+    "realm": "County of Hainaut",
+    "place": {
+      "name": "Valenciennes",
+      "qid": "Q163795",
+      "lat": 50.3581,
+      "lon": 3.5233
+    },
+    "people": [
+      "Q298896"
+    ],
+    "themes": [
+      "monarchy",
+      "war"
+    ],
+    "facts": [
+      "He would become Count of both Flanders and Hainaut.",
+      "He was one of the leaders of the Fourth Crusade.",
+      "After the sack of Constantinople he was crowned the first Latin emperor in Hagia Sophia.",
+      "He was defeated at Adrianople by the Bulgarian ruler Kaloyan and died a prisoner."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Baldwin I, Latin Emperor (revision 1385981236)",
+        "url": "https://en.wikipedia.org/wiki/Baldwin_I,_Latin_Emperor?oldid=1385981236"
+      },
+      {
+        "title": "Britannica: Baldwin I, Byzantine emperor",
+        "url": "https://britannica.com/biography/Baldwin-I-Byzantine-emperor"
+      }
+    ],
+    "names": {
+      "fr": "Baudouin Ier de Constantinople",
+      "de": "Balduin I."
+    },
+    "note": "Some older works give 1171."
+  },
+  {
+    "id": "accession-manuel-i-komnenos-becomes-byzantine-emperor",
+    "qid": "Q41610",
+    "cid": "Q41610-accession-Q18577504",
+    "name": "Manuel I Komnenos becomes Byzantine emperor",
+    "year": 1143,
+    "date": "1143-04-08",
+    "kind": "accession",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "end": "1180-09-24",
+    "place": {
+      "name": "Hagia Sophia, Constantinople",
+      "qid": "Q12506",
+      "lat": 41.0086,
+      "lon": 28.9802
+    },
+    "people": [
+      "Q41610"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "His father John II, dying from a hunting wound, chose him over an elder surviving brother.",
+      "He was proclaimed emperor by the army in Cilicia, far from the capital.",
+      "He hurried to Constantinople to secure it and was crowned by a new patriarch.",
+      "His reign saw the last flowering of Byzantine power under the Komnenos family."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Manuel I Komnenos (revision 1383946748)",
+        "url": "https://en.wikipedia.org/wiki/Manuel_I_Komnenos?oldid=1383946748"
+      },
+      {
+        "title": "World History Encyclopedia: Manuel I Komnenos",
+        "url": "https://www.worldhistory.org/Manuel_I_Komnenos/"
+      }
+    ],
+    "names": {
+      "fr": "Manuel Ier Comnène",
+      "de": "Manuel I."
+    },
+    "note": "Proclaimed in Cilicia on his father's death, 8 April 1143; crowned at Constantinople in August."
+  },
+  {
+    "id": "birth-sancho-i-of-portugal",
+    "qid": "Q1058544",
+    "cid": "Q1058544-birth",
+    "name": "Birth of Sancho I of Portugal",
+    "year": 1154,
+    "date": "1154-11-11",
+    "kind": "birth",
+    "region": "Portugal",
+    "country": "Portugal",
+    "realm": "Kingdom of Portugal",
+    "place": {
+      "name": "Coimbra",
+      "qid": "Q45412",
+      "lat": 40.2111,
+      "lon": -8.4289
+    },
+    "people": [
+      "Q1058544"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He was baptised Martinho.",
+      "He was the son of Afonso Henriques, the first King of Portugal.",
+      "He was later called the Populator.",
+      "For a while he also styled himself King of Silves, until he lost it to the Almohads."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sancho I of Portugal (revision 1377025718)",
+        "url": "https://en.wikipedia.org/wiki/Sancho_I_of_Portugal?oldid=1377025718"
+      },
+      {
+        "title": "Britannica: Sancho I, king of Portugal",
+        "url": "https://www.britannica.com/biography/Sancho-I-king-of-Portugal"
+      }
+    ],
+    "names": {
+      "fr": "Sanche Ier",
+      "de": "Sancho I."
+    },
+    "note": "Britannica gives the year and Coimbra; Wikipedia 11 November."
+  },
+  {
+    "id": "death-joan-of-england-queen-of-sicily",
+    "qid": "Q235418",
+    "cid": "Q235418-death",
+    "name": "Death of Joan of England, Queen of Sicily",
+    "year": 1199,
+    "date": "1199-09",
+    "kind": "death",
+    "region": "Normandy",
+    "country": "France",
+    "realm": "Duchy of Normandy",
+    "place": {
+      "name": "Rouen",
+      "qid": "Q30974",
+      "lat": 49.4431,
+      "lon": 1.1025
+    },
+    "people": [
+      "Q235418"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "She was a daughter of Henry II and Eleanor of Aquitaine, and sister of Richard the Lionheart.",
+      "As Queen of Sicily she was held under house arrest by the usurper Tancred.",
+      "As Countess of Toulouse she took up arms against rebel lords and besieged a castle.",
+      "Pregnant and married, she was allowed to be veiled a nun on her deathbed; she died in childbirth."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Joan of England, Queen of Sicily (revision 1370232204)",
+        "url": "https://en.wikipedia.org/wiki/Joan_of_England,_Queen_of_Sicily?oldid=1370232204"
+      },
+      {
+        "title": "Encyclopedia.com: Joanna of Sicily",
+        "url": "https://encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/joanna-sicily-1165-1199"
+      }
+    ],
+    "names": {
+      "fr": "Jeanne d'Angleterre",
+      "de": "Johanna von England"
+    },
+    "note": "Day given as 4 or 24 September; place as Rouen (Wikipedia infobox) or Fontevraud."
+  },
+  {
+    "id": "death-malcolm-iv-of-scotland",
+    "qid": "Q122479",
+    "cid": "Q122479-death",
+    "name": "Death of Malcolm IV of Scotland",
+    "year": 1165,
+    "date": "1165-12-09",
+    "kind": "death",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Scotland",
+    "place": {
+      "name": "Jedburgh",
+      "qid": "Q1012401",
+      "lat": 55.477,
+      "lon": -2.546
+    },
+    "people": [
+      "Q122479"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "Later chroniclers called him 'the Maiden'.",
+      "He became heir as a boy and was made king at Scone before his grandfather David I was even buried.",
+      "He was noted for his religious zeal and his interest in knighthood.",
+      "Often ill, he died unmarried and was succeeded by his brother William the Lion."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Malcolm IV of Scotland (revision 1358498858)",
+        "url": "https://en.wikipedia.org/wiki/Malcolm_IV_of_Scotland?oldid=1358498858"
+      },
+      {
+        "title": "Undiscovered Scotland: Malcolm IV",
+        "url": "https://www.undiscoveredscotland.co.uk/usbiography/monarchs/malcolmiv.html"
+      }
+    ],
+    "names": {
+      "fr": "Malcolm IV d'Écosse",
+      "de": "Malcolm IV."
+    }
+  },
+  {
+    "id": "death-geza-ii-of-hungary",
+    "qid": "Q86940",
+    "cid": "Q86940-death",
+    "name": "Death of Géza II of Hungary",
+    "year": 1162,
+    "date": "1162-05-31",
+    "kind": "death",
+    "region": "Hungary",
+    "country": "Hungary",
+    "realm": "Kingdom of Hungary",
+    "place": {
+      "name": "Székesfehérvár",
+      "qid": "Q130212",
+      "lat": 47.191,
+      "lon": 18.4108
+    },
+    "people": [
+      "Q86940"
+    ],
+    "themes": [
+      "monarchy"
+    ],
+    "facts": [
+      "He became king as a child, under the guardianship of his mother Helena and her brother Beloš.",
+      "He routed the Margrave of Austria at the Battle of the Fischa.",
+      "German and French crusaders marched through his kingdom on the Second Crusade.",
+      "Shortly before his death he gave Croatia and Dalmatia to his younger son Béla."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Géza II of Hungary (revision 1386732208)",
+        "url": "https://en.wikipedia.org/wiki/G%C3%A9za_II_of_Hungary?oldid=1386732208"
+      },
+      {
+        "title": "Britannica: Geza II",
+        "url": "https://www.britannica.com/biography/Geza-II"
+      }
+    ],
+    "names": {
+      "fr": "Géza II",
+      "de": "Géza II."
+    }
+  },
+  {
+    "id": "death-pope-celestine-iii",
+    "qid": "Q103437",
+    "cid": "Q103437-death",
+    "name": "Death of Pope Celestine III",
+    "year": 1198,
+    "date": "1198-01-08",
+    "kind": "death",
+    "region": "Rome",
+    "country": "Italy",
+    "realm": "Papal States",
+    "place": {
+      "name": "Rome",
+      "qid": "Q220",
+      "lat": 41.8931,
+      "lon": 12.4828
+    },
+    "people": [
+      "Q103437"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "Born Giacinto Bobone, he was already very old when elected.",
+      "He crowned Henry VI emperor a day or two after being ordained a priest.",
+      "He threatened to excommunicate Henry VI for keeping Richard I of England prisoner.",
+      "He recognised Tancred as King of Sicily against the claim of Henry's wife Constance."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pope Celestine III (revision 1387156634)",
+        "url": "https://en.wikipedia.org/wiki/Pope_Celestine_III?oldid=1387156634"
+      },
+      {
+        "title": "Britannica: Celestine III",
+        "url": "https://www.britannica.com/biography/Celestine-III"
+      }
+    ],
+    "names": {
+      "fr": "Célestin III",
+      "de": "Coelestin III."
+    }
+  }
+]

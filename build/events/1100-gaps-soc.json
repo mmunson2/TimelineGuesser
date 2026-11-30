@@ -1,0 +1,91 @@
+[
+ {
+  "id": "pie-postulatio-voluntatis",
+  "qid": "Q20498313",
+  "name": "Pope recognises the Knights Hospitaller",
+  "year": 1113,
+  "date": "1113-02-15",
+  "kind": "religion",
+  "region": "Kingdom of Jerusalem",
+  "country": "Israel",
+  "realm": "Kingdom of Jerusalem",
+  "place": {
+   "name": "Jerusalem",
+   "qid": "Q1218",
+   "lat": 31.7789,
+   "lon": 35.2256
+  },
+  "people": [
+   "Q227967",
+   "Q559527"
+  ],
+  "themes": [
+   "church",
+   "society"
+  ],
+  "facts": [
+   "The bull was addressed to Gerard, head of a hospital for pilgrims near the Church of the Holy Sepulchre.",
+   "The hospital had been founded by merchants from Amalfi, with leave from the Fatimid caliph, and was dedicated to John the Baptist.",
+   "Pope Paschal II's bull, still kept in Valletta, is treated as the root of the order's independence and sovereignty.",
+   "It made a distinct religious order of the brothers who would later rule Rhodes and Malta."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pie postulatio voluntatis (revision 1254257752)",
+    "url": "https://en.wikipedia.org/wiki/Pie_postulatio_voluntatis?oldid=1254257752"
+   },
+   {
+    "title": "Wikipedia: Knights Hospitaller (revision 1388194417)",
+    "url": "https://en.wikipedia.org/wiki/Knights_Hospitaller?oldid=1388194417"
+   },
+   {
+    "title": "Sovereign Order of Malta: 1113, the bull Pie postulatio voluntatis",
+    "url": "https://www.orderofmalta.int/history/1113-the-bull-pie-postulatio-voluntatis/"
+   }
+  ],
+  "note": "Bull dated 15 February 1113 (Wikipedia; Order of Malta).",
+  "check": {
+   "skip": "Wikidata has no date for the bull"
+  }
+ },
+ {
+  "id": "teutonic-order-founded",
+  "qid": "Q48189",
+  "name": "Founding of the Teutonic Order",
+  "year": 1190,
+  "date": "1190",
+  "kind": "founding",
+  "region": "Kingdom of Jerusalem",
+  "country": "Israel",
+  "realm": "Kingdom of Jerusalem",
+  "place": {
+   "name": "Acre",
+   "qid": "Q126084",
+   "lat": 32.9281,
+   "lon": 35.0756
+  },
+  "people": [],
+  "themes": [
+   "church",
+   "war",
+   "society"
+  ],
+  "facts": [
+   "It began as a field hospital run by merchants from Bremen and Lübeck, sheltered under a ship's sail.",
+   "Once the city fell, the brothers took over a hospital there and called it the Hospital of St Mary of the German House.",
+   "Modelled on the Templars, it soon became a military order whose head was styled Grand Master.",
+   "Its knights later turned north, conquering Prussia and fighting pagan Lithuania for generations."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Teutonic Order (revision 1386657734)",
+    "url": "https://en.wikipedia.org/wiki/Teutonic_Order?oldid=1386657734"
+   },
+   {
+    "title": "Britannica: Teutonic Order",
+    "url": "https://britannica.com/topic/Teutonic-Order"
+   }
+  ],
+  "note": "The fraternity formed during the siege of Acre, c. 1190 (Britannica: 1189-90); papal recognition 1192, made a military order 1198. Dated to the hospital's founding, 1190."
+ }
+]

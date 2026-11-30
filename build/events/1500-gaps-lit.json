@@ -1,0 +1,243 @@
+[
+ {
+  "id": "achtliederbuch-printed",
+  "qid": "Q341003",
+  "name": "Luther's first hymnal is printed",
+  "year": 1524,
+  "date": "1524",
+  "circa": true,
+  "slack": 1,
+  "kind": "music",
+  "region": "Franconia",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Nuremberg",
+   "qid": "Q2090",
+   "lat": 49.4539,
+   "lon": 11.0775
+  },
+  "people": [
+   "Q9554",
+   "Q67531"
+  ],
+  "themes": [
+   "church",
+   "art"
+  ],
+  "facts": [
+   "It was printed in Nuremberg, though its title page named Wittenberg.",
+   "It was a loose gathering of songs that had already circulated as broadsheets.",
+   "Opponents complained that 'the whole people are singing themselves into his doctrines'.",
+   "Martin Luther and Paul Speratus wrote nearly all its hymns, among them 'Aus tiefer Not schrei ich zu dir'."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: First Lutheran hymnal (revision 1384368001)",
+    "url": "https://en.wikipedia.org/wiki/First_Lutheran_hymnal?oldid=1384368001"
+   },
+   {
+    "title": "1517.org: The First Lutheran Hymnal",
+    "url": "https://www.1517.org/articles/the-first-lutheran-hymnal"
+   }
+  ],
+  "names": {
+   "fr": "First Lutheran hymnal",
+   "de": "Achtliederbuch"
+  },
+  "note": "Hand-added. Printed by Jobst Gutknecht around the turn of 1523/1524 (Wikipedia; Wikidata says 1523); 1517.org: mid-January 1524. Slack 1."
+ },
+ {
+  "id": "old-hundredth-published",
+  "qid": "Q17012865",
+  "cid": "Q17012865-music",
+  "name": "The Old Hundredth tune is published in Geneva",
+  "year": 1551,
+  "date": "1551",
+  "kind": "music",
+  "region": "Geneva",
+  "country": "Switzerland",
+  "realm": "Republic of Geneva",
+  "place": {
+   "name": "Geneva",
+   "qid": "Q71",
+   "lat": 46.2,
+   "lon": 6.15
+  },
+  "people": [
+   "Q493014"
+  ],
+  "themes": [
+   "church",
+   "art"
+  ],
+  "facts": [
+   "It was first coupled with a French version of a different psalm from the one that gives it its English name.",
+   "It appeared in a psalter made for Calvin's teaching that congregations should sing psalms in their own language.",
+   "Bach used it as the cantus firmus of his chorale cantata Herr Gott, dich loben alle wir.",
+   "It is usually attributed to Louis Bourgeois and sung to 'All People That on Earth Do Dwell'."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Old 100th (revision 1383337417)",
+    "url": "https://en.wikipedia.org/wiki/Old_100th?oldid=1383337417"
+   },
+   {
+    "title": "Hymnary.org (Psalter Hymnal Handbook): You Servants of the LORD Our God",
+    "url": "https://hymnary.org/hymn/PsH/134"
+   },
+   {
+    "title": "Canterbury Dictionary of Hymnology: Old Hundredth",
+    "url": "https://hymnology.hymnsam.co.uk/o/old-hundredth"
+   }
+  ],
+  "names": {
+   "de": "Genfer Melodie zum 134. Psalm"
+  },
+  "note": "From the second (1551) edition of the Genevan Psalter, set to Psalm 134 (Psalter Hymnal Handbook)."
+ },
+ {
+  "id": "missa-papae-marcelli",
+  "qid": "Q2717291",
+  "cid": "Q2717291-artwork",
+  "name": "Palestrina composes the Pope Marcellus Mass",
+  "year": 1562,
+  "date": "1562",
+  "circa": true,
+  "slack": 5,
+  "kind": "music",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Santa Maria Maggiore, Rome",
+   "qid": "Q186282",
+   "lat": 41.8975,
+   "lon": 12.4986
+  },
+  "people": [
+   "Q179277"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "facts": [
+   "It honours a pope whose reign lasted only weeks.",
+   "Legend held that it persuaded Cardinal Borromeo and the Council of Trent not to ban polyphony.",
+   "Its middle movements declaim the words simply, so they can be clearly heard.",
+   "It was sung at papal coronation masses, the last being that of Paul VI."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Missa Papae Marcelli (revision 1360069141)",
+    "url": "https://en.wikipedia.org/wiki/Missa_Papae_Marcelli?oldid=1360069141"
+   },
+   {
+    "title": "EBSCO Research Starters: Giovanni Pierluigi da Palestrina",
+    "url": "https://www.ebsco.com/research-starters/history/giovanni-pierluigi-da-palestrina"
+   },
+   {
+    "title": "CPDL: Missa Papae Marcelli (Palestrina)",
+    "url": "https://www.cpdl.org/wiki/index.php/Missa_Papae_Marcelli_(Giovanni_Pierluigi_da_Palestrina)"
+   }
+  ],
+  "note": "Most likely composed 1562, when copied into a Santa Maria Maggiore choirbook (Wikipedia, EBSCO); published 1567 in the Missarum liber secundus (Wikidata's year); Carus: 1555-1567. Circa, slack 5."
+ },
+ {
+  "id": "spem-in-alium",
+  "qid": "Q1583387",
+  "cid": "Q1583387-music",
+  "name": "Tallis composes Spem in alium",
+  "year": 1570,
+  "date": "1570",
+  "circa": true,
+  "slack": 5,
+  "kind": "music",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Arundel House, London",
+   "qid": "Q4802240",
+   "lat": 51.5119,
+   "lon": -0.1142
+  },
+  "people": [
+   "Q207789"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "facts": [
+   "A later letter says a duke rewarded its composer with the gold chain from his own neck.",
+   "It may answer an enormous Italian work by Alessandro Striggio, who had visited London shortly before.",
+   "Some think it was first sung at Nonsuch Palace, with choirs on the balconies of an octagonal banqueting hall.",
+   "This motet sets its Latin text for an unusually large ensemble of interlocking choirs."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Spem in alium (revision 1382100977)",
+    "url": "https://en.wikipedia.org/wiki/Spem_in_alium?oldid=1382100977"
+   },
+   {
+    "title": "BBC Music Magazine (classical-music.com): A quick guide to Tallis's Spem in Alium",
+    "url": "https://www.classical-music.com/features/articles/quick-guide-talliss-spem-alium/"
+   }
+  ],
+  "names": {
+   "fr": "Spem in alium",
+   "de": "Spem in alium"
+  },
+  "note": "c. 1570: Striggio visited London in 1567; the Duke of Norfolk anecdote implies before his execution in 1572; others suggest 1573 or Mary's reign. Place: the long gallery at Arundel House, per the anecdote; Nonsuch is the alternative."
+ },
+ {
+  "id": "euridice-peri-premiere",
+  "qid": "Q748501",
+  "cid": "Q748501-culture",
+  "name": "Peri's Euridice is staged in Florence",
+  "year": 1600,
+  "date": "1600-10-06",
+  "kind": "music",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Grand Duchy of Tuscany",
+  "place": {
+   "name": "Palazzo Pitti, Florence",
+   "qid": "Q29286",
+   "lat": 43.7652,
+   "lon": 11.25
+  },
+  "people": [
+   "Q205519",
+   "Q443900",
+   "Q215308"
+  ],
+  "themes": [
+   "art",
+   "monarchy"
+  ],
+  "facts": [
+   "Its composer sang the role of Orfeo himself at the first performance.",
+   "A rival, Giulio Caccini, rushed out his own setting of the same libretto and got it published first.",
+   "It was created for the marriage of King Henry IV of France and Maria de' Medici.",
+   "It is the earliest opera to survive, the same authors' Dafne having been lost."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Euridice (Peri) (revision 1362489844)",
+    "url": "https://en.wikipedia.org/wiki/Euridice_(Peri)?oldid=1362489844"
+   },
+   {
+    "title": "Cambridge University Press: Euridice in context",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6790CBE3D9ABC94FAF554F9BE8BB10C2/9781316515402c1_1-63.pdf/euridice_in_context.pdf"
+   }
+  ],
+  "names": {
+   "fr": "Euridice",
+   "de": "Euridice"
+  },
+  "note": "First performed 6 October 1600 at the Palazzo Pitti."
+ }
+]

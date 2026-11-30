@@ -1,0 +1,1229 @@
+[
+  {
+    "id": "treaty-verdun",
+    "qid": "Q134840",
+    "cid": "Q134840-treaty",
+    "name": "Treaty of Verdun",
+    "year": 843,
+    "date": "0843-08-10",
+    "kind": "treaty",
+    "region": "Francia",
+    "country": "France",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Verdun",
+      "qid": "Q154748",
+      "lat": 49.1597,
+      "lon": 5.3828
+    },
+    "people": [
+      "Q150735",
+      "Q152463",
+      "Q71231"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "It followed Frankish custom by sharing an inheritance among a ruler's sons rather than leaving it all to the eldest.",
+      "The eldest brother kept the imperial title and a long middle strip of land holding both Aachen and Rome.",
+      "Lothair, Louis the German and Charles the Bald split Charlemagne's empire three ways, foreshadowing France and Germany."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Verdun (revision 1375173001)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Verdun?oldid=1375173001"
+      },
+      {
+        "title": "Britannica: Treaty of Verdun",
+        "url": "https://www.britannica.com/event/Treaty-of-Verdun"
+      }
+    ],
+    "names": {
+      "fr": "traité de Verdun",
+      "de": "Vertrag von Verdun"
+    },
+    "note": "Britannica gives August 843; Wikipedia 10 August."
+  },
+  {
+    "id": "qarawiyyin-founded",
+    "qid": "Q378014",
+    "cid": "Q378014-founding",
+    "name": "Founding of the al-Qarawiyyin mosque in Fez",
+    "year": 859,
+    "date": "0859",
+    "circa": true,
+    "slack": 2,
+    "kind": "founding",
+    "region": "Morocco",
+    "country": "Morocco",
+    "realm": "Idrisid dynasty",
+    "place": {
+      "name": "Fez",
+      "qid": "Q80985",
+      "lat": 34.0644,
+      "lon": -4.9733
+    },
+    "people": [
+      "Q182363"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "Its name means 'of the people from Kairouan', after the Tunisian city its founder's family had left.",
+      "Tradition says the founder, a merchant's daughter, spent her whole inheritance on it, and her sister built a rival mosque across the river.",
+      "Founded as a mosque by Fatima al-Fihri, it is often called the world's oldest continuously operating university."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: University of al-Qarawiyyin (revision 1385636910)",
+        "url": "https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin?oldid=1385636910"
+      },
+      {
+        "title": "World History Encyclopedia: Fatima al-Fihri and al-Qarawiyyin University",
+        "url": "https://www.worldhistory.org/article/2662/fatima-al-fihri-and-al-qarawiyyin-university/"
+      }
+    ],
+    "names": {
+      "fr": "université Al Quaraouiyine",
+      "de": "Universität al-Qarawīyīn"
+    },
+    "note": "Ibn Abi Zar gives 857 or 859; a rediscovered inscription names Dawud ibn Idris in 877. Written as c. 859, slack 2."
+  },
+  {
+    "id": "treaty-meerssen",
+    "qid": "Q160205",
+    "cid": "Q160205-treaty",
+    "name": "Treaty of Meerssen",
+    "year": 870,
+    "date": "0870-08-08",
+    "kind": "treaty",
+    "region": "Lotharingia",
+    "country": "Netherlands",
+    "realm": "Lotharingia",
+    "place": {
+      "name": "Meerssen",
+      "qid": "Q2452442",
+      "lat": 50.8858,
+      "lon": 5.7508
+    },
+    "people": [
+      "Q152463",
+      "Q71231"
+    ],
+    "themes": [
+      "monarchy",
+      "law"
+    ],
+    "facts": [
+      "The rightful heir, Emperor Louis II, was away fighting the Emirate of Bari when his uncles took his inheritance.",
+      "Much of the Frisian coast it shared out was in Viking hands, so it was divided only on paper.",
+      "Louis the German and Charles the Bald carved up the dead Lothair II's kingdom of Lotharingia between them."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Meerssen (revision 1360667135)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Meerssen?oldid=1360667135"
+      },
+      {
+        "title": "Fordham Internet Medieval Sourcebook: The Division of the Empire, 870",
+        "url": "https://sourcebooks.web.fordham.edu/source/870Aix-divisionofempire.asp"
+      }
+    ],
+    "names": {
+      "fr": "traité de Meerssen",
+      "de": "Vertrag von Meerssen"
+    },
+    "note": "Worklist people were East and West Francia (states); replaced with the two kings."
+  },
+  {
+    "id": "council-constantinople-869",
+    "qid": "Q732816",
+    "cid": "Q732816-council",
+    "name": "Council of Constantinople deposes Photius",
+    "year": 869,
+    "date": "0869-10-05",
+    "end": "0870-02-28",
+    "kind": "council",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41592",
+      "Q173995",
+      "Q243187",
+      "Q359824"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "One of its canons required the image of Christ to be venerated as highly as the gospel book.",
+      "Called by Emperor Basil the Macedonian with the pope's support, it reinstated the patriarch Ignatius.",
+      "The Catholic Church counts it as its eighth ecumenical council; the Orthodox reject it because it condemned Photius."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Fourth Council of Constantinople (Catholic Church) (revision 1383309110)",
+        "url": "https://en.wikipedia.org/wiki/Fourth_Council_of_Constantinople_(Catholic_Church)?oldid=1383309110"
+      },
+      {
+        "title": "Britannica: Fourth Council of Constantinople",
+        "url": "https://www.britannica.com/event/Council-of-Constantinople-AD-869-870"
+      }
+    ],
+    "names": {
+      "fr": "quatrième concile de Constantinople",
+      "de": "Viertes Konzil von Konstantinopel"
+    }
+  },
+  {
+    "id": "council-constantinople-879",
+    "qid": "Q862543",
+    "cid": "Q862543-council",
+    "name": "Council of Constantinople restores Photius",
+    "year": 879,
+    "date": "0879",
+    "end": "0880",
+    "kind": "council",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q243187",
+      "Q41592",
+      "Q170504"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "It implicitly condemned anyone adding phrases to the Nicene Creed, a swipe at the western filioque.",
+      "Papal legates attended, bringing a pallium from Pope John VIII as a gift.",
+      "After his rival Ignatius died, it confirmed Photius as patriarch; the Orthodox count it as an ecumenical council."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Fourth Council of Constantinople (Eastern Orthodox) (revision 1366869783)",
+        "url": "https://en.wikipedia.org/wiki/Fourth_Council_of_Constantinople_(Eastern_Orthodox)?oldid=1366869783"
+      },
+      {
+        "title": "EWTN Library: The Council of Constantinople, Definition of the Holy and Universal Eighth Synod (879-880)",
+        "url": "https://www.ewtn.com/catholicism/library/council-of-constantinople---definition-of-the-holy-and-universal-eighth-synod-1458"
+      }
+    ],
+    "names": {
+      "fr": "Quatrième concile de Constantinople (Église orthodoxe)",
+      "de": "Viertes Konzil von Konstantinopel 879/880"
+    }
+  },
+  {
+    "id": "treaty-wedmore",
+    "qid": "Q650381",
+    "cid": "Q650381-treaty",
+    "name": "Guthrum's baptism and the Peace of Wedmore",
+    "year": 878,
+    "date": "0878",
+    "kind": "treaty",
+    "region": "England",
+    "country": "United Kingdom",
+    "realm": "Kingdom of Wessex",
+    "place": {
+      "name": "Wedmore",
+      "qid": "Q2700621",
+      "lat": 51.226,
+      "lon": -2.81
+    },
+    "people": [
+      "Q83476",
+      "Q462987"
+    ],
+    "themes": [
+      "monarchy",
+      "church"
+    ],
+    "facts": [
+      "The only contemporary mention of the agreement comes from the Welsh monk Asser's life of the king.",
+      "The Viking leader took the baptismal name Athelstan, with his former enemy as godfather, then feasted with him for twelve days.",
+      "Beaten by Alfred, Guthrum agreed to be baptised and to lead his army out of Wessex."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Treaty of Wedmore (revision 1363408547)",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Wedmore?oldid=1363408547"
+      },
+      {
+        "title": "Encyclopedia.com (Oxford Companion to British History): Wedmore, treaty of",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/wedmore-treaty"
+      }
+    ],
+    "names": {
+      "fr": "traité de Wedmore",
+      "de": "Vertrag von Wedmore"
+    },
+    "note": "Baptism at Aller, chrism-loosing at Wedmore; probably a verbal accord, distinct from the later written Treaty of Alfred and Guthrum."
+  },
+  {
+    "id": "utrecht-psalter",
+    "qid": "Q2094196",
+    "cid": "Q2094196-culture",
+    "name": "Utrecht Psalter",
+    "year": 825,
+    "date": "0825",
+    "circa": true,
+    "slack": 5,
+    "kind": "culture",
+    "region": "Francia",
+    "country": "France",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Reims (or nearby Hautvillers)",
+      "qid": "Q41876",
+      "lat": 49.2653,
+      "lon": 4.0286
+    },
+    "people": [
+      "Q819901"
+    ],
+    "themes": [
+      "art",
+      "church"
+    ],
+    "facts": [
+      "Its script imitates old Roman rustic capitals so well that it was once thought centuries older.",
+      "It spent about six centuries in England, where Canterbury monks copied it and its lively style shaped Anglo-Saxon art.",
+      "Every psalm in this Carolingian book gets its own lively pen drawing; it is now the Netherlands' most valuable manuscript."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Utrecht Psalter (revision 1385983504)",
+        "url": "https://en.wikipedia.org/wiki/Utrecht_Psalter?oldid=1385983504"
+      },
+      {
+        "title": "Utrecht University Library: The Utrecht Psalter",
+        "url": "https://www.uu.nl/en/special-collections/the-treasury/manuscripts/the-utrecht-psalter"
+      }
+    ],
+    "names": {
+      "fr": "psautier d'Utrecht",
+      "de": "Utrechter Psalter"
+    },
+    "note": "Utrecht University Library dates it 820-830, Wikipedia 816-835 (some argue c. 850); c. 825, slack 5. Worklist placed it at its current library; made at Reims or Hautvillers, probably for Archbishop Ebbo."
+  },
+  {
+    "id": "book-of-armagh",
+    "qid": "Q997846",
+    "cid": "Q997846-culture",
+    "name": "Book of Armagh",
+    "year": 807,
+    "date": "0807",
+    "circa": true,
+    "slack": 1,
+    "kind": "culture",
+    "region": "Ireland",
+    "country": "United Kingdom",
+    "realm": "Airgíalla",
+    "place": {
+      "name": "Armagh",
+      "qid": "Q193452",
+      "lat": 54.3494,
+      "lon": -6.6544
+    },
+    "people": [
+      "Q1568689"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "With a staff said to be Christ's, it was one of the two symbols of office of the archbishops of Armagh, and its keepership became hereditary.",
+      "It holds some of the oldest surviving Old Irish, and was once believed to be partly in Saint Patrick's own hand.",
+      "The scribe Ferdomnach wrote it for the abbot Torbach, who held office for only about a year."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Book of Armagh (revision 1384742343)",
+        "url": "https://en.wikipedia.org/wiki/Book_of_Armagh?oldid=1384742343"
+      },
+      {
+        "title": "Gillis, The Book of Armagh: A codicological reassessment (TCD thesis, 2021)",
+        "url": "https://edepositireland.ie/handle/2262/104311"
+      }
+    ],
+    "names": {
+      "fr": "Livre d'Armagh",
+      "de": "Buch von Armagh"
+    },
+    "note": "Written 807 or 808; worklist placed it at its current library (Trinity College Dublin). Realm: Armagh lay in the over-kingdom of Airgíalla."
+  },
+  {
+    "id": "sequence-saint-eulalia",
+    "qid": "Q1373731",
+    "cid": "Q1373731-culture",
+    "name": "Sequence of Saint Eulalia",
+    "year": 880,
+    "date": "0880",
+    "circa": true,
+    "slack": 2,
+    "kind": "culture",
+    "region": "Francia",
+    "country": "France",
+    "realm": "West Francia",
+    "place": {
+      "name": "Saint-Amand Abbey",
+      "qid": "Q626309",
+      "lat": 50.4481,
+      "lon": 3.4269
+    },
+    "people": [],
+    "themes": [
+      "learning",
+      "church"
+    ],
+    "facts": [
+      "The same scribe copied the Old High German Ludwigslied right after it, on blank pages of a book of sermons.",
+      "It tells of a Spanish girl martyr who survives burning at the stake and rises to heaven as a dove.",
+      "This short poem is one of the earliest surviving texts in Old French, rediscovered in Valenciennes by a scholar hunting for another text."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sequence of Saint Eulalia (revision 1385110755)",
+        "url": "https://en.wikipedia.org/wiki/Sequence_of_Saint_Eulalia?oldid=1385110755"
+      },
+      {
+        "title": "Base de français médiéval (ENS de Lyon): Séquence de sainte Eulalie",
+        "url": "https://txm-bfm.huma-num.fr/txm/pdf/eulaliBfm.pdf"
+      }
+    ],
+    "names": {
+      "fr": "Séquence de sainte Eulalie",
+      "de": "Eulalia-Sequenz"
+    },
+    "note": "Composed c. 880; copied late 881 or early 882 (BFM: February 881). The manuscript was at Saint-Amand Abbey, now Valenciennes; where it was written is uncertain."
+  },
+  {
+    "id": "treaty-815-bulgaria",
+    "qid": "Q1260410",
+    "cid": "Q1260410-treaty",
+    "name": "Thirty Years' Peace between Byzantium and Bulgaria",
+    "year": 815,
+    "date": "0815",
+    "kind": "treaty",
+    "region": "Bulgaria",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q276527",
+      "Q41641"
+    ],
+    "themes": [
+      "law",
+      "war"
+    ],
+    "facts": [
+      "Its first two articles survive carved in Greek on a stone column found in Bulgaria.",
+      "The Byzantine emperor scandalised chroniclers by swearing by pagan rites, pouring water on the ground and turning over horse saddles.",
+      "Khan Omurtag and Emperor Leo V ended years of war after Krum's victories, fixing a new border in Thrace."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Byzantine–Bulgarian treaty of 815 (revision 1253971774)",
+        "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Bulgarian_treaty_of_815?oldid=1253971774"
+      },
+      {
+        "title": "Prosopography of the Byzantine Empire (King's College London): Omurtag 1",
+        "url": "https://pbe.kcl.ac.uk/data/D60/F27.htm"
+      }
+    ],
+    "names": {
+      "fr": "traité byzantino-bulgare",
+      "de": "Byzantinisch-bulgarischer Vertrag (815)"
+    },
+    "note": "Some scholars question the dating, since Theophanes Continuatus gives none."
+  },
+  {
+    "id": "council-constantinople-815",
+    "qid": "Q5176386",
+    "cid": "Q5176386-council",
+    "name": "Council of Constantinople revives iconoclasm",
+    "year": 815,
+    "date": "0815-04",
+    "kind": "council",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Hagia Sophia, Constantinople",
+      "qid": "Q12506",
+      "lat": 41.0083,
+      "lon": 28.98
+    },
+    "people": [
+      "Q41641",
+      "Q116639"
+    ],
+    "themes": [
+      "church",
+      "art"
+    ],
+    "facts": [
+      "Afterwards the new patriarch was accused of starving image-loving abbots to force them into line.",
+      "Just before it met, the emperor deposed the patriarch Nikephoros in favour of Theodotos.",
+      "Meeting under Leo V, it threw out the Second Council of Nicaea and banned the veneration of icons again."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Council of Constantinople (815) (revision 1189068059)",
+        "url": "https://en.wikipedia.org/wiki/Council_of_Constantinople_(815)?oldid=1189068059"
+      },
+      {
+        "title": "Britannica: Leo V",
+        "url": "https://www.britannica.com/biography/Leo-V"
+      }
+    ],
+    "names": {
+      "fr": "concile de Constantinople",
+      "de": "Konzil von Konstantinopel (815)"
+    },
+    "note": "Britannica: Nikephoros deposed March 815, synod the following month."
+  },
+  {
+    "id": "cyril-methodius-moravia",
+    "qid": "Q239925",
+    "name": "Cyril and Methodius begin their mission to Great Moravia",
+    "year": 863,
+    "date": "0863",
+    "kind": "religion",
+    "region": "Great Moravia",
+    "country": "Czech Republic",
+    "realm": "Great Moravia",
+    "place": {
+      "name": "Mikulčice, seat of the Moravian princes",
+      "qid": "Q1017815",
+      "lat": 48.8164,
+      "lon": 17.0511
+    },
+    "people": [
+      "Q351026",
+      "Q470621",
+      "Q347148",
+      "Q41622"
+    ],
+    "themes": [
+      "church",
+      "learning"
+    ],
+    "facts": [
+      "The prince who asked for them wanted to loosen his ties to the Franks, and the request suited Constantinople's ambitions too.",
+      "They clashed with German clerics who wanted the Slavs to worship in Latin, and later went to Rome to have their liturgy approved.",
+      "Two brothers from Thessalonica, sent by Emperor Michael III at Prince Rastislav's request, brought Gospels translated into Slavonic."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cyril and Methodius (revision 1386533636)",
+        "url": "https://en.wikipedia.org/wiki/Cyril_and_Methodius?oldid=1386533636"
+      },
+      {
+        "title": "Britannica: Saints Cyril and Methodius",
+        "url": "https://www.britannica.com/biography/Saints-Cyril-and-Methodius"
+      }
+    ],
+    "names": {
+      "fr": "Cyrille et Méthode",
+      "de": "Kyrill und Method"
+    },
+    "check": {
+      "skip": "the qid is the pair of saints; Wikidata has no date for the mission"
+    },
+    "note": "Hand-added. Rastislav's request and the choice of the brothers were 862; the mission began work in Moravia in 863 (Britannica, Wikipedia). Rastislav's seat is not certain; Mikulčice is the major excavated centre."
+  },
+  {
+    "id": "ansgar-birka",
+    "qid": "Q110299",
+    "name": "Ansgar's mission to Birka",
+    "year": 829,
+    "date": "0829",
+    "circa": true,
+    "slack": 1,
+    "kind": "religion",
+    "region": "Sweden",
+    "country": "Sweden",
+    "realm": "Svealand",
+    "place": {
+      "name": "Birka",
+      "qid": "Q208177",
+      "lat": 59.3367,
+      "lon": 17.545
+    },
+    "people": [
+      "Q110299",
+      "Q879088",
+      "Q43974",
+      "Q21282397"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "A wealthy widow named Frideborg took the missionary in and became a leading member of his tiny congregation.",
+      "Louis the Pious sent him after a Swedish king, Björn, asked the emperor for missionaries.",
+      "The monk later called the Apostle of the North preached for six months at a trading town on Lake Mälaren."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ansgar (revision 1386533239)",
+        "url": "https://en.wikipedia.org/wiki/Ansgar?oldid=1386533239"
+      },
+      {
+        "title": "Britannica: Saint Ansgar",
+        "url": "https://www.britannica.com/biography/Saint-Ansgar"
+      }
+    ],
+    "names": {
+      "fr": "Anschaire de Brême",
+      "de": "Ansgar"
+    },
+    "group": "Q110299",
+    "check": {
+      "skip": "the qid is Ansgar himself; Wikidata has no item for the mission"
+    },
+    "note": "Hand-added. Rimbert's Vita has him back at the emperor's court in 831; arrival dated 829 (some say 830). Grouped with Ansgar's birth and death."
+  },
+  {
+    "id": "oseberg-burial",
+    "qid": "Q832395",
+    "name": "Oseberg ship burial",
+    "year": 834,
+    "date": "0834",
+    "kind": "culture",
+    "region": "Norway",
+    "country": "Norway",
+    "realm": "Vestfold",
+    "place": {
+      "name": "Oseberg farm, near Tønsberg",
+      "qid": "Q10853792",
+      "lat": 59.267,
+      "lon": 10.409
+    },
+    "people": [],
+    "themes": [
+      "art",
+      "society"
+    ],
+    "facts": [
+      "Fourteen horses, an ox and three dogs went into the grave too, alongside a fine red wool dress and silk trimmings.",
+      "One has been suggested as Queen Åsa, grandmother of Harald Fairhair, though others think she may have been a shaman.",
+      "Two women were laid in one bed inside a richly carved Viking longship, dated by tree rings from the grave chamber."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Oseberg ship (revision 1380506544)",
+        "url": "https://en.wikipedia.org/wiki/Oseberg_ship?oldid=1380506544"
+      },
+      {
+        "title": "Britannica: Oseberg ship",
+        "url": "https://www.britannica.com/topic/Oseberg-ship"
+      }
+    ],
+    "names": {
+      "fr": "Bateau d'Oseberg",
+      "de": "Oseberg-Schiff"
+    },
+    "check": {
+      "skip": "the qid is the ship; Wikidata has no date for the burial"
+    },
+    "note": "Hand-added. Dendrochronology of the chamber gives autumn 834; Britannica dates the ship itself to c. 820. Coordinates are Tønsberg's; the mound is at Slagen just north of it."
+  },
+  {
+    "id": "ingolfr-settles-iceland",
+    "qid": "Q209138",
+    "name": "Ingólfr Arnarson settles at Reykjavík",
+    "year": 874,
+    "date": "0874",
+    "circa": true,
+    "slack": 2,
+    "kind": "exploration",
+    "region": "Iceland",
+    "country": "Iceland",
+    "realm": "Iceland",
+    "place": {
+      "name": "Reykjavík",
+      "qid": "Q1764",
+      "lat": 64.1475,
+      "lon": -21.935
+    },
+    "people": [
+      "Q209138",
+      "Q14351935"
+    ],
+    "themes": [
+      "exploration",
+      "society"
+    ],
+    "facts": [
+      "His foster brother was murdered by Irish slaves, whom he hunted down on islands still named after the Irish 'westmen'.",
+      "He threw his high-seat pillars overboard and settled where they washed up, found by his slaves after a three-year search.",
+      "Fleeing a blood feud in western Norway, he is remembered as the first Norse settler of Iceland."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ingólfr Arnarson (revision 1352795497)",
+        "url": "https://en.wikipedia.org/wiki/Ing%C3%B3lfr_Arnarson?oldid=1352795497"
+      },
+      {
+        "title": "Britannica: Ingólfur Arnarson",
+        "url": "https://www.britannica.com/biography/Ingolfur-Arnarson"
+      }
+    ],
+    "names": {
+      "fr": "Ingólfr Arnarson",
+      "de": "Ingólfur Arnarson"
+    },
+    "group": "Q209138",
+    "check": {
+      "skip": "the qid is Ingólfr; Wikidata has no item for the settlement"
+    },
+    "note": "Hand-added. 874 is the date in the Book of Settlements; archaeology suggests settlement began somewhat earlier."
+  },
+  {
+    "id": "triumph-of-orthodoxy",
+    "qid": "Q2466190",
+    "name": "Triumph of Orthodoxy",
+    "year": 843,
+    "date": "0843-03-11",
+    "kind": "religion",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Hagia Sophia, Constantinople",
+      "qid": "Q12506",
+      "lat": 41.0083,
+      "lon": 28.98
+    },
+    "people": [
+      "Q230001",
+      "Q41622",
+      "Q1256661"
+    ],
+    "themes": [
+      "church",
+      "art"
+    ],
+    "facts": [
+      "It came soon after the death of the emperor Theophilos, the last of his line to oppose holy images.",
+      "A procession carried the images from the Blachernae church to the great cathedral on the first Sunday of Lent.",
+      "Empress Theodora and Patriarch Methodios restored icons to the churches for good, an event still feasted every Lent."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Feast of Orthodoxy (revision 1387479812)",
+        "url": "https://en.wikipedia.org/wiki/Feast_of_Orthodoxy?oldid=1387479812"
+      },
+      {
+        "title": "Orthodox Church in America: The End of Iconoclasm",
+        "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/ninth-century/the-end-of-iconoclasm"
+      }
+    ],
+    "names": {
+      "fr": "Dimanche de l'Orthodoxie",
+      "de": "Fest der Orthodoxie"
+    },
+    "check": {
+      "skip": "the qid is the annual feast; Wikidata has no date for its origin"
+    },
+    "note": "Hand-added. The synod met in early March 843; the procession was 11 March (OCA, Wikipedia). Britannica (Feast of Orthodoxy) also gives 843."
+  },
+  {
+    "id": "aachen-palatine-chapel",
+    "qid": "Q2458522",
+    "name": "Consecration of Charlemagne's chapel at Aachen",
+    "year": 805,
+    "date": "0805",
+    "kind": "building",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Aachen",
+      "qid": "Q2458522",
+      "lat": 50.7747,
+      "lon": 6.0844
+    },
+    "people": [
+      "Q3044",
+      "Q132086",
+      "Q1481056"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "Its builder asked the pope for marbles and mosaics from Rome and Ravenna, and ancient columns were reused inside.",
+      "Its octagonal plan owes much to San Vitale in Ravenna; the architect, Odo of Metz, is named in an inscription round the dome.",
+      "Pope Leo III dedicated it to the Virgin; it later held Charlemagne's remains and saw German kings crowned for six centuries."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Palatine Chapel, Aachen (revision 1362793718)",
+        "url": "https://en.wikipedia.org/wiki/Palatine_Chapel,_Aachen?oldid=1362793718"
+      },
+      {
+        "title": "Britannica: Palatine Chapel",
+        "url": "https://www.britannica.com/print/article/439221"
+      }
+    ],
+    "names": {
+      "fr": "chapelle palatine d'Aix-la-Chapelle",
+      "de": "Pfalzkapelle in Aachen"
+    },
+    "check": {
+      "skip": "Wikidata gives only the century of construction"
+    },
+    "note": "Hand-added. Begun c. 792-796; the 805 consecration by Leo III is the usual date, though the Palace of Aachen article calls it a legend."
+  },
+  {
+    "id": "santa-maria-del-naranco",
+    "qid": "Q1246842",
+    "name": "Consecration of Santa María del Naranco",
+    "year": 848,
+    "date": "0848",
+    "kind": "building",
+    "region": "Asturias",
+    "country": "Spain",
+    "realm": "Kingdom of Asturias",
+    "place": {
+      "name": "Mount Naranco, Oviedo",
+      "qid": "Q1246842",
+      "lat": 43.379,
+      "lon": -5.866
+    },
+    "people": [
+      "Q168363"
+    ],
+    "themes": [
+      "architecture",
+      "monarchy"
+    ],
+    "facts": [
+      "A later chronicler marvelled at a palace 'without wood', vaulted below and above.",
+      "Its barrel vault with transverse ribs matched to outside buttresses makes it a clear forerunner of Romanesque building.",
+      "Ramiro I built it as a royal palace on a hillside above Oviedo; an altar inscription records its dedication to Saint Mary."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Santa María del Naranco (revision 1374545362)",
+        "url": "https://en.wikipedia.org/wiki/Santa_Mar%C3%ADa_del_Naranco?oldid=1374545362"
+      },
+      {
+        "title": "Aleteia: This 9th-century church is one of the most beautiful examples of pre-Romanesque architecture",
+        "url": "https://aleteia.org/2019/09/16/this-9th-century-church-is-one-of-the-most-beautiful-examples-of-pre-romanesque-architecture"
+      }
+    ],
+    "names": {
+      "fr": "église Santa María del Naranco d'Oviedo",
+      "de": "Santa María del Naranco"
+    },
+    "note": "Hand-added. Palace completed 842, consecrated 848 (altar inscription, era 886); written as the consecration. Spain's tourism site says construction was ordered in 848."
+  },
+  {
+    "id": "compostela-tomb-found",
+    "qid": "Q11681548",
+    "name": "Tomb of Saint James found at Compostela",
+    "year": 820,
+    "date": "0820",
+    "circa": true,
+    "slack": 5,
+    "kind": "religion",
+    "region": "Galicia",
+    "country": "Spain",
+    "realm": "Kingdom of Asturias",
+    "place": {
+      "name": "Santiago de Compostela",
+      "qid": "Q14314",
+      "lat": 42.8833,
+      "lon": -8.5333
+    },
+    "people": [
+      "Q11681548",
+      "Q937553",
+      "Q360388"
+    ],
+    "themes": [
+      "church"
+    ],
+    "facts": [
+      "A hermit reported strange lights, like a shower of stars, over a hill in the forest of Libredón.",
+      "Bishop Theodemir identified the bodies in a stone tomb as an apostle and two disciples, and King Alfonso II built a chapel there.",
+      "The find of Saint James's supposed grave began one of Europe's greatest pilgrimages."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pelagius the Hermit (revision 1386573470)",
+        "url": "https://en.wikipedia.org/wiki/Pelagius_the_Hermit?oldid=1386573470"
+      },
+      {
+        "title": "Antiquity (Cambridge): Unveiling Bishop Teodomiro of Iria Flavia (2024)",
+        "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/3D7EA1E8EEE9E2B0F9832547FCF1B545/S0003598X24000917a.pdf"
+      }
+    ],
+    "names": {
+      "fr": "Ermità Pelai"
+    },
+    "check": {
+      "skip": "the qid is the hermit; Wikidata has no item for the discovery"
+    },
+    "note": "Hand-added. Traditions disagree: Pelagius article 812/813, Santiago Cathedral article 814, Antiquity study 820-830. Written as c. 820, slack 5. Only a fr label exists."
+  },
+  {
+    "id": "magyars-cross-carpathians",
+    "qid": "Q4218",
+    "name": "Magyars cross the Carpathians into their new homeland",
+    "year": 895,
+    "date": "0895",
+    "circa": true,
+    "slack": 1,
+    "kind": "other",
+    "region": "Hungary",
+    "country": "Ukraine",
+    "realm": "Hungarian tribal federation",
+    "place": {
+      "name": "Verecke Pass",
+      "qid": "Q1050027",
+      "lat": 48.8142,
+      "lon": 23.1697
+    },
+    "people": [
+      "Q210207",
+      "Q250708"
+    ],
+    "themes": [
+      "society",
+      "exploration"
+    ],
+    "facts": [
+      "A chronicle says their leader Álmos was killed before reaching the new land, perhaps sacrificed as their sacred ruler.",
+      "An attack by the Pechenegs and Bulgarians on their camps on the steppe north of the Black Sea drove them out.",
+      "Árpád's people moved through the mountain passes into the Carpathian Basin; Hungarians call it the honfoglalás."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Hungarian conquest of the Carpathian Basin (revision 1385936131)",
+        "url": "https://en.wikipedia.org/wiki/Hungarian_conquest_of_the_Carpathian_Basin?oldid=1385936131"
+      },
+      {
+        "title": "Hungarian Electronic Library (MEK): the Hungarian conquest",
+        "url": "https://mek.oszk.hu/03400/03407/html/52.html"
+      }
+    ],
+    "names": {
+      "fr": "Honfoglalás",
+      "de": "Ungarische Landnahmezeit"
+    },
+    "check": {
+      "skip": "Wikidata gives only the century for the whole conquest"
+    },
+    "note": "Hand-added. Written as the crossing, not the later fighting. Contemporary sources tie it to the war of 894-896; Anonymus has the northeastern passes (Verecke), the Illuminated Chronicle Transylvania."
+  },
+  {
+    "id": "rus-envoys-ingelheim",
+    "qid": "Q1618896",
+    "name": "Rus' envoys at Louis the Pious's court",
+    "year": 839,
+    "date": "0839",
+    "kind": "other",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Ingelheim",
+      "qid": "Q159548",
+      "lat": 49.9747,
+      "lon": 8.0564
+    },
+    "people": [
+      "Q43974",
+      "Q60199"
+    ],
+    "themes": [
+      "exploration",
+      "trade"
+    ],
+    "facts": [
+      "They said their ruler was a 'chacanus', which scholars still argue was a khagan's title or the Norse name Håkan.",
+      "They arrived with Byzantine ambassadors, too afraid of the fierce steppe peoples to go home the way they had come.",
+      "The Frankish emperor found that these 'Rhos' were really Swedes, suspected them of spying, and held them."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Rus' Khaganate (revision 1384468812)",
+        "url": "https://en.wikipedia.org/wiki/Rus%27_Khaganate?oldid=1384468812"
+      },
+      {
+        "title": "Medievalists.net: The Annals of St. Bertin (839) and Chacanus of the Rhos",
+        "url": "https://www.medievalists.net/2009/06/22/the-annals-of-st-bertin-839-and-chacanus-of-the-rhos/"
+      }
+    ],
+    "check": {
+      "skip": "the qid is the Rus' Khaganate; the visit has no Wikidata item"
+    },
+    "note": "Hand-added. From the Annales Bertiniani for 839. No fr/de: the Khaganate has no de label."
+  },
+  {
+    "id": "basilika",
+    "qid": "Q810134",
+    "name": "Basilika law code",
+    "year": 892,
+    "date": "0892",
+    "circa": true,
+    "slack": 4,
+    "kind": "law",
+    "region": "Byzantine Empire",
+    "country": "Turkey",
+    "realm": "Byzantine Empire",
+    "place": {
+      "name": "Constantinople",
+      "qid": "Q16869",
+      "lat": 41.0122,
+      "lon": 28.976
+    },
+    "people": [
+      "Q41618",
+      "Q41592"
+    ],
+    "themes": [
+      "law"
+    ],
+    "facts": [
+      "A western emperor mocked the Byzantines for bad Latin, and by now judges could barely read the old Latin laws.",
+      "Its name means 'the imperial laws' and does not come from the name of the emperor Basil who began it.",
+      "Leo VI the Wise finished his father's project of recasting Justinian's laws in Greek."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Basilika (revision 1388459515)",
+        "url": "https://en.wikipedia.org/wiki/Basilika?oldid=1388459515"
+      },
+      {
+        "title": "Britannica: Basilica (Byzantine law)",
+        "url": "https://www.britannica.com/print/article/55131"
+      }
+    ],
+    "names": {
+      "fr": "Basiliques",
+      "de": "Basiliken"
+    },
+    "note": "Hand-added. Wikipedia: completed c. 892; Wikidata 888; other accounts put compilation in Leo's first years (from 886). Slack 4 covers 888. Britannica gives only the century and Leo's reign."
+  },
+  {
+    "id": "kairouan-mosque-rebuilt",
+    "qid": "Q1255269",
+    "name": "Great Mosque of Kairouan rebuilt",
+    "year": 836,
+    "date": "0836",
+    "kind": "building",
+    "region": "Ifriqiya",
+    "country": "Tunisia",
+    "realm": "Aghlabid Emirate",
+    "place": {
+      "name": "Kairouan",
+      "qid": "Q1255269",
+      "lat": 35.6814,
+      "lon": 10.1039
+    },
+    "people": [
+      "Q207052"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "The mosque was first founded by the Arab conqueror Uqba ibn Nafi and became the model for later mosques across the Maghreb.",
+      "The ribbed dome over the prayer niche was raised on squinches during this work.",
+      "Emir Ziyadat Allah I of the Aghlabids rebuilt it almost entirely, giving it much of the look it has today."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Great Mosque of Kairouan (revision 1382386290)",
+        "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Kairouan?oldid=1382386290"
+      },
+      {
+        "title": "Britannica: Great Mosque of Kairouan",
+        "url": "https://www.britannica.com/place/Great-Mosque-of-Kairouan"
+      }
+    ],
+    "names": {
+      "fr": "grande mosquée de Kairouan",
+      "de": "Große Moschee von Kairouan"
+    },
+    "check": {
+      "skip": "Wikidata dates the original founding (670)"
+    },
+    "note": "Hand-added. Britannica: built in stages 836-866; Tunisian ministry 836-841; Wikipedia 836."
+  },
+  {
+    "id": "harald-klak-baptism",
+    "qid": "Q714874",
+    "name": "Baptism of the Danish king Harald Klak",
+    "year": 826,
+    "date": "0826",
+    "kind": "religion",
+    "region": "Germany",
+    "country": "Germany",
+    "realm": "Carolingian Empire",
+    "place": {
+      "name": "Ingelheim, near Mainz",
+      "qid": "Q159548",
+      "lat": 49.9747,
+      "lon": 8.0564
+    },
+    "people": [
+      "Q714874",
+      "Q43974"
+    ],
+    "themes": [
+      "church",
+      "monarchy"
+    ],
+    "facts": [
+      "The emperor gave him a county in Frisia as a refuge in case he were ever driven out again.",
+      "More than four hundred Danes, men and women, were said to have been baptised with him and his wife.",
+      "An exiled Danish king accepted Christianity to win Louis the Pious's help in regaining his throne."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Harald Klak (revision 1388260891)",
+        "url": "https://en.wikipedia.org/wiki/Harald_Klak?oldid=1388260891"
+      },
+      {
+        "title": "National Museum of Denmark: The transition to Christianity",
+        "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-transition-to-christianity/"
+      }
+    ],
+    "names": {
+      "fr": "Harald Klak",
+      "de": "Harald Klak"
+    },
+    "group": "Q714874",
+    "check": {
+      "skip": "the qid is Harald himself; Wikidata has no item for the baptism"
+    },
+    "note": "Hand-added. Royal Frankish Annals and Vita Hludovici place it at St Alban's, Mainz; Annales Xantenses and the National Museum at Ingelheim. Ingelheim used."
+  },
+  {
+    "id": "mosque-ibn-tulun",
+    "qid": "Q915413",
+    "name": "Mosque of Ibn Tulun completed",
+    "year": 879,
+    "date": "0879",
+    "kind": "building",
+    "region": "Egypt",
+    "country": "Egypt",
+    "realm": "Tulunid Egypt",
+    "place": {
+      "name": "Cairo (then al-Qata'i)",
+      "qid": "Q915413",
+      "lat": 30.0287,
+      "lon": 31.2495
+    },
+    "people": [
+      "Q374374"
+    ],
+    "themes": [
+      "architecture",
+      "church"
+    ],
+    "facts": [
+      "Local legend holds that Noah's Ark came to rest on the little hill it stands on.",
+      "A Kufic frieze running nearly two kilometres round the walls carries about a fifteenth of the Quran.",
+      "Modelled on the mosques of Samarra, it is the oldest mosque in Egypt that keeps its original form."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Mosque of Ibn Tulun (revision 1388367413)",
+        "url": "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun?oldid=1388367413"
+      },
+      {
+        "title": "Britannica: Mosque of Aḥmad ibn Ṭūlūn",
+        "url": "https://www.britannica.com/topic/mosque-of-ahmad-ibn-tulun"
+      }
+    ],
+    "names": {
+      "fr": "mosquée Ibn Tulun",
+      "de": "Ibn-Tulun-Moschee"
+    },
+    "note": "Hand-added. Begun 876 (al-Maqrizi, Britannica); a foundation slab dates completion to Ramadan 265 AH, April-May 879."
+  },
+  {
+    "id": "pactum-lotharii",
+    "qid": "Q3888694",
+    "name": "Pactum Lotharii between Venice and the Franks",
+    "year": 840,
+    "date": "0840-02",
+    "kind": "treaty",
+    "region": "Venice",
+    "country": "Italy",
+    "realm": "Duchy of Venice",
+    "place": {
+      "name": "Venice",
+      "qid": "Q641",
+      "lat": 45.4397,
+      "lon": 12.3319
+    },
+    "people": [
+      "Q150735",
+      "Q458419"
+    ],
+    "themes": [
+      "trade",
+      "law"
+    ],
+    "facts": [
+      "Fugitives who fled into Frankish land had to be handed back within sixty days, or gold paid for each one.",
+      "The Franks promised not to knowingly buy or sell Venetian Christians as slaves, and it was renewed by each new ruler.",
+      "Emperor Lothair I and Doge Pietro Tradonico fixed Venice's borders, trade and naval aid without the Byzantines at the table."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pactum Lotharii (revision 1335034344)",
+        "url": "https://en.wikipedia.org/wiki/Pactum_Lotharii?oldid=1335034344"
+      },
+      {
+        "title": "Medieval Slavery: The Treaty of Lothar I",
+        "url": "https://medievalslavery.org/?p=3715"
+      }
+    ],
+    "names": {
+      "fr": "Pactum Lotharii",
+      "de": "Pactum Lotharii"
+    },
+    "check": {
+      "skip": "Wikidata has no date for it"
+    },
+    "note": "Hand-added. Signed 23 February 840 (22 February per Margetić); place of signing not in the sources used, so Venice is given."
+  }
+]

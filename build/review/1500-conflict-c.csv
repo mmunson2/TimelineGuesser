@@ -1,0 +1,5 @@
+id,year,name,kind,qid,wikidata_years,from,score,file,flags
+second-war-kappel,1531,Second War of Kappel,war,Q233594,1531,P585,0.3209,1500-conflict-c.json,
+siege-koszeg,1532,Siege of Kőszeg,siege,Q673641,1532,P580,0.3215,1500-conflict-c.json,
+siege-leiden,1574,Siege of Leiden,siege,Q694619,1574,P585,0.3372,1500-conflict-c.json,
+polish-swedish-war-1600,1600,Polish–Swedish War over Estonia and Livonia,war,Q598774,1600,P580,0.3547,1500-conflict-c.json,
