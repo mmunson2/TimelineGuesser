@@ -162,7 +162,7 @@ def main():
             page.click("#splash-explore")
             page.wait_for_timeout(400)
             labels = page.evaluate("TimelineGuesser.shown.length")
-            cap = page.evaluate("TimelineGuesser.EXPLORE_MAX")
+            cap = page.evaluate("TimelineGuesser.exploreMax")
             assert 0 < labels <= cap, (labels, cap)
             off = page.evaluate("TimelineGuesser.yearsOff(1400, {year: 1337, end: '1453', span: true})")
             assert off == 0, off

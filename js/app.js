@@ -47,6 +47,8 @@
   var MISS_RISE = 16;            // results: the guess-to-answer line runs this far above the axis
   var EXPLORE_MAX = 15;          // Explore: at most this many labels in view ...
   var EXPLORE_DOTS = 600;        // ... and this many unlabelled dots on the line
+  var EXPLORE_MAX_PHONE = 5;     // phones: half the labels they had room for (10) ...
+  var EXPLORE_DOTS_PHONE = 300;  // ... and half the dots
   var EXPLORE_BUCKETS = 8;       // ... shared out across this many stretches per screen
   var EXPLORE_ZOOM = 1.25;       // labels are laid out afresh only at zoom steps this far apart
   var XS = 1.5;                  // Explore labels are drawn this much larger than play's pills
@@ -181,6 +183,8 @@
   var PHONE = window.matchMedia('(max-width: 820px)');
   function single() { return PHONE.matches && mode === 'play' && !locked; }
   /** The event being placed in single mode: the first not yet fixed. */
+  function exploreMax() { return PHONE.matches ? EXPLORE_MAX_PHONE : EXPLORE_MAX; }
+  function exploreDots() { return PHONE.matches ? EXPLORE_DOTS_PHONE : EXPLORE_DOTS; }
   function current() {
     for (var i = 0; i < rounds.length; i++) if (!rounds[i].fixed) return i;
     return -1;
@@ -1335,7 +1339,8 @@
   function exploreLabels(levelsAbove, levelsBelow) {
     var step = Math.ceil(Math.log(span()) / Math.log(EXPLORE_ZOOM));
     var layoutSpan = Math.pow(EXPLORE_ZOOM, step);
-    var key = [step, Math.round(width()), levelsAbove, levelsBelow].join(':');
+    var cap = exploreMax();
+    var key = [step, Math.round(width()), levelsAbove, levelsBelow, cap].join(':');
     if (exploreCache.key === key) return exploreCache.labels;
 
     var perYear = width() / layoutSpan;          // px per year at this step
@@ -1353,7 +1358,7 @@
     // bins b0..b1 touches the windows starting b0 - 8 .. b1).
     var bin = width() / 8, windows = {};
     function crowded(b0, b1) {
-      for (var s = b0 - 8; s <= b1; s++) if ((windows[s] | 0) >= EXPLORE_MAX) return true;
+      for (var s = b0 - 8; s <= b1; s++) if ((windows[s] | 0) >= cap) return true;
       return false;
     }
     var taken = { '-1': [], '1': [] };           // per side, per level: [x0, x1] boxes
@@ -1424,7 +1429,7 @@
     var dots = 0;
     BY_SCORE.forEach(function (e) {
       if (labelled[e.id] || e.year < view.from || e.year > view.to) return;
-      if (dots >= EXPLORE_DOTS && e !== exploreSel) return;
+      if (dots >= exploreDots() && e !== exploreSel) return;
       dots += 1;
       g.appendChild(attrs(el('circle'), {
         class: 'spot-dot' + (e === exploreSel ? ' picked' : ''), cx: xOf(e.year), cy: axisY, r: e === exploreSel ? 4.5 : 2.2
@@ -1685,6 +1690,7 @@
     refresh();
   }
   PHONE.addEventListener('change', function () {
+    if (exploring()) draw();
     if (mode === 'play' && rounds.length) select(single() ? current() : selected);
   });
 
@@ -2912,6 +2918,6 @@
     get sky() { return skyTime(); },
     get waiting() { return waiting; },
     get missingKeys() { return Object.keys(missingKeys); },
-    EXPLORE_MAX: EXPLORE_MAX
+    get exploreMax() { return exploreMax(); }
   };
 })();
