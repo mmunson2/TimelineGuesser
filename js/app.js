@@ -174,6 +174,17 @@
   var rounds = [];               // this run: { ev, fact, guess (year or null), side (-1 above, 1 below), ... }
   var placeTurn = -1;            // the side the next guess placed goes on
   var selected = -1;             // the round picked in the panel or on the line
+
+  // Phones (the CSS breakpoint) place one event at a time: no list, the
+  // event's card in the panel, and Lock in fixes it (r.fixed) and deals the
+  // next. The run locks in as usual after the last.
+  var PHONE = window.matchMedia('(max-width: 820px)');
+  function single() { return PHONE.matches && mode === 'play' && !locked; }
+  /** The event being placed in single mode: the first not yet fixed. */
+  function current() {
+    for (var i = 0; i < rounds.length; i++) if (!rounds[i].fixed) return i;
+    return -1;
+  }
   var locked = false;            // the guesses are in and the answers showing
 
   // --------------------------------------------------------------- the camera
@@ -1236,6 +1247,7 @@
       var cls = 'flag';
       if (rounds.indexOf(r) === selected) cls += ' selected';
       if (locked) cls += ' ' + grade(r.points);
+      else if (r.fixed && single()) cls += ' fixed';
       g.setAttribute('class', cls);
       g.setAttribute('data-i', rounds.indexOf(r));
       g.appendChild(attrs(el('line'), { class: 'flag-stem', x1: it.x, x2: it.x, y1: under ? top : top + it.h, y2: axisY }));
@@ -1608,7 +1620,7 @@
 
   /** Put round i at a year (or take it off the line with null). */
   function placeAt(i, year) {
-    if (locked || i < 0) return;
+    if (locked || i < 0 || single() && i !== current()) return;
     var r = rounds[i], was = r.guess;
     r.guess = year === null ? null : clamp(Math.round(year), LO, HI);
     // Newly placed guesses take turns above and below the line, wherever
@@ -1646,10 +1658,21 @@
 
   function go() {
     if (waiting || !rounds.length) return;
-    if (!locked) lockIn();
+    if (single()) lockCurrent();
+    else if (!locked) lockIn();
     else showResults();
   }
-  $('round-go').addEventListener('click', go);
+
+  /** Single mode: fix the current event where it is and move on; after the
+   * last, lock in the run. */
+  function lockCurrent() {
+    var i = current();
+    if (i < 0 || rounds[i].guess === null) return;
+    rounds[i].fixed = true;
+    if (current() < 0) lockIn();
+    else select(current());
+  }
+  $('panel-go').addEventListener('click', go);
 
   function totalPoints() {
     return rounds.reduce(function (s, r) { return s + (r.points || 0); }, 0);
@@ -1658,14 +1681,16 @@
   function showScore() { $('score').textContent = exploring() ? '' : num(locked ? totalPoints() : 0); }
 
   function select(i) {
-    selected = i;
+    selected = single() ? current() : i;
     refresh();
   }
+  PHONE.addEventListener('change', function () {
+    if (mode === 'play' && rounds.length) select(single() ? current() : selected);
+  });
 
   /** Everything that follows the state: the card, the bar, the panel, the line. */
   function refresh() {
     showTarget();
-    showRound();
     showTray();
     showScore();
     draw();
@@ -1692,6 +1717,15 @@
     }
     $('target-read').hidden = true;
     var r = rounds[selected];
+    $('now').hidden = !(single() && r);
+    if (single() && r) {      // the card goes in the panel instead
+      $('target').hidden = true;
+      $('now-head').textContent = t('panel.kindRegion', { kind: kindName(r.ev.kind), region: r.ev.region });
+      $('now-icon').setAttribute('href', iconRef(r.ev.kind));
+      $('now-name').textContent = r.ev.name;
+      $('now-fact').textContent = r.fact || '';
+      return;
+    }
     $('target').hidden = !r;
     if (!r) return;
     $('target-count').textContent = t('panel.kindRegion', { kind: kindName(r.ev.kind), region: r.ev.region });
@@ -1706,27 +1740,6 @@
     if (read) $('target-read').href = read;
   }
 
-  function showRound() {
-    $('round').hidden = !rounds.length;
-    if (!rounds.length) return;
-    var button = $('round-go');
-    var left = rounds.length - placedCount();
-    if (locked) {
-      var o = rounds.order;
-      say(t('round.result', { right: num(o.right), pairs: num(o.pairs), points: num(totalPoints()) }));
-      button.textContent = t('round.results');
-      button.disabled = false;
-    } else {
-      var r = rounds[selected];
-      say(r && r.guess === null ? t('round.placing', { name: r.ev.name })
-        : left ? t('round.left', { n: left }) : t('round.ready'));
-      button.textContent = t('round.lock');
-      button.disabled = left > 0;
-    }
-  }
-
-  function say(text) { $('round-line').textContent = text; }
-
   // -------------------------------------------------------------------- panel
   /* Before lock-in: the events still to place, as dealt (a placed one
    * leaves the list; its flag is on the line). After: all of them in true
@@ -1737,8 +1750,17 @@
     var focused = tray.contains(document.activeElement);
     tray.textContent = '';
     $('panel-title').textContent = t(locked ? 'panel.byYear' : 'panel.events');
-    $('placed').textContent = rounds.length && !locked
-      ? t('panel.placed', { n: placedCount(), total: rounds.length }) : '';
+    var all = rounds.length && placedCount() === rounds.length, one = single();
+    $('placed').textContent = !rounds.length ? ''
+      : locked ? t('round.order', { right: num(rounds.order.right), pairs: num(rounds.order.pairs) })
+      : one ? t('panel.nth', { n: current() + 1, total: rounds.length })
+      : t('panel.placed', { n: placedCount(), total: rounds.length });
+    // In the panel, not over the line: lock in once all are placed (one at a
+    // time: once this one is), then the results sheet (to get back to it
+    // after looking at the line).
+    $('panel-go').hidden = !(locked || all || one && current() >= 0 && rounds[current()].guess !== null);
+    tray.hidden = one;
+    $('panel-go').textContent = t(locked ? 'round.results' : 'round.lock');
     var list = rounds.map(function (r, i) { return i; });
     if (!locked) list = list.filter(function (i) { return rounds[i].guess === null; });   // placed ones leave the list
     if (locked) list.sort(function (a, b) { return rounds[a].ev.year - rounds[b].ev.year; });
@@ -1860,7 +1882,7 @@
       var i = flagIndex(ev.target);
       var spot = ev.target.closest && ev.target.closest('.spot');
       tapFrom = { x: ev.clientX, y: ev.clientY, i: i, e: spot ? EVENTS[+spot.getAttribute('data-e')] : null };
-      if (i >= 0 && !locked && ev.target.closest('.flag')) {
+      if (i >= 0 && !locked && ev.target.closest('.flag') && !(single() && rounds[i].fixed)) {
         flagDrag = { i: i, moved: false };
         if (selected !== i) select(i);
       } else {
@@ -1914,11 +1936,11 @@
     if (!tap || touches.size) return;
     if (exploring()) { exploreSelect(tap.e); return; }
     if (locked) { select(tap.i === selected ? -1 : tap.i); return; }   // results: pick one, or none
-    if (tap.i >= 0) { select(tap.i); return; }
+    if (tap.i >= 0 && !single()) { select(tap.i); return; }
     if (selected < 0) return;
     var first = rounds[selected].guess === null;
     placeAt(selected, yearAt(toStage(ev.clientX, ev.clientY).x));
-    if (first) {
+    if (first && !single()) {
       var next = nextUnplaced(selected);
       if (next >= 0) select(next);
     }

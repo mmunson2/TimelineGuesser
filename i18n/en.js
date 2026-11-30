@@ -180,6 +180,7 @@ window.STRINGS = {
   "panel": {
     "events": "Events",
     "placed": "{n} of {total} placed",
+    "nth": "Event {n} of {total}",
     "note": "Pick an event, then click the timeline. Drag a flag to move it; arrow keys nudge the selected one (Shift for 10 years), or pan the timeline once locked in. Delete sends it back.",
     "byYear": "In order",
     "kindRegion": "{kind} · {region}"
@@ -191,11 +192,8 @@ window.STRINGS = {
   },
 
   "round": {
-    "placing": "Click the timeline where {name} belongs.",
-    "left": "{n} left to place.",
-    "ready": "All placed. Move any you like, or lock them in.",
     "lock": "Lock in",
-    "result": "{right} of {pairs} pairs in order · +{points}",
+    "order": "{right} of {pairs} pairs in order",
     "results": "See results"
   },
 

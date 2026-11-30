@@ -56,17 +56,20 @@
         <a class="target-read" id="target-read" target="_blank" rel="noopener" data-t="explore.read" hidden></a>
       </div>
 
-      <div class="round" id="round" hidden>
-        <span class="round-line" id="round-line"></span>
-        <button type="button" id="round-go" class="primary"></button>
-      </div>
-
       <div class="legend" id="span-readout"></div>
     </div>
 
     <aside class="panel">
       <h2 id="panel-title" data-t="panel.events"></h2>
       <p class="placed" id="placed"></p>
+      <!-- Phone: the one event being placed (one at a time, no list). -->
+      <div class="now" id="now" aria-live="polite" hidden>
+        <span class="target-count"><svg class="icon" aria-hidden="true"><use id="now-icon"/></svg><span id="now-head"></span></span>
+        <b class="now-name" id="now-name"></b>
+        <p class="now-fact" id="now-fact"></p>
+      </div>
+      <!-- Lock in once every event is placed (phone: each in turn); then, see results. -->
+      <button type="button" id="panel-go" class="panel-go primary" hidden></button>
       <ul class="tray" id="tray"></ul>
       <p class="note" data-t="panel.note"></p>
     </aside>

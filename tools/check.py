@@ -74,31 +74,60 @@ def main():
             n = page.evaluate("TimelineGuesser.rounds.length")
             assert n == min(10, page.evaluate("TimelineGuesser.events.length")), n
 
-            # One by real clicks: pick the first event in the panel, click the line.
-            page.click("#tray li >> nth=0")
             box = page.locator("#line").bounding_box()
-            page.mouse.click(box["x"] + box["width"] * 0.5, box["y"] + box["height"] * 0.7)
-            placed = page.evaluate("TimelineGuesser.rounds.filter(r => r.guess !== null).length")
-            assert placed == 1, placed
+            if name == "phone":
+                # One at a time: no list; the card is in the panel; a tap
+                # places (and re-places) it; Lock in fixes it and deals the next.
+                assert not page.is_visible("#tray") and page.is_visible("#now"), "phone: card, no list"
+                assert not page.is_visible("#target"), "phone: no card over the line"
+                assert not page.is_visible("#panel-go"), "phone: lock in waits for a guess"
+                page.mouse.click(box["x"] + box["width"] * 0.3, box["y"] + box["height"] * 0.7)
+                page.mouse.click(box["x"] + box["width"] * 0.6, box["y"] + box["height"] * 0.7)
+                placed = page.evaluate("TimelineGuesser.rounds.filter(r => r.guess !== null).length")
+                assert placed == 1, placed
+                page.evaluate("TimelineGuesser.place(0, TimelineGuesser.rounds[0].ev.year)")   # exact, for the scoring checks
+                page.click("#panel-go")
+                assert page.evaluate("TimelineGuesser.rounds[0].fixed && !TimelineGuesser.rounds[1].fixed")
+                fixed_at = page.evaluate("TimelineGuesser.rounds[0].guess")
+                page.evaluate("TimelineGuesser.place(0, 1000)")
+                assert page.evaluate("TimelineGuesser.rounds[0].guess") == fixed_at, "a fixed event stays put"
+                for i in range(1, n):   # half placed exactly, the rest off by 40 years
+                    page.evaluate(f"TimelineGuesser.place({i}, TimelineGuesser.rounds[{i}].ev.year + {40 if i % 2 else 0})")
+                    if i < n - 1:
+                        page.click("#panel-go")
+                        assert page.evaluate(f"TimelineGuesser.rounds[{i}].fixed")
+                page.wait_for_timeout(100)
+                sides = page.evaluate("TimelineGuesser.rounds.map(r => r.side)")
+                assert all(a == -b for a, b in zip(sides, sides[1:])), sides
+            else:
+                # One by real clicks: pick the first event in the panel, click the line.
+                page.click("#tray li >> nth=0")
+                page.mouse.click(box["x"] + box["width"] * 0.5, box["y"] + box["height"] * 0.7)
+                placed = page.evaluate("TimelineGuesser.rounds.filter(r => r.guess !== null).length")
+                assert placed == 1, placed
 
-            # Half placed exactly, the rest off by 40 years.
-            page.evaluate("""TimelineGuesser.rounds.forEach((r, i) =>
-                TimelineGuesser.place(i, r.ev.year + (i % 2 ? 40 : 0)))""")
-            page.wait_for_timeout(100)
-            # Guesses take turns above and below in placement order, and keep
-            # their side when moved.
-            sides = page.evaluate("TimelineGuesser.rounds.map(r => r.side)")
-            assert all(a == -b for a, b in zip(sides, sides[1:])), sides
-            page.evaluate("TimelineGuesser.place(1, TimelineGuesser.rounds[0].guess)")
-            assert page.evaluate("TimelineGuesser.rounds[1].side") == sides[1], "side kept when moved"
-            page.evaluate("TimelineGuesser.place(1, TimelineGuesser.rounds[1].ev.year + 40)")
+                # Half placed exactly, the rest off by 40 years.
+                page.evaluate("""TimelineGuesser.rounds.forEach((r, i) =>
+                    TimelineGuesser.place(i, r.ev.year + (i % 2 ? 40 : 0)))""")
+                page.wait_for_timeout(100)
+                # Guesses take turns above and below in placement order, and keep
+                # their side when moved.
+                sides = page.evaluate("TimelineGuesser.rounds.map(r => r.side)")
+                assert all(a == -b for a, b in zip(sides, sides[1:])), sides
+                page.evaluate("TimelineGuesser.place(1, TimelineGuesser.rounds[0].guess)")
+                assert page.evaluate("TimelineGuesser.rounds[1].side") == sides[1], "side kept when moved"
+                page.evaluate("TimelineGuesser.place(1, TimelineGuesser.rounds[1].ev.year + 40)")
             # Long names wrap: every pill fits on screen.
             wide = page.evaluate("Math.max(...Array.from(document.querySelectorAll('.flag-pill')).map(p => p.getBoundingClientRect().width))")
             assert wide <= size[0], wide
             page.wait_for_timeout(100)
             page.screenshot(path=str(OUT / f"{name}-placed.png"))
-            page.evaluate("TimelineGuesser.lockIn()")
+            if name == "phone":
+                page.click("#panel-go")      # the last one: locks in the run
+            else:
+                page.evaluate("TimelineGuesser.lockIn()")
             page.wait_for_timeout(800)
+            assert page.evaluate("TimelineGuesser.rounds[0].points !== undefined"), "locked in"
             page.screenshot(path=str(OUT / f"{name}-locked.png"))
             assert page.locator(".flag").count() == 0, "results show answers only"
             assert page.is_visible("#actual"), "results: the Actual order banner"
@@ -121,7 +150,7 @@ def main():
             shown = page.inner_text("#score").replace(",", "")
             assert int(shown) == total, (shown, total)
 
-            page.click("#round-go")
+            page.click("#panel-go")
             page.wait_for_timeout(300)
             assert page.is_visible("#results")
             page.screenshot(path=str(OUT / f"{name}-results.png"))

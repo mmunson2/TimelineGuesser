@@ -1,5 +1,5 @@
 /* Timeline Guesser - dark by default, with a light theme for bright rooms.
-   The shell (header, round bar, event card, panel, sheets, splash) is
+   The shell (header, event card, panel, sheets, splash) is
    City Guesser's; the timeline itself is at the end. */
 :root {
   --bg: #0d1420;
@@ -142,38 +142,6 @@ main { flex: 1; display: flex; min-height: 0; }
   padding: 3px 8px;
   font-variant-numeric: tabular-nums;
 }
-
-/* Under the timeline: how the run stands, and the one button that moves it
-   on - lock in, then see results. */
-.round {
-  position: absolute;
-  left: 50%;
-  bottom: 16px;
-  transform: translateX(-50%);
-  display: flex;
-  gap: 14px;
-  align-items: center;
-  max-width: calc(100% - 140px);
-  background: var(--bg-raised);
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: 7px 8px 7px 18px;
-  font-size: 14px;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, .35);
-}
-.round[hidden] { display: none; }
-.round-line { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.round button {
-  flex: 0 0 auto;
-  border-radius: 999px;
-  padding: 8px 18px;
-  font-size: 14px;
-  font-weight: 700;
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #06212a;
-}
-.round button:disabled { background: var(--bg); border-color: var(--line); color: var(--text-dim); }
 
 /* Over the top of the timeline: the event picked, and a fact about it as
    the hint. */
@@ -483,6 +451,26 @@ main { flex: 1; display: flex; min-height: 0; }
 /* The panel: the events dealt, then (locked in) in true order. */
 .placed { margin: -4px 2px 10px; font-size: 12.5px; color: var(--text-dim); }
 .placed:empty { display: none; }
+.panel-go {
+  display: block;
+  width: 100%;
+  margin: 0 0 12px;
+  border-radius: 999px;
+  padding: 9px 18px;
+  font-size: 14px;
+  font-weight: 700;
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #06212a;
+}
+.panel-go[hidden] { display: none; }
+/* Phone: the event being placed, in the panel where the list was. */
+.now { margin: 0 2px 12px; }
+.now[hidden] { display: none; }
+.now-name { display: block; margin-top: 4px; font-size: 18px; line-height: 1.25; }
+.now-fact { margin: 4px 0 0; font-size: 14px; line-height: 1.4; }
+.tray[hidden] { display: none; }
+.flag.fixed { cursor: default; opacity: .75; }
 .tray { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .tray li {
   display: grid;
@@ -535,16 +523,6 @@ main { flex: 1; display: flex; min-height: 0; }
   .target { top: 10px; padding: 8px 14px 10px; }
   .target-name { font-size: 19px; }
   .hint { font-size: 13.5px; }
-  .round {
-    left: 12px;
-    right: 58px;
-    transform: none;
-    max-width: none;
-    border-radius: 14px;
-    padding-left: 14px;
-    font-size: 13px;
-  }
-  .round-line { white-space: normal; flex: 1; }
 }
 
 /* ---------------------------------------------------------- splash extras */
