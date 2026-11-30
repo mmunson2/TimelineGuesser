@@ -920,6 +920,12 @@
     }
   }
 
+  // How far behind the line each hill row (far, near) stands, as a share of
+  // the camera's distance at the whole-era view. Fully zoomed out they pan
+  // at 1/(1+d) of the line's pace (0.4, 0.67); zoomed right in they grow
+  // to (1+d)/d their height (1.67x, 3x).
+  var HILL_DEPTH = [1.5, 0.5];
+
   function hillHeight(u, seed) {
     return 10 + 9 * Math.sin(u / 97 + seed) + 6 * Math.sin(u / 41 + seed * 2) + 3 * Math.sin(u / 17 + seed * 3);
   }
@@ -1021,12 +1027,19 @@
       var x = ((cl.u * loop - drift * cl.depth) % loop + loop) % loop - 150;
       c.drawImage(art, Math.round(x), Math.round(cl.v * (ground - 60)), w, h);
     });
-    // Hills: far and pale, then nearer and greener, 2px columns.
-    [[P.farHills, 0.25, 1.7, 26], [P.nearHills, 0.5, 4.1, 12]].forEach(function (layer) {
+    // Hills: far and pale, then nearer and greener, 2px columns. Each row
+    // stands HILL_DEPTH x the whole-era camera distance behind the line, so
+    // zooming in (the camera closing on the line) grows them, the near row
+    // more, spreading from the screen's middle; and they pan at a share of
+    // the line's pace that shrinks as it zooms, as at a real distance.
+    var zoomIn = (HI - LO) / span();
+    [[P.farHills, HILL_DEPTH[0], 1.7, 26], [P.nearHills, HILL_DEPTH[1], 4.1, 12]].forEach(function (layer) {
       c.fillStyle = layer[0];
-      var off = drift * layer[1];
+      var r = layer[1], grow = (1 + r) / (1 / zoomIn + r);
+      var off = drift / (1 + r);                   // the camera, in the row's own units
       for (var x = 0; x < vw; x += 2) {
-        var h = Math.round((hillHeight(x + off, layer[2]) + layer[3]) / 2) * 2;
+        var u = off + (x - vw / 2) / grow;
+        var h = Math.round((hillHeight(u, layer[2]) + layer[3]) * grow / 2) * 2;
         c.fillRect(x, ground - h, 2, h);
       }
     });
