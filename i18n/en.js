@@ -50,9 +50,9 @@ window.STRINGS = {
     },
     "w": "W",
     "h": "H",
-    "palette": "Colours",
+    "palette": "Colors",
     "clear": "Clear (eraser)",
-    "hint": "Right-click a pixel to pick up its colour. Ctrl+scroll or +/- to zoom.",
+    "hint": "Right-click a pixel to pick up its color. Ctrl+scroll or +/- to zoom.",
     "preview": "Preview",
     "tiers": "Zoomed out (made automatically)",
     "discard": "Drop your unsaved changes to {name}?"
@@ -181,7 +181,7 @@ window.STRINGS = {
     "events": "Events",
     "placed": "{n} of {total} placed",
     "nth": "Event {n} of {total}",
-    "note": "Pick an event, then click the timeline. Drag a flag to move it; arrow keys nudge the selected one (Shift for 10 years), or pan the timeline once locked in. Delete sends it back.",
+    "note": "Pick an event, then click the timeline",
     "byYear": "In order",
     "kindRegion": "{kind} · {region}"
   },
