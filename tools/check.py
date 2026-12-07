@@ -185,9 +185,17 @@ def main():
             page.screenshot(path=str(OUT / f"{name}-results.png"))
             print(f"{name}: {n} events, {total} points")
 
-            # Explore.
+            # User testing: No deaths deals a full run with no death events.
             page.click("#results-again")
             page.wait_for_timeout(200)
+            page.click("#splash-nodeaths")
+            page.wait_for_timeout(200)
+            kinds = page.evaluate("TimelineGuesser.rounds.map(r => r.ev.kind)")
+            assert len(kinds) == n and "death" not in kinds, kinds
+            page.click("#reset")
+            page.wait_for_timeout(200)
+
+            # Explore.
             page.click("#splash-explore")
             page.wait_for_timeout(400)
             labels = page.evaluate("TimelineGuesser.shown.length")

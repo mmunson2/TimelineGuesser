@@ -59,6 +59,8 @@
   var ICON_W = 18 * XS;          // a kind icon at the start of an Explore label
   var X_PILL_H = PILL_H * XS, X_PILL_PAD = PILL_PAD * XS, X_ICON = 16 * XS;
   var LEVELS = { easy: 150, medium: 600, hard: Infinity };   // a run draws from this many of the best-known events
+  // User-testing modes (splash, under a beaker): a level's draw with some kinds left out first.
+  var TESTS = { nodeaths: { level: 'medium', skip: { death: true } } };
   var FONT = '600 12.5px ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
 
   var ERA = DATA.era;
@@ -169,7 +171,7 @@
 
   var waiting = false;           // the splash is up
   var mode = 'play';             // 'play' or 'explore'
-  var level = 'medium';          // 'easy', 'medium' or 'hard'
+  var level = 'medium';          // 'easy', 'medium' or 'hard', or a TESTS key
   var exploreSel = null;         // Explore: the event picked ...
   var exploreFact = '';          // ... and the one fact drawn for it
   var exploreShown = [];         // Explore: the events labelled right now
@@ -1585,7 +1587,8 @@
    * squared) and no kind gets more than PER_KIND (KIND_CAP for some). Easier levels draw only
    * from the LEVELS[level] best-known events. */
   function pickEvents(random) {
-    var pool = BY_SCORE.slice(0, LEVELS[level]), chosen = [], perKind = {}, years = {}, groups = {};
+    var test = TESTS[level], skip = test ? test.skip : {};
+    var pool = BY_SCORE.filter(function (e) { return !skip[e.kind]; }).slice(0, LEVELS[test ? test.level : level]), chosen = [], perKind = {}, years = {}, groups = {};
     while (chosen.length < ROUNDS && pool.length) {
       pool = pool.filter(function (e) { return !years[e.year] && !(e.group && groups[e.group]); });
       var open = pool.filter(function (e) { return (perKind[e.kind] || 0) < (KIND_CAP[e.kind] || PER_KIND); });
@@ -1613,7 +1616,7 @@
     return chosen;
   }
 
-  var LEVEL_ICONS = { easy: 'easy', medium: 'battle', hard: 'death' };   // as on the splash buttons
+  var LEVEL_ICONS = { easy: 'easy', medium: 'battle', hard: 'death', nodeaths: 'beaker' };   // as on the splash buttons
 
   function modeName() {
     if (mode === 'explore') return t('mode.explore');
@@ -2141,10 +2144,10 @@
     refresh();
   }
 
-  /** Into a run at a level ('easy', 'medium', 'hard'), or 'explore'. */
+  /** Into a run at a level ('easy', 'medium', 'hard'), a TESTS mode, or 'explore'. */
   function begin(which) {
     if (which === 'explore') { explore(); return; }
-    if (!waiting || !LEVELS[which]) return;
+    if (!waiting || !(LEVELS[which] || TESTS[which])) return;
     mode = 'play';
     level = which;
     splash.hidden = true;
@@ -2152,7 +2155,7 @@
     newRun();
   }
 
-  Object.keys(LEVELS).forEach(function (k) {
+  Object.keys(LEVELS).concat(Object.keys(TESTS)).forEach(function (k) {
     $('splash-' + k).addEventListener('click', function () { begin(k); });
   });
   $('splash-explore').addEventListener('click', explore);

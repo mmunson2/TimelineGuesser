@@ -528,6 +528,33 @@ main { flex: 1; display: flex; min-height: 0; }
   .splash-go { display: contents; }
   .splash-go button, .splash-levels button { min-width: 0; padding: 10px 8px 11px; }
 }
+/* User testing: a small dashed row of experimental modes under the rest. */
+.splash-tests {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 12px;
+}
+.splash-tests-head { font-size: 12.5px; color: var(--text-dim); text-transform: uppercase; letter-spacing: .06em; }
+.splash-tests button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px 5px 8px;
+  font-size: 14px;
+  border-radius: 10px;
+  border-style: dashed;
+}
+.splash-tests button .icon { width: 24px; height: 24px; }
+.splash-tests button:hover { border-color: var(--text-dim); }
+.splash-tests button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 820px) {
+  .splash-tests { grid-column: 1 / -1; margin-top: 6px; }
+}
 /* The dev art page: a pixel tile (hammer and sickle), like the zoom
    buttons, in the screen's bottom-left corner. */
 .splash-dev.tile-btn { position: absolute; left: 16px; bottom: 16px; }
@@ -638,4 +665,7 @@ main { flex: 1; display: flex; min-height: 0; }
   .splash-go button b { font-size: 15px; }
   .splash-go button span { font-size: 11.5px; }
   .splash-dev.tile-btn { left: 8px; bottom: 8px; }
+  .splash-tests { margin-top: 0; padding-top: 6px; }
+  .splash-tests button { padding: 3px 10px 3px 6px; }
+  .splash-tests button .icon { width: 18px; height: 18px; }
 }

@@ -527,6 +527,28 @@ def sprout():
     ])
 
 
+def beaker():
+    """A flask of bubbling green liquid: the experimental user-testing modes."""
+    return Grid([
+        "...........w....",
+        ".........w..w...",
+        ".....cccccc.....",
+        "......lLLl......",
+        "......lLLl......",
+        "......lLLl......",
+        ".....lLLLLl.....",
+        ".....lLLLLl.....",
+        "....lLLLLLLl....",
+        "....nnnnnnnn....",
+        "...nnwnnnnnnn...",
+        "...nnnnnnnwnN...",
+        "..nnnwnnnnnnNN..",
+        "..nnnnnnnnnnNN..",
+        "..NNNNNNNNNNNN..",
+        "................",
+    ])
+
+
 def magnifier(sign):
     """A lens in a gold rim on a wooden handle, with + or - (or nothing) on the glass."""
     def make():
@@ -789,6 +811,7 @@ ICONS = {
     # Controls, not kinds.
     "easy": (sprout, "culture"),         # splash levels: easy, medium (battle), hard (death)
     "explore": (magnifier(""), "ui"),
+    "beaker": (beaker, "ui"),            # splash: user-testing modes (experimental)
     "zoomin": (magnifier("+"), "ui"),
     "zoomout": (magnifier("-"), "ui"),
     "reset": (reset_icon, "ui"),

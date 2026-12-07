@@ -22,7 +22,8 @@ window.STRINGS = {
   "splash": {
     "pick": "Timeline Guesser",
     "count": "({n} events)",
-    "explore": "Explore"
+    "explore": "Explore",
+    "tests": "User testing"
   },
 
   "pe": {
@@ -87,6 +88,7 @@ window.STRINGS = {
     "ui": {
       "easy": "Easy level button",
       "explore": "Explore button",
+      "beaker": "User-testing mode buttons (experimental)",
       "zoomin": "Zoom-in button, shown 2×",
       "zoomout": "Zoom-out button, shown 2×",
       "pencil": "Pixel editor: pencil",
@@ -124,7 +126,8 @@ window.STRINGS = {
   "level": {
     "easy": "Easy",
     "medium": "Medium",
-    "hard": "Hard"
+    "hard": "Hard",
+    "nodeaths": "No deaths"
   },
 
   "mode": {
