@@ -1,0 +1,4748 @@
+[
+ {
+  "id": "life-catherine-of-valois",
+  "qid": "Q229192",
+  "name": "Life of Catherine of Valois",
+  "kind": "life",
+  "span": true,
+  "year": 1401,
+  "date": "1401",
+  "end": "1437-01-03",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Bermondsey Abbey",
+   "qid": "Q822030",
+   "lat": 51.4975,
+   "lon": -0.0808
+  },
+  "names": {
+   "fr": "Catherine de Valois",
+   "de": "Catherine de Valois"
+  },
+  "people": [
+   "Q229192"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Catherine of Valois (revision 1386220068)",
+    "url": "https://en.wikipedia.org/wiki/Catherine_of_Valois?oldid=1386220068"
+   },
+   {
+    "title": "Encyclopedia.com (Women in World History): Catherine of Valois (1401–1437)",
+    "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/catherine-valois-1401-1437"
+   },
+   {
+    "title": "Historic UK: The Unexpected Afterlife of Catherine of Valois",
+    "url": "https://www.historic-uk.com/HistoryUK/HistoryofEngland/Catherine-Of-Valois-After-Death/"
+   }
+  ],
+  "facts": [
+   "A daughter of Charles VI of France, she married Henry V of England under a plan to put him on the French throne.",
+   "Her son Henry VI was later crowned in Paris, but the Hundred Years' War went on.",
+   "After her first husband's death she made an unexpected marriage to the Welsh courtier Owen Tudor.",
+   "Through that second marriage her grandson eventually took the English throne as Henry VII."
+  ]
+ },
+ {
+  "id": "life-masaccio",
+  "qid": "Q5811",
+  "name": "Life of Masaccio",
+  "kind": "life",
+  "span": true,
+  "year": 1401,
+  "date": "1401-12-21",
+  "end": "1428",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Masaccio",
+   "de": "Masaccio"
+  },
+  "people": [
+   "Q5811"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Masaccio (revision 1385063428)",
+    "url": "https://en.wikipedia.org/wiki/Masaccio?oldid=1385063428"
+   },
+   {
+    "title": "Britannica: Masaccio",
+    "url": "https://www.britannica.com/biography/Masaccio"
+   },
+   {
+    "title": "National Gallery of Art: Masaccio (artist info)",
+    "url": "https://nga.gov/collection/artist-info.1688.html"
+   }
+  ],
+  "facts": [
+   "The Florentine is regarded as the first great Italian painter of the Quattrocento, prized for lifelike figures and convincing depth.",
+   "He was one of the first painters to use linear perspective, with a vanishing point, moving away from International Gothic ornament.",
+   "His principal collaborator was another Tommaso, who came to be known as Masolino.",
+   "He painted the Trinity fresco in Santa Maria Novella and left frescoes in the Brancacci Chapel unfinished."
+  ]
+ },
+ {
+  "id": "life-nicholas-of-cusa",
+  "qid": "Q154751",
+  "name": "Life of Nicholas of Cusa",
+  "kind": "life",
+  "span": true,
+  "year": 1401,
+  "date": "1401",
+  "end": "1464-08-11",
+  "region": "Umbria",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Todi",
+   "qid": "Q20579",
+   "lat": 42.782,
+   "lon": 12.4069
+  },
+  "names": {
+   "fr": "Nicolas de Cues",
+   "de": "Nikolaus von Kues"
+  },
+  "people": [
+   "Q154751"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nicholas of Cusa (revision 1385889728)",
+    "url": "https://en.wikipedia.org/wiki/Nicholas_of_Cusa?oldid=1385889728"
+   },
+   {
+    "title": "Stanford Encyclopedia of Philosophy: Cusanus, Nicolaus",
+    "url": "https://plato.stanford.edu/entries/cusanus/"
+   },
+   {
+    "title": "Britannica: Nicholas of Cusa",
+    "url": "https://www.britannica.com/biography/Nicholas-of-Cusa"
+   }
+  ],
+  "facts": [
+   "The German churchman and polymath wrote mystical works on 'learned ignorance' and was an early German champion of Renaissance humanism.",
+   "He was schooled by the Brethren of the Common Life at Deventer, then went to Heidelberg University.",
+   "Pope Nicholas V made him a cardinal and then Prince-Bishop of Brixen, where he clashed for years with Duke Sigismund of Tyrol.",
+   "He argued that the earth is a star like the others, neither at rest nor the centre of the universe."
+  ]
+ },
+ {
+  "id": "life-charles-vii-of-france",
+  "qid": "Q133372",
+  "name": "Life of Charles VII of France",
+  "kind": "life",
+  "span": true,
+  "year": 1403,
+  "date": "1403-02-22",
+  "end": "1461-07-22",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Mehun-sur-Yèvre",
+   "qid": "Q606352",
+   "lat": 47.1453,
+   "lon": 2.2158
+  },
+  "names": {
+   "fr": "Charles VII de France",
+   "de": "Karl VII."
+  },
+  "people": [
+   "Q133372"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles VII of France (revision 1386876203)",
+    "url": "https://en.wikipedia.org/wiki/Charles_VII_of_France?oldid=1386876203"
+   },
+   {
+    "title": "Britannica: Charles VII (king of France)",
+    "url": "https://www.britannica.com/biography/Charles-VII-king-of-France"
+   }
+  ],
+  "facts": [
+   "Disinherited by his father in favour of Henry V of England, he was mocked as the 'King of Bourges' while the English held Paris.",
+   "Joan of Arc helped lift the siege of Orléans and brought him to be crowned at Reims Cathedral.",
+   "He signed the Treaty of Arras with Burgundy, ending the Anglo-Burgundian alliance.",
+   "His reign saw the end of the Hundred Years' War, earning him the names 'the Victorious' and 'the Well-Served'."
+  ]
+ },
+ {
+  "id": "life-leon-battista-alberti",
+  "qid": "Q182046",
+  "name": "Life of Leon Battista Alberti",
+  "kind": "life",
+  "span": true,
+  "year": 1404,
+  "date": "1404",
+  "end": "1472-04-25",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Leon Battista Alberti",
+   "de": "Leon Battista Alberti"
+  },
+  "people": [
+   "Q182046"
+  ],
+  "themes": [
+   "architecture",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Leon Battista Alberti (revision 1385563460)",
+    "url": "https://en.wikipedia.org/wiki/Leon_Battista_Alberti?oldid=1385563460"
+   },
+   {
+    "title": "Britannica: Leon Battista Alberti",
+    "url": "https://www.britannica.com/biography/Leon-Battista-Alberti"
+   },
+   {
+    "title": "World History Encyclopedia: Leon Battista Alberti",
+    "url": "https://www.worldhistory.org/Leon_Battista_Alberti/"
+   }
+  ],
+  "facts": [
+   "The Genoa-born humanist was an architect, poet, priest, linguist, philosopher and mathematician, the model of a Renaissance polymath.",
+   "He designed the churches of San Sebastiano and Sant'Andrea in Mantua, as well as the Rucellai Palace and the Tempio Malatestiano.",
+   "He wrote a pioneering essay on ciphers and is counted a founder of European cryptography.",
+   "Vasari told his life in the Lives of the Most Excellent Painters, Sculptors, and Architects."
+  ]
+ },
+ {
+  "id": "life-pius-ii",
+  "qid": "Q101437",
+  "name": "Life of Pope Pius II",
+  "kind": "life",
+  "span": true,
+  "year": 1405,
+  "date": "1405",
+  "end": "1464-08-14",
+  "region": "Marche",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Ancona",
+   "qid": "Q3415",
+   "lat": 43.6167,
+   "lon": 13.5167
+  },
+  "names": {
+   "fr": "Pie II",
+   "de": "Pius II."
+  },
+  "people": [
+   "Q101437"
+  ],
+  "themes": [
+   "church",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Pius II (revision 1385563953)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Pius_II?oldid=1385563953"
+   },
+   {
+    "title": "Britannica: Pius II",
+    "url": "https://www.britannica.com/biography/Pius-II"
+   },
+   {
+    "title": "Sede Vacante 1464 (California State University, Northridge)",
+    "url": "https://www.csun.edu/~hcfll004/SV1464.html"
+   }
+  ],
+  "facts": [
+   "The humanist from an impoverished Sienese noble family served as secretary to Antipope Felix V and then Emperor Frederick III.",
+   "He took part in the Council of Basel but left it to follow Frederick, whom he reconciled to Rome.",
+   "A stormy crossing to Scotland once made him vow to walk barefoot to a shrine.",
+   "His autobiography, the Commentaries, was the first by a pope ever published."
+  ]
+ },
+ {
+  "id": "life-richard-duke-of-york",
+  "qid": "Q312137",
+  "name": "Life of Richard, Duke of York",
+  "kind": "life",
+  "span": true,
+  "year": 1411,
+  "date": "1411-09-21",
+  "end": "1460-12-30",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Sandal Magna, near Wakefield",
+   "qid": "Q906912",
+   "lat": 53.6801,
+   "lon": -1.4922
+  },
+  "names": {
+   "fr": "Richard Plantagenêt",
+   "de": "Richard Plantagenet, 3. Duke of York"
+  },
+  "people": [
+   "Q312137"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Richard of York, 3rd Duke of York (revision 1383781520)",
+    "url": "https://en.wikipedia.org/wiki/Richard_of_York,_3rd_Duke_of_York?oldid=1383781520"
+   },
+   {
+    "title": "World History Encyclopedia: Richard, Duke of York",
+    "url": "https://www.worldhistory.org/Richard_Duke_of_York/"
+   },
+   {
+    "title": "History Today: Richard of York killed in battle",
+    "url": "https://www.historytoday.com/node/49612"
+   }
+  ],
+  "facts": [
+   "His father was beheaded for plotting against Henry V, and his uncle fell at Agincourt within months, leaving him a duke as a small boy.",
+   "He served in Ireland and France and governed England as Lord Protector during Henry VI's mental illness.",
+   "His feuds with Margaret of Anjou and the Duke of Somerset were a major cause of the Wars of the Roses.",
+   "Two of his sons later became kings: Edward IV and Richard III."
+  ]
+ },
+ {
+  "id": "life-joan-of-arc",
+  "qid": "Q7226",
+  "name": "Life of Joan of Arc",
+  "kind": "life",
+  "span": true,
+  "year": 1412,
+  "date": "1412",
+  "end": "1431-05-30",
+  "circa": true,
+  "slack": 2,
+  "region": "Normandy",
+  "country": "France",
+  "realm": "Kingdom of France (English-held Normandy)",
+  "place": {
+   "name": "Vieux-Marché, Rouen",
+   "qid": "Q30974",
+   "lat": 49.4431,
+   "lon": 1.1025
+  },
+  "names": {
+   "fr": "Jeanne d'Arc",
+   "de": "Johanna von Orléans"
+  },
+  "people": [
+   "Q7226"
+  ],
+  "themes": [
+   "war",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Joan of Arc (revision 1387951543)",
+    "url": "https://en.wikipedia.org/wiki/Joan_of_Arc?oldid=1387951543"
+   },
+   {
+    "title": "Britannica: St. Joan of Arc",
+    "url": "https://www.britannica.com/biography/Saint-Joan-of-Arc"
+   }
+  ],
+  "facts": [
+   "The peasant girl from Domrémy said visions of Saint Michael, Saint Margaret and Saint Catherine urged her to help Charles VII.",
+   "She arrived at besieged Orléans with a relief army, and the English abandoned the siege nine days later.",
+   "After the victory at Patay she stood beside Charles VII as he was crowned at Reims.",
+   "She was captured by Burgundian troops outside Compiègne and handed over to the English."
+  ]
+ },
+ {
+  "id": "life-sixtus-iv",
+  "qid": "Q163514",
+  "name": "Life of Pope Sixtus IV",
+  "kind": "life",
+  "span": true,
+  "year": 1414,
+  "date": "1414-07-21",
+  "end": "1484-08-12",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Sixte IV",
+   "de": "Sixtus IV."
+  },
+  "people": [
+   "Q163514"
+  ],
+  "themes": [
+   "church",
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Sixtus IV (revision 1387156664)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Sixtus_IV?oldid=1387156664"
+   },
+   {
+    "title": "Britannica: Sixtus IV",
+    "url": "https://www.britannica.com/biography/Sixtus-IV"
+   }
+  ],
+  "facts": [
+   "The Ligurian friar joined the Franciscans as a boy and later lectured in theology at Padua.",
+   "As pope he built the Sistine Chapel and the Ponte Sisto and created the Vatican Library.",
+   "He authorised the Spanish Inquisition by papal bull and was personally involved in the Pazzi conspiracy against the Medici.",
+   "Notorious for nepotism, he urged Venice to attack Ferrara, which he wanted for one of his nephews."
+  ]
+ },
+ {
+  "id": "life-frederick-iii-holy-roman-emperor",
+  "qid": "Q150966",
+  "name": "Life of Frederick III, Holy Roman Emperor",
+  "kind": "life",
+  "span": true,
+  "year": 1415,
+  "date": "1415",
+  "end": "1493-08-19",
+  "region": "Austria",
+  "country": "Austria",
+  "realm": "Archduchy of Austria",
+  "place": {
+   "name": "Linz",
+   "qid": "Q41329",
+   "lat": 48.3058,
+   "lon": 14.2864
+  },
+  "names": {
+   "fr": "Frédéric III du Saint-Empire",
+   "de": "Friedrich III."
+  },
+  "people": [
+   "Q150966"
+  ],
+  "themes": [
+   "monarchy",
+   "science"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Frederick III, Holy Roman Emperor (revision 1388112931)",
+    "url": "https://en.wikipedia.org/wiki/Frederick_III,_Holy_Roman_Emperor?oldid=1388112931"
+   },
+   {
+    "title": "Die Welt der Habsburger: Frederick V: death and legacy",
+    "url": "https://www.habsburger.net/en/chapter/frederick-v-death-and-legacy"
+   }
+  ],
+  "facts": [
+   "The first Habsburg Holy Roman emperor was the last to be crowned in Rome.",
+   "He kept the young Ladislaus the Posthumous, ruler of Austria, Hungary and Bohemia, as his ward and virtual prisoner.",
+   "He won most of his quarrels simply by outliving his rivals and inheriting their lands.",
+   "His long reign was the longest in the history of the Holy Roman Empire, and his son Maximilian succeeded him."
+  ]
+ },
+ {
+  "id": "life-piero-della-francesca",
+  "qid": "Q5822",
+  "name": "Life of Piero della Francesca",
+  "kind": "life",
+  "span": true,
+  "year": 1415,
+  "date": "1415",
+  "end": "1492-10-12",
+  "circa": true,
+  "slack": 3,
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Sansepolcro",
+   "qid": "Q52098",
+   "lat": 43.5756,
+   "lon": 12.1439
+  },
+  "names": {
+   "fr": "Piero della Francesca",
+   "de": "Piero della Francesca"
+  },
+  "people": [
+   "Q5822"
+  ],
+  "themes": [
+   "art",
+   "science"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Piero della Francesca (revision 1381366437)",
+    "url": "https://en.wikipedia.org/wiki/Piero_della_Francesca?oldid=1381366437"
+   },
+   {
+    "title": "Italian Art Society: On 12 October 1492 Piero della Francesca died in his hometown of Borgo San Sepolcro",
+    "url": "https://www.italianartsociety.org/2014/10/on-12-october-1492-piero-della-francesca-died-in-his-hometown-of-borgo-san-sepolcro/"
+   },
+   {
+    "title": "Britannica: Piero della Francesca",
+    "url": "https://www.britannica.com/biography/Piero-della-Francesca"
+   },
+   {
+    "title": "Art UK: Piero della Francesca (c.1415–1492)",
+    "url": "https://batch.artuk.org/discover/artists/piero-della-francesca-c-14151492"
+   }
+  ],
+  "facts": [
+   "The painter-mathematician is best known for his fresco cycle The History of the True Cross in San Francesco, Arezzo.",
+   "His art is marked by serene humanism, geometric forms and perspective, as in his Flagellation of Christ and Baptism of Christ.",
+   "He worked for the courts of Ferrara, Rimini and Urbino, and sat on the council of his home town, Borgo Santo Sepolcro.",
+   "In later years Perugino and Luca Signorelli often visited his workshop while he wrote treatises such as one on the regular solids."
+  ]
+ },
+ {
+  "id": "life-paul-ii",
+  "qid": "Q102605",
+  "name": "Life of Pope Paul II",
+  "kind": "life",
+  "span": true,
+  "year": 1417,
+  "date": "1417-02-23",
+  "end": "1471-07-26",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Paul II",
+   "de": "Paul II."
+  },
+  "people": [
+   "Q102605"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Paul II (revision 1362662343)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Paul_II?oldid=1362662343"
+   },
+   {
+    "title": "Britannica: Paul II",
+    "url": "https://www.britannica.com/biography/Paul-II"
+   }
+  ],
+  "facts": [
+   "The Venetian was training to be a merchant until his mother's brother was elected Pope Eugene IV.",
+   "Pius II mocked his tearful pleading by suggesting he be called 'Maria Pietissima'.",
+   "As pope he amassed a great collection of art and antiquities and loved sumptuous robes and a jewel-studded tiara.",
+   "He jailed and tortured the humanist Platina, who took revenge in a hostile history of the popes."
+  ]
+ },
+ {
+  "id": "life-torquemada",
+  "qid": "Q210735",
+  "name": "Life of Tomás de Torquemada",
+  "kind": "life",
+  "span": true,
+  "year": 1420,
+  "date": "1420",
+  "end": "1498-09-16",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Ávila",
+   "qid": "Q15688",
+   "lat": 40.6543,
+   "lon": -4.6962
+  },
+  "names": {
+   "fr": "Tomás de Torquemada",
+   "de": "Tomás de Torquemada"
+  },
+  "people": [
+   "Q210735"
+  ],
+  "themes": [
+   "church",
+   "law"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Tomás de Torquemada (revision 1381243315)",
+    "url": "https://en.wikipedia.org/wiki/Tom%C3%A1s_de_Torquemada?oldid=1381243315"
+   },
+   {
+    "title": "Britannica: Tomás de Torquemada",
+    "url": "https://www.britannica.com/biography/Tomas-de-Torquemada"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Tomás de Torquemada",
+    "url": "https://www.newadvent.org/cathen/14783a.htm"
+   }
+  ],
+  "facts": [
+   "The Spanish Dominican friar was the first Grand Inquisitor of the Spanish Inquisition.",
+   "As prior in Segovia he became close to the young Princess Isabella and served as her confessor.",
+   "He was one of the chief supporters of the Alhambra Decree expelling the Jews from Spain.",
+   "His uncle was a celebrated cardinal, said by a contemporary chronicler to come from a family of converted Jews."
+  ]
+ },
+ {
+  "id": "life-henry-vi",
+  "qid": "Q160337",
+  "name": "Life of Henry VI of England",
+  "kind": "life",
+  "span": true,
+  "year": 1421,
+  "date": "1421-12-06",
+  "end": "1471-05-21",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Tower of London",
+   "qid": "Q62378",
+   "lat": 51.5082,
+   "lon": -0.0762
+  },
+  "names": {
+   "fr": "Henri VI (roi d'Angleterre)",
+   "de": "Heinrich VI."
+  },
+  "people": [
+   "Q160337"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry VI of England (revision 1388345621)",
+    "url": "https://en.wikipedia.org/wiki/Henry_VI_of_England?oldid=1388345621"
+   },
+   {
+    "title": "Britannica: Henry VI",
+    "url": "https://www.britannica.com/biography/Henry-VI-king-of-England"
+   },
+   {
+    "title": "Westminster Abbey: Henry VI",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-vi"
+   }
+  ],
+  "facts": [
+   "Son of Henry V and Catherine of Valois, he became King of England at nine months old.",
+   "He is the only English monarch crowned King of France, at Notre-Dame de Paris.",
+   "His weak rule and long mental incapacity helped spark the Wars of the Roses, and he lost the throne to Edward IV.",
+   "He founded Eton College and King's College, Cambridge, and was later venerated as a saint."
+  ]
+ },
+ {
+  "id": "life-louis-xi",
+  "qid": "Q8058",
+  "name": "Life of Louis XI of France",
+  "kind": "life",
+  "span": true,
+  "year": 1423,
+  "date": "1423",
+  "end": "1483-08-30",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Château de Plessis-lez-Tours",
+   "qid": "Q638089",
+   "lat": 47.3828,
+   "lon": 0.6606
+  },
+  "names": {
+   "fr": "Louis XI de France",
+   "de": "Ludwig XI."
+  },
+  "people": [
+   "Q8058"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Louis XI (revision 1388369676)",
+    "url": "https://en.wikipedia.org/wiki/Louis_XI?oldid=1388369676"
+   },
+   {
+    "title": "Britannica: Louis XI",
+    "url": "https://www.britannica.com/biography/Louis-XI"
+   }
+  ],
+  "facts": [
+   "He rebelled against his father Charles VII in the Praguerie and later fled to the Burgundian court of Philip the Good.",
+   "He married Charlotte of Savoy against his father's will.",
+   "His endless intrigues earned him the nicknames 'the Cunning' and 'the Universal Spider'.",
+   "He isolated Charles the Bold by the Treaty of Picquigny with Edward IV, which formally ended the Hundred Years' War."
+  ]
+ },
+ {
+  "id": "life-henry-iv-of-castile",
+  "qid": "Q310918",
+  "name": "Life of Henry IV of Castile",
+  "kind": "life",
+  "span": true,
+  "year": 1425,
+  "date": "1425-01",
+  "end": "1474-12-11",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Madrid",
+   "qid": "Q2807",
+   "lat": 40.4169,
+   "lon": -3.7033
+  },
+  "names": {
+   "fr": "Henri IV de Castille",
+   "de": "Heinrich IV."
+  },
+  "people": [
+   "Q310918"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry IV of Castile (revision 1383412639)",
+    "url": "https://en.wikipedia.org/wiki/Henry_IV_of_Castile?oldid=1383412639"
+   },
+   {
+    "title": "Britannica: Henry IV, king of Castile",
+    "url": "https://www.britannica.com/biography/Henry-IV-king-of-Castile"
+   }
+  ],
+  "facts": [
+   "The son of John II of Castile grew up while the royal favourite Álvaro de Luna dominated the kingdom.",
+   "Nicknamed 'the Impotent', he was the last of the weak late-medieval kings of Castile, as nobles grew more powerful.",
+   "Rebel nobles deposed him in effigy outside Ávila, an episode remembered as the Farce of Ávila.",
+   "Many doubted his daughter Joanna was his, calling her 'la Beltraneja', and his half-sister Isabella challenged her claim."
+  ]
+ },
+ {
+  "id": "life-christian-i-of-denmark",
+  "qid": "Q153940",
+  "name": "Life of Christian I of Denmark",
+  "kind": "life",
+  "span": true,
+  "year": 1426,
+  "date": "1426",
+  "end": "1481-05-21",
+  "region": "Denmark",
+  "country": "Denmark",
+  "realm": "Kingdom of Denmark",
+  "place": {
+   "name": "Copenhagen Castle",
+   "qid": "Q3306889",
+   "lat": 55.6772,
+   "lon": 12.58
+  },
+  "names": {
+   "fr": "Christian Ier de Danemark",
+   "de": "Christian I."
+  },
+  "people": [
+   "Q153940"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Christian I of Denmark (revision 1386985139)",
+    "url": "https://en.wikipedia.org/wiki/Christian_I_of_Denmark?oldid=1386985139"
+   },
+   {
+    "title": "Britannica: Christian I",
+    "url": "https://www.britannica.com/biography/Christian-I-Scandinavian-king"
+   }
+  ],
+  "facts": [
+   "A German count of Oldenburg, he was offered the Danish crown after his uncle the Duke of Schleswig turned it down.",
+   "Becoming king of Denmark, Norway and Sweden, he briefly restored the Kalmar Union.",
+   "He was defeated by the Swedish regent Sten Sture the Elder at the Battle of Brunkeberg.",
+   "With papal permission he inaugurated the University of Copenhagen, and he and his queen built the Chapel of the Magi at Roskilde."
+  ]
+ },
+ {
+  "id": "life-james-ii-scotland",
+  "qid": "Q272864",
+  "name": "Life of James II of Scotland",
+  "kind": "life",
+  "span": true,
+  "year": 1430,
+  "date": "1430-10-16",
+  "end": "1460-08-03",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Roxburgh Castle",
+   "qid": "Q1714424",
+   "lat": 55.5667,
+   "lon": -2.4667
+  },
+  "names": {
+   "fr": "Jacques II d'Écosse",
+   "de": "Jakob II."
+  },
+  "people": [
+   "Q272864"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: James II of Scotland (revision 1386283393)",
+    "url": "https://en.wikipedia.org/wiki/James_II_of_Scotland?oldid=1386283393"
+   },
+   {
+    "title": "National Library of Scotland: James II killed by exploding cannon",
+    "url": "https://digital.nls.uk/scotlandspages/timeline/1460.html"
+   },
+   {
+    "title": "The Royal Family: James II",
+    "url": "https://www.royal.uk/james-ii-r-1437-1460"
+   }
+  ],
+  "facts": [
+   "The Scottish king nicknamed for a large red birthmark on his face came to the throne as a boy of six.",
+   "His quarrel with William, Earl of Douglas, ended in Douglas's murder and a civil war that broke the Douglas family.",
+   "He exploited the Wars of the Roses to attack England repeatedly.",
+   "He loved artillery and improving his fortresses, and was killed by one of his own guns besieging Roxburgh Castle."
+  ]
+ },
+ {
+  "id": "life-margaret-of-anjou",
+  "qid": "Q231145",
+  "name": "Life of Margaret of Anjou",
+  "kind": "life",
+  "span": true,
+  "year": 1430,
+  "date": "1430-03-23",
+  "end": "1482-08-25",
+  "region": "Anjou",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Château de Dampierre-sur-Loire",
+   "qid": "Q83142859",
+   "lat": 47.2419,
+   "lon": -0.0697
+  },
+  "names": {
+   "fr": "Marguerite d'Anjou",
+   "de": "Margarete von Anjou"
+  },
+  "people": [
+   "Q231145"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Margaret of Anjou (revision 1375695951)",
+    "url": "https://en.wikipedia.org/wiki/Margaret_of_Anjou?oldid=1375695951"
+   },
+   {
+    "title": "Britannica: Margaret of Anjou",
+    "url": "https://www.britannica.com/biography/Margaret-of-Anjou-queen-of-England"
+   }
+  ],
+  "facts": [
+   "A daughter of 'Good King René' of Anjou, she married Henry VI of England.",
+   "During her husband's bouts of insanity she ruled in his place and at times personally led the Lancastrian faction in the Wars of the Roses.",
+   "She led the Lancastrian army at Tewkesbury, where her only son was killed.",
+   "Ransomed from the English, she had to sign over her inheritance to Louis XI."
+  ]
+ },
+ {
+  "id": "life-alexander-vi",
+  "qid": "Q108316",
+  "name": "Life of Pope Alexander VI",
+  "kind": "life",
+  "span": true,
+  "year": 1431,
+  "date": "1431",
+  "end": "1503-08-18",
+  "circa": true,
+  "slack": 1,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Alexandre VI",
+   "de": "Alexander VI."
+  },
+  "people": [
+   "Q108316"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Alexander VI (revision 1385886954)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Alexander_VI?oldid=1385886954"
+   },
+   {
+    "title": "Britannica: Alexander VI",
+    "url": "https://www.britannica.com/biography/Alexander-VI"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Pope Alexander VI",
+    "url": "https://www.newadvent.org/cathen/01289a.htm"
+   }
+  ],
+  "facts": [
+   "Born into the Borja family near Valencia, he studied law at Bologna and was made a cardinal by his uncle, Pope Callixtus III.",
+   "He served for decades as vice-chancellor of the Church, gaining great wealth and influence under several popes.",
+   "He openly acknowledged fathering several children, among them Cesare and Lucrezia.",
+   "His papacy fell in the High Renaissance, when nepotism and simony were widespread, and his family name became a byword for both."
+  ]
+ },
+ {
+  "id": "life-pope-innocent-viii",
+  "qid": "Q161351",
+  "name": "Life of Pope Innocent VIII",
+  "kind": "life",
+  "span": true,
+  "year": 1432,
+  "date": "1432",
+  "end": "1492-07-25",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Innocent VIII",
+   "de": "Innozenz VIII."
+  },
+  "people": [
+   "Q161351"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Innocent VIII (revision 1381872327)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Innocent_VIII?oldid=1381872327"
+   },
+   {
+    "title": "Britannica: Innocent VIII",
+    "url": "https://www.britannica.com/biography/Innocent-VIII"
+   }
+  ],
+  "facts": [
+   "Son of a viceroy of Naples, he spent his early years at the Neapolitan court.",
+   "Cardinal Giuliano della Rovere's politicking got him elected pope over his rival Rodrigo Borgia.",
+   "He issued the witchcraft bull Summis desiderantes affectibus.",
+   "The Ottoman sultan Bayezid II paid him to keep his rival brother Cem a prisoner in Rome."
+  ]
+ },
+ {
+  "id": "life-charles-the-bold",
+  "qid": "Q151120",
+  "name": "Life of Charles the Bold",
+  "kind": "life",
+  "span": true,
+  "year": 1433,
+  "date": "1433-11-10",
+  "end": "1477-01-05",
+  "region": "Lorraine",
+  "country": "France",
+  "realm": "Duchy of Lorraine",
+  "place": {
+   "name": "Nancy",
+   "qid": "Q40898",
+   "lat": 48.6928,
+   "lon": 6.1836
+  },
+  "names": {
+   "fr": "Charles le Téméraire",
+   "de": "Karl der Kühne"
+  },
+  "people": [
+   "Q151120"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles the Bold (revision 1382668603)",
+    "url": "https://en.wikipedia.org/wiki/Charles_the_Bold?oldid=1382668603"
+   },
+   {
+    "title": "Britannica: Charles, duke of Burgundy",
+    "url": "https://www.britannica.com/biography/Charles-duke-of-Burgundy"
+   }
+  ],
+  "facts": [
+   "The only surviving son of Philip the Good, he admired Alexander the Great and was also called 'the Rash'.",
+   "He led the League of the Public Weal, a coalition of French lords, in war against his great rival Louis XI.",
+   "He hoped to turn his scattered lands from the Low Countries to Switzerland into an independent kingdom.",
+   "He married Margaret of York to secure an English alliance, and was killed fighting the Swiss and René of Lorraine at Nancy."
+  ]
+ },
+ {
+  "id": "life-marsilio-ficino",
+  "qid": "Q192374",
+  "name": "Life of Marsilio Ficino",
+  "kind": "life",
+  "span": true,
+  "year": 1433,
+  "date": "1433-10-19",
+  "end": "1499-10-01",
+  "region": "Florence",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Careggi, near Florence",
+   "qid": "Q368346",
+   "lat": 43.8079,
+   "lon": 11.2503
+  },
+  "names": {
+   "fr": "Marsile Ficin",
+   "de": "Marsilio Ficino"
+  },
+  "people": [
+   "Q192374"
+  ],
+  "themes": [
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Marsilio Ficino (revision 1386822898)",
+    "url": "https://en.wikipedia.org/wiki/Marsilio_Ficino?oldid=1386822898"
+   },
+   {
+    "title": "Stanford Encyclopedia of Philosophy: Marsilio Ficino",
+    "url": "https://plato.stanford.edu/entries/ficino/"
+   },
+   {
+    "title": "Britannica: Marsilio Ficino",
+    "url": "https://www.britannica.com/biography/Marsilio-Ficino"
+   }
+  ],
+  "facts": [
+   "The son of a physician patronised by Cosimo de' Medici, he was taken into Cosimo's household and later tutored the young Lorenzo.",
+   "He was the first to translate all of Plato's surviving works into Latin and revived Neoplatonism.",
+   "His Florentine Academy, an attempt to revive Plato's Academy, shaped the Italian Renaissance.",
+   "He coined the phrase 'Platonic love' in a letter to a friend."
+  ]
+ },
+ {
+  "id": "life-elizabeth-woodville",
+  "qid": "Q229214",
+  "name": "Life of Elizabeth Woodville",
+  "kind": "life",
+  "span": true,
+  "year": 1437,
+  "date": "1437",
+  "end": "1492-06-08",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Bermondsey Abbey",
+   "qid": "Q822040",
+   "lat": 51.4986,
+   "lon": -0.0757
+  },
+  "names": {
+   "fr": "Élisabeth Woodville",
+   "de": "Elizabeth Woodville"
+  },
+  "people": [
+   "Q229214"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Elizabeth Woodville (revision 1382423374)",
+    "url": "https://en.wikipedia.org/wiki/Elizabeth_Woodville?oldid=1382423374"
+   },
+   {
+    "title": "Westminster Abbey: Elizabeth Woodville",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/elizabeth-woodville"
+   }
+  ],
+  "facts": [
+   "Her first husband, a minor Lancastrian supporter, died at the Second Battle of St Albans, leaving her a widow with two sons.",
+   "Her secret marriage to Edward IV scandalised the court and caused conflict with Warwick the Kingmaker.",
+   "She was the mother of the Princes in the Tower and of Elizabeth of York, queen of Henry VII.",
+   "She spent her last years on a pension at Bermondsey Abbey; historians argue whether she was banished there or chose it."
+  ]
+ },
+ {
+  "id": "life-ladislaus-the-posthumous",
+  "qid": "Q116382",
+  "name": "Life of Ladislaus the Posthumous",
+  "kind": "life",
+  "span": true,
+  "year": 1440,
+  "date": "1440-02-22",
+  "end": "1457-11-23",
+  "region": "Bohemia",
+  "country": "Czech Republic",
+  "realm": "Kingdom of Bohemia",
+  "place": {
+   "name": "Prague",
+   "qid": "Q1085",
+   "lat": 50.0875,
+   "lon": 14.4214
+  },
+  "names": {
+   "fr": "Ladislas Ier de Bohême",
+   "de": "Ladislaus Postumus"
+  },
+  "people": [
+   "Q116382"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ladislaus the Posthumous (revision 1384694970)",
+    "url": "https://en.wikipedia.org/wiki/Ladislaus_the_Posthumous?oldid=1384694970"
+   },
+   {
+    "title": "Britannica: Ladislas V",
+    "url": "https://www.britannica.com/biography/Ladislas-V"
+   },
+   {
+    "title": "Die Welt der Habsburger: Ladislaus Postumus",
+    "url": "https://habsburger.net/en/persons/habsburg/ladislaus-postumus"
+   }
+  ],
+  "facts": [
+   "His mother had her chambermaid Helene Kottanner steal the Holy Crown of Hungary so he could be crowned as a baby.",
+   "The Hungarian Diet rejected that coronation and chose Władysław III of Poland, starting years of civil war.",
+   "For years Emperor Frederick III kept him as a ward and virtual prisoner.",
+   "As a teenage king of Hungary and Bohemia he had John Hunyadi's elder son beheaded."
+  ]
+ },
+ {
+  "id": "life-luca-pacioli",
+  "qid": "Q87620",
+  "name": "Life of Luca Pacioli",
+  "kind": "life",
+  "span": true,
+  "year": 1440,
+  "end": "1517-06-19",
+  "circa": true,
+  "slack": 5,
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Sansepolcro",
+   "qid": "Q52098",
+   "lat": 43.5756,
+   "lon": 12.1439
+  },
+  "names": {
+   "fr": "Luca Pacioli",
+   "de": "Luca Pacioli"
+  },
+  "people": [
+   "Q87620"
+  ],
+  "themes": [
+   "science",
+   "trade"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Luca Pacioli (revision 1376116195)",
+    "url": "https://en.wikipedia.org/wiki/Luca_Pacioli?oldid=1376116195"
+   },
+   {
+    "title": "ICAEW Library: Luca Pacioli",
+    "url": "https://icaew.com/library/library-collection/historical-accounting-literature/pacioli"
+   }
+  ],
+  "facts": [
+   "The Franciscan friar from Sansepolcro is called the father of accounting, first to publish the double-entry system on the continent.",
+   "He warned merchants not to go to sleep until their debits equalled their credits.",
+   "He taught mathematics to Leonardo da Vinci, who drew the solids for his book on the divine proportion.",
+   "Vasari accused him of copying the work of Piero della Francesca without credit."
+  ]
+ },
+ {
+  "id": "life-margaret-beaufort",
+  "qid": "Q229202",
+  "name": "Life of Lady Margaret Beaufort",
+  "kind": "life",
+  "span": true,
+  "year": 1441,
+  "date": "1441",
+  "end": "1509-06-29",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Deanery of Westminster Abbey, Westminster",
+   "qid": "Q189960",
+   "lat": 51.4995,
+   "lon": -0.1333
+  },
+  "names": {
+   "fr": "Margaret Beaufort",
+   "de": "Margaret Beaufort"
+  },
+  "people": [
+   "Q229202"
+  ],
+  "themes": [
+   "monarchy",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lady Margaret Beaufort (revision 1387566337)",
+    "url": "https://en.wikipedia.org/wiki/Lady_Margaret_Beaufort?oldid=1387566337"
+   },
+   {
+    "title": "Westminster Abbey: Margaret Beaufort, Countess of Richmond",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/margaret-beaufort-countess-of-richmond"
+   }
+  ],
+  "facts": [
+   "A descendant of Edward III, she passed a disputed claim to the English throne to her son, Henry Tudor.",
+   "She manoeuvred to win the crown for her son, which he took by defeating Richard III at Bosworth Field.",
+   "As the king's mother she wielded great political influence and was a major patron of learning.",
+   "She founded Christ's College, Cambridge, and began St John's College, which her executors finished."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-edward-iv",
+  "qid": "Q160341",
+  "name": "Life of Edward IV of England",
+  "kind": "life",
+  "span": true,
+  "year": 1442,
+  "date": "1442-04-28",
+  "end": "1483-04-09",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Palace of Westminster",
+   "qid": "Q62408",
+   "lat": 51.4994,
+   "lon": -0.1242
+  },
+  "names": {
+   "fr": "Édouard IV",
+   "de": "Eduard IV."
+  },
+  "people": [
+   "Q160341"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edward IV (revision 1389447163)",
+    "url": "https://en.wikipedia.org/wiki/Edward_IV?oldid=1389447163"
+   },
+   {
+    "title": "Britannica: Edward IV",
+    "url": "https://www.britannica.com/biography/Edward-IV-king-of-England"
+   },
+   {
+    "title": "Westminster Abbey: Edward IV",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-iv"
+   }
+  ],
+  "facts": [
+   "The tall Yorkist won at Mortimer's Cross and Towton, deposing Henry VI.",
+   "His secret marriage to Elizabeth Woodville led to conflict with Warwick the Kingmaker.",
+   "Driven into exile in Flanders by Warwick and his brother Clarence, he returned to win at Barnet and Tewkesbury.",
+   "His sons became known as the Princes in the Tower after his brother Richard took the throne."
+  ]
+ },
+ {
+  "id": "life-julius-ii",
+  "qid": "Q80516",
+  "name": "Life of Pope Julius II",
+  "kind": "life",
+  "span": true,
+  "year": 1443,
+  "date": "1443",
+  "end": "1513-02-21",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Jules II",
+   "de": "Julius II."
+  },
+  "people": [
+   "Q80516"
+  ],
+  "themes": [
+   "church",
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Julius II (revision 1377751984)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Julius_II?oldid=1377751984"
+   },
+   {
+    "title": "Britannica: Julius II",
+    "url": "https://www.britannica.com/biography/Julius-II"
+   }
+  ],
+  "facts": [
+   "Nicknamed the Warrior Pope, he may have chosen his papal name in emulation of Julius Caesar.",
+   "He founded the Vatican Museums and the Swiss Guard and began rebuilding St Peter's Basilica.",
+   "He commissioned Michelangelo's paintings in the Sistine Chapel.",
+   "His policies in the Italian Wars increased the power and centralisation of the Papal States."
+  ]
+ },
+ {
+  "id": "life-matthias-corvinus",
+  "qid": "Q188634",
+  "name": "Life of Matthias Corvinus",
+  "kind": "life",
+  "span": true,
+  "year": 1443,
+  "date": "1443",
+  "end": "1490-04-06",
+  "region": "Austria",
+  "country": "Austria",
+  "realm": "Kingdom of Hungary (Hungarian-held Austria)",
+  "place": {
+   "name": "Vienna",
+   "qid": "Q1741",
+   "lat": 48.2083,
+   "lon": 16.3725
+  },
+  "names": {
+   "fr": "Matthias Corvin",
+   "de": "Matthias Corvinus"
+  },
+  "people": [
+   "Q188634"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Matthias Corvinus (revision 1386413327)",
+    "url": "https://en.wikipedia.org/wiki/Matthias_Corvinus?oldid=1386413327"
+   },
+   {
+    "title": "Britannica: Matthias I",
+    "url": "https://www.britannica.com/biography/Matthias-I"
+   }
+  ],
+  "facts": [
+   "The son of the regent John Hunyadi was imprisoned by Ladislaus the Posthumous, who had his elder brother executed.",
+   "Proclaimed King of Hungary as a teenager, he fought Czech mercenaries and Emperor Frederick III, who claimed Hungary.",
+   "He was elected King of Bohemia and later took the title Duke of Austria after conquering Vienna.",
+   "He built the Black Army, one of Europe's earliest professional standing armies, and a royal library among the largest in Europe."
+  ]
+ },
+ {
+  "id": "life-botticelli",
+  "qid": "Q5669",
+  "name": "Life of Sandro Botticelli",
+  "kind": "life",
+  "span": true,
+  "year": 1445,
+  "date": "1445",
+  "end": "1510-05-17",
+  "circa": true,
+  "slack": 5,
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "names": {
+   "fr": "Sandro Botticelli",
+   "de": "Sandro Botticelli"
+  },
+  "people": [
+   "Q5669"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sandro Botticelli (revision 1373618718)",
+    "url": "https://en.wikipedia.org/wiki/Sandro_Botticelli?oldid=1373618718"
+   },
+   {
+    "title": "Britannica: Sandro Botticelli - Late works",
+    "url": "https://www.britannica.com/biography/Sandro-Botticelli/Late-works"
+   }
+  ],
+  "facts": [
+   "The Florentine painter's best-known works are The Birth of Venus and Primavera, both now in the Uffizi.",
+   "He received patronage from the Medici, including Lorenzo de' Medici and his circle.",
+   "Apart from stays in Pisa and in Rome to paint in the Sistine Chapel, he lived all his life in the Ognissanti quarter, a neighbour of the Vespucci.",
+   "His reputation faded until the Pre-Raphaelites rediscovered him."
+  ]
+ },
+ {
+  "id": "life-lorenzo-de-medici",
+  "qid": "Q177854",
+  "name": "Life of Lorenzo de' Medici",
+  "kind": "life",
+  "span": true,
+  "year": 1449,
+  "date": "1449-01-01",
+  "end": "1492-04-08",
+  "region": "Florence",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Villa Medici at Careggi",
+   "qid": "Q913109",
+   "lat": 43.8062,
+   "lon": 11.2466
+  },
+  "names": {
+   "fr": "Laurent le Magnifique de Médicis",
+   "de": "Lorenzo de’ Medici"
+  },
+  "people": [
+   "Q177854"
+  ],
+  "themes": [
+   "art",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lorenzo de' Medici (revision 1386667538)",
+    "url": "https://en.wikipedia.org/wiki/Lorenzo_de%27_Medici?oldid=1386667538"
+   },
+   {
+    "title": "Britannica: Lorenzo de' Medici",
+    "url": "https://www.britannica.com/biography/Lorenzo-de-Medici"
+   }
+  ],
+  "facts": [
+   "Grandson of Cosimo de' Medici, he was tutored by Marsilio Ficino and learned Greek from John Argyropoulos.",
+   "Known as 'the Magnificent', he was de facto ruler of Florence and held the balance of power in the Italic League.",
+   "He opposed the territorial ambitions of Pope Sixtus IV and survived the Pazzi conspiracy, in which his brother Giuliano was murdered.",
+   "Botticelli, Leonardo and the young Michelangelo were all in his circle; Michelangelo even lived in his household."
+  ]
+ },
+ {
+  "id": "life-hieronymus-bosch",
+  "qid": "Q130531",
+  "name": "Life of Hieronymus Bosch",
+  "kind": "life",
+  "span": true,
+  "year": 1450,
+  "date": "1450",
+  "end": "1516-08",
+  "circa": true,
+  "slack": 5,
+  "region": "Brabant",
+  "country": "Netherlands",
+  "realm": "Duchy of Brabant (Habsburg Netherlands)",
+  "place": {
+   "name": "'s-Hertogenbosch",
+   "qid": "Q2766547",
+   "lat": 51.7,
+   "lon": 5.3167
+  },
+  "names": {
+   "fr": "Jérôme Bosch",
+   "de": "Hieronymus Bosch"
+  },
+  "people": [
+   "Q130531"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Hieronymus Bosch (revision 1376116841)",
+    "url": "https://en.wikipedia.org/wiki/Hieronymus_Bosch?oldid=1376116841"
+   },
+   {
+    "title": "Museo del Prado: Bosch, Hieronymus",
+    "url": "https://www.museodelprado.es/en/the-collection/artist/el-bosco/c9716e4a-4c24-44dd-ac65-44bc4661c8b5"
+   }
+  ],
+  "facts": [
+   "The Early Netherlandish painter spent most of his life in the Brabant town of 's-Hertogenbosch.",
+   "His most acclaimed works are triptych altarpieces, above all The Garden of Earthly Delights, with nightmarish visions of hell.",
+   "He belonged to the Illustrious Brotherhood of Our Blessed Lady, whose account books record much of what is known of him.",
+   "Pieter Bruegel the Elder was his best-known follower."
+  ]
+ },
+ {
+  "id": "life-columbus",
+  "qid": "Q7322",
+  "name": "Life of Christopher Columbus",
+  "kind": "life",
+  "span": true,
+  "year": 1451,
+  "date": "1451",
+  "end": "1506-05-20",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Valladolid",
+   "qid": "Q8356",
+   "lat": 41.652,
+   "lon": -4.7286
+  },
+  "names": {
+   "fr": "Christophe Colomb",
+   "de": "Christoph Kolumbus"
+  },
+  "people": [
+   "Q7322"
+  ],
+  "themes": [
+   "exploration"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Christopher Columbus (revision 1388356973)",
+    "url": "https://en.wikipedia.org/wiki/Christopher_Columbus?oldid=1388356973"
+   },
+   {
+    "title": "Britannica: Christopher Columbus",
+    "url": "https://www.britannica.com/biography/Christopher-Columbus"
+   },
+   {
+    "title": "Britannica: Christopher Columbus - The fourth voyage and final years",
+    "url": "https://www.britannica.com/biography/Christopher-Columbus/The-fourth-voyage-and-final-years"
+   }
+  ],
+  "facts": [
+   "The Genoese sailor went to sea young, married a Portuguese noblewoman and was based in Lisbon for several years.",
+   "After persistent lobbying, Isabella and Ferdinand of Spain agreed to sponsor his plan to reach the East Indies by sailing west.",
+   "Sailing from Palos with three ships, he made landfall on an island in the Bahamas called Guanahani.",
+   "He made four transatlantic voyages, opening the way for European colonisation of the Americas."
+  ]
+ },
+ {
+  "id": "life-isabella-i-of-castile",
+  "qid": "Q45859",
+  "name": "Life of Isabella I of Castile",
+  "kind": "life",
+  "span": true,
+  "year": 1451,
+  "date": "1451-04-22",
+  "end": "1504-11-26",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Royal Palace (Palacio Testamentario), Medina del Campo",
+   "qid": "Q6057812",
+   "lat": 41.3081,
+   "lon": -4.9161
+  },
+  "names": {
+   "fr": "Isabelle la Catholique",
+   "de": "Isabella I."
+  },
+  "people": [
+   "Q45859"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Isabella I of Castile (revision 1387871690)",
+    "url": "https://en.wikipedia.org/wiki/Isabella_I_of_Castile?oldid=1387871690"
+   },
+   {
+    "title": "Galería de las Colecciones Reales: Isabella I of Castile",
+    "url": "https://www.galeriadelascoleccionesreales.es/en/monarch/isabella-i-of-castile/46c42cc8-bdd9-4a79-074a-e551d5ea1ab3"
+   },
+   {
+    "title": "Turismo Castilla y León: Palacio Real Testamentario de Medina del Campo",
+    "url": "https://www.turismocastillayleon.com/es/patrimonio-cultura/palacios/palacio-real-testamentario-medina-campo"
+   }
+  ],
+  "facts": [
+   "The daughter of John II of Castile married Ferdinand of Aragon, laying the basis for the unification of Spain.",
+   "With her husband's help she won the War of the Castilian Succession against her niece Joanna 'la Beltraneja'.",
+   "With Ferdinand she completed the Reconquista, issued the Alhambra Decree and started the Spanish Inquisition.",
+   "She financed the first voyage of Christopher Columbus to the New World."
+  ]
+ },
+ {
+  "id": "life-james-iii-of-scotland",
+  "qid": "Q222616",
+  "name": "Life of James III of Scotland",
+  "kind": "life",
+  "span": true,
+  "year": 1451,
+  "date": "1451",
+  "end": "1488-06-11",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Sauchieburn, near Stirling",
+   "qid": "Q182923",
+   "lat": 56.1166,
+   "lon": -3.9369
+  },
+  "names": {
+   "fr": "Jacques III d'Écosse",
+   "de": "Jakob III."
+  },
+  "people": [
+   "Q222616"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: James III of Scotland (revision 1386283519)",
+    "url": "https://en.wikipedia.org/wiki/James_III_of_Scotland?oldid=1386283519"
+   },
+   {
+    "title": "Historic Environment Scotland: Battle of Sauchieburn (BTL38)",
+    "url": "https://portal.historicenvironment.scot/designation/BTL38"
+   }
+  ],
+  "facts": [
+   "He inherited the Scottish throne as a child after his father was killed at the siege of Roxburgh Castle.",
+   "His marriage to Margaret of Denmark brought Orkney and Shetland to Scotland.",
+   "He was blamed for promoting 'low-born' favourites and for schemes to take Brittany, Guelders and Saintonge.",
+   "His brother Alexander, Duke of Albany, tried to usurp the throne with an English army, and Berwick was lost."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-ferdinand-ii-aragon",
+  "qid": "Q12860",
+  "name": "Life of Ferdinand II of Aragon",
+  "kind": "life",
+  "span": true,
+  "year": 1452,
+  "date": "1452-03-10",
+  "end": "1516",
+  "region": "Aragon",
+  "country": "Spain",
+  "realm": "Crown of Aragon",
+  "place": {
+   "name": "Palacio de los Sada, Sos (now Sos del Rey Católico)",
+   "qid": "Q29345592",
+   "lat": 42.4947,
+   "lon": -1.2156
+  },
+  "names": {
+   "fr": "Ferdinand II d'Aragon",
+   "de": "Ferdinand II."
+  },
+  "people": [
+   "Q12860"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ferdinand II of Aragon (revision 1387857035)",
+    "url": "https://en.wikipedia.org/wiki/Ferdinand_II_of_Aragon?oldid=1387857035"
+   },
+   {
+    "title": "Britannica: Ferdinand II (king of Spain)",
+    "url": "https://www.britannica.com/biography/Ferdinand-II-king-of-Spain"
+   }
+  ],
+  "facts": [
+   "The son of John II of Aragon married Isabella of Castile, and the pair became known as the Catholic Monarchs.",
+   "With his wife he conquered Granada, the last Muslim state in Western Europe, and sponsored Columbus's first voyage.",
+   "After a war with France he conquered the Kingdom of Naples, and later ruled Castile as regent for his daughter Joanna.",
+   "He boasted that the King of France was wrong to say he had been deceived twice: 'I have deceived him ten times and more.'"
+  ]
+ },
+ {
+  "id": "life-leonardo-da-vinci",
+  "qid": "Q762",
+  "name": "Life of Leonardo da Vinci",
+  "kind": "life",
+  "span": true,
+  "year": 1452,
+  "date": "1452-04-15",
+  "end": "1519-05-02",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Clos Lucé, Amboise",
+   "qid": "Q1122731",
+   "lat": 47.4102,
+   "lon": 0.992
+  },
+  "names": {
+   "fr": "Léonard de Vinci",
+   "de": "Leonardo da Vinci"
+  },
+  "people": [
+   "Q762"
+  ],
+  "themes": [
+   "art",
+   "science"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Leonardo da Vinci (revision 1388197800)",
+    "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci?oldid=1388197800"
+   },
+   {
+    "title": "Museo Galileo: Birthplace of Leonardo, Vinci",
+    "url": "https://brunelleschi.imss.fi.it/itineraries/place/BirthplaceOfLeonardoVinci.html"
+   },
+   {
+    "title": "World History Encyclopedia: Death of Leonardo da Vinci",
+    "url": "https://www.worldhistory.org/image/17979/death-of-leonardo-da-vinci/"
+   }
+  ],
+  "facts": [
+   "The illegitimate son of a Florentine notary trained under the painter and sculptor Andrea del Verrocchio.",
+   "He spent many years in Milan in the service of Ludovico Sforza.",
+   "His notebooks hold drawings and notes on anatomy, astronomy, botany, cartography and palaeontology.",
+   "He spent his last years in France as a guest of Francis I, near the royal château at Amboise."
+  ]
+ },
+ {
+  "id": "life-ludovico-sforza",
+  "qid": "Q236853",
+  "name": "Life of Ludovico Sforza",
+  "kind": "life",
+  "span": true,
+  "year": 1452,
+  "date": "1452",
+  "end": "1508-05-27",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Château de Loches",
+   "qid": "Q213349",
+   "lat": 47.1286,
+   "lon": 0.9953
+  },
+  "names": {
+   "fr": "Ludovic Sforza",
+   "de": "Ludovico Sforza"
+  },
+  "people": [
+   "Q236853"
+  ],
+  "themes": [
+   "monarchy",
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ludovico Sforza (revision 1386987201)",
+    "url": "https://en.wikipedia.org/wiki/Ludovico_Sforza?oldid=1386987201"
+   },
+   {
+    "title": "EBSCO Research Starters: Louis XII of France Seizes Milan",
+    "url": "https://www.ebsco.com/research-starters/history/louis-xii-france-seizes-milan"
+   }
+  ],
+  "facts": [
+   "Known as 'the Moor', the fourth son of the Sforza duke took power in Milan as regent for his nephew Gian Galeazzo.",
+   "His court in Milan became one of the most important in Renaissance Europe, and he employed Leonardo da Vinci.",
+   "To counter Alfonso II of Naples he invited the French into Italy, and was saved only by his wife Beatrice when they turned on him.",
+   "Betrayed by Swiss mercenaries, he was captured by Louis XII and held in a series of French castles."
+  ]
+ },
+ {
+  "id": "life-richard-iii",
+  "qid": "Q133028",
+  "name": "Life of Richard III",
+  "kind": "life",
+  "span": true,
+  "year": 1452,
+  "date": "1452-10-02",
+  "end": "1485-08-22",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Bosworth Field, Leicestershire",
+   "qid": "Q55876564",
+   "lat": 52.5768,
+   "lon": -1.4402
+  },
+  "names": {
+   "fr": "Richard III",
+   "de": "Richard III."
+  },
+  "people": [
+   "Q133028"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Richard III of England (revision 1387385493)",
+    "url": "https://en.wikipedia.org/wiki/Richard_III_of_England?oldid=1387385493"
+   },
+   {
+    "title": "Britannica: Richard III - Reign and fall",
+    "url": "https://www.britannica.com/biography/Richard-III-king-of-England/Reign-and-fall"
+   },
+   {
+    "title": "Britannica: Richard III",
+    "url": "https://www.britannica.com/biography/Richard-III-king-of-England"
+   }
+  ],
+  "facts": [
+   "He was trained as a knight at Middleham under his cousin Warwick the Kingmaker, and developed scoliosis as a teenager.",
+   "Created Duke of Gloucester by his brother Edward IV, he married Anne Neville and governed the north of England.",
+   "Named Lord Protector for his nephew Edward V, he took the throne himself after the boy was declared illegitimate.",
+   "His nephews, known as the Princes in the Tower, vanished soon after he took the crown, and he was the last Plantagenet king."
+  ]
+ },
+ {
+  "id": "life-savonarola",
+  "qid": "Q164823",
+  "name": "Life of Girolamo Savonarola",
+  "kind": "life",
+  "span": true,
+  "year": 1452,
+  "date": "1452-09-21",
+  "end": "1498-05-23",
+  "region": "Florence",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Piazza della Signoria, Florence",
+   "qid": "Q849846",
+   "lat": 43.7697,
+   "lon": 11.2556
+  },
+  "names": {
+   "fr": "Jérôme Savonarole",
+   "de": "Girolamo Savonarola"
+  },
+  "people": [
+   "Q164823"
+  ],
+  "themes": [
+   "church",
+   "law"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Girolamo Savonarola (revision 1386666847)",
+    "url": "https://en.wikipedia.org/wiki/Girolamo_Savonarola?oldid=1386666847"
+   },
+   {
+    "title": "Britannica: Girolamo Savonarola",
+    "url": "https://www.britannica.com/biography/Girolamo-Savonarola"
+   },
+   {
+    "title": "EBSCO Research Starters: Girolamo Savonarola Is Executed",
+    "url": "https://ebsco.com/research-starters/history/girolamo-savonarola-executed"
+   }
+  ],
+  "facts": [
+   "The Dominican friar from Ferrara wrote apocalyptic poems as a young man before joining the friary in Bologna.",
+   "When Charles VIII of France invaded Italy, the Florentines expelled the Medici and set up a republic under his sway.",
+   "His moral campaign in Florence featured processions and bonfires of the vanities.",
+   "He defied Pope Alexander VI by preaching under a ban and was excommunicated."
+  ]
+ },
+ {
+  "id": "life-edward-of-westminster",
+  "qid": "Q313262",
+  "name": "Life of Edward of Westminster, Prince of Wales",
+  "kind": "life",
+  "span": true,
+  "year": 1453,
+  "date": "1453",
+  "end": "1471-05-04",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Tewkesbury",
+   "qid": "Q1337059",
+   "lat": 51.9864,
+   "lon": -2.1614
+  },
+  "names": {
+   "fr": "Édouard de Westminster",
+   "de": "Edward of Westminster"
+  },
+  "people": [
+   "Q313262"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edward of Westminster, Prince of Wales (revision 1386283810)",
+    "url": "https://en.wikipedia.org/wiki/Edward_of_Westminster,_Prince_of_Wales?oldid=1386283810"
+   },
+   {
+    "title": "Britannica: Wars of the Roses - The triumph of Edward IV",
+    "url": "https://www.britannica.com/event/Wars-of-the-Roses/The-triumph-of-Edward-IV"
+   }
+  ],
+  "facts": [
+   "The only child of Henry VI and Margaret of Anjou was invested as Prince of Wales at Windsor Castle as a baby.",
+   "The Act of Accord disinherited him in favour of Richard, Duke of York, and his heirs.",
+   "After Towton he and his mother kept a court in exile in France, where Louis XI made him godfather to his son.",
+   "He married Anne Neville, daughter of Warwick the Kingmaker, to seal the Lancastrian alliance with Warwick."
+  ]
+ },
+ {
+  "id": "life-amerigo-vespucci",
+  "qid": "Q47674",
+  "name": "Life of Amerigo Vespucci",
+  "kind": "life",
+  "span": true,
+  "year": 1454,
+  "date": "1454-03-09",
+  "end": "1512-02-22",
+  "region": "Andalusia",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Seville",
+   "qid": "Q8717",
+   "lat": 37.3886,
+   "lon": -5.995
+  },
+  "names": {
+   "fr": "Amerigo Vespucci",
+   "de": "Amerigo Vespucci"
+  },
+  "people": [
+   "Q47674"
+  ],
+  "themes": [
+   "exploration"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Amerigo Vespucci (revision 1388273939)",
+    "url": "https://en.wikipedia.org/wiki/Amerigo_Vespucci?oldid=1388273939"
+   },
+   {
+    "title": "Museo Galileo: Amerigo Vespucci (biography)",
+    "url": "https://catalogue.museogalileo.it/biography/AmerigoVespucci.html"
+   },
+   {
+    "title": "Britannica: Amerigo Vespucci",
+    "url": "https://www.britannica.com/biography/Amerigo-Vespucci"
+   }
+  ],
+  "facts": [
+   "The Florentine navigator sailed on voyages of the Age of Discovery first for Spain and then for Portugal.",
+   "Popular booklets under his name described his voyages, though their authorship and truth are still disputed.",
+   "He claimed Brazil was part of a 'New World', and the mapmaker Martin Waldseemüller named the continent after him.",
+   "Made a subject of Castile, he became chief pilot of the House of Trade in Seville, training navigators bound for the Indies."
+  ]
+ },
+ {
+  "id": "life-john-ii-portugal",
+  "qid": "Q217637",
+  "name": "Life of John II of Portugal",
+  "kind": "life",
+  "span": true,
+  "year": 1455,
+  "date": "1455",
+  "end": "1495-10-25",
+  "region": "Portugal",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Alvor, Algarve",
+   "qid": "Q449552",
+   "lat": 37.1287,
+   "lon": -8.5939
+  },
+  "names": {
+   "fr": "Jean II de Portugal",
+   "de": "Johann II."
+  },
+  "people": [
+   "Q217637"
+  ],
+  "themes": [
+   "monarchy",
+   "exploration"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John II of Portugal (revision 1387311297)",
+    "url": "https://en.wikipedia.org/wiki/John_II_of_Portugal?oldid=1387311297"
+   },
+   {
+    "title": "Britannica: John II (king of Portugal)",
+    "url": "https://www.britannica.com/biography/John-II-king-of-Portugal"
+   }
+  ],
+  "facts": [
+   "Called the Perfect Prince, the Portuguese king curbed the nobility, beheading the Duke of Braganza for treason.",
+   "He renewed Portuguese exploration of Africa and Asia; under him the fort of São Jorge da Mina was founded.",
+   "Bartolomeu Dias rounded the Cape of Good Hope in his reign.",
+   "He twice heard Christopher Columbus's plan to sail west, and his advisers rejected it."
+  ]
+ },
+ {
+  "id": "life-anne-neville",
+  "qid": "Q229218",
+  "name": "Life of Anne Neville",
+  "kind": "life",
+  "span": true,
+  "year": 1456,
+  "date": "1456-06-11",
+  "end": "1485-03-16",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Westminster",
+   "qid": "Q189960",
+   "lat": 51.4995,
+   "lon": -0.1333
+  },
+  "names": {
+   "fr": "Anne Neville",
+   "de": "Anne Neville"
+  },
+  "people": [
+   "Q229218"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Anne Neville (revision 1371050220)",
+    "url": "https://en.wikipedia.org/wiki/Anne_Neville?oldid=1371050220"
+   },
+   {
+    "title": "Westminster Abbey: Anne Neville, wife of Richard III",
+    "url": "https://westminster-abbey.org/abbey-commemorations/royals/anne-neville-wife-of-richard-iii"
+   }
+  ],
+  "facts": [
+   "The younger daughter of Warwick the Kingmaker grew up largely at Middleham Castle, where she met the young Richard of Gloucester.",
+   "Her father married her to Edward of Westminster, son of Henry VI, to seal an alliance with the Lancastrians.",
+   "After her first husband died at Tewkesbury, she married Richard, Duke of Gloucester.",
+   "She became queen when her husband took the throne as Richard III; their only son died young."
+  ]
+ },
+ {
+  "id": "life-henry-vii",
+  "qid": "Q675493",
+  "name": "Life of Henry VII of England",
+  "kind": "life",
+  "span": true,
+  "year": 1457,
+  "date": "1457-01-28",
+  "end": "1509-04-21",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Richmond Palace",
+   "qid": "Q1059945",
+   "lat": 51.4604,
+   "lon": -0.3102
+  },
+  "names": {
+   "fr": "Henri VII",
+   "de": "Heinrich VII."
+  },
+  "people": [
+   "Q675493"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry VII of England (revision 1387048460)",
+    "url": "https://en.wikipedia.org/wiki/Henry_VII_of_England?oldid=1387048460"
+   },
+   {
+    "title": "Dictionary of Welsh Biography: Henry VII (1457 - 1509), king of England",
+    "url": "https://biography.wales/article/s-HENR-KIN-1457"
+   },
+   {
+    "title": "Historic Royal Palaces: The death of Henry VII and the delayed accession of Henry VIII",
+    "url": "https://www.hrp.org.uk/blog/the-death-of-henry-vii-and-the-delayed-accession-of-henry-viii/"
+   }
+  ],
+  "facts": [
+   "The son of Edmund Tudor and Margaret Beaufort was raised by his uncle Jasper Tudor and spent long years in exile in Brittany.",
+   "He took the throne by defeating Richard III at Bosworth Field and defended it at Stoke Field.",
+   "He married Elizabeth of York, daughter of Edward IV, uniting the rival houses.",
+   "The first Tudor king restored stability to the monarchy and commissioned a chapel at Westminster Abbey."
+  ]
+ },
+ {
+  "id": "life-mary-of-burgundy",
+  "qid": "Q157073",
+  "name": "Life of Mary of Burgundy",
+  "kind": "life",
+  "span": true,
+  "year": 1457,
+  "date": "1457-02-13",
+  "end": "1482-03-27",
+  "region": "Flanders",
+  "country": "Belgium",
+  "realm": "Burgundian Netherlands",
+  "place": {
+   "name": "Bruges",
+   "qid": "Q12994",
+   "lat": 51.2089,
+   "lon": 3.2242
+  },
+  "names": {
+   "fr": "Marie de Bourgogne",
+   "de": "Maria von Burgund"
+  },
+  "people": [
+   "Q157073"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mary of Burgundy (revision 1386930862)",
+    "url": "https://en.wikipedia.org/wiki/Mary_of_Burgundy?oldid=1386930862"
+   },
+   {
+    "title": "Canon van Nederland: Mary of Burgundy",
+    "url": "https://www.canonvannederland.nl/en/mariavanbourgondie"
+   }
+  ],
+  "facts": [
+   "The only child of Charles the Bold, she became ruler of the Burgundian lands when her father fell at Nancy.",
+   "Louis XI of France seized much of her inheritance, sparking the War of the Burgundian Succession.",
+   "She married Maximilian of Austria to win Habsburg support against France.",
+   "Nicknamed 'the Rich', she was the mother of Philip the Handsome."
+  ]
+ },
+ {
+  "id": "life-maximilian-i",
+  "qid": "Q150726",
+  "name": "Life of Maximilian I, Holy Roman Emperor",
+  "kind": "life",
+  "span": true,
+  "year": 1459,
+  "date": "1459-03-22",
+  "end": "1519-01-12",
+  "region": "Austria",
+  "country": "Austria",
+  "realm": "Holy Roman Empire (Archduchy of Austria)",
+  "place": {
+   "name": "Wels, Upper Austria",
+   "qid": "Q178582",
+   "lat": 48.15,
+   "lon": 14.0167
+  },
+  "names": {
+   "fr": "Maximilien Ier de Habsbourg",
+   "de": "Maximilian I."
+  },
+  "people": [
+   "Q150726"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Maximilian I, Holy Roman Emperor (revision 1388236525)",
+    "url": "https://en.wikipedia.org/wiki/Maximilian_I,_Holy_Roman_Emperor?oldid=1388236525"
+   },
+   {
+    "title": "Austria-Forum (AEIOU): Maximilian I",
+    "url": "https://austria-forum.org/af/AEIOU/Maximilian_I./Maximilian_I._english"
+   },
+   {
+    "title": "Britannica: Maximilian I, Holy Roman emperor",
+    "url": "https://www.britannica.com/biography/Maximilian-I-Holy-Roman-emperor"
+   }
+  ],
+  "facts": [
+   "As a small child he was besieged in Vienna with his parents by his uncle Albert, and is said to have begged soldiers for bread.",
+   "The son of Frederick III expanded Habsburg power through war and by marrying Mary of Burgundy.",
+   "Never crowned by the pope, he proclaimed himself emperor at Trento, breaking with tradition.",
+   "Called the 'last knight', he married his son Philip to Joanna of Castile, paving the way for his grandson Charles V."
+  ]
+ },
+ {
+  "id": "life-louis-xii",
+  "qid": "Q58514",
+  "name": "Life of Louis XII of France",
+  "kind": "life",
+  "span": true,
+  "year": 1462,
+  "date": "1462",
+  "end": "1515-01-01",
+  "region": "Paris",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Hôtel des Tournelles, Paris",
+   "qid": "Q1476769",
+   "lat": 48.8544,
+   "lon": 2.365
+  },
+  "names": {
+   "fr": "Louis XII",
+   "de": "Ludwig XII."
+  },
+  "people": [
+   "Q58514"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Louis XII (revision 1382266578)",
+    "url": "https://en.wikipedia.org/wiki/Louis_XII?oldid=1382266578"
+   },
+   {
+    "title": "Britannica: Louis XII",
+    "url": "https://www.britannica.com/biography/Louis-XII"
+   }
+  ],
+  "facts": [
+   "Forced by Louis XI to marry his disabled daughter Joan, he later had the marriage annulled and wed Anne of Brittany.",
+   "As Duke of Orléans he rebelled in the Mad War and was captured at Saint-Aubin-du-Cormier, then pardoned by Charles VIII.",
+   "In the Italian Wars he conquered the Duchy of Milan and briefly held Naples before ceding it to Ferdinand of Aragon.",
+   "The Estates named him 'Father of the People' for cutting the taille, and he took the porcupine as his badge."
+  ]
+ },
+ {
+  "id": "life-giovanni-pico-della-mirandola",
+  "qid": "Q182128",
+  "name": "Life of Giovanni Pico della Mirandola",
+  "kind": "life",
+  "span": true,
+  "year": 1463,
+  "date": "1463-02-24",
+  "end": "1494-11-17",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "names": {
+   "fr": "Jean Pic de la Mirandole",
+   "de": "Giovanni Pico della Mirandola"
+  },
+  "people": [
+   "Q182128"
+  ],
+  "themes": [
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Giovanni Pico della Mirandola (revision 1387329965)",
+    "url": "https://en.wikipedia.org/wiki/Giovanni_Pico_della_Mirandola?oldid=1387329965"
+   },
+   {
+    "title": "University of Bologna: Giovanni Pico della Mirandola",
+    "url": "https://unibo.it/en/university/who-we-are/our-history/famous-people-and-students/giovanni-pico-della-mirandola-1"
+   }
+  ],
+  "facts": [
+   "The precocious son of the lord of a small town near Modena studied canon law at Bologna.",
+   "He offered to defend nine hundred theses on religion, philosophy and magic against all comers, and his book of them was banned by the Church.",
+   "He wrote the Oration on the Dignity of Man, called the 'Manifesto of the Renaissance'.",
+   "He founded the tradition of Christian Kabbalah and was a close friend of the poet Angelo Poliziano and the friar Savonarola."
+  ]
+ },
+ {
+  "id": "life-elizabeth-of-york",
+  "qid": "Q207953",
+  "name": "Life of Elizabeth of York",
+  "kind": "life",
+  "span": true,
+  "year": 1466,
+  "date": "1466",
+  "end": "1503-02-11",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Tower of London",
+   "qid": "Q62378",
+   "lat": 51.5082,
+   "lon": -0.0762
+  },
+  "names": {
+   "fr": "Élisabeth d'York",
+   "de": "Elizabeth of York"
+  },
+  "people": [
+   "Q207953"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Elizabeth of York (revision 1383702795)",
+    "url": "https://en.wikipedia.org/wiki/Elizabeth_of_York?oldid=1383702795"
+   },
+   {
+    "title": "Historic Royal Palaces: The death of Elizabeth of York at the Tower of London",
+    "url": "https://www.hrp.org.uk/blog/death-of-elizabeth-of-york-at-the-tower-of-london/"
+   }
+  ],
+  "facts": [
+   "The eldest child of Edward IV and Elizabeth Woodville spent months in sanctuary at Westminster Abbey with her mother.",
+   "Her younger brothers became known as the Princes in the Tower after they vanished under Richard III.",
+   "Henry Tudor promised to marry her before invading, winning Yorkist support, and their marriage joined the warring houses.",
+   "She was the mother of Arthur, Prince of Wales, and of Henry VIII."
+  ]
+ },
+ {
+  "id": "life-erasmus",
+  "qid": "Q43499",
+  "name": "Life of Erasmus",
+  "kind": "life",
+  "span": true,
+  "year": 1466,
+  "date": "1466",
+  "end": "1536-07-12",
+  "circa": true,
+  "slack": 5,
+  "region": "Switzerland",
+  "country": "Switzerland",
+  "realm": "Old Swiss Confederacy (Basel)",
+  "place": {
+   "name": "Basel",
+   "qid": "Q78",
+   "lat": 47.5581,
+   "lon": 7.5878
+  },
+  "names": {
+   "fr": "Érasme",
+   "de": "Erasmus von Rotterdam"
+  },
+  "people": [
+   "Q43499"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Erasmus (revision 1387332032)",
+    "url": "https://en.wikipedia.org/wiki/Erasmus?oldid=1387332032"
+   },
+   {
+    "title": "Britannica: Desiderius Erasmus",
+    "url": "https://www.britannica.com/biography/Desiderius-Erasmus"
+   },
+   {
+    "title": "World History Encyclopedia: Desiderius Erasmus",
+    "url": "https://www.worldhistory.org/Desiderius_Erasmus/"
+   },
+   {
+    "title": "Historisches Lexikon der Schweiz: Erasmus von Rotterdam",
+    "url": "https://hls-dhs-dss.ch/de/articles/010590/"
+   }
+  ],
+  "facts": [
+   "The Dutch humanist, born to a priest who could not marry, wrote The Praise of Folly and Handbook of a Christian Knight.",
+   "He prepared pioneering Latin and Greek editions of the New Testament that influenced both the Reformation and the Catholic Reformation.",
+   "He remained a Catholic priest all his life, urging reform of the Church from within and tolerance on lesser matters.",
+   "He worked with the printer Aldus Manutius in Venice and later with the great Basel publisher Johann Froben."
+  ]
+ },
+ {
+  "id": "life-paul-iii",
+  "qid": "Q133001",
+  "name": "Life of Pope Paul III",
+  "kind": "life",
+  "span": true,
+  "year": 1468,
+  "date": "1468",
+  "end": "1549-11-10",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Paul III",
+   "de": "Paul III."
+  },
+  "people": [
+   "Q133001"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Paul III (revision 1376824892)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Paul_III?oldid=1376824892"
+   },
+   {
+    "title": "Britannica: Paul III",
+    "url": "https://www.britannica.com/biography/Paul-III"
+   }
+  ],
+  "facts": [
+   "As a young cleric he kept a mistress and fathered several children, including Pier Luigi Farnese.",
+   "He became pope after the Sack of Rome and formed a Holy League with Charles V against the Ottomans.",
+   "He approved the Jesuits and opened the Council of Trent, launching the Catholic Reformation.",
+   "He was a patron of Michelangelo, Titian painted him with his grandsons, and Copernicus dedicated his heliocentric treatise to him."
+  ]
+ },
+ {
+  "id": "life-manuel-i-portugal",
+  "qid": "Q191231",
+  "name": "Life of Manuel I of Portugal",
+  "kind": "life",
+  "span": true,
+  "year": 1469,
+  "date": "1469",
+  "end": "1521-12-13",
+  "region": "Portugal",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Ribeira Palace, Lisbon",
+   "qid": "Q1939953",
+   "lat": 38.7075,
+   "lon": -9.1364
+  },
+  "names": {
+   "fr": "Manuel Ier de Portugal",
+   "de": "Manuel I."
+  },
+  "people": [
+   "Q191231"
+  ],
+  "themes": [
+   "monarchy",
+   "exploration"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Manuel I of Portugal (revision 1377058583)",
+    "url": "https://en.wikipedia.org/wiki/Manuel_I_of_Portugal?oldid=1377058583"
+   },
+   {
+    "title": "Britannica: Manuel I",
+    "url": "https://www.britannica.com/biography/Manuel-I"
+   }
+  ],
+  "facts": [
+   "Called the Fortunate, the former Duke of Beja succeeded his cousin John II as King of Portugal.",
+   "He sponsored Vasco da Gama's voyage that found the sea route to India.",
+   "Navigators he financed included Pedro Álvares Cabral, who reached Brazil, and Afonso de Albuquerque in the Indian Ocean.",
+   "He built the Jerónimos monastery at Belém and gave his name to the ornate Manueline style of architecture."
+  ]
+ },
+ {
+  "id": "life-niccolo-machiavelli",
+  "qid": "Q1399",
+  "name": "Life of Niccolò Machiavelli",
+  "kind": "life",
+  "span": true,
+  "year": 1469,
+  "date": "1469-05-03",
+  "end": "1527-06-21",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "names": {
+   "fr": "Nicolas Machiavel",
+   "de": "Niccolò Machiavelli"
+  },
+  "people": [
+   "Q1399"
+  ],
+  "themes": [
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Niccolò Machiavelli (revision 1384395055)",
+    "url": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli?oldid=1384395055"
+   },
+   {
+    "title": "Britannica: Niccolò Machiavelli",
+    "url": "https://www.britannica.com/biography/Niccolo-Machiavelli"
+   }
+  ],
+  "facts": [
+   "As a boy in Florence he witnessed the bloody aftermath of the Pazzi plot against the Medici.",
+   "He served the Florentine Republic for years as secretary of its second chancery, handling diplomacy and military affairs.",
+   "When the Medici returned to power he lost his post, was wrongly suspected of treason and sent into exile.",
+   "He wrote The Prince, a treatise on how rulers gain and keep power, and is called the father of modern political science."
+  ]
+ },
+ {
+  "id": "life-charles-viii-of-france",
+  "qid": "Q134452",
+  "name": "Life of Charles VIII of France",
+  "kind": "life",
+  "span": true,
+  "year": 1470,
+  "date": "1470-06-30",
+  "end": "1498-04-07",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Château d'Amboise",
+   "qid": "Q205116",
+   "lat": 47.4114,
+   "lon": 0.9825
+  },
+  "names": {
+   "fr": "Charles VIII",
+   "de": "Karl VIII."
+  },
+  "people": [
+   "Q134452"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles VIII of France (revision 1384781880)",
+    "url": "https://en.wikipedia.org/wiki/Charles_VIII_of_France?oldid=1384781880"
+   },
+   {
+    "title": "Britannica: Charles VIII",
+    "url": "https://www.britannica.com/biography/Charles-VIII"
+   },
+   {
+    "title": "Château royal d'Amboise: The strange death of Charles VIII at Amboise",
+    "url": "https://www.chateau-amboise.com/en/the-strange-death-of-charles-viii-at-amboise/"
+   }
+  ],
+  "facts": [
+   "The only surviving son of Louis XI became king at thirteen, with his sister Anne as regent.",
+   "He married Anne of Brittany although she had already been wed by proxy to Maximilian of Austria.",
+   "Called 'the Affable', he invaded Italy with powerful artillery to claim the Kingdom of Naples.",
+   "An Italian coalition tried to stop his army at Fornovo as he marched back to France."
+  ]
+ },
+ {
+  "id": "life-edward-v",
+  "qid": "Q170470",
+  "name": "Life of Edward V",
+  "kind": "life",
+  "span": true,
+  "year": 1470,
+  "date": "1470-11-02",
+  "end": "1483",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Tower of London",
+   "qid": "Q62378",
+   "lat": 51.5082,
+   "lon": -0.0762
+  },
+  "names": {
+   "fr": "Édouard V",
+   "de": "Eduard V."
+  },
+  "people": [
+   "Q170470"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edward V (revision 1387307314)",
+    "url": "https://en.wikipedia.org/wiki/Edward_V?oldid=1387307314"
+   },
+   {
+    "title": "Britannica: Edward V",
+    "url": "https://www.britannica.com/biography/Edward-V"
+   },
+   {
+    "title": "Historic Royal Palaces: The Princes in the Tower",
+    "url": "https://hrp.org.uk/tower-of-london/history-and-stories/the-princes-in-the-tower/"
+   }
+  ],
+  "facts": [
+   "He was born in sanctuary at Westminster, where his mother Elizabeth Woodville had fled from the Lancastrians.",
+   "As Prince of Wales he was brought up at Ludlow Castle under his uncle Anthony Woodville, Earl Rivers.",
+   "He succeeded his father Edward IV as a boy but was never crowned, and his uncle the Duke of Gloucester deposed him.",
+   "He and his younger brother Richard are known as the Princes in the Tower."
+  ]
+ },
+ {
+  "id": "life-isabella-of-aragon-portugal",
+  "qid": "Q466305",
+  "name": "Life of Isabella of Aragon, Queen of Portugal",
+  "kind": "life",
+  "span": true,
+  "year": 1470,
+  "date": "1470-10-02",
+  "end": "1498-08-23",
+  "circa": true,
+  "slack": 1,
+  "region": "Aragon",
+  "country": "Spain",
+  "realm": "Crown of Aragon",
+  "place": {
+   "name": "Zaragoza",
+   "qid": "Q10305",
+   "lat": 41.65,
+   "lon": -0.8833
+  },
+  "names": {
+   "fr": "Isabelle d'Aragon",
+   "de": "Isabella von Spanien"
+  },
+  "people": [
+   "Q466305"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Isabella of Aragon, Queen of Portugal (revision 1376332037)",
+    "url": "https://en.wikipedia.org/wiki/Isabella_of_Aragon,_Queen_of_Portugal?oldid=1376332037"
+   },
+   {
+    "title": "Encyclopedia.com (Women in World History): Isabella of Asturias (1471–1498)",
+    "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabella-asturias-1471-1498"
+   }
+  ],
+  "facts": [
+   "The eldest child of Ferdinand of Aragon and Isabella of Castile was a pawn in the war over the Castilian succession.",
+   "The Treaty of Alcáçovas promised her to a Portuguese prince five years her junior and sent her to live in Portugal as a guarantee.",
+   "Widowed when her first husband died in a riding accident, she starved and scourged herself in mourning.",
+   "She became heir to Castile after her brother John died, and was queen of Manuel I of Portugal."
+  ]
+ },
+ {
+  "id": "life-albrecht-durer",
+  "qid": "Q5580",
+  "name": "Life of Albrecht Dürer",
+  "kind": "life",
+  "span": true,
+  "year": 1471,
+  "date": "1471-05-21",
+  "end": "1528-04-06",
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "Free Imperial City of Nuremberg",
+  "place": {
+   "name": "Nuremberg",
+   "qid": "Q2090",
+   "lat": 49.4539,
+   "lon": 11.0775
+  },
+  "names": {
+   "fr": "Albrecht Dürer",
+   "de": "Albrecht Dürer"
+  },
+  "people": [
+   "Q5580"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Albrecht Dürer (revision 1386648692)",
+    "url": "https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer?oldid=1386648692"
+   },
+   {
+    "title": "Britannica: Albrecht Dürer",
+    "url": "https://www.britannica.com/biography/Albrecht-Durer-German-artist"
+   }
+  ],
+  "facts": [
+   "The son of a Nuremberg goldsmith from Hungary, he made his name across Europe with high-quality woodcut prints.",
+   "He was in contact with Raphael, Giovanni Bellini and Leonardo da Vinci, and was patronised by Emperor Maximilian I.",
+   "He brought classical motifs and the nude into Northern art, becoming a central figure of the Northern Renaissance.",
+   "His friend was the humanist Willibald Pirckheimer, and he wrote treatises on perspective and human proportion."
+  ]
+ },
+ {
+  "id": "life-lucas-cranach-the-elder",
+  "qid": "Q191748",
+  "name": "Life of Lucas Cranach the Elder",
+  "kind": "life",
+  "span": true,
+  "year": 1472,
+  "date": "1472",
+  "end": "1553-10-16",
+  "region": "Saxony",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Weimar",
+   "qid": "Q3955",
+   "lat": 50.9811,
+   "lon": 11.3294
+  },
+  "names": {
+   "fr": "Lucas Cranach l'Ancien",
+   "de": "Lucas Cranach der Ältere"
+  },
+  "people": [
+   "Q191748"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lucas Cranach the Elder (revision 1370872527)",
+    "url": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder?oldid=1370872527"
+   },
+   {
+    "title": "Britannica: Lucas Cranach, the Elder",
+    "url": "https://www.britannica.com/topic/Lucas-Cranach-the-Elder"
+   }
+  ],
+  "facts": [
+   "The Franconian painter was court painter to the Electors of Saxony for most of his career.",
+   "A close friend of Martin Luther, he painted the reformer many times and embraced the Protestant cause.",
+   "Besides painting, he held the monopoly on selling medicines in Wittenberg and ran a printing press.",
+   "His signature on paintings was a winged snake, an emblem granted by the Elector of Saxony."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-james-iv-of-scotland",
+  "qid": "Q137906",
+  "name": "Life of James IV of Scotland",
+  "kind": "life",
+  "span": true,
+  "year": 1473,
+  "date": "1473",
+  "end": "1513-09-09",
+  "region": "Northumberland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Flodden Field, near Branxton",
+   "qid": "Q1863571",
+   "lat": 55.6309,
+   "lon": -2.1683
+  },
+  "names": {
+   "fr": "Jacques IV d'Écosse",
+   "de": "Jakob IV."
+  },
+  "people": [
+   "Q137906"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: James IV (revision 1389397495)",
+    "url": "https://en.wikipedia.org/wiki/James_IV?oldid=1389397495"
+   },
+   {
+    "title": "The Royal Family: James IV (r.1488-1513)",
+    "url": "https://www.royal.uk/james-iv-r1488-1513"
+   }
+  ],
+  "facts": [
+   "He came to the Scottish throne at fifteen after rebels with him as their figurehead defeated his father at Sauchieburn.",
+   "He greatly expanded the royal navy, building the Great Michael, the largest warship of her time.",
+   "Under his patronage printing came to Scotland and the University of Aberdeen was founded.",
+   "He married Margaret Tudor under the Treaty of Perpetual Peace with England, but later invaded England in support of France."
+  ]
+ },
+ {
+  "id": "life-nicolaus-copernicus",
+  "qid": "Q619",
+  "name": "Life of Nicolaus Copernicus",
+  "kind": "life",
+  "span": true,
+  "year": 1473,
+  "date": "1473-02-19",
+  "end": "1543",
+  "region": "Poland",
+  "country": "Poland",
+  "realm": "Kingdom of Poland",
+  "place": {
+   "name": "Toruń",
+   "qid": "Q47554",
+   "lat": 53.0167,
+   "lon": 18.6167
+  },
+  "names": {
+   "fr": "Nicolas Copernic",
+   "de": "Nikolaus Kopernikus"
+  },
+  "people": [
+   "Q619"
+  ],
+  "themes": [
+   "science"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nicolaus Copernicus (revision 1386921680)",
+    "url": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus?oldid=1386921680"
+   },
+   {
+    "title": "Nicolaus Copernicus University: Childhood and background (1473-1491)",
+    "url": "https://nct.umk.pl/en/biography/childhood-and-background-1473-1491/controversies-the-wandering-home-of-the-copernicus-family"
+   }
+  ],
+  "facts": [
+   "The polymath from Royal Prussia was a canon of the Warmia cathedral chapter, with a doctorate in canon law.",
+   "His maternal uncle and patron, a Bishop of Warmia, was called 'the devil incarnate' by the Grand Master of the Teutonic Order.",
+   "He formulated a model of the universe with the Sun, not the Earth, at its centre, in On the Revolutions of the Celestial Spheres.",
+   "He also derived a quantity theory of money and an economic principle later called Gresham's law."
+  ]
+ },
+ {
+  "id": "life-thomas-wolsey",
+  "qid": "Q206512",
+  "name": "Life of Thomas Wolsey",
+  "kind": "life",
+  "span": true,
+  "year": 1473,
+  "date": "1473",
+  "end": "1530-11-29",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Leicester Abbey",
+   "qid": "Q83065",
+   "lat": 52.6461,
+   "lon": -1.1386
+  },
+  "names": {
+   "fr": "Thomas Wolsey",
+   "de": "Thomas Wolsey"
+  },
+  "people": [
+   "Q206512"
+  ],
+  "themes": [
+   "church",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Thomas Wolsey (revision 1382416682)",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Wolsey?oldid=1382416682"
+   },
+   {
+    "title": "The Anne Boleyn Files: 29 November 1530 - Cardinal Wolsey dies at Leicester",
+    "url": "https://www.theanneboleynfiles.com/29-november-1530-cardinal-wolsey-dies-at-leicester/"
+   }
+  ],
+  "facts": [
+   "The Ipswich-born cleric became almoner to Henry VIII and soon controlled virtually all matters of state.",
+   "He was Archbishop of York, papal legate and a cardinal created by Pope Leo X.",
+   "As Lord Chancellor he had so much power he was called the alter rex, 'the other king'.",
+   "He fell from favour after failing to obtain an annulment of the king's marriage to Catherine of Aragon."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-cesare-borgia",
+  "qid": "Q187998",
+  "name": "Life of Cesare Borgia",
+  "kind": "life",
+  "span": true,
+  "year": 1475,
+  "date": "1475",
+  "end": "1507-03-12",
+  "region": "Navarre",
+  "country": "Spain",
+  "realm": "Kingdom of Navarre",
+  "place": {
+   "name": "Viana, Navarre",
+   "qid": "Q907241",
+   "lat": 42.5151,
+   "lon": -2.3718
+  },
+  "names": {
+   "fr": "César Borgia",
+   "de": "Cesare Borgia"
+  },
+  "people": [
+   "Q187998"
+  ],
+  "themes": [
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cesare Borgia (revision 1387934963)",
+    "url": "https://en.wikipedia.org/wiki/Cesare_Borgia?oldid=1387934963"
+   },
+   {
+    "title": "History Today: Death of Cesare Borgia",
+    "url": "https://www.historytoday.com/archive/months-past/death-cesare-borgia"
+   }
+  ],
+  "facts": [
+   "The illegitimate son of Pope Alexander VI and brother of Lucrezia was made a cardinal, then resigned after his brother's murder.",
+   "He served as a condottiero for Louis XII of France and carved out a state for himself in central Italy.",
+   "Machiavelli famously described his quest for power in The Prince.",
+   "After running foul of Pope Julius II he was imprisoned in Spain, escaped and served King John III of Navarre."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-leo-x",
+  "qid": "Q49237",
+  "name": "Life of Pope Leo X",
+  "kind": "life",
+  "span": true,
+  "year": 1475,
+  "date": "1475-12-11",
+  "end": "1521-12-01",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Léon X",
+   "de": "Leo X."
+  },
+  "people": [
+   "Q49237"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Leo X (revision 1387156673)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Leo_X?oldid=1387156673"
+   },
+   {
+    "title": "Britannica: Leo X",
+    "url": "https://www.britannica.com/biography/Leo-X"
+   }
+  ],
+  "facts": [
+   "The second son of Lorenzo the Magnificent was taught by Poliziano, Pico della Mirandola and Marsilio Ficino.",
+   "Made a cardinal at thirteen, he became pope after Julius II and oversaw the end of the Fifth Lateran Council.",
+   "He granted indulgences for rebuilding St Peter's Basilica, a practice challenged by Martin Luther's theses.",
+   "He condemned Luther in the bull Exsurge Domine and was a lavish patron of the arts."
+  ]
+ },
+ {
+  "id": "life-michelangelo",
+  "qid": "Q5592",
+  "name": "Life of Michelangelo",
+  "kind": "life",
+  "span": true,
+  "year": 1475,
+  "date": "1475-03-06",
+  "end": "1564-02-18",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Michel-Ange Buronarroti",
+   "de": "Michelangelo"
+  },
+  "people": [
+   "Q5592"
+  ],
+  "themes": [
+   "art",
+   "architecture"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Michelangelo (revision 1386047915)",
+    "url": "https://en.wikipedia.org/wiki/Michelangelo?oldid=1386047915"
+   },
+   {
+    "title": "Britannica: Michelangelo",
+    "url": "https://www.britannica.com/biography/Michelangelo"
+   },
+   {
+    "title": "Italian Art Society: On this day, 18 February 1564, Michelangelo Buonarroti died in Rome",
+    "url": "https://www.italianartsociety.org/2019/02/on-this-day-18-february-1564-michelangelo-buonarroti-died-in-rome/"
+   }
+  ],
+  "facts": [
+   "As a child he lived with a stonecutter's family at Settignano, and joked that he took in the knack of the chisel with his nurse's milk.",
+   "He sculpted the Pietà and David before the age of thirty.",
+   "He painted the Genesis scenes on the Sistine Chapel ceiling and The Last Judgment on its altar wall.",
+   "He designed the Laurentian Library and became chief architect of St Peter's Basilica, whose dome follows his design."
+  ]
+ },
+ {
+  "id": "life-anne-of-brittany",
+  "qid": "Q201143",
+  "name": "Life of Anne of Brittany",
+  "kind": "life",
+  "span": true,
+  "year": 1477,
+  "date": "1477",
+  "end": "1514-01-09",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Château de Blois",
+   "qid": "Q4055",
+   "lat": 47.5856,
+   "lon": 1.3311
+  },
+  "names": {
+   "fr": "Anne de Bretagne",
+   "de": "Anne de Bretagne"
+  },
+  "people": [
+   "Q201143"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Anne of Brittany (revision 1386987573)",
+    "url": "https://en.wikipedia.org/wiki/Anne_of_Brittany?oldid=1386987573"
+   },
+   {
+    "title": "Britannica: Anne of Brittany",
+    "url": "https://www.britannica.com/biography/Anne-of-Brittany"
+   }
+  ],
+  "facts": [
+   "The heiress of Francis II, last Montfort Duke of Brittany, became duchess as a girl of eleven.",
+   "She married Maximilian of Austria by proxy, but Charles VIII of France forced her to renounce it and married her himself.",
+   "After Charles VIII died she had to marry his successor Louis XII to keep Brittany tied to France.",
+   "She was the only woman to be queen consort of France twice, and defended her duchy's independence."
+  ]
+ },
+ {
+  "id": "life-clement-vii",
+  "qid": "Q83159",
+  "name": "Life of Pope Clement VII",
+  "kind": "life",
+  "span": true,
+  "year": 1478,
+  "date": "1478",
+  "end": "1534-09-25",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Clément VII",
+   "de": "Clemens VII."
+  },
+  "people": [
+   "Q83159"
+  ],
+  "themes": [
+   "church",
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Clement VII (revision 1385388205)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Clement_VII?oldid=1385388205"
+   },
+   {
+    "title": "Italian Art Society: Pope Clement VII died on 25 September 1534 in Rome",
+    "url": "https://www.italianartsociety.org/2015/09/pope-clement-vii-a-key-player-in-the-historical-and-artistic-events-of-the-high-renaissance-died-on-25-september-1534-in-rome/"
+   }
+  ],
+  "facts": [
+   "The illegitimate son of Giuliano de' Medici served as chief adviser to his cousin Pope Leo X and governed Florence.",
+   "His quarrel with Charles V led to the Sack of Rome, during which he was imprisoned in the Castel Sant'Angelo.",
+   "He refused to annul Henry VIII's marriage, and England broke away from the Catholic Church.",
+   "He commissioned work from Raphael, Cellini and Michelangelo, including The Last Judgment in the Sistine Chapel."
+  ]
+ },
+ {
+  "id": "life-philip-i-of-castile",
+  "qid": "Q157098",
+  "name": "Life of Philip the Handsome",
+  "kind": "life",
+  "span": true,
+  "year": 1478,
+  "date": "1478",
+  "end": "1506-09-25",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Burgos",
+   "qid": "Q9580",
+   "lat": 42.3408,
+   "lon": -3.6997
+  },
+  "names": {
+   "fr": "Philippe Ier de Castille",
+   "de": "Philipp I."
+  },
+  "people": [
+   "Q157098"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Philip I of Castile (revision 1387857611)",
+    "url": "https://en.wikipedia.org/wiki/Philip_the_Handsome?oldid=1387857611"
+   },
+   {
+    "title": "Britannica: Philip I, king of Castile",
+    "url": "https://www.britannica.com/biography/Philip-I-king-of-Castile"
+   }
+  ],
+  "facts": [
+   "The son of Maximilian of Austria and Mary of Burgundy inherited the Burgundian Netherlands as a small boy.",
+   "He proved a popular ruler in the Low Countries, favouring peace and economic development.",
+   "His father arranged his marriage to Joanna, daughter of Ferdinand and Isabella, while his sister married her brother John.",
+   "He became the first Habsburg King of Castile, ruling by right of his wife."
+  ]
+ },
+ {
+  "id": "life-thomas-more",
+  "qid": "Q42544",
+  "name": "Life of Thomas More",
+  "kind": "life",
+  "span": true,
+  "year": 1478,
+  "date": "1478-02-07",
+  "end": "1535-07-06",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Tower Hill, London",
+   "qid": "Q499565",
+   "lat": 51.5085,
+   "lon": -0.0782
+  },
+  "names": {
+   "fr": "Thomas More",
+   "de": "Thomas Morus"
+  },
+  "people": [
+   "Q42544"
+  ],
+  "themes": [
+   "learning",
+   "law",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Thomas More (revision 1387492139)",
+    "url": "https://en.wikipedia.org/wiki/Thomas_More?oldid=1387492139"
+   },
+   {
+    "title": "Britannica: Sir Thomas More",
+    "url": "https://www.britannica.com/biography/Thomas-More-English-humanist-and-statesman"
+   },
+   {
+    "title": "The National Archives blog: The treason of Sir Thomas More",
+    "url": "https://blog.nationalarchives.gov.uk/the-treason-of-sir-thomas-more/"
+   }
+  ],
+  "facts": [
+   "The London lawyer's son was found a place at Oxford by Archbishop John Morton, and Erasmus called him 'born and designed for friendship'.",
+   "He wrote Utopia, describing the political system of an imaginary island state.",
+   "He served Henry VIII as Lord Chancellor and wrote polemics against Luther, Zwingli and Tyndale.",
+   "He refused to accept the king as supreme head of the Church of England or to swear the Oath of Supremacy."
+  ]
+ },
+ {
+  "id": "life-joanna-of-castile",
+  "qid": "Q171136",
+  "name": "Life of Joanna the Mad",
+  "kind": "life",
+  "span": true,
+  "year": 1479,
+  "date": "1479",
+  "end": "1555-04-12",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Royal Palace of Tordesillas",
+   "qid": "Q286004",
+   "lat": 41.5009,
+   "lon": -5.0005
+  },
+  "names": {
+   "fr": "Jeanne Ire de Castille",
+   "de": "Johanna von Kastilien"
+  },
+  "people": [
+   "Q171136"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Joanna of Castile (revision 1387857892)",
+    "url": "https://en.wikipedia.org/wiki/Joanna_of_Castile?oldid=1387857892"
+   },
+   {
+    "title": "Britannica: Joan, queen of Castile and Aragon",
+    "url": "https://britannica.com/biography/Joan-queen-of-Castile-and-Aragon"
+   }
+  ],
+  "facts": [
+   "The daughter of Ferdinand and Isabella was married to the Austrian archduke Philip the Handsome.",
+   "The deaths of her brother, elder sister and nephew made her heir to Castile and Aragon.",
+   "Declared insane, she was confined at Tordesillas while her father ruled as regent.",
+   "Her son Charles became king and kept her as nominal co-monarch in confinement for decades."
+  ]
+ },
+ {
+  "id": "life-lucrezia-borgia",
+  "qid": "Q191103",
+  "name": "Life of Lucrezia Borgia",
+  "kind": "life",
+  "span": true,
+  "year": 1480,
+  "date": "1480-04-18",
+  "end": "1519-06-24",
+  "region": "Emilia-Romagna",
+  "country": "Italy",
+  "realm": "Duchy of Ferrara",
+  "place": {
+   "name": "Delizia di Belriguardo, Voghiera, near Ferrara",
+   "qid": "Q3705095",
+   "lat": 44.7527,
+   "lon": 11.7557
+  },
+  "names": {
+   "fr": "Lucrèce Borgia",
+   "de": "Lucrezia Borgia"
+  },
+  "people": [
+   "Q191103"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lucrezia Borgia (revision 1388036296)",
+    "url": "https://en.wikipedia.org/wiki/Lucrezia_Borgia?oldid=1388036296"
+   },
+   {
+    "title": "Britannica: Lucrezia Borgia",
+    "url": "https://www.britannica.com/biography/Lucrezia-Borgia"
+   },
+   {
+    "title": "Encyclopedia.com: Borgia, Lucrezia (1480–1519)",
+    "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/lucrezia-borgia"
+   }
+  ],
+  "facts": [
+   "The illegitimate daughter of Pope Alexander VI and Vannozza dei Cattanei was the sister of Cesare Borgia.",
+   "Her family married her to Giovanni Sforza of Pesaro, then to Alfonso of Aragon, Duke of Bisceglie.",
+   "Her third husband was Alfonso I d'Este, Duke of Ferrara.",
+   "She once governed Spoleto, and later legend cast her as a femme fatale."
+  ]
+ },
+ {
+  "id": "life-christian-ii-denmark",
+  "qid": "Q154460",
+  "name": "Life of Christian II of Denmark",
+  "kind": "life",
+  "span": true,
+  "year": 1481,
+  "date": "1481",
+  "end": "1559-01-25",
+  "region": "Denmark",
+  "country": "Denmark",
+  "realm": "Kingdom of Denmark",
+  "place": {
+   "name": "Kalundborg",
+   "qid": "Q204957",
+   "lat": 55.6814,
+   "lon": 11.085
+  },
+  "names": {
+   "fr": "Christian II de Danemark",
+   "de": "Christian II."
+  },
+  "people": [
+   "Q154460"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Christian II of Denmark (revision 1385474432)",
+    "url": "https://en.wikipedia.org/wiki/Christian_II_of_Denmark?oldid=1385474432"
+   },
+   {
+    "title": "Britannica: Christian II",
+    "url": "https://www.britannica.com/biography/Christian-II-Scandinavian-king"
+   }
+  ],
+  "facts": [
+   "The King of Denmark and Norway fought to hold the Scandinavian kingdoms together in the Kalmar Union.",
+   "After conquering Sweden he presided over the Stockholm Bloodbath, earning the name 'the Tyrant'.",
+   "The Swedes rose against him under Gustav Vasa, and Danish nobles later drove him into exile in the Netherlands.",
+   "He married Isabella of Austria, a granddaughter of Emperor Maximilian I, and was held captive for decades after trying to win back his thrones."
+  ]
+ },
+ {
+  "id": "life-francois-rabelais",
+  "qid": "Q131018",
+  "name": "Life of François Rabelais",
+  "kind": "life",
+  "span": true,
+  "year": 1483,
+  "date": "1483",
+  "end": "1553",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3522
+  },
+  "names": {
+   "fr": "François Rabelais",
+   "de": "François Rabelais"
+  },
+  "people": [
+   "Q131018"
+  ],
+  "themes": [
+   "learning",
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: François Rabelais (revision 1385040238)",
+    "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Rabelais?oldid=1385040238"
+   },
+   {
+    "title": "Britannica: François Rabelais",
+    "url": "https://www.britannica.com/biography/Francois-Rabelais"
+   }
+  ],
+  "facts": [
+   "The French humanist, physician and priest wrote of the giants Gargantua and Pantagruel.",
+   "An admirer of Erasmus, he had his Greek books confiscated as a young friar when the Sorbonne banned the study of Greek.",
+   "He was attacked by both John Calvin and the Catholic hierarchy, and fled to Metz after the Sorbonne condemned his books.",
+   "He has been called the first great French prose author, and gave the language the adjective for gross, robust humour named after him."
+  ],
+  "circa": true,
+  "slack": 5,
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-martin-luther",
+  "qid": "Q9554",
+  "name": "Life of Martin Luther",
+  "kind": "life",
+  "span": true,
+  "year": 1483,
+  "date": "1483-11-10",
+  "end": "1546-02-18",
+  "region": "Saxony",
+  "country": "Germany",
+  "realm": "Holy Roman Empire (County of Mansfeld)",
+  "place": {
+   "name": "Eisleben",
+   "qid": "Q484870",
+   "lat": 51.5167,
+   "lon": 11.55
+  },
+  "names": {
+   "fr": "Martin Luther",
+   "de": "Martin Luther"
+  },
+  "people": [
+   "Q9554"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Martin Luther (revision 1387787720)",
+    "url": "https://en.wikipedia.org/wiki/Martin_Luther?oldid=1387787720"
+   },
+   {
+    "title": "Britannica: Martin Luther",
+    "url": "https://www.britannica.com/biography/Martin-Luther"
+   },
+   {
+    "title": "Britannica: Martin Luther - Later years",
+    "url": "https://www.britannica.com/biography/Martin-Luther/Later-years"
+   }
+  ],
+  "facts": [
+   "The son of a copper-mine leaseholder became an Augustinian friar and a professor at Wittenberg.",
+   "His Ninety-five Theses attacked the sale of indulgences and the authority of the pope.",
+   "Pope Leo X excommunicated him, and Emperor Charles V declared him an outlaw at the Diet of Worms.",
+   "He taught justification by faith alone, and his theology became the basis of Lutheranism."
+  ]
+ },
+ {
+  "id": "life-raphael",
+  "qid": "Q5597",
+  "name": "Life of Raphael",
+  "kind": "life",
+  "span": true,
+  "year": 1483,
+  "date": "1483",
+  "end": "1520-04-06",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Raphaël",
+   "de": "Raffael"
+  },
+  "people": [
+   "Q5597"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Raphael (revision 1370412674)",
+    "url": "https://en.wikipedia.org/wiki/Raphael?oldid=1370412674"
+   },
+   {
+    "title": "Britannica: Raphael",
+    "url": "https://www.britannica.com/biography/Raphael-Italian-painter-and-architect"
+   },
+   {
+    "title": "National Gallery: A brief introduction to Raphael's life and times",
+    "url": "https://www.nationalgallery.org.uk/exhibitions/past/the-credit-suisse-exhibition-raphael/a-brief-introduction-to-raphael-s-life-and-times"
+   }
+  ],
+  "facts": [
+   "The son of the court painter to the Dukes of Urbino probably trained in the workshop of Perugino.",
+   "Pope Julius II invited him to Rome to decorate the Apostolic Palace in the Vatican.",
+   "With Leonardo and Michelangelo he forms the traditional trinity of great masters of the High Renaissance.",
+   "He ran an unusually large workshop and also worked as an architect, including on the Vatican loggias."
+  ]
+ },
+ {
+  "id": "life-bartolome-de-las-casas",
+  "qid": "Q207416",
+  "name": "Life of Bartolomé de las Casas",
+  "kind": "life",
+  "span": true,
+  "year": 1484,
+  "date": "1484",
+  "end": "1566-07-18",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Madrid",
+   "qid": "Q2807",
+   "lat": 40.4169,
+   "lon": -3.7033
+  },
+  "names": {
+   "fr": "Bartolomé de las Casas",
+   "de": "Bartolomé de Las Casas"
+  },
+  "people": [
+   "Q207416"
+  ],
+  "themes": [
+   "church",
+   "society"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bartolomé de las Casas (revision 1386048911)",
+    "url": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas?oldid=1386048911"
+   },
+   {
+    "title": "World History Encyclopedia: Bartolomé de las Casas timeline",
+    "url": "https://www.worldhistory.org/timeline/Bartolome_de_las_Casas/"
+   }
+  ],
+  "facts": [
+   "The Spaniard from Seville arrived in Hispaniola as a settler and later became a Dominican friar.",
+   "He gave up his Indigenous labourers and pleaded with Charles V for the rights of Native peoples.",
+   "He wrote A Short Account of the Destruction of the Indies, exposing the conquistadors' atrocities.",
+   "He became first Bishop of Chiapas and argued against Sepúlveda in the Valladolid debate."
+  ]
+ },
+ {
+  "id": "life-huldrych-zwingli",
+  "qid": "Q123034",
+  "name": "Life of Huldrych Zwingli",
+  "kind": "life",
+  "span": true,
+  "year": 1484,
+  "date": "1484",
+  "end": "1531-10-11",
+  "region": "Switzerland",
+  "country": "Switzerland",
+  "realm": "Old Swiss Confederacy",
+  "place": {
+   "name": "Kappel am Albis",
+   "qid": "Q64589",
+   "lat": 47.2286,
+   "lon": 8.5272
+  },
+  "names": {
+   "fr": "Ulrich Zwingli",
+   "de": "Huldrych Zwingli"
+  },
+  "people": [
+   "Q123034"
+  ],
+  "themes": [
+   "church",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Huldrych Zwingli (revision 1387260158)",
+    "url": "https://en.wikipedia.org/wiki/Huldrych_Zwingli?oldid=1387260158"
+   },
+   {
+    "title": "Britannica: Kappel Wars",
+    "url": "https://www.britannica.com/event/Kappel-Wars"
+   }
+  ],
+  "facts": [
+   "The Swiss farmer's son studied at Vienna and Basel and was influenced by the writings of Erasmus.",
+   "As people's priest of the Grossmünster in Zurich he began preaching reform of the Church.",
+   "He attacked fasting in Lent and images in churches, and replaced the Mass with a new communion liturgy.",
+   "He led the Reformation in Switzerland, and his successor at Zurich was Heinrich Bullinger."
+  ]
+ },
+ {
+  "id": "life-catherine-of-aragon",
+  "qid": "Q162819",
+  "name": "Life of Catherine of Aragon",
+  "kind": "life",
+  "span": true,
+  "year": 1485,
+  "date": "1485-12-16",
+  "end": "1536-01-07",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Kimbolton Castle",
+   "qid": "Q501080",
+   "lat": 52.2956,
+   "lon": -0.3872
+  },
+  "names": {
+   "fr": "Catherine d'Aragon",
+   "de": "Katharina von Aragon"
+  },
+  "people": [
+   "Q162819"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Catherine of Aragon (revision 1387558264)",
+    "url": "https://en.wikipedia.org/wiki/Catherine_of_Aragon?oldid=1387558264"
+   },
+   {
+    "title": "Britannica: Catherine of Aragon",
+    "url": "https://www.britannica.com/biography/Catherine-of-Aragon"
+   },
+   {
+    "title": "The Anne Boleyn Files: 7 January 1536 – Catherine of Aragon dies at Kimbolton Castle",
+    "url": "https://www.theanneboleynfiles.com/7-january-1536-catherine-of-aragon-dies-at-kimbolton-castle"
+   }
+  ],
+  "facts": [
+   "The youngest child of Ferdinand and Isabella was first married to Arthur, Prince of Wales.",
+   "As ambassador of the Aragonese crown in England she was the first known female ambassador in European history.",
+   "As regent while Henry VIII was in France, she rallied England during the Battle of Flodden.",
+   "Henry VIII sought to annul their marriage to wed Anne Boleyn, leaving their daughter Mary as heir."
+  ]
+ },
+ {
+  "id": "life-hernan-cortes",
+  "qid": "Q7326",
+  "name": "Life of Hernán Cortés",
+  "kind": "life",
+  "span": true,
+  "year": 1485,
+  "date": "1485",
+  "end": "1547-12-02",
+  "circa": true,
+  "slack": 1,
+  "region": "Andalusia",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Castilleja de la Cuesta, near Seville",
+   "qid": "Q841589",
+   "lat": 37.3864,
+   "lon": -6.0517
+  },
+  "names": {
+   "fr": "Hernán Cortés",
+   "de": "Hernán Cortés"
+  },
+  "people": [
+   "Q7326"
+  ],
+  "themes": [
+   "exploration",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Hernán Cortés (revision 1388401256)",
+    "url": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s?oldid=1388401256"
+   },
+   {
+    "title": "Britannica: Hernán Cortés",
+    "url": "https://www.britannica.com/biography/Hernan-Cortes"
+   }
+  ],
+  "facts": [
+   "Born to a poor noble family in Extremadura, he went to Hispaniola and then Cuba, where he received an encomienda.",
+   "He led an expedition to the mainland in defiance of the governor of Cuba, Diego Velázquez, who had recalled it.",
+   "Allying with some Indigenous peoples against others, with Doña Marina as interpreter, he brought down the Aztec Empire.",
+   "He was made Marquis of the Valley of Oaxaca and later nearly drowned on the emperor's expedition against Algiers."
+  ]
+ },
+ {
+  "id": "life-thomas-cromwell",
+  "qid": "Q294435",
+  "name": "Life of Thomas Cromwell",
+  "kind": "life",
+  "span": true,
+  "year": 1485,
+  "date": "1485",
+  "end": "1540-07-28",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Tower Hill, London",
+   "qid": "Q499565",
+   "lat": 51.5085,
+   "lon": -0.0782
+  },
+  "names": {
+   "fr": "Thomas Cromwell",
+   "de": "Thomas Cromwell, 1. Earl of Essex"
+  },
+  "people": [
+   "Q294435"
+  ],
+  "themes": [
+   "law",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Thomas Cromwell (revision 1388354315)",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Cromwell?oldid=1388354315"
+   },
+   {
+    "title": "Beinecke Library, Yale: Act of Attainder of Thomas Cromwell, Earl of Essex",
+    "url": "https://beinecke.library.yale.edu/node/37671"
+   }
+  ],
+  "facts": [
+   "The lawyer from Putney became chief minister to Henry VIII and a leading champion of the English Reformation.",
+   "He helped engineer the annulment of the king's marriage to Catherine of Aragon so Henry could marry Anne Boleyn.",
+   "As Vicegerent in Spirituals he steered the new Church of England on a reformist course, and he helped bring down Anne Boleyn.",
+   "Created Earl of Essex, he fell from power after arranging the king's short-lived marriage to Anne of Cleves."
+  ]
+ },
+ {
+  "id": "life-arthur-prince-of-wales",
+  "qid": "Q711801",
+  "name": "Life of Arthur, Prince of Wales",
+  "kind": "life",
+  "span": true,
+  "year": 1486,
+  "date": "1486",
+  "end": "1502-04-02",
+  "region": "Welsh Marches",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Ludlow Castle, Shropshire",
+   "qid": "Q576369",
+   "lat": 52.3672,
+   "lon": -2.723
+  },
+  "names": {
+   "fr": "Arthur Tudor",
+   "de": "Arthur Tudor"
+  },
+  "people": [
+   "Q711801"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Arthur, Prince of Wales (revision 1383964752)",
+    "url": "https://en.wikipedia.org/wiki/Arthur,_Prince_of_Wales?oldid=1383964752"
+   },
+   {
+    "title": "Worcester Cathedral: Prince Arthur",
+    "url": "https://www.worcestercathedral.org.uk/heritage/prince-arthur/"
+   }
+  ],
+  "facts": [
+   "The eldest son of Henry VII and Elizabeth of York was seen as the great hope of the new Tudor dynasty.",
+   "His father named him after the legendary king and had him born at Winchester to stress the Tudors' ancient British roots.",
+   "He was betrothed to Catherine of Aragon to forge an Anglo-Spanish alliance against France and Scotland.",
+   "After their wedding he and Catherine set up home at Ludlow Castle; his younger brother later became Henry VIII."
+  ]
+ },
+ {
+  "id": "life-cornelius-agrippa",
+  "qid": "Q76568",
+  "name": "Life of Heinrich Cornelius Agrippa",
+  "kind": "life",
+  "span": true,
+  "year": 1486,
+  "date": "1486",
+  "end": "1535-02-18",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Grenoble",
+   "qid": "Q1289",
+   "lat": 45.1869,
+   "lon": 5.7264
+  },
+  "names": {
+   "fr": "Henri-Corneille Agrippa de Nettesheim",
+   "de": "Heinrich Cornelius Agrippa von Nettesheim"
+  },
+  "people": [
+   "Q76568"
+  ],
+  "themes": [
+   "learning",
+   "science"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Heinrich Cornelius Agrippa (revision 1387782499)",
+    "url": "https://en.wikipedia.org/wiki/Heinrich_Cornelius_Agrippa?oldid=1387782499"
+   },
+   {
+    "title": "Britannica: Heinrich Cornelius Agrippa von Nettesheim",
+    "url": "https://www.britannica.com/biography/Heinrich-Cornelius-Agrippa-von-Nettesheim"
+   }
+  ],
+  "facts": [
+   "The German polymath from near Cologne was a physician, legal scholar, alchemist, soldier and theologian.",
+   "As town advocate of Metz he defended a woman accused of witchcraft and clashed with the inquisitor.",
+   "Married three times, he served Emperor Maximilian and was once jailed for debt in Brussels.",
+   "His Three Books of Occult Philosophy, drawing on Kabbalah and Hermeticism, made him the model Renaissance magus."
+  ]
+ },
+ {
+  "id": "life-titian",
+  "qid": "Q47551",
+  "name": "Life of Titian",
+  "kind": "life",
+  "span": true,
+  "year": 1488,
+  "date": "1488",
+  "end": "1576-08-27",
+  "circa": true,
+  "slack": 5,
+  "region": "Venice",
+  "country": "Italy",
+  "realm": "Republic of Venice",
+  "place": {
+   "name": "Venice",
+   "qid": "Q641",
+   "lat": 45.4397,
+   "lon": 12.3319
+  },
+  "names": {
+   "fr": "Titien",
+   "de": "Tizian"
+  },
+  "people": [
+   "Q47551"
+  ],
+  "themes": [
+   "art",
+   "disaster"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Titian (revision 1386051117)",
+    "url": "https://en.wikipedia.org/wiki/Titian?oldid=1386051117"
+   },
+   {
+    "title": "National Gallery: Titian",
+    "url": "https://www.nationalgallery.org.uk/artists/titian"
+   }
+  ],
+  "facts": [
+   "The painter from Pieve di Cadore became the most important artist of Renaissance Venetian painting.",
+   "With Giorgione he is considered a founder of the Venetian school, famed for his use of colour.",
+   "His patrons ranged from Venice and the north Italian princes to the Habsburgs and the papacy.",
+   "In old age he claimed in a letter to Philip II of Spain to be far older than he was, and his late brushwork grew loose and original."
+  ]
+ },
+ {
+  "id": "life-margaret-tudor",
+  "qid": "Q523140",
+  "name": "Life of Margaret Tudor",
+  "kind": "life",
+  "span": true,
+  "year": 1489,
+  "date": "1489",
+  "end": "1541-10-18",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Methven Castle, Perthshire",
+   "qid": "Q1964681",
+   "lat": 56.4168,
+   "lon": -3.5549
+  },
+  "names": {
+   "fr": "Marguerite Tudor",
+   "de": "Margaret Tudor"
+  },
+  "people": [
+   "Q523140"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Margaret Tudor (revision 1387847127)",
+    "url": "https://en.wikipedia.org/wiki/Margaret_Tudor?oldid=1387847127"
+   },
+   {
+    "title": "Encyclopedia.com: Margaret Tudor (1489-1541)",
+    "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/margaret-tudor-1489-1541"
+   }
+  ],
+  "facts": [
+   "The elder sister of Henry VIII married James IV of Scotland under the Treaty of Perpetual Peace.",
+   "After her husband fell at Flodden she became regent for her son James V.",
+   "She married Archibald Douglas, Earl of Angus, and lost the regency to the pro-French Duke of Albany.",
+   "Through her descendants the Stuarts later inherited the English throne in the Union of the Crowns."
+  ]
+ },
+ {
+  "id": "life-thomas-cranmer",
+  "qid": "Q199894",
+  "name": "Life of Thomas Cranmer",
+  "kind": "life",
+  "span": true,
+  "year": 1489,
+  "date": "1489",
+  "end": "1556-03-21",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Oxford",
+   "qid": "Q34217",
+   "lat": 51.7519,
+   "lon": -1.2578
+  },
+  "names": {
+   "fr": "Thomas Cranmer",
+   "de": "Thomas Cranmer"
+  },
+  "people": [
+   "Q199894"
+  ],
+  "themes": [
+   "church",
+   "law"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Thomas Cranmer (revision 1386855386)",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Cranmer?oldid=1386855386"
+   },
+   {
+    "title": "Britannica: Thomas Cranmer - Martyrdom",
+    "url": "https://www.britannica.com/biography/Thomas-Cranmer-archbishop-of-Canterbury/Martyrdom"
+   }
+  ],
+  "facts": [
+   "A Cambridge theologian, he served Henry VIII as a diplomat in Europe at the behest of Cardinal Wolsey.",
+   "As Archbishop of Canterbury he declared Henry's marriage to Catherine of Aragon void.",
+   "With Thomas Cromwell he supported royal supremacy over the Church.",
+   "He built the first doctrine and liturgy of the reformed Church of England, publishing the first official service in English."
+  ]
+ },
+ {
+  "id": "life-henry-viii",
+  "qid": "Q38370",
+  "name": "Life of Henry VIII",
+  "kind": "life",
+  "span": true,
+  "year": 1491,
+  "date": "1491-06-28",
+  "end": "1547-01-28",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Palace of Whitehall, London",
+   "qid": "Q391620",
+   "lat": 51.5044,
+   "lon": -0.1256
+  },
+  "names": {
+   "fr": "Henri VIII",
+   "de": "Heinrich VIII."
+  },
+  "people": [
+   "Q38370"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry VIII (revision 1387501940)",
+    "url": "https://en.wikipedia.org/wiki/Henry_VIII?oldid=1387501940"
+   },
+   {
+    "title": "Royal Museums Greenwich: Greenwich Palace and the Tudors",
+    "url": "https://www.rmg.co.uk/stories/topics/greenwich-palace-tudors"
+   },
+   {
+    "title": "Royal Museums Greenwich: Where did King Henry VIII live and die?",
+    "url": "https://www.rmg.co.uk/stories/topics/where-did-king-henry-viii-live-die"
+   }
+  ],
+  "facts": [
+   "As a second son he was the 'spare' until his elder brother Arthur died.",
+   "He married his brother's widow, Catherine of Aragon, under a papal dispensation.",
+   "When Pope Clement VII refused an annulment he broke with Rome and made himself Supreme Head of the Church of England.",
+   "He married six times and dissolved the monasteries."
+  ]
+ },
+ {
+  "id": "life-ignatius-of-loyola",
+  "qid": "Q44281",
+  "name": "Life of Ignatius of Loyola",
+  "kind": "life",
+  "span": true,
+  "year": 1491,
+  "date": "1491",
+  "end": "1556-07-31",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rooms of Saint Ignatius, Rome",
+   "qid": "Q128514443",
+   "lat": 41.8952,
+   "lon": 12.4799
+  },
+  "names": {
+   "fr": "Ignace de Loyola",
+   "de": "Ignatius von Loyola"
+  },
+  "people": [
+   "Q44281"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ignatius of Loyola (revision 1386620283)",
+    "url": "https://en.wikipedia.org/wiki/Ignatius_of_Loyola?oldid=1386620283"
+   },
+   {
+    "title": "Britannica: St. Ignatius of Loyola (facts)",
+    "url": "https://www.britannica.com/facts/St-Ignatius-of-Loyola"
+   }
+  ],
+  "facts": [
+   "The Basque former soldier set down his method of prayer in the Spiritual Exercises.",
+   "With six companions he founded the Society of Jesus and became its first Superior General.",
+   "He added a fourth vow for Jesuits: obedience to the pope for any mission he ordered.",
+   "His order, devoted to missionary work and teaching, was instrumental in the Counter-Reformation."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-jacques-cartier",
+  "qid": "Q7321",
+  "name": "Life of Jacques Cartier",
+  "kind": "life",
+  "span": true,
+  "year": 1491,
+  "date": "1491",
+  "end": "1557-09-01",
+  "region": "Brittany",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Manor of Limoëlou, Rothéneuf, near Saint-Malo",
+   "qid": "Q2168809",
+   "lat": 48.6819,
+   "lon": -1.9681
+  },
+  "names": {
+   "fr": "Jacques Cartier",
+   "de": "Jacques Cartier"
+  },
+  "people": [
+   "Q7321"
+  ],
+  "themes": [
+   "exploration"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Jacques Cartier (revision 1384038643)",
+    "url": "https://en.wikipedia.org/wiki/Jacques_Cartier?oldid=1384038643"
+   },
+   {
+    "title": "The Canadian Encyclopedia: Jacques Cartier",
+    "url": "https://www.thecanadianencyclopedia.ca/en/article/jacques-cartier"
+   }
+  ],
+  "facts": [
+   "The explorer from Saint-Malo was introduced to Francis I of France by the bishop of his home town.",
+   "He was the first European to describe and map the Gulf of Saint Lawrence and the Saint Lawrence River.",
+   "He planted a cross on Gaspé Bay to claim the land for France and took two sons of chief Donnacona with him.",
+   "He named the region 'Canada' after the Iroquoian word for the settlements at Stadacona and Hochelaga."
+  ]
+ },
+ {
+  "id": "life-paracelsus",
+  "qid": "Q83428",
+  "name": "Life of Paracelsus",
+  "kind": "life",
+  "span": true,
+  "year": 1493,
+  "date": "1493",
+  "end": "1541-09-24",
+  "region": "Austria",
+  "country": "Austria",
+  "realm": "Prince-Archbishopric of Salzburg",
+  "place": {
+   "name": "Salzburg",
+   "qid": "Q34713",
+   "lat": 47.8,
+   "lon": 13.045
+  },
+  "names": {
+   "fr": "Paracelse",
+   "de": "Paracelsus"
+  },
+  "people": [
+   "Q83428"
+  ],
+  "themes": [
+   "science"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Paracelsus (revision 1385565212)",
+    "url": "https://en.wikipedia.org/wiki/Paracelsus?oldid=1385565212"
+   },
+   {
+    "title": "Britannica: Paracelsus",
+    "url": "https://www.britannica.com/biography/Paracelsus"
+   },
+   {
+    "title": "Science Museum Group collection: Paracelsus 1493-1541",
+    "url": "https://collection.sciencemuseumgroup.org.uk/people/cp72721/paracelsus"
+   }
+  ],
+  "facts": [
+   "The Swiss physician was taught botany, medicine, mineralogy and mining by his physician father.",
+   "He pioneered the use of observation in medicine and is credited as the 'father of toxicology'.",
+   "He taught that substances poisonous in large doses can cure in small ones.",
+   "After wandering Europe as an army surgeon, he fled Salzburg to avoid arrest for joining the Peasants' Revolt."
+  ]
+ },
+ {
+  "id": "life-francis-i-of-france",
+  "qid": "Q129857",
+  "name": "Life of Francis I of France",
+  "kind": "life",
+  "span": true,
+  "year": 1494,
+  "date": "1494-09-12",
+  "end": "1547-03-31",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Château de Rambouillet",
+   "qid": "Q648534",
+   "lat": 48.6456,
+   "lon": 1.8178
+  },
+  "names": {
+   "fr": "François Ier de France",
+   "de": "Franz I."
+  },
+  "people": [
+   "Q129857"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Francis I of France (revision 1386676392)",
+    "url": "https://en.wikipedia.org/wiki/Francis_I_of_France?oldid=1386676392"
+   },
+   {
+    "title": "World History Encyclopedia: Francis I of France",
+    "url": "https://www.worldhistory.org/Francis_I_of_France/"
+   },
+   {
+    "title": "Britannica: Francis I, king of France",
+    "url": "https://www.britannica.com/biography/Francis-I-king-of-France"
+   }
+  ],
+  "facts": [
+   "The son of the Count of Angoulême and Louise of Savoy succeeded his father-in-law Louis XII.",
+   "He brought Italian artists to France, including Leonardo da Vinci, who brought the Mona Lisa.",
+   "Called the 'Father and Restorer of Letters', he promoted the French language, and Jacques Cartier claimed lands in the Americas for him.",
+   "He fought the Italian Wars against his great rival, Emperor Charles V."
+  ]
+ },
+ {
+  "id": "life-suleiman",
+  "qid": "Q8474",
+  "name": "Life of Suleiman the Magnificent",
+  "kind": "life",
+  "span": true,
+  "year": 1494,
+  "date": "1494",
+  "end": "1566-09-06",
+  "region": "Hungary",
+  "country": "Hungary",
+  "realm": "Kingdom of Hungary (Ottoman camp at the siege)",
+  "place": {
+   "name": "Szigetvár",
+   "qid": "Q373542",
+   "lat": 46.0475,
+   "lon": 17.7994
+  },
+  "names": {
+   "fr": "Soliman le Magnifique",
+   "de": "Süleyman I."
+  },
+  "people": [
+   "Q8474"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Suleiman the Magnificent (revision 1384460317)",
+    "url": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent?oldid=1384460317"
+   },
+   {
+    "title": "National Geographic: Hunt for Ottoman sultan's heart in Hungary",
+    "url": "https://www.nationalgeographic.com/adventure/article/140620-ottoman-empire-suleyman-hungary-turkey-sultans-heart"
+   }
+  ],
+  "facts": [
+   "The son of Selim I had the longest reign of any Ottoman sultan, a peak of the empire's power.",
+   "He took Belgrade and Rhodes and broke the Kingdom of Hungary at Mohács, but failed to take Vienna.",
+   "He fought the Safavid Empire of Iran for years and annexed Iraq, while his fleet dominated the Mediterranean.",
+   "With the jurist Ebussuud Efendi he carried out major reforms of Ottoman law."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-william-tyndale",
+  "qid": "Q219639",
+  "name": "Life of William Tyndale",
+  "kind": "life",
+  "span": true,
+  "year": 1494,
+  "date": "1494",
+  "end": "1536",
+  "region": "Brabant",
+  "country": "Belgium",
+  "realm": "Habsburg Netherlands",
+  "place": {
+   "name": "Vilvoorde, near Brussels",
+   "qid": "Q318418",
+   "lat": 50.9281,
+   "lon": 4.4245
+  },
+  "names": {
+   "fr": "William Tyndale",
+   "de": "William Tyndale"
+  },
+  "people": [
+   "Q219639"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: William Tyndale (revision 1386488654)",
+    "url": "https://en.wikipedia.org/wiki/William_Tyndale?oldid=1386488654"
+   },
+   {
+    "title": "Westminster Abbey: William Tyndale",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/william-tyndale/"
+   }
+  ],
+  "facts": [
+   "The Gloucestershire scholar studied at Magdalen Hall, Oxford, and was influenced by Martin Luther.",
+   "His translation of the Bible was the first English one drawn directly from the Hebrew and Greek, and the first to use the printing press.",
+   "His book The Obedience of a Christian Man argued that the monarch, not the pope, should control a country's church.",
+   "Working in exile, he was betrayed by Henry Phillips and seized at the English House in Antwerp."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-gustav-vasa",
+  "qid": "Q52947",
+  "name": "Life of Gustav Vasa",
+  "kind": "life",
+  "span": true,
+  "year": 1496,
+  "date": "1496",
+  "end": "1560-09-29",
+  "region": "Sweden",
+  "country": "Sweden",
+  "realm": "Kingdom of Sweden",
+  "place": {
+   "name": "Tre Kronor Castle, Stockholm",
+   "qid": "Q147009",
+   "lat": 59.3258,
+   "lon": 18.0714
+  },
+  "names": {
+   "fr": "Gustave Ier Vasa",
+   "de": "Gustav I. Wasa"
+  },
+  "people": [
+   "Q52947"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Gustav Vasa (revision 1389405346)",
+    "url": "https://en.wikipedia.org/wiki/Gustav_Vasa?oldid=1389405346"
+   },
+   {
+    "title": "Britannica: Gustav I Vasa",
+    "url": "https://www.britannica.com/biography/Gustav-I-Vasa"
+   }
+  ],
+  "facts": [
+   "His father was executed in the Stockholm Bloodbath, and he went on to lead the Swedish War of Liberation against Christian II.",
+   "His legendary flight through Dalarna, chased by the Danish king's men, became part of Sweden's national heritage.",
+   "His election as king marked Sweden's final break from the Kalmar Union.",
+   "He brought the Protestant Reformation to Sweden, made the crown hereditary and created a standing army and navy."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-mary-tudor-queen-of-france",
+  "qid": "Q588852",
+  "name": "Life of Mary Tudor, Queen of France",
+  "kind": "life",
+  "span": true,
+  "year": 1496,
+  "date": "1496",
+  "end": "1533-06-25",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Westhorpe Hall, Suffolk",
+   "qid": "Q7988903",
+   "lat": 52.2824,
+   "lon": 1.0057
+  },
+  "names": {
+   "fr": "Marie d'Angleterre",
+   "de": "Mary Tudor"
+  },
+  "people": [
+   "Q588852"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mary Tudor, Queen of France (revision 1387793946)",
+    "url": "https://en.wikipedia.org/wiki/Mary_Tudor,_Queen_of_France?oldid=1387793946"
+   },
+   {
+    "title": "The Tudor Society: 25 June 1533 – The death of Mary Tudor, Queen of France",
+    "url": "https://www.tudorsociety.com/25-june-1533-the-death-of-mary-tudor-queen-of-france/"
+   }
+  ],
+  "facts": [
+   "The younger sister of Henry VIII was briefly Queen of France as the third wife of Louis XII, more than thirty years her senior.",
+   "After Louis died she secretly married Charles Brandon, Duke of Suffolk, without her brother's consent.",
+   "Thomas Wolsey intervened, and the king pardoned the couple after they paid a large fine.",
+   "Through her daughter Frances she was the grandmother of Lady Jane Grey."
+  ]
+ },
+ {
+  "id": "life-hans-holbein",
+  "qid": "Q48319",
+  "name": "Life of Hans Holbein the Younger",
+  "kind": "life",
+  "span": true,
+  "year": 1497,
+  "date": "1497",
+  "end": "1543",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Aldgate, London",
+   "qid": "Q84",
+   "lat": 51.5139,
+   "lon": -0.0755
+  },
+  "names": {
+   "fr": "Hans Holbein le Jeune",
+   "de": "Hans Holbein der Jüngere"
+  },
+  "people": [
+   "Q48319"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Hans Holbein the Younger (revision 1388286940)",
+    "url": "https://en.wikipedia.org/wiki/Hans_Holbein_the_Younger?oldid=1388286940"
+   },
+   {
+    "title": "The Morgan Library & Museum: Holbein - Capturing Character",
+    "url": "https://themorgan.org/node/1351821"
+   }
+  ],
+  "facts": [
+   "The Augsburg-born painter worked as a young man in Basel, designing book illustrations for the printer Johann Froben.",
+   "He made his international name with portraits of the humanist Erasmus.",
+   "He went to England with a recommendation from Erasmus and became one of the greatest portraitists of the age.",
+   "He styled himself 'servant to the king's majesty' and painted Henry VIII with the barber-surgeons."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-diane-de-poitiers",
+  "qid": "Q276010",
+  "name": "Life of Diane de Poitiers",
+  "kind": "life",
+  "span": true,
+  "year": 1499,
+  "date": "1499",
+  "end": "1566-04-25",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Château d'Anet",
+   "qid": "Q2032524",
+   "lat": 48.8583,
+   "lon": 1.4386
+  },
+  "names": {
+   "fr": "Diane de Poitiers",
+   "de": "Diana von Poitiers"
+  },
+  "people": [
+   "Q276010"
+  ],
+  "themes": [
+   "monarchy",
+   "architecture"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Diane de Poitiers (revision 1386534689)",
+    "url": "https://en.wikipedia.org/wiki/Diane_de_Poitiers?oldid=1386534689"
+   },
+   {
+    "title": "Encyclopedia.com: Diane de Poitiers (1499–1566)",
+    "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/diane-de-poitiers-1499-1566"
+   }
+  ],
+  "facts": [
+   "As a girl of fifteen she married Louis de Brézé, Grand Seneschal of Normandy, a grandson of Charles VII.",
+   "She was lady-in-waiting to Queen Claude and to Louise of Savoy, mother of Francis I.",
+   "She became the powerful mistress of Henry II of France, who signed letters jointly with her.",
+   "A major patron of Renaissance architecture, she held the château of Chenonceau until the queen took it from her."
+  ]
+ },
+ {
+  "id": "life-mary-boleyn",
+  "qid": "Q209502",
+  "name": "Life of Mary Boleyn",
+  "kind": "life",
+  "span": true,
+  "year": 1499,
+  "date": "1499",
+  "end": "1543-07",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Rochford Hall, Essex",
+   "qid": "Q7354082",
+   "lat": 51.5848,
+   "lon": 0.6997
+  },
+  "names": {
+   "fr": "Mary Boleyn",
+   "de": "Mary Boleyn"
+  },
+  "people": [
+   "Q209502"
+  ],
+  "themes": [
+   "monarchy",
+   "society"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mary Boleyn (revision 1386549441)",
+    "url": "https://en.wikipedia.org/wiki/Mary_Boleyn?oldid=1386549441"
+   },
+   {
+    "title": "The Anne Boleyn Files: 19 July 1543 - Death of Mary Boleyn, sister of Queen Anne Boleyn",
+    "url": "https://theanneboleynfiles.com/19-july-1543-death-mary-boleyn-sister-queen-anne-boleyn"
+   }
+  ],
+  "facts": [
+   "The sister of Anne Boleyn was one of the mistresses of Henry VIII, before he turned to her sister.",
+   "She was rumoured to have been the mistress of Francis I of France as well.",
+   "She married William Carey, and later secretly married William Stafford, a soldier with few prospects.",
+   "The secret marriage angered the king and Queen Anne and got her banished from court."
+  ]
+ },
+ {
+  "id": "life-benvenuto-cellini",
+  "qid": "Q190116",
+  "name": "Life of Benvenuto Cellini",
+  "kind": "life",
+  "span": true,
+  "year": 1500,
+  "date": "1500",
+  "end": "1571-02-13",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Grand Duchy of Tuscany",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "names": {
+   "fr": "Benvenuto Cellini",
+   "de": "Benvenuto Cellini"
+  },
+  "people": [
+   "Q190116"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Benvenuto Cellini (revision 1383761381)",
+    "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini?oldid=1383761381"
+   },
+   {
+    "title": "Italian Art Society: Benvenuto Cellini died on 13 February 1571 in Florence",
+    "url": "https://www.italianartsociety.org/2017/02/benvenuto-cellini-died-on-13-february-1571-in-florence/"
+   }
+  ],
+  "facts": [
+   "The Florentine goldsmith and sculptor made the gold salt cellar for Francis I of France.",
+   "He cast the bronze Perseus with the Head of Medusa.",
+   "He claimed to have shot the Constable of Bourbon during the Sack of Rome, and later escaped from the Castel Sant'Angelo.",
+   "His lively autobiography is called one of the most important documents of its era."
+  ]
+ },
+ {
+  "id": "life-charles-v",
+  "qid": "Q32500",
+  "name": "Life of Charles V, Holy Roman Emperor",
+  "kind": "life",
+  "span": true,
+  "year": 1500,
+  "date": "1500-02-24",
+  "end": "1558-09-21",
+  "region": "Extremadura",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Monastery of Yuste",
+   "qid": "Q936453",
+   "lat": 40.1142,
+   "lon": -5.7389
+  },
+  "names": {
+   "fr": "Charles Quint",
+   "de": "Karl V., Kaiser"
+  },
+  "people": [
+   "Q32500"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles V, Holy Roman Emperor (revision 1387887451)",
+    "url": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor?oldid=1387887451"
+   },
+   {
+    "title": "World History Encyclopedia: Charles V, Holy Roman Emperor",
+    "url": "https://www.worldhistory.org/Charles_V,_Holy_Roman_Emperor/"
+   },
+   {
+    "title": "Britannica: Charles V, Holy Roman emperor (summary)",
+    "url": "https://www.britannica.com/summary/Charles-V-Holy-Roman-emperor"
+   }
+  ],
+  "facts": [
+   "The son of Philip the Handsome and Joanna of Castile was long known as 'Charles of Ghent'.",
+   "He inherited the Habsburg Netherlands, Spain and its Italian kingdoms, and was elected Holy Roman Emperor.",
+   "His realms were the first called 'the empire on which the sun never sets'.",
+   "He handed Spain to his son Philip and the empire to his brother Ferdinand, retiring to a monastery surrounded by Titian's paintings."
+  ]
+ }
+]

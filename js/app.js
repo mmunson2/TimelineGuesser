@@ -19,7 +19,7 @@
   var NS = 'http://www.w3.org/2000/svg';
   var ROUNDS = 10;               // events in a run
   var PER_KIND = 6;              // at most this many battles (say) in a run
-  var KIND_CAP = { death: 3 };   // tighter caps for kinds that would crowd a run
+  var KIND_CAP = { death: 3, life: 3 };   // tighter caps for kinds that would crowd a run
   var MAX_POINTS = 1000;         // per event: ...
   var ORDER_POINTS = 500;        // ... this much for order ...
   var YEAR_POINTS = 500;         // ... and this much for the year
@@ -59,14 +59,21 @@
   var ICON_W = 18 * XS;          // a kind icon at the start of an Explore label
   var X_PILL_H = PILL_H * XS, X_PILL_PAD = PILL_PAD * XS, X_ICON = 16 * XS;
   var LEVELS = { easy: 150, medium: 600, hard: Infinity };   // a run draws from this many of the best-known events
-  // User-testing modes (splash, under a beaker): a level's draw with some kinds left out first.
-  var TESTS = { nodeaths: { level: 'medium', skip: { death: true } } };
+  // User-testing modes (splash, under a beaker): a level's draw with some
+  // kinds left out first (`skip`) and test-only kinds let in (`add`).
+  var TESTS = {
+    nodeaths: { level: 'medium', skip: { death: true } },
+    lifetimes: { level: 'medium', skip: { birth: true, death: true }, add: { life: true } }
+  };
+  var TEST_KINDS = { life: true };   // only in the TESTS that `add` them: not in levels or Explore
   var FONT = '600 12.5px ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
 
   var ERA = DATA.era;
   var LO = ERA.from - MARGIN, HI = ERA.to + MARGIN;
-  var EVENTS = DATA.events || [];
+  var ALL_EVENTS = DATA.events || [];
+  var EVENTS = ALL_EVENTS.filter(function (e) { return !TEST_KINDS[e.kind]; });
   var BY_SCORE = EVENTS.slice().sort(function (a, b) { return b.score - a.score; });
+  var ALL_BY_SCORE = ALL_EVENTS.slice().sort(function (a, b) { return b.score - a.score; });
 
   // ------------------------------------------------------------------ helpers
   function $(id) { return document.getElementById(id); }
@@ -1587,8 +1594,9 @@
    * squared) and no kind gets more than PER_KIND (KIND_CAP for some). Easier levels draw only
    * from the LEVELS[level] best-known events. */
   function pickEvents(random) {
-    var test = TESTS[level], skip = test ? test.skip : {};
-    var pool = BY_SCORE.filter(function (e) { return !skip[e.kind]; }).slice(0, LEVELS[test ? test.level : level]), chosen = [], perKind = {}, years = {}, groups = {};
+    var test = TESTS[level], skip = (test && test.skip) || {}, add = (test && test.add) || {};
+    var pool = ALL_BY_SCORE.filter(function (e) { return add[e.kind] || !(TEST_KINDS[e.kind] || skip[e.kind]); })
+      .slice(0, LEVELS[test ? test.level : level]), chosen = [], perKind = {}, years = {}, groups = {};
     while (chosen.length < ROUNDS && pool.length) {
       pool = pool.filter(function (e) { return !years[e.year] && !(e.group && groups[e.group]); });
       var open = pool.filter(function (e) { return (perKind[e.kind] || 0) < (KIND_CAP[e.kind] || PER_KIND); });
@@ -1616,7 +1624,7 @@
     return chosen;
   }
 
-  var LEVEL_ICONS = { easy: 'easy', medium: 'battle', hard: 'death', nodeaths: 'beaker' };   // as on the splash buttons
+  var LEVEL_ICONS = { easy: 'easy', medium: 'battle', hard: 'death', nodeaths: 'beaker', lifetimes: 'beaker' };   // as on the splash buttons
 
   function modeName() {
     if (mode === 'explore') return t('mode.explore');

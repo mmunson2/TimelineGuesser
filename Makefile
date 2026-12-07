@@ -16,6 +16,9 @@ select:  ## candidates.csv -> build/worklist/<century>.csv by quota
 data:  ## build/events/*.json -> data/events.js, flags in build/events_review.csv
 	python3 build/build_events.py
 
+lives:  ## draft a lifetime (span) per person -> build/events/<century>-lives.json (keeps finished ones)
+	python3 build/lives.py
+
 verify:  ## as data, but fail on any flagged event
 	python3 build/build_events.py --strict
 
@@ -32,4 +35,4 @@ scenery:  ## pixel-art landscape -> js/scenery.js (art and era plan in tools/sce
 check:  ## smoke-test the game in headless Chrome; screenshots in build/shots/
 	$(PY) tools/check.py
 
-.PHONY: help setup harvest select data verify article icons scenery check
+.PHONY: help setup harvest select data lives verify article icons scenery check

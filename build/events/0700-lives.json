@@ -1,0 +1,1791 @@
+[
+ {
+  "id": "life-adrian-i",
+  "qid": "Q103292",
+  "name": "Life of Pope Adrian I",
+  "kind": "life",
+  "span": true,
+  "year": 700,
+  "date": "0700",
+  "end": "0795-12-25",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Adrien Ier",
+   "de": "Hadrian I."
+  },
+  "people": [
+   "Q103292"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Adrian I (revision 1372221201)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Adrian_I?oldid=1372221201"
+   },
+   {
+    "title": "Britannica: Adrian I",
+    "url": "https://www.britannica.com/biography/Adrian-I"
+   }
+  ],
+  "facts": [
+   "He restored some of Rome's ancient aqueducts and rebuilt Santa Maria in Cosmedin.",
+   "He refused the Lombard king Desiderius's demand to crown Carloman's sons kings of the Franks.",
+   "Charlemagne took the Lombard crown and restored papal lands during his pontificate.",
+   "His was the longest papacy since Saint Peter's until the reign of Pius VI."
+  ]
+ },
+ {
+  "id": "life-paul-i",
+  "qid": "Q103404",
+  "name": "Life of Pope Paul I",
+  "kind": "life",
+  "span": true,
+  "year": 700,
+  "date": "0700",
+  "end": "0767-06-28",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Paul Ier",
+   "de": "Paul I."
+  },
+  "people": [
+   "Q103404"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Paul I (revision 1372220827)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Paul_I?oldid=1372220827"
+   },
+   {
+    "title": "Britannica: Saint Paul I",
+    "url": "https://www.britannica.com/biography/Saint-Paul-I"
+   }
+  ],
+  "facts": [
+   "As a deacon he often negotiated with the Lombard kings for his brother, the previous pope.",
+   "He and his brother had been educated for the priesthood at the Lateran Palace.",
+   "He won the papacy over a faction backing the archdeacon Theophylact."
+  ]
+ },
+ {
+  "id": "life-gregory-iii",
+  "qid": "Q103268",
+  "name": "Life of Pope Gregory III",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 701,
+  "end": "0741-11-28",
+  "circa": true,
+  "slack": 10,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome (Byzantine Empire)",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Grégoire III",
+   "de": "Gregor III."
+  },
+  "people": [
+   "Q103268"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Gregory III (revision 1366129596)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Gregory_III?oldid=1366129596"
+   },
+   {
+    "title": "Britannica: Saint Gregory III",
+    "url": "https://www.britannica.com/biography/Saint-Gregory-III"
+   }
+  ],
+  "facts": [
+   "He was the son of a Syrian Christian, and no pope after him was born outside Europe for over a thousand years.",
+   "He was the last pope to wait for the Byzantine exarch of Ravenna to approve his election.",
+   "Early in his pontificate he held a synod that condemned iconoclasm outright.",
+   "Against the Lombards he restored Rome's Aurelian Walls and appealed, in vain, to Charles Martel."
+  ]
+ },
+ {
+  "id": "life-carloman-mayor",
+  "qid": "Q310440",
+  "name": "Life of Carloman, son of Charles Martel",
+  "kind": "life",
+  "span": true,
+  "year": 706,
+  "date": "0706",
+  "end": "0754-08-17",
+  "circa": true,
+  "slack": 5,
+  "region": "Francia",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Vienne",
+   "qid": "Q26849",
+   "lat": 45.5256,
+   "lon": 4.8747
+  },
+  "names": {
+   "fr": "Carloman",
+   "de": "Karlmann"
+  },
+  "people": [
+   "Q310440"
+  ],
+  "themes": [
+   "church",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Carloman (mayor of the palace) (revision 1378255330)",
+    "url": "https://en.wikipedia.org/wiki/Carloman_%28mayor_of_the_palace%29?oldid=1378255330"
+   },
+   {
+    "title": "Britannica: Carloman (715–754)",
+    "url": "https://www.britannica.com/biography/Carloman-king-of-the-Franks-715-754"
+   }
+  ],
+  "facts": [
+   "He was the elder brother of Pepin the Short and the eldest son of Charles Martel.",
+   "He gave up ruling Austrasia to become a monk, a new kind of saintly prince.",
+   "He made his home at the monastery of Monte Cassino.",
+   "He crossed the Alps, at the Lombard king's request, to talk his brother out of invading Italy."
+  ]
+ },
+ {
+  "id": "life-bertrada-laon",
+  "qid": "Q266751",
+  "name": "Life of Bertrada of Laon",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 710,
+  "end": "0783-07-12",
+  "circa": true,
+  "slack": 10,
+  "region": "Francia",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Choisy-au-Bac",
+   "qid": "Q741010",
+   "lat": 49.4386,
+   "lon": 2.8775
+  },
+  "names": {
+   "fr": "Bertrade de Laon",
+   "de": "Bertrada die Jüngere"
+  },
+  "people": [
+   "Q266751"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bertrada of Laon (revision 1388541933)",
+    "url": "https://en.wikipedia.org/wiki/Bertrada_of_Laon?oldid=1388541933"
+   },
+   {
+    "title": "Encyclopedia.com: Bertha (719–783)",
+    "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/bertha-719-783"
+   }
+  ],
+  "facts": [
+   "The first Carolingian queen, she was the wife of Pepin the Short and the mother of Charlemagne.",
+   "After her husband died she often tried to stop arguments between her two sons, who shared his kingdom.",
+   "She went on a diplomatic mission to Lombard Italy and the court of Desiderius.",
+   "Later poets called her Bertha Broadfoot, though no contemporary source mentions anything odd about her feet."
+  ],
+  "date": "0710"
+ },
+ {
+  "id": "life-walpurga",
+  "qid": "Q160686",
+  "name": "Life of Saint Walpurga",
+  "kind": "life",
+  "span": true,
+  "year": 710,
+  "date": "0710",
+  "end": "0779-02-25",
+  "circa": true,
+  "slack": 5,
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "Carolingian Empire",
+  "place": {
+   "name": "Heidenheim",
+   "qid": "Q548982",
+   "lat": 49.0167,
+   "lon": 10.75
+  },
+  "names": {
+   "fr": "Walburge",
+   "de": "Walburga"
+  },
+  "people": [
+   "Q160686"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Saint Walpurga (revision 1386537167)",
+    "url": "https://en.wikipedia.org/wiki/Saint_Walpurga?oldid=1386537167"
+   },
+   {
+    "title": "Britannica: Saint Walburga",
+    "url": "https://britannica.com/biography/Saint-Walburga"
+   }
+  ],
+  "facts": [
+   "An Anglo-Saxon from the West Country, she was educated by the nuns of Wimborne.",
+   "She followed her uncle Boniface and her brothers Willibald and Winibald to convert the Germans.",
+   "She ruled a double monastery of monks and nuns, founded by her brother.",
+   "The eve of the feast of her relics' transfer, May Day, still bears her name: Walpurgis Night."
+  ]
+ },
+ {
+  "id": "life-childeric-iii",
+  "qid": "Q295157",
+  "name": "Life of Childeric III",
+  "kind": "life",
+  "span": true,
+  "year": 714,
+  "date": "0714",
+  "end": "0755",
+  "region": "Francia",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Abbey of Saint-Bertin, Saint-Omer",
+   "qid": "Q334144",
+   "lat": 50.7507,
+   "lon": 2.2639
+  },
+  "names": {
+   "fr": "Childéric III",
+   "de": "Childerich III."
+  },
+  "people": [
+   "Q295157"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Childeric III (revision 1371260693)",
+    "url": "https://en.wikipedia.org/wiki/Childeric_III?oldid=1371260693"
+   },
+   {
+    "title": "Britannica: Childeric III",
+    "url": "https://www.britannica.com/biography/Childeric-III"
+   }
+  ],
+  "facts": [
+   "The mayors Carloman and Pepin put him on a throne that had stood empty for six years.",
+   "His charters name the two mayors almost as co-rulers; one calls Carloman the man 'who placed us upon the throne'.",
+   "He was the last king of the Merovingian line.",
+   "When he was deposed, his long hair, the symbol of his dynasty's royal power, was shorn and he was sent to a monastery."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-pepin-the-short",
+  "qid": "Q81212",
+  "name": "Life of Pepin the Short",
+  "kind": "life",
+  "span": true,
+  "year": 714,
+  "date": "0714",
+  "end": "0768-09-24",
+  "circa": true,
+  "slack": 1,
+  "region": "Francia",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Saint-Denis",
+   "qid": "Q160506",
+   "lat": 48.9356,
+   "lon": 2.3539
+  },
+  "names": {
+   "fr": "Pépin le Bref",
+   "de": "Pippin der Jüngere"
+  },
+  "people": [
+   "Q81212"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pepin the Short (revision 1388540294)",
+    "url": "https://en.wikipedia.org/wiki/Pepin_the_Short?oldid=1388540294"
+   },
+   {
+    "title": "Britannica: Pippin III",
+    "url": "https://www.britannica.com/biography/Pippin-III"
+   }
+  ],
+  "facts": [
+   "He was educated by the monks of Saint-Denis.",
+   "With his brother Carloman he shared their father Charles Martel's office of mayor of the palace.",
+   "He deposed the last Merovingian king and became the first Carolingian King of the Franks.",
+   "He fought a brutal war in Aquitaine against its duke Waiofar."
+  ]
+ },
+ {
+  "id": "life-stephen-ii",
+  "qid": "Q211789",
+  "name": "Life of Pope Stephen II",
+  "kind": "life",
+  "span": true,
+  "year": 714,
+  "date": "0714",
+  "end": "0757-04-26",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Étienne II",
+   "de": "Stephan II."
+  },
+  "people": [
+   "Q211789"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Stephen II (revision 1388542598)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Stephen_II?oldid=1388542598"
+   },
+   {
+    "title": "Britannica: Stephen II",
+    "url": "https://britannica.com/biography/Stephen-II-or-III"
+   }
+  ],
+  "facts": [
+   "He was chosen after the man first elected to follow Pope Zachary died before he could be consecrated.",
+   "He crossed the Alps to seek Frankish help against the Lombard king Aistulf.",
+   "Pepin the Short's gift of land to him led to the Papal States.",
+   "His own brother, Paul, followed him as pope."
+  ]
+ },
+ {
+  "id": "life-constantine-v",
+  "qid": "Q41635",
+  "name": "Life of Constantine V",
+  "kind": "life",
+  "span": true,
+  "year": 718,
+  "date": "0718",
+  "end": "0775-09-14",
+  "region": "Byzantine Empire",
+  "country": "Bulgaria",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Thrace (on campaign)",
+   "qid": "Q41741",
+   "lat": 42.0,
+   "lon": 26.0
+  },
+  "names": {
+   "fr": "Constantin V",
+   "de": "Konstantin V."
+  },
+  "people": [
+   "Q41635"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Constantine V (revision 1386280278)",
+    "url": "https://en.wikipedia.org/wiki/Constantine_V?oldid=1386280278"
+   },
+   {
+    "title": "Britannica: Constantine V Copronymus",
+    "url": "https://www.britannica.com/biography/Constantine-V-Copronymus"
+   }
+  ],
+  "facts": [
+   "He succeeded his father, Leo III, and continued his iconoclast policy.",
+   "Soon after he took power, his brother-in-law Artabasdos attacked him and seized the capital.",
+   "Iconophile writers loathed him for persecuting monks and parading them in the Hippodrome.",
+   "The Bulgar ruler Telerig tricked him into naming his spies in Bulgaria, who were promptly killed."
+  ]
+ },
+ {
+  "id": "life-stephen-iii",
+  "qid": "Q320531",
+  "name": "Life of Pope Stephen III",
+  "kind": "life",
+  "span": true,
+  "year": 720,
+  "date": "0720",
+  "end": "0772-01-24",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Étienne III",
+   "de": "Stephan III."
+  },
+  "people": [
+   "Q320531"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Stephen III (revision 1386877156)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Stephen_III?oldid=1386877156"
+   },
+   {
+    "title": "Britannica: Stephen III (or IV)",
+    "url": "https://www.britannica.com/biography/Stephen-III-or-IV"
+   }
+  ],
+  "facts": [
+   "He had been a Benedictine monk working in the Lateran Palace under Pope Zachary.",
+   "His supporters blinded and mutilated followers of the ousted antipope Constantine II.",
+   "His Lateran Council tried to limit the nobles' influence over papal elections, with twelve Frankish bishops attending.",
+   "He saw his own allies Christophorus and Sergius blinded after they fell into Lombard hands."
+  ]
+ },
+ {
+  "id": "life-cynewulf-of-wessex",
+  "qid": "Q465515",
+  "name": "Life of Cynewulf of Wessex",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 726,
+  "end": "0786",
+  "circa": true,
+  "slack": 10,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Wessex",
+  "place": {
+   "name": "Marten (Merantun), Wiltshire",
+   "qid": "Q521269",
+   "lat": 51.335,
+   "lon": -1.625
+  },
+  "names": {
+   "fr": "Cynewulf",
+   "de": "Cynewulf"
+  },
+  "people": [
+   "Q465515"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cynewulf of Wessex (revision 1363929524)",
+    "url": "https://en.wikipedia.org/wiki/Cynewulf_of_Wessex?oldid=1363929524"
+   },
+   {
+    "title": "Britannica: Cynewulf (king of Wessex)",
+    "url": "https://britannica.com/biography/Cynewulf-king-of-Wessex"
+   }
+  ],
+  "facts": [
+   "He took the throne of Wessex by deposing his predecessor, Sigeberht.",
+   "He was often at war with the Cornish.",
+   "Offa of Mercia beat him at Bensington and took Berkshire.",
+   "He was a benefactor of the church but also seized lands claimed by religious houses."
+  ]
+ },
+ {
+  "id": "life-offa",
+  "qid": "Q233573",
+  "name": "Life of Offa of Mercia",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 727,
+  "end": "0796-07-29",
+  "circa": true,
+  "slack": 10,
+  "region": "Mercia",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Mercia",
+  "place": {
+   "name": "Tamworth",
+   "qid": "Q704864",
+   "lat": 52.6339,
+   "lon": -1.6958
+  },
+  "names": {
+   "fr": "Offa",
+   "de": "Offa von Mercien"
+  },
+  "people": [
+   "Q233573"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Offa of Mercia (revision 1379547714)",
+    "url": "https://en.wikipedia.org/wiki/Offa_of_Mercia?oldid=1379547714"
+   },
+   {
+    "title": "Britannica: Offa",
+    "url": "https://www.britannica.com/EBchecked/topic/425632/Offa"
+   },
+   {
+    "title": "Britannica: Offa",
+    "url": "https://www.britannica.com/biography/Offa-Anglo-Saxon-king"
+   }
+  ],
+  "facts": [
+   "The great earthwork along the Welsh border is named after him.",
+   "He made himself overlord of most of southern England.",
+   "He persuaded the pope to create a new archbishopric at Lichfield, cutting Canterbury down to size.",
+   "His coins show his queen Cynethryth, the only Anglo-Saxon queen ever depicted on a coin."
+  ]
+ },
+ {
+  "id": "life-abd-al-rahman-i",
+  "qid": "Q29000",
+  "name": "Life of Abd al-Rahman I",
+  "kind": "life",
+  "span": true,
+  "year": 731,
+  "date": "0731",
+  "end": "0788-09-30",
+  "region": "al-Andalus",
+  "country": "Spain",
+  "realm": "Emirate of Córdoba",
+  "place": {
+   "name": "Córdoba",
+   "qid": "Q5818",
+   "lat": 37.89,
+   "lon": -4.78
+  },
+  "names": {
+   "fr": "Abd al-Rahman Ier",
+   "de": "Abd ar-Rahman I."
+  },
+  "people": [
+   "Q29000"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Abd al-Rahman I (revision 1387612781)",
+    "url": "https://en.wikipedia.org/wiki/Abd_al-Rahman_I?oldid=1387612781"
+   },
+   {
+    "title": "Encyclopedia.com: Abd al-Rahman I",
+    "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abd-al-rahman-i"
+   }
+  ],
+  "facts": [
+   "A survivor of the dynasty overthrown in Damascus, he refused to recognise the new Abbasid caliphs.",
+   "He was known as al-Dakhil, 'the Immigrant', and as 'the Falcon of Quraysh'.",
+   "He founded the Emirate of Córdoba and was succeeded by his son Hisham.",
+   "He began the great mosque in his capital."
+  ]
+ },
+ {
+  "id": "life-alcuin",
+  "qid": "Q154332",
+  "name": "Life of Alcuin",
+  "kind": "life",
+  "span": true,
+  "year": 735,
+  "date": "0735",
+  "end": "0804-05-19",
+  "circa": true,
+  "slack": 5,
+  "region": "France",
+  "country": "France",
+  "realm": "Carolingian Empire",
+  "place": {
+   "name": "Tours",
+   "qid": "Q288",
+   "lat": 47.3928,
+   "lon": 0.6883
+  },
+  "names": {
+   "fr": "Alcuin",
+   "de": "Alkuin"
+  },
+  "people": [
+   "Q154332"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alcuin (revision 1386533209)",
+    "url": "https://en.wikipedia.org/wiki/Alcuin?oldid=1386533209"
+   },
+   {
+    "title": "MacTutor (University of St Andrews): Alcuin of York",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Alcuin/"
+   },
+   {
+    "title": "Britannica: Alcuin",
+    "url": "https://www.britannica.com/biography/Alcuin"
+   }
+  ],
+  "facts": [
+   "He was related by blood to the missionary saint Willibrord.",
+   "He studied at York under Archbishop Ecgbert, a disciple of Bede.",
+   "He taught Charlemagne himself, and his sons, at the palace school in Aachen.",
+   "As abbot of Marmoutier he worked on perfecting the Carolingian minuscule script."
+  ]
+ },
+ {
+  "id": "life-charlemagne",
+  "qid": "Q3044",
+  "name": "Life of Charlemagne",
+  "kind": "life",
+  "span": true,
+  "year": 742,
+  "date": "0742",
+  "end": "0814-01-28",
+  "circa": true,
+  "slack": 5,
+  "region": "Francia",
+  "country": "Germany",
+  "realm": "Carolingian Empire",
+  "place": {
+   "name": "Aachen",
+   "qid": "Q1017",
+   "lat": 50.7762,
+   "lon": 6.0838
+  },
+  "names": {
+   "fr": "Charlemagne",
+   "de": "Karl der Große"
+  },
+  "people": [
+   "Q3044"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charlemagne (revision 1386337766)",
+    "url": "https://en.wikipedia.org/wiki/Charlemagne?oldid=1386337766"
+   },
+   {
+    "title": "Britannica: Charlemagne",
+    "url": "https://www.britannica.com/biography/Charlemagne"
+   },
+   {
+    "title": "Britannica: Charlemagne (facts)",
+    "url": "https://www.britannica.com/facts/Charlemagne"
+   }
+  ],
+  "facts": [
+   "The eldest son of Pepin the Short, he shared the Frankish kingdom with his brother Carloman before ruling alone.",
+   "He removed the Lombards from power in northern Italy and conquered Bavaria and Saxony.",
+   "He was crowned emperor in Rome by Pope Leo III.",
+   "He sent envoys to the Abbasid caliph Harun al-Rashid, and his reign began the Carolingian Renaissance."
+  ]
+ },
+ {
+  "id": "life-krum",
+  "qid": "Q192104",
+  "name": "Life of Khan Krum",
+  "kind": "life",
+  "span": true,
+  "year": 750,
+  "date": "0750",
+  "end": "0814-04-13",
+  "region": "Bulgaria",
+  "country": "Bulgaria",
+  "realm": "First Bulgarian Empire",
+  "place": {
+   "name": "Pliska",
+   "qid": "Q318889",
+   "lat": 43.362,
+   "lon": 27.1254
+  },
+  "names": {
+   "fr": "Kroum",
+   "de": "Krum"
+  },
+  "people": [
+   "Q192104"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Krum (revision 1378646528)",
+    "url": "https://en.wikipedia.org/wiki/Krum?oldid=1378646528"
+   },
+   {
+    "title": "Britannica: Krum",
+    "url": "https://www.britannica.com/biography/Krum"
+   }
+  ],
+  "facts": [
+   "Under him the Bulgar realm doubled in size, from the middle Danube to the Dnieper.",
+   "He is said to have had the skull of Emperor Nikephoros lined with silver and used as a drinking cup.",
+   "He gave Bulgaria its first known written law code, punishing drunkenness, slander and robbery."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-leo-iv-khazar",
+  "qid": "Q41645",
+  "name": "Life of Leo IV the Khazar",
+  "kind": "life",
+  "span": true,
+  "year": 750,
+  "date": "0750",
+  "end": "0780-09-08",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Léon IV le Khazar",
+   "de": "Leo IV."
+  },
+  "people": [
+   "Q41645"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Leo IV the Khazar (revision 1380905211)",
+    "url": "https://en.wikipedia.org/wiki/Leo_IV_the_Khazar?oldid=1380905211"
+   },
+   {
+    "title": "Britannica: Leo IV",
+    "url": "https://www.britannica.com/biography/Leo-IV"
+   }
+  ],
+  "facts": [
+   "His nickname came from his mother Tzitzak, a Khazar princess.",
+   "He was made co-emperor while still an infant.",
+   "He pardoned two half-brothers caught plotting against his throne.",
+   "He was married to Irene of Athens, who later ruled as regent for their son."
+  ]
+ },
+ {
+  "id": "life-nikephoros-i",
+  "qid": "Q208754",
+  "name": "Life of Nikephoros I",
+  "kind": "life",
+  "span": true,
+  "year": 750,
+  "date": "0750",
+  "end": "0811",
+  "circa": true,
+  "slack": 5,
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Nicéphore Ier",
+   "de": "Nikephoros I."
+  },
+  "people": [
+   "Q208754"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nikephoros I (revision 1380905205)",
+    "url": "https://en.wikipedia.org/wiki/Nikephoros_I?oldid=1380905205"
+   },
+   {
+    "title": "Britannica: Nicephorus I",
+    "url": "https://www.britannica.com/biography/Nicephorus-I"
+   }
+  ],
+  "facts": [
+   "He had been finance minister to the empress he overthrew, Irene.",
+   "He sent an insulting letter to Harun al-Rashid demanding back the tribute his predecessor had paid.",
+   "He concluded the 'Pax Nicephori' with Charlemagne but refused to acknowledge his imperial status.",
+   "His taxes and attempts to control the church made the clergy his enemies."
+  ]
+ },
+ {
+  "id": "life-pope-leo-iii",
+  "qid": "Q132086",
+  "name": "Life of Pope Leo III",
+  "kind": "life",
+  "span": true,
+  "year": 750,
+  "date": "0750",
+  "end": "0816-06-12",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Léon III",
+   "de": "Leo III."
+  },
+  "people": [
+   "Q132086"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Leo III (revision 1386055104)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Leo_III?oldid=1386055104"
+   },
+   {
+    "title": "Britannica: Saint Leo III",
+    "url": "https://www.britannica.com/biography/Saint-Leo-III"
+   }
+  ],
+  "facts": [
+   "On Christmas Day he crowned Charlemagne Emperor of the Romans.",
+   "Attackers once tried to tear out his tongue and eyes during a procession.",
+   "Roman nobles renewed their hostility to him after his Frankish protector died."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-carloman-i",
+  "qid": "Q191003",
+  "name": "Life of Carloman I",
+  "kind": "life",
+  "span": true,
+  "year": 751,
+  "date": "0751-06-28",
+  "end": "0771-12-04",
+  "region": "Francia",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Samoussy",
+   "qid": "Q325777",
+   "lat": 49.585,
+   "lon": 3.7339
+  },
+  "names": {
+   "fr": "Carloman Ier",
+   "de": "Karlmann I."
+  },
+  "people": [
+   "Q191003"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Carloman I (revision 1359701247)",
+    "url": "https://en.wikipedia.org/wiki/Carloman_I?oldid=1359701247"
+   },
+   {
+    "title": "Britannica: Carloman (king of the Franks, 751–771)",
+    "url": "https://www.britannica.com/biography/Carloman-king-of-the-Franks-751-771"
+   }
+  ],
+  "facts": [
+   "He was the second surviving son of Pepin the Short and Bertrada of Laon.",
+   "As a small boy he was anointed king alongside his father and brother by a visiting pope.",
+   "He and his elder brother Charlemagne are said to have disliked each other, and came close to open war."
+  ]
+ },
+ {
+  "id": "life-irene-of-athens",
+  "qid": "Q206737",
+  "name": "Life of Empress Irene",
+  "kind": "life",
+  "span": true,
+  "year": 752,
+  "date": "0752",
+  "end": "0803-08-09",
+  "circa": true,
+  "slack": 5,
+  "region": "Aegean",
+  "country": "Greece",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Lesbos",
+   "qid": "Q128087",
+   "lat": 39.21,
+   "lon": 26.28
+  },
+  "names": {
+   "fr": "Irène l'Athénienne",
+   "de": "Irene von Athen"
+  },
+  "people": [
+   "Q206737"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Irene of Athens (revision 1377050191)",
+    "url": "https://en.wikipedia.org/wiki/Irene_of_Athens?oldid=1377050191"
+   },
+   {
+    "title": "World History Encyclopedia: Empress Irene",
+    "url": "https://www.worldhistory.org/Empress_Irene/"
+   },
+   {
+    "title": "Britannica: Irene (Byzantine empress)",
+    "url": "https://britannica.com/print/article/293922"
+   }
+  ],
+  "facts": [
+   "As regent for her son, she called a church council that condemned iconoclasm.",
+   "She had her son, the emperor, blinded and took the throne alone.",
+   "No woman had ruled the Roman Empire alone before her.",
+   "The pope used her sex as a pretext to call the throne vacant and crown Charlemagne emperor."
+  ]
+ },
+ {
+  "id": "life-hildegard-queen",
+  "qid": "Q234410",
+  "name": "Life of Queen Hildegard",
+  "kind": "life",
+  "span": true,
+  "year": 757,
+  "date": "0757",
+  "end": "0783-04-30",
+  "region": "Francia",
+  "country": "France",
+  "realm": "Carolingian Empire",
+  "place": {
+   "name": "Thionville",
+   "qid": "Q22640",
+   "lat": 49.3581,
+   "lon": 6.1683
+  },
+  "names": {
+   "fr": "Hildegarde de Vintzgau, reine des Francs",
+   "de": "Hildegard"
+  },
+  "people": [
+   "Q234410"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Hildegard (queen) (revision 1382693313)",
+    "url": "https://en.wikipedia.org/wiki/Hildegard_(queen)?oldid=1382693313"
+   },
+   {
+    "title": "Prosopography of the Byzantine Empire (King's College London): Hildegard 1",
+    "url": "https://pbe.kcl.ac.uk/data/D33/F52.htm"
+   }
+  ],
+  "facts": [
+   "She married Charlemagne at thirteen or fourteen and bore him nine children in eleven years.",
+   "Her sons included Pepin of Italy and the emperor Louis the Pious.",
+   "She travelled to Rome with Charlemagne, where Pope Adrian crowned two of her young sons as kings.",
+   "She supported the Princely Abbey of Kempten financially and politically."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-alfonso-ii-asturias",
+  "qid": "Q360388",
+  "name": "Life of Alfonso II of Asturias",
+  "kind": "life",
+  "span": true,
+  "year": 759,
+  "date": "0759",
+  "end": "0842",
+  "region": "Asturias",
+  "country": "Spain",
+  "realm": "Kingdom of Asturias",
+  "place": {
+   "name": "Oviedo",
+   "qid": "Q14317",
+   "lat": 43.3625,
+   "lon": -5.8503
+  },
+  "names": {
+   "fr": "Alphonse II des Asturies",
+   "de": "Alfons II."
+  },
+  "people": [
+   "Q360388"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alfonso II of Asturias (revision 1371220118)",
+    "url": "https://en.wikipedia.org/wiki/Alfonso_II_of_Asturias?oldid=1371220118"
+   },
+   {
+    "title": "Britannica: Alfonso II (king of Asturias)",
+    "url": "https://britannica.com/biography/Alfonso-II-king-of-Asturias"
+   }
+  ],
+  "facts": [
+   "He was nicknamed 'the Chaste' and left no children.",
+   "He moved his capital to the city his father had founded, and built churches there.",
+   "He sent embassies to Charlemagne, and the Frankish annals first called Asturias a kingdom.",
+   "In his reign the supposed tomb of Saint James was found at Compostela; tradition makes him the first pilgrim."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-pepin-the-hunchback",
+  "qid": "Q302212",
+  "name": "Life of Pepin the Hunchback",
+  "kind": "life",
+  "span": true,
+  "year": 768,
+  "date": "0768",
+  "end": "0811",
+  "region": "Lotharingia",
+  "country": "Germany",
+  "realm": "Carolingian Empire",
+  "place": {
+   "name": "Prüm Abbey",
+   "qid": "Q334114",
+   "lat": 50.2064,
+   "lon": 6.4258
+  },
+  "names": {
+   "fr": "Pépin le Bossu",
+   "de": "Pippin der Bucklige"
+  },
+  "people": [
+   "Q302212"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pepin the Hunchback (revision 1387357999)",
+    "url": "https://en.wikipedia.org/wiki/Pepin_the_Hunchback?oldid=1387357999"
+   },
+   {
+    "title": "The Historian's Hut: The curious tale of Charlemagne's son Pippin the Hunchback",
+    "url": "https://thehistorianshut.com/2023/01/25/the-curious-tale-of-charlemagnes-son-pippin-the-hunchback"
+   }
+  ],
+  "facts": [
+   "He was Charlemagne's eldest son, by Himiltrude, whom chroniclers dismissed as a concubine.",
+   "Einhard called him 'handsome in face, but hunchbacked'.",
+   "He plotted with discontented nobles to overthrow his father, but the plan was discovered.",
+   "Spared execution, he was sent to live as a monk at a remote abbey in the Eifel."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-constantine-vi",
+  "qid": "Q41661",
+  "name": "Life of Constantine VI",
+  "kind": "life",
+  "span": true,
+  "year": 771,
+  "date": "0771-01-14",
+  "end": "0798",
+  "slack": 1,
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Constantin VI",
+   "de": "Konstantin VI."
+  },
+  "people": [
+   "Q41661"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Constantine VI (revision 1381023759)",
+    "url": "https://en.wikipedia.org/wiki/Constantine_VI?oldid=1381023759"
+   },
+   {
+    "title": "Britannica: Constantine VI",
+    "url": "https://www.britannica.com/biography/Constantine-VI"
+   }
+  ],
+  "facts": [
+   "He was the only child of Leo IV and Irene of Athens.",
+   "He would be the last ruler recognised as Roman emperor in both East and West.",
+   "His own mother had him deposed and blinded so she could rule alone.",
+   "Years later, a rebel named Thomas the Slav claimed to be him."
+  ]
+ },
+ {
+  "id": "life-ecgberht",
+  "qid": "Q154934",
+  "name": "Life of Ecgberht of Wessex",
+  "kind": "life",
+  "span": true,
+  "year": 771,
+  "date": "0771",
+  "end": "0839",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Wessex",
+  "place": {
+   "name": "Winchester",
+   "qid": "Q172157",
+   "lat": 51.0633,
+   "lon": -1.3086
+  },
+  "names": {
+   "fr": "Ecgberht",
+   "de": "Egbert von Wessex"
+  },
+  "people": [
+   "Q154934"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ecgberht, King of Wessex (revision 1382986039)",
+    "url": "https://en.wikipedia.org/wiki/Ecgberht%2C_King_of_Wessex?oldid=1382986039"
+   },
+   {
+    "title": "Britain Express: Egbert of Wessex",
+    "url": "https://www.britainexpress.com/History/Egbert-of-Wessex.htm"
+   }
+  ],
+  "facts": [
+   "As a young man he was driven into exile at Charlemagne's court by Offa of Mercia.",
+   "The Anglo-Saxon Chronicle called him a bretwalda; his descendants ruled Wessex and then England almost continuously.",
+   "His will left land only to male members of his family, so estates would not pass out of the royal house by marriage.",
+   "Late in life he arranged safe passage for a pilgrimage with the Frankish king Louis the Pious."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-leo-v-the-armenian",
+  "qid": "Q41641",
+  "name": "Life of Leo V the Armenian",
+  "kind": "life",
+  "span": true,
+  "year": 775,
+  "date": "0775",
+  "end": "0820-12-25",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Léon V l'Arménien",
+   "de": "Leo V."
+  },
+  "people": [
+   "Q41641"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Leo V the Armenian (revision 1380905212)",
+    "url": "https://en.wikipedia.org/wiki/Leo_V_the_Armenian?oldid=1380905212"
+   },
+   {
+    "title": "Britannica: Leo V",
+    "url": "https://www.britannica.com/EBchecked/topic/336232/Leo-V"
+   }
+  ],
+  "facts": [
+   "He was a general of Armenian origin, governor of the Anatolic Theme.",
+   "He saved himself at Versinikia by abandoning the battlefield.",
+   "He forced his defeated predecessor, Michael I, to abdicate in his favour.",
+   "He ended the long war with the Bulgars and revived iconoclasm."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-pepin-of-italy",
+  "qid": "Q299645",
+  "name": "Life of Pepin of Italy",
+  "kind": "life",
+  "span": true,
+  "year": 777,
+  "date": "0777",
+  "end": "0810-07-08",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Kingdom of Italy",
+  "place": {
+   "name": "Milan",
+   "qid": "Q490",
+   "lat": 45.4669,
+   "lon": 9.19
+  },
+  "names": {
+   "fr": "Pépin d'Italie",
+   "de": "Pippin"
+  },
+  "people": [
+   "Q299645"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pepin of Italy (revision 1372711738)",
+    "url": "https://en.wikipedia.org/wiki/Pepin_of_Italy?oldid=1372711738"
+   },
+   {
+    "title": "Britannica: Pippin (king of Italy)",
+    "url": "https://www.britannica.com/biography/Pippin-king-of-Italy"
+   }
+  ],
+  "facts": [
+   "He was the second son of Charlemagne and his queen Hildegard.",
+   "He was born Carloman and renamed when the pope baptised him and crowned him king as a small boy.",
+   "His campaign against the Avars took their stronghold and led to the collapse of their state.",
+   "His son Bernard was made ruler of Italy after him."
+  ]
+ },
+ {
+  "id": "life-ziryab",
+  "qid": "Q1267054",
+  "name": "Life of Ziryab",
+  "kind": "life",
+  "span": true,
+  "year": 777,
+  "date": "0777",
+  "end": "0857",
+  "region": "al-Andalus",
+  "country": "Spain",
+  "realm": "Emirate of Córdoba",
+  "place": {
+   "name": "Córdoba",
+   "qid": "Q5818",
+   "lat": 37.89,
+   "lon": -4.78
+  },
+  "names": {
+   "fr": "Ziriab",
+   "de": "Ziryab"
+  },
+  "people": [
+   "Q1267054"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ziryab (revision 1382262384)",
+    "url": "https://en.wikipedia.org/wiki/Ziryab?oldid=1382262384"
+   },
+   {
+    "title": "Britannica: Ziryab",
+    "url": "https://www.britannica.com/biography/Ziryab"
+   }
+  ],
+  "facts": [
+   "His nickname means 'blackbird'; he first won fame at the Abbasid court in Baghdad.",
+   "He added a fifth pair of strings to the oud.",
+   "He founded one of the first schools of music in Córdoba.",
+   "He is credited with an early toothpaste and a deodorant."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-louis-the-pious",
+  "qid": "Q43974",
+  "name": "Life of Louis the Pious",
+  "kind": "life",
+  "span": true,
+  "year": 778,
+  "date": "0778-04-16",
+  "end": "0840-06-20",
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "Carolingian Empire",
+  "place": {
+   "name": "Ingelheim am Rhein",
+   "qid": "Q159548",
+   "lat": 49.9747,
+   "lon": 8.0564
+  },
+  "names": {
+   "fr": "Louis le Pieux",
+   "de": "Ludwig der Fromme"
+  },
+  "people": [
+   "Q43974"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Louis the Pious (revision 1387602192)",
+    "url": "https://en.wikipedia.org/wiki/Louis_the_Pious?oldid=1387602192"
+   },
+   {
+    "title": "Britannica: Louis I (Holy Roman emperor)",
+    "url": "https://www.britannica.com/biography/Louis-I-Holy-Roman-emperor"
+   }
+  ],
+  "facts": [
+   "He was crowned King of Aquitaine at the age of three.",
+   "He was the only surviving son of Charlemagne and Hildegard, and ruled the Franks alone after his father.",
+   "He did public penance for the blinding and death of his nephew Bernard of Italy."
+  ]
+ },
+ {
+  "id": "life-rabanus-maurus",
+  "qid": "Q160441",
+  "name": "Life of Rabanus Maurus",
+  "kind": "life",
+  "span": true,
+  "year": 780,
+  "end": "0856-02-04",
+  "circa": true,
+  "slack": 5,
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "East Francia",
+  "place": {
+   "name": "Winkel",
+   "qid": "Q2584478",
+   "lat": 49.9987,
+   "lon": 8.0085
+  },
+  "names": {
+   "fr": "Raban Maur",
+   "de": "Rabanus Maurus"
+  },
+  "people": [
+   "Q160441"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Rabanus Maurus (revision 1386535819)",
+    "url": "https://en.wikipedia.org/wiki/Rabanus_Maurus?oldid=1386535819"
+   },
+   {
+    "title": "Britannica: Rabanus Maurus",
+    "url": "https://www.britannica.com/biography/Rabanus-Maurus"
+   }
+  ],
+  "facts": [
+   "He studied under Alcuin at Tours and made the abbey school of Fulda a leading centre of learning.",
+   "He wrote the hymn Veni Creator Spiritus, still sung at papal conclaves.",
+   "His poems in praise of the cross are laid out as elaborate pictures in text.",
+   "Called 'the teacher of Germany', he became Archbishop of Mainz."
+  ]
+ },
+ {
+  "id": "life-valentine",
+  "qid": "Q168733",
+  "name": "Life of Pope Valentine",
+  "kind": "life",
+  "span": true,
+  "year": 780,
+  "date": "0780",
+  "end": "0827",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Valentin",
+   "de": "Valentin"
+  },
+  "people": [
+   "Q168733"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Valentine (revision 1372222528)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Valentine?oldid=1372222528"
+   },
+   {
+    "title": "Britannica: Valentine (pope)",
+    "url": "https://britannica.com/biography/Valentine-pope"
+   }
+  ],
+  "facts": [
+   "A Roman noble's son, he was schooled at the Lateran and made a deacon young.",
+   "He was rumoured to be the son or the lover of his predecessor, Eugene II.",
+   "Crowds took him from Santa Maria Maggiore and enthroned him before he was even ordained a priest."
+  ]
+ },
+ {
+  "id": "life-leo-iv",
+  "qid": "Q228205",
+  "name": "Life of Pope Leo IV",
+  "kind": "life",
+  "span": true,
+  "year": 790,
+  "date": "0790",
+  "end": "0855-07-17",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Léon IV",
+   "de": "Leo IV."
+  },
+  "people": [
+   "Q228205"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Leo IV (revision 1387811980)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Leo_IV?oldid=1387811980"
+   },
+   {
+    "title": "Britannica: Saint Leo IV",
+    "url": "https://www.britannica.com/biography/Saint-Leo-IV"
+   }
+  ],
+  "facts": [
+   "He was chosen pope soon after an Arab raid had plundered churches outside Rome's walls.",
+   "His league of Campanian sea towns destroyed a Saracen fleet off Ostia, aided by a storm.",
+   "He was the first to enclose the Vatican hill with a wall, creating the Leonine City.",
+   "He welcomed King Æthelwulf of Wessex and the boy Alfred as pilgrims."
+  ]
+ },
+ {
+  "id": "life-sergius-ii",
+  "qid": "Q228644",
+  "name": "Life of Pope Sergius II",
+  "kind": "life",
+  "span": true,
+  "year": 790,
+  "date": "0790",
+  "end": "0847-01-27",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Serge II",
+   "de": "Sergius II."
+  },
+  "people": [
+   "Q228644"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Sergius II (revision 1372222738)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Sergius_II?oldid=1372222738"
+   },
+   {
+    "title": "Britannica: Sergius II",
+    "url": "https://www.britannica.com/biography/Sergius-II-pope"
+   }
+  ],
+  "facts": [
+   "He was consecrated without waiting for Frankish approval, so Emperor Lothair sent an army.",
+   "He crowned Lothair's son Louis king of Italy as part of the settlement.",
+   "He and his brother Benedict funded building works by selling church posts to the highest bidder.",
+   "Arab raiders sacked the basilicas of St Peter and St Paul outside the walls during his reign."
+  ]
+ },
+ {
+  "id": "life-lothair-i",
+  "qid": "Q150735",
+  "name": "Life of Lothair I",
+  "kind": "life",
+  "span": true,
+  "year": 795,
+  "date": "0795",
+  "end": "0855-09-29",
+  "region": "Lotharingia",
+  "country": "Germany",
+  "realm": "Middle Francia",
+  "place": {
+   "name": "Prüm Abbey",
+   "qid": "Q334114",
+   "lat": 50.2064,
+   "lon": 6.4258
+  },
+  "names": {
+   "fr": "Lothaire Ier",
+   "de": "Lothar I."
+  },
+  "people": [
+   "Q150735"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lothair I (revision 1382649061)",
+    "url": "https://en.wikipedia.org/wiki/Lothair_I?oldid=1382649061"
+   },
+   {
+    "title": "Britannica: Lothar I",
+    "url": "https://www.britannica.com/biography/Lothar-I"
+   }
+  ],
+  "facts": [
+   "The eldest son of Louis the Pious, he fought his brothers for the whole Carolingian Empire.",
+   "His mother was Ermengarde of Hesbaye.",
+   "As a young man he was sent to govern Bavaria for his father.",
+   "He divided his lands among his three sons, giving the eldest Italy and the imperial title."
+  ]
+ },
+ {
+  "id": "life-pope-gregory-iv",
+  "qid": "Q167052",
+  "name": "Life of Pope Gregory IV",
+  "kind": "life",
+  "span": true,
+  "year": 795,
+  "date": "0795",
+  "end": "0844-01-25",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Grégoire IV",
+   "de": "Gregor IV."
+  },
+  "people": [
+   "Q167052"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Gregory IV (revision 1381934349)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Gregory_IV?oldid=1381934349"
+   },
+   {
+    "title": "Britannica: Gregory IV",
+    "url": "https://www.britannica.com/biography/Gregory-IV"
+   }
+  ],
+  "facts": [
+   "He travelled north to mediate between Louis the Pious and his sons, at the 'Field of Lies' near Colmar.",
+   "Ansgar led an imperial delegation that questioned him about the emperor's overthrow.",
+   "His pontificate saw the breakup of the Carolingian Empire."
+  ]
+ },
+ {
+  "id": "life-bernard-of-italy",
+  "qid": "Q333319",
+  "name": "Life of Bernard of Italy",
+  "kind": "life",
+  "span": true,
+  "year": 797,
+  "date": "0797",
+  "end": "0818-04-17",
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "Carolingian Empire",
+  "place": {
+   "name": "Aachen",
+   "qid": "Q1017",
+   "lat": 50.7756,
+   "lon": 6.0836
+  },
+  "names": {
+   "fr": "Bernard d'Italie",
+   "de": "Bernhard"
+  },
+  "people": [
+   "Q333319"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bernard of Italy (revision 1374926542)",
+    "url": "https://en.wikipedia.org/wiki/Bernard_of_Italy?oldid=1374926542"
+   },
+   {
+    "title": "Britannica: Bernard (king of Italy)",
+    "url": "https://www.britannica.com/biography/Bernard-king-of-Italy"
+   }
+  ],
+  "facts": [
+   "He was an illegitimate son of Pepin, King of Italy.",
+   "His grandfather Charlemagne confirmed him as king of Italy after his father died.",
+   "He plotted revolt when a new succession plan made him a vassal of his cousin Lothair."
+  ]
+ }
+]

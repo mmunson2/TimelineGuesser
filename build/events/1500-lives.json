@@ -1,0 +1,2512 @@
+[
+ {
+  "id": "life-anne-boleyn",
+  "qid": "Q80823",
+  "name": "Life of Anne Boleyn",
+  "kind": "life",
+  "span": true,
+  "year": 1501,
+  "date": "1501",
+  "end": "1536-05-19",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Tower of London",
+   "qid": "Q62378",
+   "lat": 51.5082,
+   "lon": -0.0762
+  },
+  "names": {
+   "fr": "Anne Boleyn",
+   "de": "Anne Boleyn"
+  },
+  "people": [
+   "Q80823"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Anne Boleyn (revision 1383888135)",
+    "url": "https://en.wikipedia.org/wiki/Anne_Boleyn?oldid=1383888135"
+   },
+   {
+    "title": "HISTORY: Anne Boleyn is executed",
+    "url": "https://www.history.com/this-day-in-history/may-19/anne-boleyn-is-executed"
+   }
+  ],
+  "facts": [
+   "She was educated in the Netherlands and France before joining the court as a maid of honour to Catherine of Aragon.",
+   "She refused to become the king's mistress, as her sister Mary had been.",
+   "Henry VIII's pursuit of her drove his break with Rome, and she became his second queen.",
+   "She was the mother of the future Elizabeth I."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-gregory-xiii",
+  "qid": "Q83029",
+  "name": "Life of Pope Gregory XIII",
+  "kind": "life",
+  "span": true,
+  "year": 1502,
+  "date": "1502-01-07",
+  "end": "1585-04-10",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Grégoire XIII",
+   "de": "Gregor XIII."
+  },
+  "people": [
+   "Q83029"
+  ],
+  "themes": [
+   "church",
+   "science"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Gregory XIII (revision 1379723365)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Gregory_XIII?oldid=1379723365"
+   },
+   {
+    "title": "Catholic-Hierarchy: Pope Gregory XIII (Ugo Boncompagni)",
+    "url": "https://www.catholic-hierarchy.org/bishop/bbonc.html"
+   }
+  ],
+  "facts": [
+   "He studied and taught law in Bologna; Reginald Pole and Charles Borromeo were among his students.",
+   "Before taking holy orders he had a son, making him the last pope known to have left children.",
+   "He celebrated the St Bartholomew's Day Massacre of Huguenots with a Te Deum and a medal.",
+   "The calendar reform he commissioned still bears his papal name."
+  ]
+ },
+ {
+  "id": "life-christian-iii-of-denmark",
+  "qid": "Q154998",
+  "name": "Life of Christian III of Denmark",
+  "kind": "life",
+  "span": true,
+  "year": 1503,
+  "date": "1503",
+  "end": "1559-01-01",
+  "region": "Denmark",
+  "country": "Denmark",
+  "realm": "Denmark–Norway",
+  "place": {
+   "name": "Koldinghus, Kolding",
+   "qid": "Q3347392",
+   "lat": 55.4908,
+   "lon": 9.4722
+  },
+  "names": {
+   "fr": "Christian III de Danemark",
+   "de": "Christian III."
+  },
+  "people": [
+   "Q154998"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Christian III of Denmark (revision 1381150237)",
+    "url": "https://en.wikipedia.org/wiki/Christian_III_of_Denmark?oldid=1381150237"
+   },
+   {
+    "title": "Britannica: Christian III",
+    "url": "https://www.britannica.com/biography/Christian-III"
+   }
+  ],
+  "facts": [
+   "As a young prince he went to the Diet of Worms to hear Martin Luther speak.",
+   "He won his throne in a civil war, the Count's Feud, and paid its debts by seizing Church lands.",
+   "He made Lutheranism the state religion of Denmark and Norway.",
+   "He bound Norway to Denmark as a hereditary kingdom."
+  ]
+ },
+ {
+  "id": "life-ferdinand-i-holy-roman-emperor",
+  "qid": "Q150611",
+  "name": "Life of Emperor Ferdinand I",
+  "kind": "life",
+  "span": true,
+  "year": 1503,
+  "date": "1503-03-10",
+  "end": "1564-07-25",
+  "region": "Austria",
+  "country": "Austria",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Vienna",
+   "qid": "Q1741",
+   "lat": 48.2083,
+   "lon": 16.3725
+  },
+  "names": {
+   "fr": "Ferdinand Ier",
+   "de": "Ferdinand I."
+  },
+  "people": [
+   "Q150611"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ferdinand I, Holy Roman Emperor (revision 1388092441)",
+    "url": "https://en.wikipedia.org/wiki/Ferdinand_I,_Holy_Roman_Emperor?oldid=1388092441"
+   },
+   {
+    "title": "Habsburger.net: Ferdinand I",
+    "url": "https://www.habsburger.net/en/persons/habsburg-emperor/ferdinand-i"
+   },
+   {
+    "title": "Britannica: Ferdinand I, Holy Roman emperor",
+    "url": "https://www.britannica.com/biography/Ferdinand-I-Holy-Roman-emperor"
+   }
+  ],
+  "facts": [
+   "He was the second son of Philip the Handsome and Joanna of Castile, raised in Spain.",
+   "He ruled Bohemia and Hungary after his brother-in-law Louis II died fighting the Ottomans.",
+   "He was Charles V's younger brother and took over the empire on Charles's abdication.",
+   "He was the favourite grandchild of Ferdinand of Aragon, whose name and birthday he shared."
+  ]
+ },
+ {
+  "id": "life-isabella-of-portugal",
+  "qid": "Q331575",
+  "name": "Life of Empress Isabella of Portugal",
+  "kind": "life",
+  "span": true,
+  "year": 1503,
+  "date": "1503",
+  "end": "1539-05-01",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Toledo",
+   "qid": "Q5836",
+   "lat": 39.8667,
+   "lon": -4.0333
+  },
+  "names": {
+   "fr": "Isabelle de Portugal",
+   "de": "Isabella von Portugal"
+  },
+  "people": [
+   "Q331575"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Isabella of Portugal (revision 1371886532)",
+    "url": "https://en.wikipedia.org/wiki/Isabella_of_Portugal?oldid=1371886532"
+   },
+   {
+    "title": "Encyclopedia.com (Women in World History): Isabella of Portugal (1503-1539)",
+    "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/isabella-portugal-1503-1539"
+   }
+  ],
+  "facts": [
+   "She was a daughter of King Manuel I of Portugal and Maria of Aragon.",
+   "She married her cousin the emperor Charles V and acted as regent of Spain during his long absences.",
+   "She was the mother of Philip II of Spain.",
+   "Titian later painted her portrait from memory."
+  ]
+ },
+ {
+  "id": "life-nostradamus",
+  "qid": "Q39978",
+  "name": "Life of Nostradamus",
+  "kind": "life",
+  "span": true,
+  "year": 1503,
+  "date": "1503",
+  "end": "1566-07",
+  "region": "Provence",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Salon-de-Provence",
+   "qid": "Q232567",
+   "lat": 43.6406,
+   "lon": 5.0972
+  },
+  "names": {
+   "fr": "Nostradamus",
+   "de": "Nostradamus"
+  },
+  "people": [
+   "Q39978"
+  ],
+  "themes": [
+   "science",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nostradamus (revision 1379911805)",
+    "url": "https://en.wikipedia.org/wiki/Nostradamus?oldid=1379911805"
+   },
+   {
+    "title": "Britannica: Nostradamus (facts)",
+    "url": "https://www.britannica.com/facts/Nostradamus"
+   }
+  ],
+  "facts": [
+   "He worked as an apothecary and fought plague outbreaks alongside other doctors.",
+   "His almanacs made him an astrologer for wealthy patrons, among them Catherine de' Medici.",
+   "His book Les Prophéties is a collection of poetic quatrains said to predict future events.",
+   "His father's family had been Jewish, converting to Catholicism a generation before him."
+  ]
+ },
+ {
+  "id": "life-pius-v",
+  "qid": "Q131945",
+  "name": "Life of Pope Pius V",
+  "kind": "life",
+  "span": true,
+  "year": 1504,
+  "date": "1504",
+  "end": "1572-05-01",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Pie V",
+   "de": "Pius V."
+  },
+  "people": [
+   "Q131945"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Pius V (revision 1386842811)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Pius_V?oldid=1386842811"
+   },
+   {
+    "title": "Britannica: Saint Pius V",
+    "url": "https://www.britannica.com/biography/Saint-Pius-V"
+   }
+  ],
+  "facts": [
+   "The Dominican friar Michele Ghislieri served as an inquisitor before becoming pope.",
+   "He forged the Holy League whose fleet beat the Ottomans at Lepanto.",
+   "He sent his engineer to design the walls of Valletta, Malta's new capital.",
+   "He was later made a saint."
+  ]
+ },
+ {
+  "id": "life-thomas-tallis",
+  "qid": "Q207789",
+  "name": "Life of Thomas Tallis",
+  "kind": "life",
+  "span": true,
+  "year": 1505,
+  "date": "1505",
+  "end": "1585-11",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Greenwich",
+   "qid": "Q179385",
+   "lat": 51.48,
+   "lon": 0.0
+  },
+  "names": {
+   "fr": "Thomas Tallis",
+   "de": "Thomas Tallis"
+  },
+  "people": [
+   "Q207789"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Thomas Tallis (revision 1385821485)",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Tallis?oldid=1385821485"
+   },
+   {
+    "title": "History Today: Death of Thomas Tallis",
+    "url": "https://historytoday.com/node/56559"
+   },
+   {
+    "title": "Britannica: Thomas Tallis",
+    "url": "https://www.britannica.com/biography/Thomas-Tallis"
+   }
+  ],
+  "facts": [
+   "He composed for four Tudor monarchs while remaining, it is said, an unreformed Roman Catholic.",
+   "He and his pupil William Byrd held a royal monopoly on printing music, but their first book sold badly.",
+   "He was a gentleman of the Chapel Royal.",
+   "His pupil Byrd mourned him with the elegy Ye Sacred Muses."
+  ]
+ },
+ {
+  "id": "life-jane-seymour",
+  "qid": "Q182637",
+  "name": "Life of Jane Seymour",
+  "kind": "life",
+  "span": true,
+  "year": 1504,
+  "date": "1504",
+  "end": "1537-10-24",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Hampton Court Palace",
+   "qid": "Q205666",
+   "lat": 51.4034,
+   "lon": -0.3375
+  },
+  "names": {
+   "fr": "Jeanne Seymour",
+   "de": "Jane Seymour"
+  },
+  "people": [
+   "Q182637"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Jane Seymour (revision 1387668575)",
+    "url": "https://en.wikipedia.org/wiki/Jane_Seymour?oldid=1387668575"
+   },
+   {
+    "title": "Britannica: Jane Seymour",
+    "url": "https://www.britannica.com/biography/Jane-Seymour"
+   }
+  ],
+  "facts": [
+   "She was the daughter of Sir John Seymour and Margery Wentworth.",
+   "She became Henry VIII's third queen after the execution of Anne Boleyn.",
+   "She gave the king the son he wanted, the future Edward VI.",
+   "Through her mother's line she descended from Edward III, so she and the king were fifth cousins."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-john-calvin",
+  "qid": "Q37577",
+  "name": "Life of John Calvin",
+  "kind": "life",
+  "span": true,
+  "year": 1509,
+  "date": "1509",
+  "end": "1564-05-27",
+  "region": "Geneva",
+  "country": "Switzerland",
+  "realm": "Republic of Geneva",
+  "place": {
+   "name": "Geneva",
+   "qid": "Q71",
+   "lat": 46.2,
+   "lon": 6.15
+  },
+  "names": {
+   "fr": "Jean Calvin",
+   "de": "Johannes Calvin"
+  },
+  "people": [
+   "Q37577"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John Calvin (revision 1371799693)",
+    "url": "https://en.wikipedia.org/wiki/John_Calvin?oldid=1371799693"
+   },
+   {
+    "title": "History Today: John Calvin dies in Geneva",
+    "url": "https://historytoday.com/node/52876"
+   }
+  ],
+  "facts": [
+   "The French reformer shaped the church of Geneva.",
+   "He was trained as a humanist lawyer before breaking with the Roman Catholic Church.",
+   "He wrote the Institutes of the Christian Religion.",
+   "The theology named after him includes the doctrine of predestination."
+  ]
+ },
+ {
+  "id": "life-giorgio-vasari",
+  "qid": "Q128027",
+  "name": "Life of Giorgio Vasari",
+  "kind": "life",
+  "span": true,
+  "year": 1511,
+  "date": "1511-07-30",
+  "end": "1574-06-27",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Grand Duchy of Tuscany",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "names": {
+   "fr": "Giorgio Vasari",
+   "de": "Giorgio Vasari"
+  },
+  "people": [
+   "Q128027"
+  ],
+  "themes": [
+   "art",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Giorgio Vasari (revision 1387956441)",
+    "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari?oldid=1387956441"
+   },
+   {
+    "title": "Britannica: Giorgio Vasari",
+    "url": "https://www.britannica.com/biography/Giorgio-Vasari"
+   }
+  ],
+  "facts": [
+   "A cousin, the painter Luca Signorelli, recommended him for training as a child.",
+   "He was in effect the Medici court's minister of culture, and designed the corridor that crosses the Ponte Vecchio.",
+   "His Lives of the artists, gossip and errors included, coined the idea of a 'rebirth' of the arts.",
+   "He was a friend of Michelangelo and is often called the first art historian."
+  ]
+ },
+ {
+  "id": "life-michael-servetus",
+  "qid": "Q185914",
+  "name": "Life of Michael Servetus",
+  "kind": "life",
+  "span": true,
+  "year": 1509,
+  "date": "1509",
+  "end": "1553-10-27",
+  "region": "Geneva",
+  "country": "Switzerland",
+  "realm": "Republic of Geneva",
+  "place": {
+   "name": "Champel, outside Geneva",
+   "qid": "Q2948668",
+   "lat": 46.193,
+   "lon": 6.157
+  },
+  "names": {
+   "fr": "Michel Servet",
+   "de": "Michael Servetus"
+  },
+  "people": [
+   "Q185914"
+  ],
+  "themes": [
+   "church",
+   "science"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Michael Servetus (revision 1387260204)",
+    "url": "https://en.wikipedia.org/wiki/Michael_Servetus?oldid=1387260204"
+   },
+   {
+    "title": "Britannica: Michael Servetus",
+    "url": "https://britannica.com/print/article/535958"
+   }
+  ],
+  "facts": [
+   "His book on the Restoration of Christianity rejected the Trinity.",
+   "The same book held the first European description of the pulmonary circulation.",
+   "He traded angry letters with John Calvin.",
+   "Catholic authorities in France burned him in effigy after he escaped from prison in Vienne."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-catherine-parr",
+  "qid": "Q192943",
+  "name": "Life of Catherine Parr",
+  "kind": "life",
+  "span": true,
+  "year": 1512,
+  "date": "1512",
+  "end": "1548-09-05",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Sudeley Castle",
+   "qid": "Q631473",
+   "lat": 51.9472,
+   "lon": -1.9561
+  },
+  "names": {
+   "fr": "Catherine Parr",
+   "de": "Catherine Parr"
+  },
+  "people": [
+   "Q192943"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Catherine Parr (revision 1386093990)",
+    "url": "https://en.wikipedia.org/wiki/Catherine_Parr?oldid=1386093990"
+   },
+   {
+    "title": "Sudeley Castle: 5 fascinating facts about the queen who survived",
+    "url": "https://sudeleycastle.co.uk/news/5-fascinating-facts-about-the-queen-who-survived"
+   },
+   {
+    "title": "Orlando (Cambridge University Press): Katherine Parr",
+    "url": "https://orlando.cambridge.org/index.php/profiles/parrka"
+   }
+  ],
+  "facts": [
+   "She was probably named after her godmother, Queen Catherine of Aragon, whom her mother served.",
+   "Her father, lord of the manor of Kendal, descended from Edward III.",
+   "She was Henry VIII's sixth wife and the most-married queen in English history.",
+   "Outliving the king, she married again and had one child, Mary Seymour."
+  ]
+ },
+ {
+  "id": "life-gerardus-mercator",
+  "qid": "Q6353",
+  "name": "Life of Gerardus Mercator",
+  "kind": "life",
+  "span": true,
+  "year": 1512,
+  "date": "1512",
+  "end": "1594-12-02",
+  "region": "Rhineland",
+  "country": "Germany",
+  "realm": "Duchy of Cleves",
+  "place": {
+   "name": "Duisburg",
+   "qid": "Q2100",
+   "lat": 51.4322,
+   "lon": 6.7611
+  },
+  "names": {
+   "fr": "Gérard Mercator",
+   "de": "Gerhard Mercator"
+  },
+  "people": [
+   "Q6353"
+  ],
+  "themes": [
+   "science",
+   "exploration"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Gerardus Mercator (revision 1386871343)",
+    "url": "https://en.wikipedia.org/wiki/Gerardus_Mercator?oldid=1386871343"
+   },
+   {
+    "title": "MacTutor (St Andrews): Gerardus Mercator",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Mercator_Gerardus/"
+   }
+  ],
+  "facts": [
+   "The Flemish mapmaker devised a projection that turns sailing courses into straight lines.",
+   "Once jailed for heresy, he moved to a more tolerant town on the Rhine.",
+   "He named his collection of maps after the mythical king Atlas.",
+   "He considered his treatise on the Creation his greatest work."
+  ]
+ },
+ {
+  "id": "life-james-v-of-scotland",
+  "qid": "Q137814",
+  "name": "Life of James V of Scotland",
+  "kind": "life",
+  "span": true,
+  "year": 1512,
+  "date": "1512",
+  "end": "1542-12-14",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Falkland Palace",
+   "qid": "Q565345",
+   "lat": 56.2548,
+   "lon": -3.2061
+  },
+  "names": {
+   "fr": "Jacques V d'Écosse",
+   "de": "Jakob V."
+  },
+  "people": [
+   "Q137814"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: James V of Scotland (revision 1378081732)",
+    "url": "https://en.wikipedia.org/wiki/James_V?oldid=1378081732"
+   },
+   {
+    "title": "World History Encyclopedia: James V of Scotland",
+    "url": "https://www.worldhistory.org/James_V_of_Scotland/"
+   }
+  ],
+  "facts": [
+   "He was the son of James IV and Margaret Tudor, and was crowned at seventeen months old.",
+   "He founded the College of Justice.",
+   "He married two French brides, Madeleine of Valois and then Mary of Guise.",
+   "His army was defeated by the English at Solway Moss, and his heir was his daughter Mary."
+  ]
+ },
+ {
+  "id": "life-john-knox",
+  "qid": "Q189937",
+  "name": "Life of John Knox",
+  "kind": "life",
+  "span": true,
+  "year": 1514,
+  "date": "1514",
+  "end": "1572-11-24",
+  "circa": true,
+  "slack": 5,
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Edinburgh",
+   "qid": "Q23436",
+   "lat": 55.9533,
+   "lon": -3.1892
+  },
+  "names": {
+   "fr": "John Knox",
+   "de": "John Knox"
+  },
+  "people": [
+   "Q189937"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John Knox (revision 1385499217)",
+    "url": "https://en.wikipedia.org/wiki/John_Knox?oldid=1385499217"
+   },
+   {
+    "title": "National Records of Scotland: John Knox (d 1572)",
+    "url": "https://www.nrscotland.gov.uk/research/learning/hall-of-fame/hall-of-fame-a-z/knox-john"
+   }
+  ],
+  "facts": [
+   "He was a leader of the Scottish Reformation.",
+   "After capture by French forces he served Edward VI of England as a royal chaplain.",
+   "In Geneva he met John Calvin and learned Reformed theology.",
+   "He preached from the pulpit of St Giles' in Edinburgh."
+  ]
+ },
+ {
+  "id": "life-anne-of-cleves",
+  "qid": "Q57126",
+  "name": "Life of Anne of Cleves",
+  "kind": "life",
+  "span": true,
+  "year": 1515,
+  "date": "1515",
+  "end": "1557-07-16",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Chelsea Old Manor, London",
+   "qid": "Q84",
+   "lat": 51.4846,
+   "lon": -0.1697
+  },
+  "names": {
+   "fr": "Anne de Clèves",
+   "de": "Anna von Kleve"
+  },
+  "people": [
+   "Q57126"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Anne of Cleves (revision 1386821178)",
+    "url": "https://en.wikipedia.org/wiki/Anne_of_Cleves?oldid=1386821178"
+   },
+   {
+    "title": "Westminster Abbey: Anne of Cleves, 4th wife of Henry VIII",
+    "url": "https://westminster-abbey.org/abbey-commemorations/royals/anne-of-cleves-4th-wife-of-henry-viii"
+   }
+  ],
+  "facts": [
+   "She was the second daughter of John III, Duke of Cleves, and grew up at Schloss Burg near Solingen.",
+   "She read and wrote only German, but was skilled at needlework and card games.",
+   "Her marriage to Henry VIII lasted six months before it was annulled.",
+   "Treated generously afterwards, she was known as 'the King's Beloved Sister' and outlived all his other queens."
+  ]
+ },
+ {
+  "id": "life-mary-of-guise",
+  "qid": "Q229846",
+  "name": "Life of Mary of Guise",
+  "kind": "life",
+  "span": true,
+  "year": 1515,
+  "date": "1515",
+  "end": "1560-06-11",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Edinburgh Castle",
+   "qid": "Q212065",
+   "lat": 55.9487,
+   "lon": -3.2007
+  },
+  "names": {
+   "fr": "Marie de Lorraine",
+   "de": "Marie de Guise"
+  },
+  "people": [
+   "Q229846"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mary of Guise (revision 1386217334)",
+    "url": "https://en.wikipedia.org/wiki/Mary_of_Guise?oldid=1386217334"
+   },
+   {
+    "title": "Britannica: Mary of Lorraine",
+    "url": "https://www.britannica.com/biography/Mary-of-Lorraine"
+   }
+  ],
+  "facts": [
+   "She was queen of Scotland as the second wife of James V.",
+   "She had turned down Henry VIII, reportedly saying that though she was big, she had a very little neck.",
+   "She ruled Scotland as regent for her daughter, Mary, Queen of Scots.",
+   "English and Scottish Protestant forces besieged her French troops at Leith."
+  ]
+ },
+ {
+  "id": "life-teresa-of-avila",
+  "qid": "Q174880",
+  "name": "Life of Teresa of Ávila",
+  "kind": "life",
+  "span": true,
+  "year": 1515,
+  "date": "1515-03-28",
+  "end": "1582-10-04",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Convent of the Annunciation, Alba de Tormes",
+   "qid": "Q43115071",
+   "lat": 40.8266,
+   "lon": -5.5147
+  },
+  "names": {
+   "fr": "Thérèse d’Avila",
+   "de": "Teresa von Ávila"
+  },
+  "people": [
+   "Q174880"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Teresa of Ávila (revision 1387260172)",
+    "url": "https://en.wikipedia.org/wiki/Teresa_of_%C3%81vila?oldid=1387260172"
+   },
+   {
+    "title": "Britannica: Saint Teresa of Ávila (summary)",
+    "url": "https://www.britannica.com/summary/Saint-Teresa-of-Avila"
+   }
+  ],
+  "facts": [
+   "Her grandfather was a converso whom the Inquisition had condemned for returning to Judaism.",
+   "As a small child she ran away with her brother to seek martyrdom among the Moors.",
+   "The Carmelite mystic reformed her order and founded many convents.",
+   "She became the first woman Doctor of the Church."
+  ]
+ },
+ {
+  "id": "life-mary-i",
+  "qid": "Q82674",
+  "name": "Life of Mary I of England",
+  "kind": "life",
+  "span": true,
+  "year": 1516,
+  "date": "1516-02-18",
+  "end": "1558-11-17",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "St James's Palace, London",
+   "qid": "Q272162",
+   "lat": 51.5047,
+   "lon": -0.1378
+  },
+  "names": {
+   "fr": "Marie Ire d'Angleterre",
+   "de": "Maria I."
+  },
+  "people": [
+   "Q82674"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mary I (revision 1388343618)",
+    "url": "https://en.wikipedia.org/wiki/Mary_I?oldid=1388343618"
+   },
+   {
+    "title": "History Today: 'Bloody Mary' born at Greenwich Palace",
+    "url": "https://www.historytoday.com/node/53766"
+   },
+   {
+    "title": "Royal Museums Greenwich: Mary I facts and myths",
+    "url": "https://www.rmg.co.uk/stories/topics/mary-i-facts-myths"
+   }
+  ],
+  "facts": [
+   "She was the only child of Henry VIII and Catherine of Aragon to survive infancy.",
+   "Cardinal Wolsey was one of her godparents.",
+   "She married Philip II of Spain, and Cardinal Pole served as her archbishop.",
+   "Nicknamed 'Bloody' for burning Protestants, she is said to have lamented that 'Calais' would be found lying in her heart."
+  ]
+ },
+ {
+  "id": "life-catherine-de-medici",
+  "qid": "Q131552",
+  "name": "Life of Catherine de' Medici",
+  "kind": "life",
+  "span": true,
+  "year": 1519,
+  "date": "1519",
+  "end": "1589-01-05",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Château de Blois",
+   "qid": "Q4055",
+   "lat": 47.5855,
+   "lon": 1.331
+  },
+  "names": {
+   "fr": "Catherine de Médicis",
+   "de": "Caterina de’ Medici"
+  },
+  "people": [
+   "Q131552"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Catherine de' Medici (revision 1387388292)",
+    "url": "https://en.wikipedia.org/wiki/Catherine_de%27_Medici?oldid=1387388292"
+   },
+   {
+    "title": "Britannica: Catherine de' Medici",
+    "url": "https://www.britannica.com/biography/Catherine-de-Medici"
+   }
+  ],
+  "facts": [
+   "She was born in Florence to the Medici family, and her marriage was arranged by her cousin Pope Clement VII.",
+   "Her husband Henry II largely excluded her from affairs in favour of his mistress Diane de Poitiers.",
+   "She was mother to three French kings: Francis II, Charles IX and Henry III.",
+   "She ruled as regent for her young son Charles IX."
+  ]
+ },
+ {
+  "id": "life-henry-ii-france",
+  "qid": "Q132545",
+  "name": "Life of Henry II of France",
+  "kind": "life",
+  "span": true,
+  "year": 1519,
+  "date": "1519",
+  "end": "1559-07-10",
+  "region": "Paris",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Hôtel des Tournelles, Paris",
+   "qid": "Q1476769",
+   "lat": 48.8544,
+   "lon": 2.365
+  },
+  "names": {
+   "fr": "Henri II",
+   "de": "Heinrich II."
+  },
+  "people": [
+   "Q132545"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry II of France (revision 1387887852)",
+    "url": "https://en.wikipedia.org/wiki/Henry_II_of_France?oldid=1387887852"
+   },
+   {
+    "title": "History Today: Henry II of France Dies of Tournament Wounds",
+    "url": "https://www.historytoday.com/node/47795"
+   }
+  ],
+  "facts": [
+   "The second son of Francis I, he spent years as a child hostage in Spain in exchange for his father.",
+   "His wife was Catherine de' Medici, but his mistress Diane de Poitiers held great influence.",
+   "His daughter Elisabeth married Philip II of Spain to seal a peace.",
+   "He pressed on with the Italian Wars against the Habsburgs and tried to suppress the Reformation."
+  ]
+ },
+ {
+  "id": "life-tintoretto",
+  "qid": "Q9319",
+  "name": "Life of Tintoretto",
+  "kind": "life",
+  "span": true,
+  "year": 1518,
+  "date": "1518",
+  "end": "1594-05-31",
+  "region": "Venice",
+  "country": "Italy",
+  "realm": "Republic of Venice",
+  "place": {
+   "name": "Venice",
+   "qid": "Q641",
+   "lat": 45.4397,
+   "lon": 12.3319
+  },
+  "names": {
+   "fr": "Le Tintoret",
+   "de": "Jacopo Tintoretto"
+  },
+  "people": [
+   "Q9319"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Tintoretto (revision 1381763547)",
+    "url": "https://en.wikipedia.org/wiki/Tintoretto?oldid=1381763547"
+   },
+   {
+    "title": "Britannica: Tintoretto",
+    "url": "https://www.britannica.com/biography/Tintoretto"
+   }
+  ],
+  "facts": [
+   "His nickname, 'little dyer', came from his father's trade.",
+   "Titian is said to have thrown him out of his studio after only a few days.",
+   "His great Paradise in the Doge's Palace is among the largest paintings on canvas.",
+   "He was a painter of the Venetian school, admired and criticised for the speed with which he painted."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-sixtus-v",
+  "qid": "Q133350",
+  "name": "Life of Pope Sixtus V",
+  "kind": "life",
+  "span": true,
+  "year": 1521,
+  "date": "1521",
+  "end": "1590-08-27",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Sixte V",
+   "de": "Sixtus V."
+  },
+  "people": [
+   "Q133350"
+  ],
+  "themes": [
+   "church",
+   "architecture"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Sixtus V (revision 1386029972)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Sixtus_V?oldid=1386029972"
+   },
+   {
+    "title": "Britannica: Sixtus V",
+    "url": "https://www.britannica.com/biography/Sixtus-V"
+   }
+  ],
+  "facts": [
+   "It was said there were more bandits' heads on spikes along the Ponte Sant'Angelo than melons in the market.",
+   "He promised Philip II a large subsidy for the Armada, payable only once it landed in England.",
+   "His aqueduct, the Acqua Felice, fed new fountains as he replanned Rome with long straight streets.",
+   "He renewed the excommunication of Elizabeth I."
+  ]
+ },
+ {
+  "id": "life-catherine-howard",
+  "qid": "Q188926",
+  "name": "Life of Catherine Howard",
+  "kind": "life",
+  "span": true,
+  "year": 1523,
+  "date": "1523",
+  "end": "1542-02-13",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Tower of London",
+   "qid": "Q62378",
+   "lat": 51.5082,
+   "lon": -0.0762
+  },
+  "names": {
+   "fr": "Catherine Howard",
+   "de": "Catherine Howard"
+  },
+  "people": [
+   "Q188926"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Catherine Howard (revision 1381987841)",
+    "url": "https://en.wikipedia.org/wiki/Catherine_Howard?oldid=1381987841"
+   },
+   {
+    "title": "The National Archives blog: Six Wives in the archives: Howard's end",
+    "url": "https://blog.nationalarchives.gov.uk/six-wives-archives-howards-end/"
+   }
+  ],
+  "facts": [
+   "She was a first cousin of Anne Boleyn and a niece of the Duke of Norfolk.",
+   "Her uncle found her a place in the household of Anne of Cleves, where she caught the king's eye.",
+   "She married Henry VIII as his fifth wife days after his previous marriage was annulled.",
+   "She was queen for little more than a year before rumours of her past cost her the crown."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-palestrina",
+  "qid": "Q179277",
+  "name": "Life of Palestrina",
+  "kind": "life",
+  "span": true,
+  "year": 1525,
+  "date": "1525",
+  "end": "1594-02-02",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Giovanni Pierluigi da Palestrina",
+   "de": "Giovanni Pierluigi da Palestrina"
+  },
+  "people": [
+   "Q179277"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Giovanni Pierluigi da Palestrina (revision 1388545649)",
+    "url": "https://en.wikipedia.org/wiki/Giovanni_Pierluigi_da_Palestrina?oldid=1388545649"
+   },
+   {
+    "title": "Britannica: Giovanni Pierluigi da Palestrina",
+    "url": "https://www.britannica.com/EBchecked/topic/439795"
+   }
+  ],
+  "facts": [
+   "He was the leading figure of the Roman School of composers.",
+   "He was maestro di cappella of the Cappella Giulia at St Peter's.",
+   "A legend says his Pope Marcellus Mass persuaded the Council of Trent not to ban polyphony.",
+   "Bach later studied and copied his masses."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-pieter-bruegel-the-elder",
+  "qid": "Q43270",
+  "name": "Life of Pieter Bruegel the Elder",
+  "kind": "life",
+  "span": true,
+  "year": 1525,
+  "date": "1525",
+  "end": "1569-09-09",
+  "circa": true,
+  "slack": 5,
+  "region": "Brabant",
+  "country": "Belgium",
+  "realm": "Habsburg Netherlands",
+  "place": {
+   "name": "Brussels",
+   "qid": "Q239",
+   "lat": 50.8467,
+   "lon": 4.3517
+  },
+  "names": {
+   "fr": "Pieter Brueghel l'Ancien",
+   "de": "Pieter Bruegel der Ältere"
+  },
+  "people": [
+   "Q43270"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pieter Bruegel the Elder (revision 1384345445)",
+    "url": "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder?oldid=1384345445"
+   },
+   {
+    "title": "Britannica: Pieter Bruegel, the Elder",
+    "url": "https://www.britannica.com/biography/Pieter-Bruegel-the-Elder"
+   }
+  ],
+  "facts": [
+   "He painted The Hunters in the Snow and Landscape with the Fall of Icarus.",
+   "After travels to Italy he settled in Antwerp as a designer of prints.",
+   "He was a pioneer of large landscapes and peasant scenes, and painted no portraits.",
+   "Both his sons became well-known painters."
+  ]
+ },
+ {
+  "id": "life-giuseppe-arcimboldo",
+  "qid": "Q7751",
+  "name": "Life of Giuseppe Arcimboldo",
+  "kind": "life",
+  "span": true,
+  "year": 1527,
+  "date": "1527",
+  "end": "1593-07-11",
+  "region": "Lombardy",
+  "country": "Italy",
+  "realm": "Duchy of Milan",
+  "place": {
+   "name": "Milan",
+   "qid": "Q490",
+   "lat": 45.4669,
+   "lon": 9.19
+  },
+  "names": {
+   "fr": "Giuseppe Arcimboldo",
+   "de": "Giuseppe Arcimboldo"
+  },
+  "people": [
+   "Q7751"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Giuseppe Arcimboldo (revision 1386880974)",
+    "url": "https://en.wikipedia.org/wiki/Giuseppe_Arcimboldo?oldid=1386880974"
+   },
+   {
+    "title": "Kunsthistorisches Museum Wien: Giuseppe Arcimboldo",
+    "url": "https://www.khm.at/en/digital/artists/giuseppe-arcimboldo"
+   }
+  ],
+  "facts": [
+   "He began, like his father, designing stained glass for cathedrals.",
+   "He served three Habsburg emperors in Vienna and Prague as portraitist, decorator and costume designer.",
+   "He painted heads made of fruit, vegetables, fish and books.",
+   "He retired to his native Milan with his son."
+  ]
+ },
+ {
+  "id": "life-maximilian-ii",
+  "qid": "Q150862",
+  "name": "Life of Emperor Maximilian II",
+  "kind": "life",
+  "span": true,
+  "year": 1527,
+  "date": "1527-07-31",
+  "end": "1576-10-12",
+  "region": "Bavaria",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Regensburg",
+   "qid": "Q2978",
+   "lat": 49.0167,
+   "lon": 12.0833
+  },
+  "names": {
+   "fr": "Maximilien II du Saint-Empire",
+   "de": "Maximilian II. Kaiser des Heiligen Römischen Reiches"
+  },
+  "people": [
+   "Q150862"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Maximilian II, Holy Roman Emperor (revision 1377680353)",
+    "url": "https://en.wikipedia.org/wiki/Maximilian_II,_Holy_Roman_Emperor?oldid=1377680353"
+   },
+   {
+    "title": "Encyclopedia.com: Maximilian II (Holy Roman Empire) (1527–1576; Ruled 1564–1576)",
+    "url": "https://www.encyclopedia.com/people/history/german-history-biographies/maximilian-ii-holy-roman-empire"
+   },
+   {
+    "title": "Britannica: Maximilian II",
+    "url": "https://www.britannica.com/biography/Maximilian-II-Holy-Roman-emperor"
+   }
+  ],
+  "facts": [
+   "He was the eldest son of Ferdinand I and the Jagiellonian princess Anne of Bohemia and Hungary.",
+   "He was named after his great-grandfather, the Emperor Maximilian I.",
+   "He granted religious liberty to Lutheran nobles in Austria.",
+   "He blocked publication of the decrees of the Council of Trent."
+  ]
+ },
+ {
+  "id": "life-philip-ii-spain",
+  "qid": "Q34417",
+  "name": "Life of Philip II of Spain",
+  "kind": "life",
+  "span": true,
+  "year": 1527,
+  "date": "1527",
+  "end": "1598-09-13",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Spanish Monarchy (Crown of Castile)",
+  "place": {
+   "name": "El Escorial",
+   "qid": "Q28471",
+   "lat": 40.5892,
+   "lon": -4.1478
+  },
+  "names": {
+   "fr": "Philippe II",
+   "de": "Philipp II."
+  },
+  "people": [
+   "Q34417"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Philip II of Spain (revision 1386250379)",
+    "url": "https://en.wikipedia.org/wiki/Philip_II_of_Spain?oldid=1386250379"
+   },
+   {
+    "title": "Britannica: Philip II, king of Spain and Portugal (facts)",
+    "url": "https://www.britannica.com/facts/Philip-II-king-of-Spain-and-Portugal"
+   }
+  ],
+  "facts": [
+   "He was the son of Charles V and Isabella of Portugal.",
+   "Through his marriage to Mary I he was also king of England.",
+   "He took the Portuguese throne, and the Philippines are named after him.",
+   "He built the palace-monastery of El Escorial and sent the Armada against England."
+  ]
+ },
+ {
+  "id": "life-robert-dudley-leicester",
+  "qid": "Q318017",
+  "name": "Life of Robert Dudley, Earl of Leicester",
+  "kind": "life",
+  "span": true,
+  "year": 1532,
+  "date": "1532",
+  "end": "1588-09-04",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Cornbury Park, near Charlbury, Oxfordshire",
+   "qid": "Q5171096",
+   "lat": 51.857,
+   "lon": -1.493
+  },
+  "names": {
+   "fr": "Robert Dudley",
+   "de": "Robert Dudley, 1. Earl of Leicester"
+  },
+  "people": [
+   "Q318017"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Robert Dudley, 1st Earl of Leicester (revision 1386534516)",
+    "url": "https://en.wikipedia.org/wiki/Robert_Dudley,_1st_Earl_of_Leicester?oldid=1386534516"
+   },
+   {
+    "title": "Britannica: Robert Dudley, earl of Leicester",
+    "url": "https://www.britannica.com/biography/Robert-Dudley-earl-of-Leicester-Baron-Denbigh"
+   }
+  ],
+  "facts": [
+   "He was the favourite of Elizabeth I and for years a suitor for her hand.",
+   "The queen's pet name for him was 'Eyes'.",
+   "Rumour long held that he had arranged his first wife Amy Robsart's fatal fall.",
+   "He walked bare-headed beside the queen's horse at Tilbury as the Armada approached."
+  ]
+ },
+ {
+  "id": "life-elizabeth-i",
+  "qid": "Q7207",
+  "name": "Life of Elizabeth I of England",
+  "kind": "life",
+  "span": true,
+  "year": 1533,
+  "date": "1533-09-07",
+  "end": "1603",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Greenwich Palace",
+   "qid": "Q1424839",
+   "lat": 51.4822,
+   "lon": -0.0067
+  },
+  "names": {
+   "fr": "Élisabeth Ire",
+   "de": "Elisabeth I."
+  },
+  "people": [
+   "Q7207"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Elizabeth I (revision 1386316117)",
+    "url": "https://en.wikipedia.org/wiki/Elizabeth_I?oldid=1386316117"
+   },
+   {
+    "title": "Royal Museums Greenwich: The Tudor dynasty and Elizabeth I",
+    "url": "https://www.rmg.co.uk/stories/royal-history/tudor-dynasty-elizabeth-i"
+   }
+  ],
+  "facts": [
+   "She was the daughter of Henry VIII and Anne Boleyn.",
+   "During her half-sister Mary's reign she was imprisoned for nearly a year.",
+   "She depended on a group of advisers led by William Cecil, Lord Burghley.",
+   "She was the last monarch of the House of Tudor."
+  ]
+ },
+ {
+  "id": "life-michel-de-montaigne",
+  "qid": "Q41568",
+  "name": "Life of Michel de Montaigne",
+  "kind": "life",
+  "span": true,
+  "year": 1533,
+  "date": "1533-02-28",
+  "end": "1592-09-13",
+  "region": "Périgord",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Château de Montaigne",
+   "qid": "Q1333383",
+   "lat": 44.8783,
+   "lon": 0.03
+  },
+  "names": {
+   "fr": "Michel de Montaigne",
+   "de": "Michel de Montaigne"
+  },
+  "people": [
+   "Q41568"
+  ],
+  "themes": [
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Michel de Montaigne (revision 1385589957)",
+    "url": "https://en.wikipedia.org/wiki/Michel_de_Montaigne?oldid=1385589957"
+   },
+   {
+    "title": "Encyclopedia.com: Montaigne, Michel de",
+    "url": "https://www.encyclopedia.com/humanities/culture-magazines/montaigne-michel-de"
+   },
+   {
+    "title": "Britannica: Michel de Montaigne",
+    "url": "https://www.britannica.com/biography/Michel-de-Montaigne"
+   }
+  ],
+  "facts": [
+   "His father had the household speak only Latin to him, making it his first language.",
+   "As a baby he was sent to live with a peasant family, to bring him close to the people.",
+   "He popularised the essay as a literary genre.",
+   "He wrote in a tower of his family château near Bordeaux."
+  ]
+ },
+ {
+  "id": "life-william-the-silent",
+  "qid": "Q78454",
+  "name": "Life of William the Silent",
+  "kind": "life",
+  "span": true,
+  "year": 1533,
+  "date": "1533-04-24",
+  "end": "1584-07-10",
+  "region": "Holland",
+  "country": "Netherlands",
+  "realm": "United Provinces (County of Holland)",
+  "place": {
+   "name": "Prinsenhof, Delft",
+   "qid": "Q690",
+   "lat": 52.0117,
+   "lon": 4.3592
+  },
+  "names": {
+   "fr": "Guillaume Ier d'Orange-Nassau",
+   "de": "Wilhelm I."
+  },
+  "people": [
+   "Q78454"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: William the Silent (revision 1385611175)",
+    "url": "https://en.wikipedia.org/wiki/William_the_Silent?oldid=1385611175"
+   },
+   {
+    "title": "Royal House of the Netherlands: William of Orange (1533-1584)",
+    "url": "https://royal-house.nl/topics/william-of-orange-1533-1584/career"
+   },
+   {
+    "title": "Britannica: William I, stadholder of the United Provinces (summary)",
+    "url": "https://www.britannica.com/summary/William-I-stadholder-of-United-Provinces-of-The-Netherlands"
+   }
+  ],
+  "facts": [
+   "At eleven he inherited the principality of Orange from a childless cousin.",
+   "As a ward of Charles V he grew up at the Brussels court.",
+   "He led the Dutch Revolt against Spain.",
+   "Philip II declared him an outlaw and offered a large reward for his death."
+  ]
+ },
+ {
+  "id": "life-edward-vi",
+  "qid": "Q83229",
+  "name": "Life of Edward VI",
+  "kind": "life",
+  "span": true,
+  "year": 1537,
+  "date": "1537-10-12",
+  "end": "1553-07-06",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Greenwich Palace",
+   "qid": "Q1424839",
+   "lat": 51.4822,
+   "lon": -0.0067
+  },
+  "names": {
+   "fr": "Édouard VI d'Angleterre",
+   "de": "Eduard VI."
+  },
+  "people": [
+   "Q83229"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edward VI (revision 1387888145)",
+    "url": "https://en.wikipedia.org/wiki/Edward_VI?oldid=1387888145"
+   },
+   {
+    "title": "Westminster Abbey: Edward VI",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-vi"
+   }
+  ],
+  "facts": [
+   "He was the son of Henry VIII and Jane Seymour.",
+   "He was the first English monarch raised a Protestant.",
+   "His tutor was John Cheke.",
+   "He founded the school of Christ's Hospital."
+  ]
+ },
+ {
+  "id": "life-lady-jane-grey",
+  "qid": "Q162356",
+  "name": "Life of Lady Jane Grey",
+  "kind": "life",
+  "span": true,
+  "year": 1536,
+  "date": "1536",
+  "end": "1554-02-12",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Tower Green, Tower of London",
+   "qid": "Q62378",
+   "lat": 51.5082,
+   "lon": -0.0762
+  },
+  "names": {
+   "fr": "Jeanne Grey",
+   "de": "Jane Grey"
+  },
+  "people": [
+   "Q162356"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lady Jane Grey (revision 1388099295)",
+    "url": "https://en.wikipedia.org/wiki/Lady_Jane_Grey?oldid=1388099295"
+   },
+   {
+    "title": "London Museum: The execution of Lady Jane Grey, 1554",
+    "url": "https://www.londonmuseum.org.uk/collections/london-stories/execution-lady-jane-grey-1554/"
+   }
+  ],
+  "facts": [
+   "She was a great-granddaughter of Henry VII and had a reputation as one of the most learned young women of her day.",
+   "She married Lord Guildford Dudley, son of the Duke of Northumberland.",
+   "The dying Edward VI named her his successor, passing over his half-sisters.",
+   "She was proclaimed queen but deposed after nine days."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-charles-borromeo",
+  "qid": "Q216946",
+  "name": "Life of Charles Borromeo",
+  "kind": "life",
+  "span": true,
+  "year": 1538,
+  "date": "1538",
+  "end": "1584-11-03",
+  "region": "Milan",
+  "country": "Italy",
+  "realm": "Duchy of Milan",
+  "place": {
+   "name": "Milan",
+   "qid": "Q490",
+   "lat": 45.4669,
+   "lon": 9.19
+  },
+  "names": {
+   "fr": "Charles Borromée",
+   "de": "Karl Borromäus"
+  },
+  "people": [
+   "Q216946"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles Borromeo (revision 1385624768)",
+    "url": "https://en.wikipedia.org/wiki/Charles_Borromeo?oldid=1385624768"
+   },
+   {
+    "title": "Britannica: St. Charles Borromeo",
+    "url": "https://britannica.com/biography/Saint-Charles-Borromeo"
+   }
+  ],
+  "facts": [
+   "He was archbishop of Milan and a leader of the Counter-Reformation.",
+   "He founded the Confraternity of Christian Doctrine.",
+   "When plague struck the city, he stayed to feed tens of thousands while the governor and nobles fled.",
+   "Members of a religious order he was reforming fired an arquebus at him in his own chapel."
+  ]
+ },
+ {
+  "id": "life-john-of-the-cross",
+  "qid": "Q190388",
+  "name": "Life of John of the Cross",
+  "kind": "life",
+  "span": true,
+  "year": 1542,
+  "date": "1542",
+  "end": "1591-12-14",
+  "region": "Andalusia",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Úbeda",
+   "qid": "Q329984",
+   "lat": 38.0117,
+   "lon": -3.3717
+  },
+  "names": {
+   "fr": "Jean de la Croix",
+   "de": "Johannes vom Kreuz"
+  },
+  "people": [
+   "Q190388"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John of the Cross (revision 1386533815)",
+    "url": "https://en.wikipedia.org/wiki/John_of_the_Cross?oldid=1386533815"
+   },
+   {
+    "title": "Britannica: St. John of the Cross",
+    "url": "https://britannica.com/biography/John-of-the-Cross"
+   }
+  ],
+  "facts": [
+   "The Carmelite friar was a confessor to Teresa of Ávila.",
+   "He wrote the mystical poetry of the Dark Night.",
+   "After quarrelling with his order's leader Nicolas Doria, he was stripped of his post.",
+   "He is a major figure of the Counter-Reformation in Spain and a Doctor of the Church."
+  ]
+ },
+ {
+  "id": "life-mary-queen-of-scots",
+  "qid": "Q131412",
+  "name": "Life of Mary, Queen of Scots",
+  "kind": "life",
+  "span": true,
+  "year": 1542,
+  "date": "1542-12-08",
+  "end": "1587-02-08",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Fotheringhay Castle, Northamptonshire",
+   "qid": "Q1439593",
+   "lat": 52.5242,
+   "lon": -0.4357
+  },
+  "names": {
+   "fr": "Marie Stuart",
+   "de": "Maria I. von Schottland"
+  },
+  "people": [
+   "Q131412"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mary, Queen of Scots (revision 1387612337)",
+    "url": "https://en.wikipedia.org/wiki/Mary,_Queen_of_Scots?oldid=1387612337"
+   },
+   {
+    "title": "National Library of Scotland: 1587 - Mary Queen of Scots beheaded",
+    "url": "https://digital.nls.uk/scotlandspages/timeline/15872.html"
+   },
+   {
+    "title": "Britannica: Mary, Queen of Scots",
+    "url": "https://www.britannica.com/EBchecked/topic/367467/Mary"
+   }
+  ],
+  "facts": [
+   "She was the daughter of James V and Mary of Guise, and became queen when six days old.",
+   "She was married to Francis II of France and later to Lord Darnley.",
+   "Her son became James VI of Scotland and I of England.",
+   "Forced to abdicate the Scottish throne, she spent years as a captive of her cousin Elizabeth in England."
+  ]
+ },
+ {
+  "id": "life-francis-ii-france",
+  "qid": "Q132548",
+  "name": "Life of Francis II of France",
+  "kind": "life",
+  "span": true,
+  "year": 1544,
+  "date": "1544",
+  "end": "1560-12-05",
+  "region": "Orléanais",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Orléans",
+   "qid": "Q6548",
+   "lat": 47.9022,
+   "lon": 1.9042
+  },
+  "names": {
+   "fr": "François II",
+   "de": "Franz II."
+  },
+  "people": [
+   "Q132548"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Francis II of France (revision 1383098238)",
+    "url": "https://en.wikipedia.org/wiki/Francis_II_of_France?oldid=1383098238"
+   },
+   {
+    "title": "Britannica: Francis II, king of France",
+    "url": "https://britannica.com/biography/Francis-II-king-of-France"
+   }
+  ],
+  "facts": [
+   "He was the husband of Mary, Queen of Scots.",
+   "He came to the throne at fifteen after his father's accidental death.",
+   "His mother handed power to his wife's uncles of the House of Guise.",
+   "His short reign saw the first stirrings of the French Wars of Religion."
+  ]
+ },
+ {
+  "id": "life-elisabeth-of-valois",
+  "qid": "Q176041",
+  "name": "Life of Elisabeth of Valois",
+  "kind": "life",
+  "span": true,
+  "year": 1545,
+  "date": "1545",
+  "end": "1568-10-03",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Royal Palace of Aranjuez",
+   "qid": "Q486792",
+   "lat": 40.0333,
+   "lon": -3.6028
+  },
+  "names": {
+   "fr": "Élisabeth de France",
+   "de": "Elisabeth von Valois"
+  },
+  "people": [
+   "Q176041"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Elisabeth of Valois (revision 1383098429)",
+    "url": "https://en.wikipedia.org/wiki/Elisabeth_of_Valois?oldid=1383098429"
+   },
+   {
+    "title": "Galería de las Colecciones Reales (Patrimonio Nacional): Elisabeth of Valois",
+    "url": "https://www.galeriadelascoleccionesreales.es/en/monarch/elisabeth-of-valois/4c58ad09-6e1d-dab3-fd52-023d7bbeec3d"
+   }
+  ],
+  "facts": [
+   "She was the eldest daughter of Henry II of France and Catherine de' Medici.",
+   "She married Philip II of Spain as part of the Peace of Cateau-Cambrésis.",
+   "Her father was fatally wounded at a joust held to celebrate her marriage.",
+   "Plays and Verdi's opera Don Carlos imagine a tragic romance between her and her stepson."
+  ]
+ },
+ {
+  "id": "life-lord-darnley",
+  "qid": "Q312381",
+  "name": "Life of Lord Darnley",
+  "kind": "life",
+  "span": true,
+  "year": 1545,
+  "date": "1545",
+  "end": "1567-02-10",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Kirk o' Field, Edinburgh",
+   "qid": "Q3815598",
+   "lat": 55.9479,
+   "lon": -3.1872
+  },
+  "names": {
+   "fr": "Henry Stuart",
+   "de": "Henry Stuart, Lord Darnley"
+  },
+  "people": [
+   "Q312381"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry Stuart, Lord Darnley (revision 1386844988)",
+    "url": "https://en.wikipedia.org/wiki/Henry_Stuart,_Lord_Darnley?oldid=1386844988"
+   },
+   {
+    "title": "The National Archives: Murder at Kirk o' Field",
+    "url": "https://www.nationalarchives.gov.uk/education/resources/kirk-o-field/"
+   }
+  ],
+  "facts": [
+   "He was heir to the Earldom of Lennox and a grandson of Margaret Tudor.",
+   "He became King of Scotland as the second husband of Mary, Queen of Scots.",
+   "He was the father of the future James VI and I.",
+   "He was accused of starting the plot to murder the queen's Italian secretary, David Rizzio."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-giordano-bruno",
+  "qid": "Q36330",
+  "name": "Life of Giordano Bruno",
+  "kind": "life",
+  "span": true,
+  "year": 1548,
+  "date": "1548",
+  "end": "1600-02-17",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Campo de' Fiori, Rome",
+   "qid": "Q220",
+   "lat": 41.8956,
+   "lon": 12.4722
+  },
+  "names": {
+   "fr": "Giordano Bruno",
+   "de": "Giordano Bruno"
+  },
+  "people": [
+   "Q36330"
+  ],
+  "themes": [
+   "science",
+   "church",
+   "law"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Giordano Bruno (revision 1385241303)",
+    "url": "https://en.wikipedia.org/wiki/Giordano_Bruno?oldid=1385241303"
+   },
+   {
+    "title": "History Today: Giordano Bruno Executed",
+    "url": "https://www.historytoday.com/archive/giordano-bruno-executed"
+   }
+  ],
+  "facts": [
+   "He was a Dominican friar, philosopher and cosmological theorist.",
+   "He believed in many worlds, with stars as distant suns circled by planets.",
+   "Cardinal Bellarmine oversaw his long trial and demanded a full recantation, which he refused.",
+   "In England he lived at the French embassy and lectured at Oxford."
+  ]
+ },
+ {
+  "id": "life-charles-ix-france",
+  "qid": "Q134309",
+  "name": "Life of Charles IX of France",
+  "kind": "life",
+  "span": true,
+  "year": 1550,
+  "date": "1550",
+  "end": "1574-05-30",
+  "region": "Île-de-France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Château de Vincennes",
+   "qid": "Q663673",
+   "lat": 48.8428,
+   "lon": 2.4358
+  },
+  "names": {
+   "fr": "Charles IX de France",
+   "de": "Karl IX."
+  },
+  "people": [
+   "Q134309"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles IX of France (revision 1383098691)",
+    "url": "https://en.wikipedia.org/wiki/Charles_IX_of_France?oldid=1383098691"
+   },
+   {
+    "title": "Britannica: Charles IX, king of France",
+    "url": "https://www.britannica.com/biography/Charles-IX-king-of-France"
+   }
+  ],
+  "facts": [
+   "He became king on the death of his brother Francis II, with his mother as regent.",
+   "He arranged his sister Margaret's marriage to the Protestant Henry of Navarre.",
+   "He oversaw the St Bartholomew's Day Massacre of Huguenots.",
+   "He besieged the Protestant stronghold of La Rochelle but could not take it."
+  ]
+ },
+ {
+  "id": "life-henry-iii-france",
+  "qid": "Q53448",
+  "name": "Life of Henry III of France",
+  "kind": "life",
+  "span": true,
+  "year": 1551,
+  "date": "1551",
+  "end": "1589-08-02",
+  "region": "Île-de-France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Saint-Cloud",
+   "qid": "Q662491",
+   "lat": 48.8375,
+   "lon": 2.2164
+  },
+  "names": {
+   "fr": "Henri III",
+   "de": "Heinrich III., König von Frankreich"
+  },
+  "people": [
+   "Q53448"
+  ],
+  "themes": [
+   "monarchy",
+   "war",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry III of France (revision 1386104934)",
+    "url": "https://en.wikipedia.org/wiki/Henry_III_of_France?oldid=1386104934"
+   },
+   {
+    "title": "Britannica: Jacques Clément",
+    "url": "https://www.britannica.com/topic/Jacques-Clement"
+   }
+  ],
+  "facts": [
+   "Before becoming king of France he was elected King of Poland.",
+   "He had the Duke of Guise murdered.",
+   "He was the last king of the House of Valois.",
+   "He was the fourth son of Henry II and Catherine de' Medici."
+  ]
+ },
+ {
+  "id": "life-edmund-spenser",
+  "qid": "Q4352055",
+  "name": "Life of Edmund Spenser",
+  "kind": "life",
+  "span": true,
+  "year": 1552,
+  "date": "1552",
+  "end": "1599-01-13",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "London",
+   "qid": "Q84",
+   "lat": 51.5072,
+   "lon": -0.1275
+  },
+  "names": {
+   "fr": "Edmund Spenser",
+   "de": "Edmund Spenser"
+  },
+  "people": [
+   "Q4352055"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edmund Spenser (revision 1383759292)",
+    "url": "https://en.wikipedia.org/wiki/Edmund_Spenser?oldid=1383759292"
+   },
+   {
+    "title": "Britannica: Edmund Spenser",
+    "url": "https://www.britannica.com/biography/Edmund-Spenser"
+   }
+  ],
+  "facts": [
+   "He wrote The Faerie Queene, an epic celebrating the Tudors and Elizabeth I.",
+   "He held an estate at Kilcolman in Ireland, burned by Irish forces in the Nine Years' War.",
+   "He went to Ireland in the service of Lord Grey and served with Walter Raleigh at the siege of Smerwick.",
+   "His satire Mother Hubberd's Tale antagonised Lord Burghley."
+  ]
+ },
+ {
+  "id": "life-philip-sidney",
+  "qid": "Q315509",
+  "name": "Life of Sir Philip Sidney",
+  "kind": "life",
+  "span": true,
+  "year": 1554,
+  "date": "1554",
+  "end": "1586-10-17",
+  "region": "Netherlands",
+  "country": "Netherlands",
+  "realm": "Dutch Republic",
+  "place": {
+   "name": "Arnhem",
+   "qid": "Q1310",
+   "lat": 51.9833,
+   "lon": 5.9167
+  },
+  "names": {
+   "fr": "Philip Sidney",
+   "de": "Philip Sidney"
+  },
+  "people": [
+   "Q315509"
+  ],
+  "themes": [
+   "war",
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Philip Sidney (revision 1380108757)",
+    "url": "https://en.wikipedia.org/wiki/Philip_Sidney?oldid=1380108757"
+   },
+   {
+    "title": "Orlando (Cambridge): Sir Philip Sidney",
+    "url": "https://orlando.cambridge.org/index.php/profiles/sidnph"
+   },
+   {
+    "title": "Britannica: Sir Philip Sidney",
+    "url": "https://www.britannica.com/print/article/543122"
+   }
+  ],
+  "facts": [
+   "He wrote the sonnet sequence Astrophil and Stella.",
+   "His treatise The Defence of Poesy is also known as An Apology for Poetry.",
+   "He also wrote the pastoral romance The Countess of Pembroke's Arcadia.",
+   "The philosopher Giordano Bruno, who visited Oxford with him, dedicated two books to him."
+  ]
+ },
+ {
+  "id": "life-christopher-marlowe",
+  "qid": "Q28975",
+  "name": "Life of Christopher Marlowe",
+  "kind": "life",
+  "span": true,
+  "year": 1564,
+  "date": "1564",
+  "end": "1593-05-30",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Deptford",
+   "qid": "Q2308650",
+   "lat": 51.478,
+   "lon": -0.0265
+  },
+  "names": {
+   "fr": "Christopher Marlowe",
+   "de": "Christopher Marlowe"
+  },
+  "people": [
+   "Q28975"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Christopher Marlowe (revision 1388487315)",
+    "url": "https://en.wikipedia.org/wiki/Christopher_Marlowe?oldid=1388487315"
+   },
+   {
+    "title": "World History Encyclopedia: The Violent and Mysterious Death of Christopher Marlowe",
+    "url": "https://www.worldhistory.org/article/2702/the-violent-and-mysterious-death-of-christopher-ma/"
+   }
+  ],
+  "facts": [
+   "He wrote Doctor Faustus and Tamburlaine.",
+   "He was the first to win critical reputation for his use of blank verse.",
+   "He was the foremost dramatist in London just before Shakespeare.",
+   "He studied at Corpus Christi College, Cambridge, and was a strong influence on Shakespeare."
+  ]
+ },
+ {
+  "id": "life-galileo-galilei",
+  "qid": "Q307",
+  "name": "Life of Galileo Galilei",
+  "kind": "life",
+  "span": true,
+  "year": 1564,
+  "date": "1564-02-15",
+  "end": "1642",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Duchy of Florence",
+  "place": {
+   "name": "Pisa",
+   "qid": "Q13375",
+   "lat": 43.7167,
+   "lon": 10.4
+  },
+  "names": {
+   "fr": "Galilée",
+   "de": "Galileo Galilei"
+  },
+  "people": [
+   "Q307"
+  ],
+  "themes": [
+   "science"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Galileo Galilei (revision 1388357903)",
+    "url": "https://en.wikipedia.org/wiki/Galileo_Galilei?oldid=1388357903"
+   },
+   {
+    "title": "Museo Galileo: Galileo's life",
+    "url": "https://museogalileo.it/en/galileo/life.html"
+   }
+  ],
+  "facts": [
+   "His father Vincenzo was a leading lutenist and music theorist.",
+   "With an improved telescope he saw the phases of Venus and the four largest moons of Jupiter.",
+   "His championing of Copernican heliocentrism brought him before the Roman Inquisition.",
+   "He has been called the father of observational astronomy."
+  ]
+ },
+ {
+  "id": "life-william-shakespeare",
+  "qid": "Q692",
+  "name": "Life of William Shakespeare",
+  "kind": "life",
+  "span": true,
+  "year": 1564,
+  "date": "1564-04",
+  "end": "1616",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Stratford-upon-Avon",
+   "qid": "Q189288",
+   "lat": 52.1928,
+   "lon": -1.7064
+  },
+  "people": [
+   "Q692"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: William Shakespeare (revision 1386718645)",
+    "url": "https://en.wikipedia.org/wiki/William_Shakespeare?oldid=1386718645"
+   },
+   {
+    "title": "Shakespeare Birthplace Trust: When was Shakespeare born?",
+    "url": "https://www.shakespeare.org.uk/explore-shakespeare/blogs/when-was-shakespeare-born/"
+   }
+  ],
+  "facts": [
+   "His father was a glove-maker and alderman in Stratford-upon-Avon.",
+   "At eighteen he married Anne Hathaway.",
+   "He was an actor, writer and sharer of the Lord Chamberlain's Men, later the King's Men.",
+   "He is widely regarded as the greatest writer in the English language."
+  ]
+ },
+ {
+  "id": "life-james-vi-i",
+  "qid": "Q79972",
+  "name": "Life of James VI and I",
+  "kind": "life",
+  "span": true,
+  "year": 1566,
+  "date": "1566-06-19",
+  "end": "1625",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Edinburgh Castle",
+   "qid": "Q212065",
+   "lat": 55.9487,
+   "lon": -3.2007
+  },
+  "names": {
+   "fr": "Jacques Ier d'Angleterre",
+   "de": "Jakob I."
+  },
+  "people": [
+   "Q79972"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: James VI and I (revision 1386615702)",
+    "url": "https://en.wikipedia.org/wiki/James_VI_and_I?oldid=1386615702"
+   },
+   {
+    "title": "Edinburgh Castle blog: King James VI, the return of the king",
+    "url": "https://blog.edinburghcastle.scot/king-james-vi-the-return-of-the-king/"
+   }
+  ],
+  "facts": [
+   "He was the son of Mary, Queen of Scots, and Lord Darnley.",
+   "He was anointed king at thirteen months, with John Knox preaching the sermon.",
+   "He united the Scottish and English crowns.",
+   "His mother refused to let the archbishop spit in his mouth at his Catholic baptism at Stirling."
+  ]
+ },
+ {
+  "id": "life-rene-descartes",
+  "qid": "Q9191",
+  "name": "Life of René Descartes",
+  "kind": "life",
+  "span": true,
+  "year": 1596,
+  "date": "1596-03-31",
+  "end": "1650",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "La Haye en Touraine (now Descartes)",
+   "qid": "Q320299",
+   "lat": 46.9736,
+   "lon": 0.6978
+  },
+  "people": [
+   "Q9191"
+  ],
+  "themes": [
+   "learning",
+   "science"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: René Descartes (revision 1388352624)",
+    "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes?oldid=1388352624"
+   },
+   {
+    "title": "Britannica: René Descartes",
+    "url": "https://www.britannica.com/biography/Rene-descartes"
+   }
+  ],
+  "facts": [
+   "He was raised by his grandmother and a great-uncle, and studied at the Jesuit college of La Flèche.",
+   "He joined geometry and algebra into analytic geometry.",
+   "His best-known statement is 'I think, therefore I am'.",
+   "He wrote the Meditations on First Philosophy."
+  ]
+ },
+ {
+  "id": "life-oliver-cromwell",
+  "qid": "Q44279",
+  "name": "Life of Oliver Cromwell",
+  "kind": "life",
+  "span": true,
+  "year": 1599,
+  "date": "1599-04-25",
+  "end": "1658",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Huntingdon",
+   "qid": "Q685640",
+   "lat": 52.3364,
+   "lon": -0.1717
+  },
+  "names": {
+   "fr": "Oliver Cromwell",
+   "de": "Oliver Cromwell"
+  },
+  "people": [
+   "Q44279"
+  ],
+  "themes": [
+   "society"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Oliver Cromwell (revision 1386988105)",
+    "url": "https://en.wikipedia.org/wiki/Oliver_Cromwell?oldid=1386988105"
+   },
+   {
+    "title": "Cromwell Museum: Early Life",
+    "url": "https://cromwellmuseum.org/cromwell/cromwell-the-man/early-life"
+   }
+  ],
+  "facts": [
+   "His family's wealth came from a great-great-uncle's work dissolving the monasteries: Thomas Cromwell.",
+   "He commanded the New Model Army cavalry under Thomas Fairfax in the English Civil War.",
+   "He was a leading advocate of the execution of Charles I.",
+   "He ruled as Lord Protector of the Commonwealth."
+  ]
+ },
+ {
+  "id": "life-charles-i-of-england",
+  "qid": "Q81506",
+  "name": "Life of Charles I of England",
+  "kind": "life",
+  "span": true,
+  "year": 1600,
+  "date": "1600-11-19",
+  "end": "1649",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Dunfermline Palace",
+   "qid": "Q2014458",
+   "lat": 56.0695,
+   "lon": -3.4646
+  },
+  "names": {
+   "fr": "Charles Ier",
+   "de": "Karl I."
+  },
+  "people": [
+   "Q81506"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles I of England (revision 1386527102)",
+    "url": "https://en.wikipedia.org/wiki/Charles_I_of_England?oldid=1386527102"
+   },
+   {
+    "title": "Britannica: Charles I, king of Great Britain and Ireland",
+    "url": "https://www.britannica.com/biography/Charles-I-king-of-Great-Britain-and-Ireland"
+   }
+  ],
+  "facts": [
+   "He was the second son of James VI of Scotland and became heir when his elder brother Henry died.",
+   "He stammered all his life.",
+   "He made an unsuccessful eight-month visit to Spain to woo the Infanta Maria Anna.",
+   "He married Henrietta Maria of France and quarrelled with Parliament over taxes."
+  ]
+ }
+]

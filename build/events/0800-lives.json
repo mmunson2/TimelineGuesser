@@ -1,0 +1,3058 @@
+[
+ {
+  "id": "life-aethelwulf",
+  "qid": "Q272326",
+  "name": "Life of Æthelwulf",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 800,
+  "end": "0858-01-13",
+  "circa": true,
+  "slack": 10,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Wessex",
+  "place": {
+   "name": "Steyning",
+   "qid": "Q610998",
+   "lat": 50.8868,
+   "lon": -0.3279
+  },
+  "names": {
+   "fr": "Æthelwulf",
+   "de": "Æthelwulf"
+  },
+  "people": [
+   "Q272326"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Æthelwulf, King of Wessex (revision 1386784094)",
+    "url": "https://en.wikipedia.org/wiki/%C3%86thelwulf%2C_King_of_Wessex?oldid=1386784094"
+   },
+   {
+    "title": "Britain Express: Aethelwulf (Ethelwulf)",
+    "url": "https://www.britainexpress.com/History/articles.htm?article=24"
+   },
+   {
+    "title": "Wikipedia: Æthelwulf, King of Wessex (revision 1386784094)",
+    "url": "https://en.wikipedia.org/wiki/%C3%86thelwulf,_King_of_Wessex?oldid=1386784094"
+   },
+   {
+    "title": "The Royal Family: Ethelwulf (r. 839-856)",
+    "url": "https://www.royal.uk/ethelwulf-r-839-856"
+   }
+  ],
+  "facts": [
+   "He was sub-king of Kent after driving out its Mercian ruler, and later succeeded his father as West Saxon king.",
+   "On his way home from a pilgrimage to Rome he married Judith, the young daughter of Charles the Bald.",
+   "His eldest surviving son Æthelbald rebelled and kept the western half of the kingdom.",
+   "Four of his sons would reign in turn, the youngest being Alfred."
+  ],
+  "date": "0800"
+ },
+ {
+  "id": "life-john-scotus-eriugena",
+  "qid": "Q184500",
+  "name": "Life of John Scotus Eriugena",
+  "kind": "life",
+  "span": true,
+  "year": 800,
+  "end": "0877",
+  "circa": true,
+  "slack": 5,
+  "region": "France",
+  "country": "France",
+  "realm": "West Francia",
+  "place": {
+   "name": "West Francia",
+   "qid": "Q46370",
+   "lat": 48.5,
+   "lon": 2.5
+  },
+  "names": {
+   "fr": "Jean Scot Érigène",
+   "de": "Johannes Scottus Eriugena"
+  },
+  "people": [
+   "Q184500"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John Scotus Eriugena (revision 1385558968)",
+    "url": "https://en.wikipedia.org/wiki/John_Scotus_Eriugena?oldid=1385558968"
+   },
+   {
+    "title": "Stanford Encyclopedia of Philosophy: John Scottus Eriugena",
+    "url": "https://plato.stanford.edu/entries/scottus-eriugena/"
+   }
+  ],
+  "facts": [
+   "This Irish philosopher wrote The Division of Nature, or Periphyseon.",
+   "He was one of the few western scholars of his day who knew Greek.",
+   "Charles the Bald made him head of the Palace School, Alcuin's old post."
+  ]
+ },
+ {
+  "id": "life-nicholas-i",
+  "qid": "Q170503",
+  "name": "Life of Pope Nicholas the Great",
+  "kind": "life",
+  "span": true,
+  "year": 800,
+  "date": "0800",
+  "end": "0867-11-13",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Nicolas Ier",
+   "de": "Nikolaus I."
+  },
+  "people": [
+   "Q170503"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Nicholas I (revision 1373024867)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Nicholas_I?oldid=1373024867"
+   },
+   {
+    "title": "Britannica: Saint Nicholas I",
+    "url": "https://www.britannica.com/biography/Saint-Nicholas-I"
+   }
+  ],
+  "facts": [
+   "He refused King Lothair II's request to annul his marriage, even when Carolingian troops besieged Rome.",
+   "He decreed that a rooster be placed on every church, a reminder of Peter's denial of Christ.",
+   "His quarrel with Patriarch Photius led the Greeks to excommunicate him.",
+   "He is the last of the three popes the Vatican lists with the title 'the Great'."
+  ],
+  "circa": true,
+  "slack": 5,
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-ansgar",
+  "qid": "Q110299",
+  "name": "Life of Ansgar",
+  "kind": "life",
+  "span": true,
+  "year": 801,
+  "date": "0801-09-08",
+  "end": "0865-02-03",
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "East Francia",
+  "place": {
+   "name": "Bremen",
+   "qid": "Q24879",
+   "lat": 53.0758,
+   "lon": 8.8072
+  },
+  "names": {
+   "fr": "Anschaire de Brême",
+   "de": "Ansgar"
+  },
+  "people": [
+   "Q110299"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ansgar (revision 1386533239)",
+    "url": "https://en.wikipedia.org/wiki/Ansgar?oldid=1386533239"
+   },
+   {
+    "title": "Britannica: Saint Ansgar",
+    "url": "https://www.britannica.com/biography/Saint-Ansgar"
+   }
+  ],
+  "facts": [
+   "He was brought up in the Benedictine monastery of Corbie.",
+   "He became the first archbishop of Hamburg-Bremen.",
+   "Sent to preach Christianity to the Danes and Swedes, he won leave from Danish kings to build a church at Schleswig.",
+   "Danish raiders once burned his church at Hamburg, destroying its treasures and books."
+  ]
+ },
+ {
+  "id": "life-louis-the-german",
+  "qid": "Q152463",
+  "name": "Life of Louis the German",
+  "kind": "life",
+  "span": true,
+  "year": 806,
+  "date": "0806",
+  "end": "0876-08-28",
+  "circa": true,
+  "slack": 5,
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "East Francia",
+  "place": {
+   "name": "Frankfurt",
+   "qid": "Q1794",
+   "lat": 50.1106,
+   "lon": 8.6822
+  },
+  "names": {
+   "fr": "Louis II le Germanique",
+   "de": "Ludwig der Deutsche"
+  },
+  "people": [
+   "Q152463"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Louis the German (revision 1380630288)",
+    "url": "https://en.wikipedia.org/wiki/Louis_the_German?oldid=1380630288"
+   },
+   {
+    "title": "Britannica: Louis II, king of the East Franks",
+    "url": "https://www.britannica.com/EBchecked/topic/348751/Louis-II"
+   }
+  ],
+  "facts": [
+   "A grandson of Charlemagne, he was a son of Emperor Louis the Pious.",
+   "He fought beside Charles the Bald against their brother Lothair at Fontenoy.",
+   "He was the first king of East Francia, the kingdom that became Germany."
+  ]
+ },
+ {
+  "id": "life-aella",
+  "qid": "Q271398",
+  "name": "Life of Ælla of Northumbria",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 807,
+  "end": "0867-03-21",
+  "circa": true,
+  "slack": 10,
+  "region": "Northumbria",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Northumbria",
+  "place": {
+   "name": "York",
+   "qid": "Q42462",
+   "lat": 53.95,
+   "lon": -1.0833
+  },
+  "names": {
+   "fr": "Ælle",
+   "de": "Ælle"
+  },
+  "people": [
+   "Q271398"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ælla of Northumbria (revision 1386444288)",
+    "url": "https://en.wikipedia.org/wiki/%C3%86lla_of_Northumbria?oldid=1386444288"
+   },
+   {
+    "title": "Britannica: Aella of Northumbria",
+    "url": "https://www.britannica.com/biography/Aella-of-Northumbria"
+   }
+  ],
+  "facts": [
+   "He was King of Northumbria when the Great Heathen Army invaded it.",
+   "The Norse sagas say he captured the Viking Ragnar Lodbrok and threw him into a pit of snakes.",
+   "He joined forces with his rival Osberht to retake the city the Danes had seized."
+  ]
+ },
+ {
+  "id": "life-abbas-ibn-firnas",
+  "qid": "Q305975",
+  "name": "Life of Abbas ibn Firnas",
+  "kind": "life",
+  "span": true,
+  "year": 809,
+  "date": "0809",
+  "end": "0887",
+  "circa": true,
+  "slack": 5,
+  "region": "al-Andalus",
+  "country": "Spain",
+  "realm": "Emirate of Córdoba",
+  "place": {
+   "name": "Córdoba",
+   "qid": "Q5818",
+   "lat": 37.89,
+   "lon": -4.78
+  },
+  "names": {
+   "de": "Abbas ibn Firnas"
+  },
+  "people": [
+   "Q305975"
+  ],
+  "themes": [
+   "science"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Abbas ibn Firnas (revision 1384902479)",
+    "url": "https://en.wikipedia.org/wiki/Abbas_ibn_Firnas?oldid=1384902479"
+   },
+   {
+    "title": "Muslim Heritage: Ibn Firnas",
+    "url": "https://muslimheritage.com/people/scholars/ibn-firnas-abbas/"
+   }
+  ],
+  "facts": [
+   "He was a client of the Umayyads, of Berber descent, and lived at the court in Córdoba.",
+   "He found a way to make colourless glass and to cut rock crystal, and made 'reading stones'.",
+   "This Andalusi polymath is said to have covered himself in feathers and flown some distance with wings.",
+   "A crater on the Moon and a bridge in Córdoba are named after him."
+  ]
+ },
+ {
+  "id": "life-benedict-iii",
+  "qid": "Q172445",
+  "name": "Life of Pope Benedict III",
+  "kind": "life",
+  "span": true,
+  "year": 810,
+  "date": "0810",
+  "end": "0858-04-17",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Benoît III",
+   "de": "Benedikt III."
+  },
+  "people": [
+   "Q172445"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Benedict III (revision 1384400809)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Benedict_III?oldid=1384400809"
+   },
+   {
+    "title": "Britannica: Benedict III",
+    "url": "https://www.britannica.com/biography/Benedict-III"
+   }
+  ],
+  "facts": [
+   "He was elected only after the first choice of the clergy and people, Adrian, refused.",
+   "Imperial envoys installed Anastasius, whom Leo IV had excommunicated, as a rival pope.",
+   "He restored the English quarter, the Schola Anglorum, after a fire, and received King Æthelwulf in Rome.",
+   "Medieval legend put Pope Joan, a woman disguised as a man, just before him."
+  ]
+ },
+ {
+  "id": "life-kenneth-macalpin",
+  "qid": "Q298263",
+  "name": "Life of Kenneth MacAlpin",
+  "kind": "life",
+  "span": true,
+  "year": 810,
+  "date": "0810",
+  "end": "0858-02",
+  "circa": true,
+  "slack": 5,
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of the Picts",
+  "place": {
+   "name": "Forteviot",
+   "qid": "Q3776543",
+   "lat": 56.3394,
+   "lon": -3.5351
+  },
+  "names": {
+   "fr": "Kenneth Ier",
+   "de": "Kenneth I."
+  },
+  "people": [
+   "Q298263"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kenneth MacAlpin (revision 1383397946)",
+    "url": "https://en.wikipedia.org/wiki/Kenneth_MacAlpin?oldid=1383397946"
+   },
+   {
+    "title": "The Royal Family: Kenneth I (r. 843-858)",
+    "url": "https://www.royal.uk/kenneth-i-r-843-858"
+   }
+  ],
+  "facts": [
+   "He is traditionally counted as the founder of Scotland, though he was styled king of the Picts.",
+   "He moved relics from the abandoned abbey on Iona to his new kingdom.",
+   "He was remembered as An Ferbasach, 'the Conqueror'."
+  ]
+ },
+ {
+  "id": "life-basil-i",
+  "qid": "Q41592",
+  "name": "Life of Basil I",
+  "kind": "life",
+  "span": true,
+  "year": 811,
+  "date": "0811",
+  "end": "0886-08-29",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Basile Ier",
+   "de": "Basileios I."
+  },
+  "people": [
+   "Q41592"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Basil I (revision 1378884622)",
+    "url": "https://en.wikipedia.org/wiki/Basil_I?oldid=1378884622"
+   },
+   {
+    "title": "World History Encyclopedia: Basil I",
+    "url": "https://worldhistory.org/Basil_I"
+   },
+   {
+    "title": "Britannica: Basil I summary",
+    "url": "https://www.britannica.com/summary/Basil-I-Byzantine-emperor"
+   }
+  ],
+  "facts": [
+   "Born to peasants in Macedonia, he married the emperor's mistress on the emperor's orders.",
+   "Fearing a rival favourite, he and his companions killed Michael III after a drunken banquet.",
+   "He founded the Macedonian dynasty.",
+   "His law reforms, finished as the Basilika, earned him the name 'second Justinian'."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-theophilos",
+  "qid": "Q60199",
+  "name": "Life of Theophilos",
+  "kind": "life",
+  "span": true,
+  "year": 812,
+  "date": "0812",
+  "end": "0842-01-20",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Théophile",
+   "de": "Theophilos"
+  },
+  "people": [
+   "Q60199"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Theophilos (emperor) (revision 1384260419)",
+    "url": "https://en.wikipedia.org/wiki/Theophilos_(emperor)?oldid=1384260419"
+   },
+   {
+    "title": "Britannica: Theophilus, Byzantine emperor",
+    "url": "https://britannica.com/biography/Theophilus-Byzantine-emperor"
+   }
+  ],
+  "facts": [
+   "He was the son of Emperor Michael II and the godson of Leo V the Armenian.",
+   "He built an Abbasid-style palace at Bryas after an envoy came back impressed from Baghdad.",
+   "He was the last Byzantine emperor to support iconoclasm.",
+   "His widow Theodora reversed his religious policy."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-pope-formosus",
+  "qid": "Q170499",
+  "name": "Life of Pope Formosus",
+  "kind": "life",
+  "span": true,
+  "year": 816,
+  "date": "0816",
+  "end": "0896-04-04",
+  "circa": true,
+  "slack": 2,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Formose",
+   "de": "Formosus"
+  },
+  "people": [
+   "Q170499"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Formosus (revision 1388187675)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Formosus?oldid=1388187675"
+   },
+   {
+    "title": "Britannica: Formosus",
+    "url": "https://www.britannica.com/biography/Formosus"
+   }
+  ],
+  "facts": [
+   "As a papal legate he helped ordain Slavic followers of Cyril and Methodius in Bulgaria.",
+   "Pope John VIII had him excommunicated, and he fled to Tours.",
+   "As pope he sided with Arnulf of Carinthia against Lambert of Spoleto, and no later pope has taken his name."
+  ]
+ },
+ {
+  "id": "life-halfdan-ragnarsson",
+  "qid": "Q779168",
+  "name": "Life of Halfdan Ragnarsson",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 817,
+  "end": "0877",
+  "circa": true,
+  "slack": 10,
+  "region": "Ireland",
+  "country": "United Kingdom",
+  "realm": "Ulaid",
+  "place": {
+   "name": "Strangford Lough",
+   "qid": "Q937070",
+   "lat": 54.483,
+   "lon": -5.583
+  },
+  "names": {
+   "fr": "Halfdan Ragnarsson",
+   "de": "Halfdan Ragnarsson"
+  },
+  "people": [
+   "Q779168"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Halfdan Ragnarsson (revision 1369562879)",
+    "url": "https://en.wikipedia.org/wiki/Halfdan_Ragnarsson?oldid=1369562879"
+   },
+   {
+    "title": "Collingwood, Scandinavian Britain (Project Runeberg)",
+    "url": "https://runeberg.org/scanbrit/0124.html"
+   }
+  ],
+  "facts": [
+   "The sagas make him one of the sons of Ragnar Lodbrok, a brother of Ivar the Boneless.",
+   "He led the Great Heathen Army and became the first Viking king of Northumbria.",
+   "The Anglo-Saxon Chronicle describes him as a 'heathen king'."
+  ]
+ },
+ {
+  "id": "life-ubba",
+  "qid": "Q1370586",
+  "name": "Life of Ubba",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 818,
+  "end": "0878",
+  "circa": true,
+  "slack": 10,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Wessex",
+  "place": {
+   "name": "Countisbury (Arx Cynuit), Devon",
+   "qid": "Q1994485",
+   "lat": 51.2333,
+   "lon": -3.7667
+  },
+  "names": {
+   "fr": "Ubbe Ragnarsson",
+   "de": "Ubba Ragnarsson"
+  },
+  "people": [
+   "Q1370586"
+  ],
+  "themes": [
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ubba (revision 1379848760)",
+    "url": "https://en.wikipedia.org/wiki/Ubba?oldid=1379848760"
+   },
+   {
+    "title": "Medievalists.net: Medieval clues point to lost Viking battlefield",
+    "url": "https://www.medievalists.net/2026/08/medieval-clues-point-to-lost-viking-battlefield/"
+   }
+  ],
+  "facts": [
+   "He was a commander of the Great Heathen Army that invaded the Anglo-Saxon kingdoms.",
+   "Some sources describe him as dux of the Frisians.",
+   "Later legend linked him to the martyrdom of King Edmund of East Anglia and to Ragnar Lodbrok."
+  ]
+ },
+ {
+  "id": "life-pope-john-viii",
+  "qid": "Q170504",
+  "name": "Life of Pope John VIII",
+  "kind": "life",
+  "span": true,
+  "year": 820,
+  "date": "0820",
+  "end": "0882-12-16",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Jean VIII",
+   "de": "Johannes VIII."
+  },
+  "people": [
+   "Q170504"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope John VIII (revision 1385559081)",
+    "url": "https://en.wikipedia.org/wiki/Pope_John_VIII?oldid=1385559081"
+   },
+   {
+    "title": "Britannica: John VIII",
+    "url": "https://www.britannica.com/biography/John-VIII"
+   }
+  ],
+  "facts": [
+   "He strengthened Rome's defences when neither the Franks nor the Byzantines would help against Muslim gains in southern Italy.",
+   "He authorised the translation of the Bible into Old Church Slavonic for Methodius's mission.",
+   "He recognised the independence of the Duchy of Croatia from the Carolingians."
+  ]
+ },
+ {
+  "id": "life-charles-the-bald",
+  "qid": "Q71231",
+  "name": "Life of Charles the Bald",
+  "kind": "life",
+  "span": true,
+  "year": 823,
+  "date": "0823-06-13",
+  "end": "0877-10-06",
+  "region": "France",
+  "country": "France",
+  "realm": "West Francia",
+  "place": {
+   "name": "Avrieux",
+   "qid": "Q731486",
+   "lat": 45.2153,
+   "lon": 6.7208
+  },
+  "names": {
+   "fr": "Charles II le Chauve",
+   "de": "Karl der Kahle"
+  },
+  "people": [
+   "Q71231"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles the Bald (revision 1387602322)",
+    "url": "https://en.wikipedia.org/wiki/Charles_the_Bald?oldid=1387602322"
+   },
+   {
+    "title": "EBSCO Research Starters: Charles the Bald",
+    "url": "https://ebsco.com/research-starters/biography/charles-bald"
+   }
+  ],
+  "facts": [
+   "His mother was Judith, the second wife of Emperor Louis the Pious.",
+   "His father's efforts to carve out a kingdom for him set off rebellions by his half-brothers.",
+   "He became the first king of West Francia, the kingdom that grew into France.",
+   "Pope John VIII, menaced by the Saracens, begged him to come to Italy's defence."
+  ]
+ },
+ {
+  "id": "life-louis-ii-of-italy",
+  "qid": "Q215204",
+  "name": "Life of Louis II of Italy",
+  "kind": "life",
+  "span": true,
+  "year": 825,
+  "date": "0825",
+  "end": "0875-08-12",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Kingdom of Italy",
+  "place": {
+   "name": "near Brescia (Ghedi)",
+   "qid": "Q6221",
+   "lat": 45.5389,
+   "lon": 10.2203
+  },
+  "names": {
+   "fr": "Louis II d'Italie",
+   "de": "Ludwig II."
+  },
+  "people": [
+   "Q215204"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Louis II of Italy (revision 1380631979)",
+    "url": "https://en.wikipedia.org/wiki/Louis_II_of_Italy?oldid=1380631979"
+   },
+   {
+    "title": "Britannica: Louis II, emperor of the Franks",
+    "url": "https://britannica.com/biography/Louis-II-emperor-of-Franks"
+   }
+  ],
+  "facts": [
+   "He was the eldest son of Emperor Lothair I and co-ruled with him as king of Italy and emperor.",
+   "His capture of Bari from the Arabs led him to call himself emperor of the Romans, angering Constantinople.",
+   "The Byzantines called him Basileus Phrangias, 'Emperor of Francia'."
+  ]
+ },
+ {
+  "id": "life-carloman-of-bavaria",
+  "qid": "Q157084",
+  "name": "Life of Carloman of Bavaria",
+  "kind": "life",
+  "span": true,
+  "year": 828,
+  "date": "0828",
+  "end": "0880",
+  "circa": true,
+  "slack": 5,
+  "region": "Bavaria",
+  "country": "Germany",
+  "realm": "East Francia",
+  "place": {
+   "name": "Altötting",
+   "qid": "Q256669",
+   "lat": 48.2267,
+   "lon": 12.6783
+  },
+  "names": {
+   "fr": "Carloman de Bavière",
+   "de": "Karlmann"
+  },
+  "people": [
+   "Q157084"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Carloman of Bavaria (revision 1366616200)",
+    "url": "https://en.wikipedia.org/wiki/Carloman_of_Bavaria?oldid=1366616200"
+   },
+   {
+    "title": "Britannica: Carloman, king of Bavaria",
+    "url": "https://www.britannica.com/print/article/96028"
+   }
+  ],
+  "facts": [
+   "He was the eldest son of Louis the German and king of Bavaria.",
+   "He groomed his illegitimate son Arnulf, who later became emperor.",
+   "Incapacitated, perhaps by a stroke, he handed Italy to his brother Charles."
+  ]
+ },
+ {
+  "id": "life-robert-the-strong",
+  "qid": "Q433440",
+  "name": "Life of Robert the Strong",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 830,
+  "end": "0866-07-02",
+  "circa": true,
+  "slack": 10,
+  "region": "France",
+  "country": "France",
+  "realm": "West Francia",
+  "place": {
+   "name": "Brissarthe",
+   "qid": "Q1104304",
+   "lat": 47.7008,
+   "lon": -0.4503
+  },
+  "names": {
+   "fr": "Robert le Fort",
+   "de": "Robert der Tapfere"
+  },
+  "people": [
+   "Q433440"
+  ],
+  "themes": [
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Robert the Strong (revision 1386535022)",
+    "url": "https://en.wikipedia.org/wiki/Robert_the_Strong?oldid=1386535022"
+   },
+   {
+    "title": "University of Hamburg, ERIS conflict database: Battle of Brissarthe",
+    "url": "https://ml-s-eris.rrz.uni-hamburg.de/receive/Antiquity_conflict_00000775"
+   }
+  ],
+  "facts": [
+   "Charles the Bald made him a royal envoy and gave him the defence of the lands around the Loire.",
+   "His family, the Robertians, is named after him.",
+   "Two of his sons became kings, and he was the ancestor of every Capetian king of France."
+  ],
+  "date": "0830"
+ },
+ {
+  "id": "life-rurik",
+  "qid": "Q7990",
+  "name": "Life of Rurik",
+  "kind": "life",
+  "span": true,
+  "year": 830,
+  "date": "0830",
+  "end": "0879",
+  "region": "Rus'",
+  "country": "Russia",
+  "realm": "Rus'",
+  "place": {
+   "name": "Veliky Novgorod",
+   "qid": "Q2235",
+   "lat": 58.521,
+   "lon": 31.2758
+  },
+  "names": {
+   "fr": "Riourik",
+   "de": "Rjurik"
+  },
+  "people": [
+   "Q7990"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Rurik (revision 1359678145)",
+    "url": "https://en.wikipedia.org/wiki/Rurik?oldid=1359678145"
+   },
+   {
+    "title": "Britannica: Rurik",
+    "url": "https://britannica.com/topic/Rurik"
+   },
+   {
+    "title": "Encyclopedia of Ukraine: Riuryk of Novgorod",
+    "url": "https://www.encyclopediaofukraine.com/pages%5CR%5CI%5CRiurykofNovgorod.htm"
+   }
+  ],
+  "facts": [
+   "Feuding Slavic and Finnic tribes who had driven out the Varangians are said to have invited him to restore order.",
+   "He came with his younger brothers Sineus and Truvor and a large retinue.",
+   "Some historians identify him with Rorik of Dorestad, a Danish chieftain in Frisia.",
+   "He is the traditional founder of the dynasty that ruled Russia for centuries."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-stephen-v",
+  "qid": "Q245030",
+  "name": "Life of Pope Stephen V",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 831,
+  "end": "0891-09-14",
+  "circa": true,
+  "slack": 10,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Étienne V",
+   "de": "Stephan V."
+  },
+  "people": [
+   "Q245030"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Stephen V (revision 1378853576)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Stephen_V?oldid=1378853576"
+   },
+   {
+    "title": "Britannica: Stephen V (or VI)",
+    "url": "https://britannica.com/biography/Stephen-V-or-VI"
+   }
+  ],
+  "facts": [
+   "Facing a famine from drought and locusts, he used his father's fortune because the papal treasury was empty.",
+   "He forbade the Slavonic liturgy of Methodius's disciples in Moravia.",
+   "He adopted Guy of Spoleto 'as his son' and crowned him emperor.",
+   "He received many English pilgrims bringing Peter's Pence."
+  ]
+ },
+ {
+  "id": "life-aethelbald-wessex",
+  "qid": "Q272157",
+  "name": "Life of Æthelbald of Wessex",
+  "kind": "life",
+  "span": true,
+  "year": 835,
+  "date": "0835",
+  "end": "0860",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Wessex",
+  "place": {
+   "name": "Sherborne",
+   "qid": "Q586895",
+   "lat": 50.9491,
+   "lon": -2.5183
+  },
+  "names": {
+   "fr": "Æthelbald",
+   "de": "Æthelbald"
+  },
+  "people": [
+   "Q272157"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Æthelbald, King of Wessex (revision 1342790561)",
+    "url": "https://en.wikipedia.org/wiki/%C3%86thelbald%2C_King_of_Wessex?oldid=1342790561"
+   },
+   {
+    "title": "Britain Express: Aethelbald of Wessex",
+    "url": "https://britainexpress.com/History/Aethelbald-of-Wessex.htm"
+   }
+  ],
+  "facts": [
+   "He was the second of five sons of King Æthelwulf.",
+   "He fought beside his father against the Vikings at the Battle of Aclea.",
+   "He refused to give the throne back when his father returned from a pilgrimage to Rome.",
+   "Asser called his reign 'two and a half lawless years' and denounced his marriage to his stepmother Judith."
+  ]
+ },
+ {
+  "id": "life-guthrum",
+  "qid": "Q462987",
+  "name": "Life of Guthrum",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 835,
+  "end": "0890",
+  "circa": true,
+  "slack": 10,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "East Anglia",
+  "place": {
+   "name": "Hadleigh, Suffolk",
+   "qid": "Q1013608",
+   "lat": 52.0442,
+   "lon": 0.9531
+  },
+  "names": {
+   "fr": "Guthrum",
+   "de": "Guthrum"
+  },
+  "people": [
+   "Q462987"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Guthrum (revision 1376389986)",
+    "url": "https://en.wikipedia.org/wiki/Guthrum?oldid=1376389986"
+   },
+   {
+    "title": "Suffolk Heritage Explorer: Burial place of Guthrum (HAD 170)",
+    "url": "https://heritage.suffolk.gov.uk/Monument/MSF5205"
+   },
+   {
+    "title": "Britannica: Guthrum",
+    "url": "https://www.britannica.com/biography/Guthrum"
+   }
+  ],
+  "facts": [
+   "He was one of the leaders of the 'Great Summer Army' that arrived at Reading to join the Great Heathen Army.",
+   "After defeating him at Edington, Alfred received him at his baptism near Athelney.",
+   "His treaty with Alfred is seen as the foundation of the Danelaw.",
+   "He minted coins under his baptismal name, Æthelstan."
+  ],
+  "date": "0835"
+ },
+ {
+  "id": "life-lothair-ii",
+  "qid": "Q298945",
+  "name": "Life of Lothair II",
+  "kind": "life",
+  "span": true,
+  "year": 835,
+  "date": "0835",
+  "end": "0869-08-07",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Kingdom of Italy",
+  "place": {
+   "name": "Piacenza",
+   "qid": "Q13329",
+   "lat": 45.05,
+   "lon": 9.7
+  },
+  "names": {
+   "fr": "Lothaire II",
+   "de": "Lothar II."
+  },
+  "people": [
+   "Q298945"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lothair II (revision 1388256311)",
+    "url": "https://en.wikipedia.org/wiki/Lothair_II?oldid=1388256311"
+   },
+   {
+    "title": "Britannica: Lothar II (king of Lotharingia)",
+    "url": "https://www.britannica.com/biography/Lothar-II-king-of-Lotharingia"
+   }
+  ],
+  "facts": [
+   "He spent over ten years trying to divorce his wife Teutberga to marry his long-standing lover Waldrada.",
+   "Pope Nicholas I refused the annulment, so he travelled to Rome to win over the next pope.",
+   "His kingdom, between Frisia and the Alps, took its name from him: Lotharingia."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-rollo",
+  "qid": "Q273773",
+  "name": "Life of Rollo",
+  "kind": "life",
+  "span": true,
+  "year": 835,
+  "date": "0835",
+  "end": "0930",
+  "circa": true,
+  "slack": 5,
+  "region": "Normandy",
+  "country": "France",
+  "realm": "Normandy",
+  "place": {
+   "name": "Rouen",
+   "qid": "Q30974",
+   "lat": 49.4431,
+   "lon": 1.1025
+  },
+  "names": {
+   "fr": "Rollon",
+   "de": "Rollo"
+  },
+  "people": [
+   "Q273773"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Rollo (revision 1387855344)",
+    "url": "https://en.wikipedia.org/wiki/Rollo?oldid=1387855344"
+   },
+   {
+    "title": "Britannica: Rollo",
+    "url": "https://www.britannica.com/biography/Rollo-duke-of-Normandy"
+   },
+   {
+    "title": "World History Encyclopedia: Rollo of Normandy",
+    "url": "https://www.worldhistory.org/Rollo_of_Normandy/"
+   }
+  ],
+  "facts": [
+   "He was the Viking founder of Normandy, succeeded by his son William Longsword.",
+   "He made Rouen the capital of the lands granted to him by Charles the Simple.",
+   "He carried off Poppa, daughter of a count of Rennes, from Bayeux, and married her."
+  ],
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-aethelberht-of-wessex",
+  "qid": "Q272177",
+  "name": "Life of Æthelberht of Wessex",
+  "kind": "life",
+  "span": true,
+  "year": 836,
+  "date": "0836",
+  "end": "0865",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Wessex",
+  "place": {
+   "name": "Sherborne",
+   "qid": "Q586895",
+   "lat": 50.9491,
+   "lon": -2.5183
+  },
+  "names": {
+   "fr": "Æthelbert",
+   "de": "Æthelberht"
+  },
+  "people": [
+   "Q272177"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Æthelberht, King of Wessex (revision 1386929226)",
+    "url": "https://en.wikipedia.org/wiki/%C3%86thelberht,_King_of_Wessex?oldid=1386929226"
+   },
+   {
+    "title": "Britain Express: Aethelberht of Wessex",
+    "url": "https://britainexpress.com/History/Aethelberht-of-Wessex.htm"
+   }
+  ],
+  "facts": [
+   "He was the third son of King Æthelwulf by his first wife, Osburh.",
+   "He was made under-king of Kent when his father went on pilgrimage to Rome.",
+   "Under him Wessex and Kent were fully united for the first time.",
+   "He was on good terms with his younger brothers, the future kings Æthelred and Alfred."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-causantin-mac-cinaeda",
+  "qid": "Q317457",
+  "name": "Life of Causantín mac Cináeda",
+  "kind": "life",
+  "span": true,
+  "year": 836,
+  "date": "0836",
+  "end": "0877",
+  "circa": true,
+  "slack": 5,
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of the Picts",
+  "place": {
+   "name": "Fife",
+   "qid": "Q201149",
+   "lat": 56.25,
+   "lon": -3.0
+  },
+  "names": {
+   "fr": "Constantin Ier",
+   "de": "Konstantin I."
+  },
+  "people": [
+   "Q317457"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Causantín mac Cináeda (revision 1383397867)",
+    "url": "https://en.wikipedia.org/wiki/Causant%C3%ADn_mac_Cin%C3%A1eda?oldid=1383397867"
+   },
+   {
+    "title": "The Royal Family: Constantine I (r. 863-877)",
+    "url": "https://www.royal.uk/constantine-i-r-863-877"
+   }
+  ],
+  "facts": [
+   "A son of Kenneth MacAlpin, he is often counted as Constantine I of Scotland.",
+   "He built a new church for the Culdees at St Andrews.",
+   "A chronicle credits him with killing the Viking king Amlaíb when he returned for tribute."
+  ]
+ },
+ {
+  "id": "life-pope-boniface-vi",
+  "qid": "Q178071",
+  "name": "Life of Pope Boniface VI",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 836,
+  "end": "0896-04-26",
+  "circa": true,
+  "slack": 10,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Boniface VI",
+   "de": "Bonifatius VI."
+  },
+  "people": [
+   "Q178071"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Boniface VI (revision 1357281827)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Boniface_VI?oldid=1357281827"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Pope Boniface VI",
+    "url": "https://www.newadvent.org/cathen/02661b.htm"
+   }
+  ],
+  "facts": [
+   "A native of Rome, he was chosen amid riots after the death of Pope Formosus.",
+   "He had twice been stripped of his orders, as a subdeacon and as a priest, before he was elected.",
+   "His pontificate lasted only about fifteen days.",
+   "A later synod pronounced his election null and void."
+  ]
+ },
+ {
+  "id": "life-aethelred-i-wessex",
+  "qid": "Q272233",
+  "name": "Life of Æthelred I of Wessex",
+  "kind": "life",
+  "span": true,
+  "year": 837,
+  "date": "0837",
+  "end": "0871-04",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Wessex",
+  "place": {
+   "name": "Wimborne Minster",
+   "qid": "Q535233",
+   "lat": 50.804,
+   "lon": -1.978
+  },
+  "names": {
+   "fr": "Æthelred Ier",
+   "de": "Æthelred"
+  },
+  "people": [
+   "Q272233"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Æthelred I of Wessex (revision 1368991450)",
+    "url": "https://en.wikipedia.org/wiki/%C3%86thelred_I_of_Wessex?oldid=1368991450"
+   },
+   {
+    "title": "Britannica: Aethelred I",
+    "url": "https://www.britannica.com/biography/Aethelred-I"
+   }
+  ],
+  "facts": [
+   "He was the fourth of five sons of King Æthelwulf, four of whom became king.",
+   "His reign began just as the Viking Great Heathen Army arrived in England.",
+   "Days after a defeat at Reading, he and his brother won a victory over the Danes at Ashdown.",
+   "He adopted the Mercian Lunettes coin design, creating a unified coinage for southern England for the first time."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-stephen-vi",
+  "qid": "Q238947",
+  "name": "Life of Pope Stephen VI",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 837,
+  "end": "0897-08",
+  "circa": true,
+  "slack": 10,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Étienne VI",
+   "de": "Stephan VI."
+  },
+  "people": [
+   "Q238947"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Stephen VI (revision 1370760071)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Stephen_VI?oldid=1370760071"
+   },
+   {
+    "title": "Britannica: Stephen VI",
+    "url": "https://www.britannica.com/print/article/565449"
+   }
+  ],
+  "facts": [
+   "Pope Formosus had made him bishop of Anagni, possibly against his will.",
+   "He was sponsored by the dukes of Spoleto, a powerful family contesting the papacy.",
+   "He had the rotting corpse of Formosus dug up, propped on a throne and put on trial in the Cadaver Synod.",
+   "An earthquake badly damaged the Lateran basilica during his pontificate."
+  ]
+ },
+ {
+  "id": "life-charles-the-fat",
+  "qid": "Q150712",
+  "name": "Life of Charles the Fat",
+  "kind": "life",
+  "span": true,
+  "year": 839,
+  "date": "0839",
+  "end": "0888-01-13",
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "East Francia",
+  "place": {
+   "name": "Neudingen",
+   "qid": "Q1979386",
+   "lat": 47.9125,
+   "lon": 8.5704
+  },
+  "names": {
+   "fr": "Charles III le Gros",
+   "de": "Karl III."
+  },
+  "people": [
+   "Q150712"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles the Fat (revision 1372927228)",
+    "url": "https://en.wikipedia.org/wiki/Charles_the_Fat?oldid=1372927228"
+   },
+   {
+    "title": "Britannica: Charles III, Holy Roman emperor",
+    "url": "https://britannica.com/biography/Charles-III-Holy-Roman-emperor"
+   }
+  ],
+  "facts": [
+   "He was the youngest son of Louis the German and a great-grandson of Charlemagne.",
+   "He inherited three kingdoms as his relatives died, briefly reuniting the whole Frankish empire.",
+   "Pope John VIII crowned him emperor.",
+   "His nephew Arnulf of Carinthia led the coup that deposed him."
+  ]
+ },
+ {
+  "id": "life-berengar-i",
+  "qid": "Q274606",
+  "name": "Life of Emperor Berengar I",
+  "kind": "life",
+  "span": true,
+  "year": 840,
+  "end": "0924-04-07",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Kingdom of Italy",
+  "place": {
+   "name": "Verona",
+   "qid": "Q2028",
+   "lat": 45.4386,
+   "lon": 10.9928
+  },
+  "names": {
+   "fr": "Bérenger Ier de Frioul",
+   "de": "Berengar I."
+  },
+  "people": [
+   "Q274606"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Berengar I of Italy (revision 1380970395)",
+    "url": "https://en.wikipedia.org/wiki/Berengar_I_of_Italy?oldid=1380970395"
+   },
+   {
+    "title": "Britannica: Berengar I",
+    "url": "https://www.britannica.com/biography/Berengar"
+   }
+  ],
+  "facts": [
+   "He ruled the March of Friuli before becoming King of Italy.",
+   "Critics say he never once won a pitched battle against his many rivals.",
+   "Italian nobles invited Rudolph II of Upper Burgundy to take his throne, and his own grandson rose against him.",
+   "He was crowned emperor, and no one else was crowned emperor in the West until Otto I."
+  ]
+ },
+ {
+  "id": "life-michael-iii",
+  "qid": "Q41622",
+  "name": "Life of Michael III",
+  "kind": "life",
+  "span": true,
+  "year": 840,
+  "date": "0840",
+  "end": "0867-09-24",
+  "region": "Constantinople",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Michel III",
+   "de": "Michael III."
+  },
+  "people": [
+   "Q41622"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Michael III (revision 1384259763)",
+    "url": "https://en.wikipedia.org/wiki/Michael_III?oldid=1384259763"
+   },
+   {
+    "title": "Britannica: Michael III",
+    "url": "https://www.britannica.com/EBchecked/topic/379827/Michael-III"
+   }
+  ],
+  "facts": [
+   "Hostile historians of the next dynasty gave him the nickname 'the Drunkard'.",
+   "He became senior emperor as a toddler, the youngest ever to do so.",
+   "In his reign the missionaries Cyril and Methodius were sent to the Slavs of Moravia.",
+   "He was traditionally the last ruler of the Amorian dynasty."
+  ]
+ },
+ {
+  "id": "life-theodore-ii",
+  "qid": "Q172432",
+  "name": "Life of Pope Theodore II",
+  "kind": "life",
+  "span": true,
+  "year": 840,
+  "date": "0840",
+  "end": "0897-12",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Théodore II",
+   "de": "Theodor II."
+  },
+  "people": [
+   "Q172432"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Theodore II (revision 1368745665)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Theodore_II?oldid=1368745665"
+   },
+   {
+    "title": "Britannica: Theodore II",
+    "url": "https://www.britannica.com/biography/Theodore-II"
+   }
+  ],
+  "facts": [
+   "A Roman, the son of Photios, he was pope for only twenty days.",
+   "He followed a pope who had been deposed and 'made a monk' after a few months.",
+   "His synod annulled the trial of Formosus and restored the clergy that pope had ordained.",
+   "He had the body of Formosus recovered from the Tiber and reburied with honour."
+  ]
+ },
+ {
+  "id": "life-edmund-the-martyr",
+  "qid": "Q381815",
+  "name": "Life of Edmund the Martyr",
+  "kind": "life",
+  "span": true,
+  "year": 841,
+  "date": "0841",
+  "end": "0869-11-20",
+  "region": "East Anglia",
+  "country": "United Kingdom",
+  "realm": "Kingdom of East Anglia",
+  "place": {
+   "name": "Hoxne",
+   "qid": "Q239776",
+   "lat": 52.35,
+   "lon": 1.2
+  },
+  "names": {
+   "fr": "Edmond le Martyr",
+   "de": "Edmund der Märtyrer"
+  },
+  "people": [
+   "Q381815"
+  ],
+  "themes": [
+   "war",
+   "church",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edmund the Martyr (revision 1386756872)",
+    "url": "https://en.wikipedia.org/wiki/Edmund_the_Martyr?oldid=1386756872"
+   },
+   {
+    "title": "University of Oxford, Old English coursepack: St Edmund, king and martyr",
+    "url": "https://english.nsms.ox.ac.uk/oecoursepack/edmund/context/edmund.html"
+   }
+  ],
+  "facts": [
+   "He was king of East Anglia, and his moneyers had also minted coins for his predecessor Æthelweard.",
+   "Few facts about his reign survive, because the Vikings devastated East Anglia and destroyed its records.",
+   "He was a patron saint of England until Saint George replaced him.",
+   "The French monk Abbo of Fleury later wrote of his life and martyrdom."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-oleg-wise",
+  "qid": "Q6131983",
+  "name": "Life of Oleg the Wise",
+  "kind": "life",
+  "span": true,
+  "year": 845,
+  "date": "0845",
+  "end": "0912",
+  "region": "Kievan Rus'",
+  "country": "Ukraine",
+  "realm": "Kievan Rus'",
+  "place": {
+   "name": "Kyiv",
+   "qid": "Q1899",
+   "lat": 50.45,
+   "lon": 30.5236
+  },
+  "names": {
+   "fr": "Oleg le Sage",
+   "de": "Oleg"
+  },
+  "people": [
+   "Q6131983"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Oleg the Wise (revision 1383734008)",
+    "url": "https://en.wikipedia.org/wiki/Oleg_the_Wise?oldid=1383734008"
+   },
+   {
+    "title": "Britannica: Oleg",
+    "url": "https://www.britannica.com/eb/article-9057004/Oleg"
+   }
+  ],
+  "facts": [
+   "He seized Kiev by tricking and killing its rulers Askold and Dir.",
+   "He led a successful attack on Constantinople.",
+   "This Varangian prince became prince of Kiev and laid the foundations of the Kievan Rus' state."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-louis-the-stammerer",
+  "qid": "Q182840",
+  "name": "Life of Louis the Stammerer",
+  "kind": "life",
+  "span": true,
+  "year": 846,
+  "date": "0846",
+  "end": "0879-04-10",
+  "region": "France",
+  "country": "France",
+  "realm": "West Francia",
+  "place": {
+   "name": "Compiègne",
+   "qid": "Q180871",
+   "lat": 49.4142,
+   "lon": 2.8222
+  },
+  "names": {
+   "fr": "Louis II le Bègue",
+   "de": "Ludwig II."
+  },
+  "people": [
+   "Q182840"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Louis the Stammerer (revision 1387603485)",
+    "url": "https://en.wikipedia.org/wiki/Louis_the_Stammerer?oldid=1387603485"
+   },
+   {
+    "title": "Britannica: Louis II (king of France)",
+    "url": "https://britannica.com/biography/Louis-II-king-of-France"
+   }
+  ],
+  "facts": [
+   "A chronicler said he was called this because he was 'somewhat impeded and slow in speech'.",
+   "He ruled Aquitaine before succeeding his father Charles the Bald in West Francia.",
+   "He took all of West Francia, with Provence, but not Italy, so he did not become emperor.",
+   "Archbishop Hincmar of Reims crowned him, and the pope crowned him a second time at Troyes."
+  ]
+ },
+ {
+  "id": "life-alfred-the-great",
+  "qid": "Q83476",
+  "name": "Life of Alfred the Great",
+  "kind": "life",
+  "span": true,
+  "year": 847,
+  "date": "0847",
+  "end": "0899-10-26",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of the Anglo-Saxons",
+  "place": {
+   "name": "Winchester",
+   "qid": "Q172157",
+   "lat": 51.0633,
+   "lon": -1.3086
+  },
+  "names": {
+   "fr": "Alfred le Grand",
+   "de": "Alfred der Große"
+  },
+  "people": [
+   "Q83476"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alfred the Great (revision 1379500950)",
+    "url": "https://en.wikipedia.org/wiki/Alfred_the_Great?oldid=1379500950"
+   },
+   {
+    "title": "The Royal Family: Alfred 'The Great' (r. 871-899)",
+    "url": "https://www.royal.uk/alfred-great-r-871-899"
+   }
+  ],
+  "facts": [
+   "He was the youngest of six children of King Æthelwulf and Osburh.",
+   "Three of his elder brothers reigned in turn before him.",
+   "He defended Wessex against the Vikings and is the only English king called 'the Great'.",
+   "He styled himself king of the Anglo-Saxons after restoring London."
+  ]
+ },
+ {
+  "id": "life-alfonso-iii-of-asturias",
+  "qid": "Q311138",
+  "name": "Life of Alfonso the Great",
+  "kind": "life",
+  "span": true,
+  "year": 848,
+  "date": "0848",
+  "end": "0910-12-20",
+  "region": "Asturias",
+  "country": "Spain",
+  "realm": "Kingdom of Asturias",
+  "place": {
+   "name": "Zamora",
+   "qid": "Q15696",
+   "lat": 41.5033,
+   "lon": -5.7556
+  },
+  "names": {
+   "fr": "Alphonse III",
+   "de": "Alfons III."
+  },
+  "people": [
+   "Q311138"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alfonso III of Asturias (revision 1379587440)",
+    "url": "https://en.wikipedia.org/wiki/Alfonso_III_of_Asturias?oldid=1379587440"
+   },
+   {
+    "title": "Britannica: Alfonso III",
+    "url": "https://www.britannica.com/EBchecked/topic/14656/Alfonso-III"
+   }
+  ],
+  "facts": [
+   "He was the son and successor of Ordoño I of Asturias.",
+   "He reigned for over forty years.",
+   "Later sources call him the first 'Emperor of Spain'.",
+   "His sons conspired against him and freed his imprisoned heir García."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-arnulf-of-carinthia",
+  "qid": "Q154936",
+  "name": "Life of Arnulf of Carinthia",
+  "kind": "life",
+  "span": true,
+  "year": 850,
+  "date": "0850",
+  "end": "0899-12-08",
+  "circa": true,
+  "slack": 5,
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "East Francia",
+  "place": {
+   "name": "Regensburg",
+   "qid": "Q2978",
+   "lat": 49.0167,
+   "lon": 12.0833
+  },
+  "names": {
+   "fr": "Arnulf de Carinthie",
+   "de": "Arnulf von Kärnten"
+  },
+  "people": [
+   "Q154936"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Arnulf of Carinthia (revision 1373935471)",
+    "url": "https://en.wikipedia.org/wiki/Arnulf_of_Carinthia?oldid=1373935471"
+   },
+   {
+    "title": "Britannica: Arnulf (facts)",
+    "url": "https://www.britannica.com/facts/Arnulf-Holy-Roman-emperor"
+   }
+  ],
+  "facts": [
+   "Starting as Duke of Carinthia, he became King of East Francia, King of Italy and emperor.",
+   "He overthrew his uncle, Emperor Charles the Fat, to take the East Frankish crown.",
+   "His young son Louis the Child, the last of the East Frankish Carolingians, succeeded him."
+  ]
+ },
+ {
+  "id": "life-harald-fairhair",
+  "qid": "Q206123",
+  "name": "Life of Harald Fairhair",
+  "kind": "life",
+  "span": true,
+  "year": 850,
+  "date": "0850",
+  "end": "0932",
+  "region": "Norway",
+  "country": "Norway",
+  "realm": "Kingdom of Norway",
+  "place": {
+   "name": "Rogaland",
+   "qid": "Q50624",
+   "lat": 58.97,
+   "lon": 5.71
+  },
+  "names": {
+   "fr": "Harald à la Belle Chevelure",
+   "de": "Harald I."
+  },
+  "people": [
+   "Q206123"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Harald Fairhair (revision 1385233417)",
+    "url": "https://en.wikipedia.org/wiki/Harald_Fairhair?oldid=1385233417"
+   },
+   {
+    "title": "Life in Norway: Facts About Viking King Harald Fairhair",
+    "url": "https://www.lifeinnorway.net/harald-fairhair/"
+   }
+  ],
+  "facts": [
+   "Legend says he vowed not to cut or comb his hair until he was king of all Norway.",
+   "Tradition counts him the first King of Norway.",
+   "He named Eric Bloodaxe, his favourite son, as his heir."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-guy-iii-of-spoleto",
+  "qid": "Q309930",
+  "name": "Life of Guy of Spoleto",
+  "kind": "life",
+  "span": true,
+  "year": 855,
+  "date": "0855",
+  "end": "0894-12-12",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Kingdom of Italy",
+  "place": {
+   "name": "Taro",
+   "qid": "Q636608",
+   "lat": 45.0043,
+   "lon": 10.2599
+  },
+  "names": {
+   "fr": "Guy III de Spolète",
+   "de": "Wido von Spoleto"
+  },
+  "people": [
+   "Q309930"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Guy III of Spoleto (revision 1374116447)",
+    "url": "https://en.wikipedia.org/wiki/Guy_III_of_Spoleto?oldid=1374116447"
+   },
+   {
+    "title": "Britannica: Guy II, duke of Spoleto",
+    "url": "https://www.britannica.com/biography/Guy-II"
+   }
+  ],
+  "facts": [
+   "He was crowned king in Langres while trying to win West Francia, then returned to claim Italy.",
+   "His main rival for the Italian crown was Berengar I.",
+   "Pope Stephen V crowned him King of Italy and then emperor.",
+   "Pope Formosus invited Arnulf of Carinthia into Italy to overthrow him."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-odo-of-france",
+  "qid": "Q208086",
+  "name": "Life of Odo of France",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 857,
+  "end": "0898-01-01",
+  "circa": true,
+  "slack": 10,
+  "region": "France",
+  "country": "France",
+  "realm": "West Francia",
+  "place": {
+   "name": "La Fère",
+   "qid": "Q332034",
+   "lat": 49.6617,
+   "lon": 3.3656
+  },
+  "names": {
+   "fr": "Eudes",
+   "de": "Odo von Paris"
+  },
+  "people": [
+   "Q208086"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Odo of France (revision 1382502744)",
+    "url": "https://en.wikipedia.org/wiki/Odo_of_France?oldid=1382502744"
+   },
+   {
+    "title": "World History Encyclopedia: Odo of West Francia",
+    "url": "https://worldhistory.org/Odo_of_West_Francia"
+   }
+  ],
+  "facts": [
+   "His father was Robert the Strong.",
+   "As count of Paris he defended the city through a long Viking siege.",
+   "He was the first king from the family that later became the House of Capet.",
+   "He agreed to make his Carolingian rival Charles the Simple his successor."
+  ],
+  "date": "0857"
+ },
+ {
+  "id": "life-pope-sergius-iii",
+  "qid": "Q172424",
+  "name": "Life of Pope Sergius III",
+  "kind": "life",
+  "span": true,
+  "year": 860,
+  "date": "0860",
+  "end": "0911-04-14",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Serge III",
+   "de": "Sergius III."
+  },
+  "people": [
+   "Q172424"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Sergius III (revision 1387798716)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Sergius_III?oldid=1387798716"
+   },
+   {
+    "title": "Britannica: Sergius III",
+    "url": "https://www.britannica.com/biography/Sergius-III"
+   }
+  ],
+  "facts": [
+   "As a bishop he took part in the Cadaver Synod, which put a dead pope's corpse on trial.",
+   "He was said to have ordered the murder of both of his predecessors.",
+   "He reputedly fathered a son with Marozia who became Pope John XI.",
+   "He restored the Lateran Palace."
+  ]
+ },
+ {
+  "id": "life-robert-i-france",
+  "qid": "Q208082",
+  "name": "Life of Robert I of France",
+  "kind": "life",
+  "span": true,
+  "year": 860,
+  "date": "0860",
+  "end": "0923-06-15",
+  "region": "France",
+  "country": "France",
+  "realm": "West Francia",
+  "place": {
+   "name": "Soissons",
+   "qid": "Q167152",
+   "lat": 49.3811,
+   "lon": 3.3225
+  },
+  "names": {
+   "fr": "Robert Ier de France",
+   "de": "Robert I."
+  },
+  "people": [
+   "Q208082"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Robert I of France (revision 1386250337)",
+    "url": "https://en.wikipedia.org/wiki/Robert_I_of_France?oldid=1386250337"
+   },
+   {
+    "title": "Britannica: Robert I (king of France)",
+    "url": "https://www.britannica.com/biography/Robert-I-king-of-France"
+   }
+  ],
+  "facts": [
+   "Before his election he was Count of Paris and Marquis of Neustria.",
+   "His brother Odo had also been elected king in place of a Carolingian.",
+   "He was crowned at Reims after driving out the Carolingian Charles the Simple.",
+   "His grandson Hugh Capet would found the Capetian dynasty."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-louis-iii-of-france",
+  "qid": "Q193112",
+  "name": "Life of Louis III of France",
+  "kind": "life",
+  "span": true,
+  "year": 863,
+  "date": "0863",
+  "end": "0882-08-05",
+  "region": "France",
+  "country": "France",
+  "realm": "West Francia",
+  "place": {
+   "name": "Saint-Denis",
+   "qid": "Q160506",
+   "lat": 48.9356,
+   "lon": 2.3539
+  },
+  "names": {
+   "fr": "Louis III",
+   "de": "Ludwig III."
+  },
+  "people": [
+   "Q193112"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Louis III of France (revision 1387602651)",
+    "url": "https://en.wikipedia.org/wiki/Louis_III_of_France?oldid=1387602651"
+   },
+   {
+    "title": "Britannica: Louis III, king of France",
+    "url": "https://britannica.com/biography/Louis-III-king-of-France"
+   }
+  ],
+  "facts": [
+   "Despite questions about his legitimacy, he proved an effective king.",
+   "He shared West Francia with his brother Carloman II.",
+   "His victory over the Vikings at Saucourt was celebrated in the Old High German Ludwigslied."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-simeon-i-of-bulgaria",
+  "qid": "Q192264",
+  "name": "Life of Simeon the Great",
+  "kind": "life",
+  "span": true,
+  "year": 863,
+  "date": "0863",
+  "end": "0927-05-27",
+  "region": "Bulgaria",
+  "country": "Bulgaria",
+  "realm": "First Bulgarian Empire",
+  "place": {
+   "name": "Preslav",
+   "qid": "Q243616",
+   "lat": 43.1605,
+   "lon": 26.812
+  },
+  "names": {
+   "fr": "Siméon Ier de Bulgarie",
+   "de": "Simeon I."
+  },
+  "people": [
+   "Q192264"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Simeon I of Bulgaria (revision 1386184755)",
+    "url": "https://en.wikipedia.org/wiki/Simeon_I_of_Bulgaria?oldid=1386184755"
+   },
+   {
+    "title": "Britannica: Simeon I",
+    "url": "https://www.britannica.com/biography/Simeon-I"
+   }
+  ],
+  "facts": [
+   "He was the third son of Boris I of Bulgaria.",
+   "He was educated in Constantinople, meant for a career in the Church.",
+   "He crushed a Byzantine army at Achelous and took the title of tsar.",
+   "His reign is called the golden age of Bulgarian culture."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-carloman-ii",
+  "qid": "Q192846",
+  "name": "Life of Carloman II",
+  "kind": "life",
+  "span": true,
+  "year": 866,
+  "date": "0866",
+  "end": "0884-12-06",
+  "region": "France",
+  "country": "France",
+  "realm": "West Francia",
+  "place": {
+   "name": "Les Andelys",
+   "qid": "Q209770",
+   "lat": 49.2456,
+   "lon": 1.4117
+  },
+  "names": {
+   "fr": "Carloman II",
+   "de": "Karlmann"
+  },
+  "people": [
+   "Q192846"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Carloman II (revision 1358494779)",
+    "url": "https://en.wikipedia.org/wiki/Carloman_II?oldid=1358494779"
+   },
+   {
+    "title": "Britannica: Carloman",
+    "url": "https://www.britannica.com/EBchecked/topic/96029/Carloman"
+   }
+  ],
+  "facts": [
+   "He was the second son of King Louis the Stammerer and Queen Ansgarde.",
+   "He shared West Francia with his elder brother Louis III, and fought Boso of Provence.",
+   "After his brother's death he ruled West Francia alone."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-leo-vi-wise",
+  "qid": "Q41618",
+  "name": "Life of Leo the Wise",
+  "kind": "life",
+  "span": true,
+  "year": 866,
+  "date": "0866",
+  "end": "0912-05-11",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Léon VI le Sage",
+   "de": "Leo VI."
+  },
+  "people": [
+   "Q41618"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Leo VI the Wise (revision 1375738402)",
+    "url": "https://en.wikipedia.org/wiki/Leo_VI_the_Wise?oldid=1375738402"
+   },
+   {
+    "title": "World History Encyclopedia: Leo VI",
+    "url": "https://www.worldhistory.org/Leo_VI/"
+   },
+   {
+    "title": "Britannica: Leo VI",
+    "url": "https://www.britannica.com/biography/Leo-VI-Byzantine-emperor"
+   }
+  ],
+  "facts": [
+   "Rumour held that his real father was Michael III, not Basil, since his mother was mistress of one and wife of the other.",
+   "One of his first acts was to rebury Michael III with great ceremony in the Church of the Holy Apostles.",
+   "His fourth marriage, to Zoe Karbonopsina, caused a scandal and cost a patriarch his post.",
+   "He completed the Basilika, a Greek update of Justinian's law code."
+  ]
+ },
+ {
+  "id": "life-aethelflaed",
+  "qid": "Q235250",
+  "name": "Life of Æthelflæd, Lady of the Mercians",
+  "kind": "life",
+  "span": true,
+  "year": 870,
+  "date": "0870",
+  "end": "0918-06-12",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Mercia",
+  "place": {
+   "name": "Tamworth",
+   "qid": "Q704864",
+   "lat": 52.6339,
+   "lon": -1.695
+  },
+  "names": {
+   "fr": "Æthelflæd",
+   "de": "Æthelflæd"
+  },
+  "people": [
+   "Q235250"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Æthelflæd (revision 1384972520)",
+    "url": "https://en.wikipedia.org/wiki/%C3%86thelfl%C3%A6d?oldid=1384972520"
+   },
+   {
+    "title": "Britannica: Aethelflaed",
+    "url": "https://www.britannica.com/biography/Aethelflaed"
+   },
+   {
+    "title": "Fordham Medieval Sourcebook: Anglo-Saxon Chronicle on Æthelflæd",
+    "url": "https://sourcebooks.web.fordham.edu/source/911anglosaxonchronical-aethelflaed.asp"
+   }
+  ],
+  "facts": [
+   "She was the eldest child of Alfred the Great.",
+   "She ruled as Lady of the Mercians in the English Midlands.",
+   "Leicester surrendered to her without a fight, and the Vikings of York offered her their loyalty."
+  ]
+ },
+ {
+  "id": "life-constantine-ii-of-scotland",
+  "qid": "Q333748",
+  "name": "Life of Constantine II of Scotland",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 870,
+  "end": "0952",
+  "circa": true,
+  "slack": 10,
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Alba",
+  "place": {
+   "name": "St Andrews",
+   "qid": "Q207736",
+   "lat": 56.3389,
+   "lon": -2.7989
+  },
+  "names": {
+   "fr": "Constantin II",
+   "de": "Konstantin II."
+  },
+  "people": [
+   "Q333748"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Constantine II of Scotland (revision 1377431753)",
+    "url": "https://en.wikipedia.org/wiki/Constantine_II_of_Scotland?oldid=1377431753"
+   },
+   {
+    "title": "Undiscovered Scotland: Constantine II",
+    "url": "https://www.undiscoveredscotland.co.uk/usbiography/monarchs/constantineii.html"
+   }
+  ],
+  "facts": [
+   "In his reign the name Alba first appears for his kingdom.",
+   "He allied with Dublin and Strathclyde against Æthelstan and lost at Brunanburh.",
+   "He gave up the throne and retired to a Céli Dé monastery.",
+   "Only William the Lion would reign longer over Scotland before the Union of the Crowns."
+  ],
+  "date": "0870"
+ },
+ {
+  "id": "life-edward-the-elder",
+  "qid": "Q187114",
+  "name": "Life of Edward the Elder",
+  "kind": "life",
+  "span": true,
+  "year": 870,
+  "date": "0870",
+  "end": "0924-07-17",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of the Anglo-Saxons",
+  "place": {
+   "name": "Farndon, Cheshire",
+   "qid": "Q769166",
+   "lat": 53.0852,
+   "lon": -2.8781
+  },
+  "names": {
+   "fr": "Édouard l'Ancien",
+   "de": "Eduard der Ältere"
+  },
+  "people": [
+   "Q187114"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edward the Elder (revision 1380954108)",
+    "url": "https://en.wikipedia.org/wiki/Edward_the_Elder?oldid=1380954108"
+   },
+   {
+    "title": "Britannica: Edward (Anglo-Saxon king)",
+    "url": "https://www.britannica.com/biography/Edward-Anglo-Saxon-king"
+   }
+  ],
+  "facts": [
+   "He was the elder son of Alfred the Great, and the father of Æthelstan.",
+   "Together with his sister Æthelflæd he conquered the Viking-ruled south of England.",
+   "A chronicler judged him far inferior to his father in letters but more glorious in power.",
+   "He put down a Mercian and Welsh revolt at Chester."
+  ]
+ },
+ {
+  "id": "life-henry-fowler",
+  "qid": "Q150620",
+  "name": "Life of Henry the Fowler",
+  "kind": "life",
+  "span": true,
+  "year": 876,
+  "date": "0876",
+  "end": "0936-07-02",
+  "circa": true,
+  "slack": 2,
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "East Francia",
+  "place": {
+   "name": "Memleben",
+   "qid": "Q703786",
+   "lat": 51.2652,
+   "lon": 11.4901
+  },
+  "names": {
+   "fr": "Henri Ier",
+   "de": "Heinrich I."
+  },
+  "people": [
+   "Q150620"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry the Fowler (revision 1383416125)",
+    "url": "https://en.wikipedia.org/wiki/Henry_the_Fowler?oldid=1383416125"
+   },
+   {
+    "title": "Britannica: Henry I (king of Germany)",
+    "url": "https://www.britannica.com/biography/Henry-I-king-of-Germany"
+   }
+  ],
+  "facts": [
+   "He came from the Liudolfing line of Saxon dukes, the son of Otto the Illustrious.",
+   "He was the first king of East Francia who was not a Frank.",
+   "He founded the Ottonian dynasty and is often seen as the founder of the medieval German state.",
+   "His nickname came from the tale that he was mending his bird nets when told he was to be king."
+  ]
+ },
+ {
+  "id": "life-igor-of-kiev",
+  "qid": "Q203501",
+  "name": "Life of Igor of Kiev",
+  "kind": "life",
+  "span": true,
+  "year": 877,
+  "date": "0877",
+  "end": "0945",
+  "region": "Kievan Rus'",
+  "country": "Ukraine",
+  "realm": "Kievan Rus'",
+  "place": {
+   "name": "Korosten",
+   "qid": "Q158904",
+   "lat": 50.95,
+   "lon": 28.6333
+  },
+  "names": {
+   "fr": "Igor de Kiev",
+   "de": "Igor"
+  },
+  "people": [
+   "Q203501"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Igor of Kiev (revision 1380422428)",
+    "url": "https://en.wikipedia.org/wiki/Igor_of_Kiev?oldid=1380422428"
+   },
+   {
+    "title": "Britannica: Igor",
+    "url": "https://www.britannica.com/biography/Igor"
+   }
+  ],
+  "facts": [
+   "He was traditionally the son of Rurik, raised under the regent Oleg.",
+   "He twice besieged Constantinople, losing part of his fleet to Greek fire.",
+   "He concluded a favourable treaty with the Byzantine emperor Constantine VII.",
+   "His wife Olga later ruled as regent for their son."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-charles-the-simple",
+  "qid": "Q187519",
+  "name": "Life of Charles the Simple",
+  "kind": "life",
+  "span": true,
+  "year": 879,
+  "date": "0879-09-17",
+  "end": "0929-10-07",
+  "region": "France",
+  "country": "France",
+  "realm": "West Francia",
+  "place": {
+   "name": "Péronne",
+   "qid": "Q217768",
+   "lat": 49.9292,
+   "lon": 2.9325
+  },
+  "names": {
+   "fr": "Charles III le Simple",
+   "de": "Karl III."
+  },
+  "people": [
+   "Q187519"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles the Simple (revision 1382842504)",
+    "url": "https://en.wikipedia.org/wiki/Charles_the_Simple?oldid=1382842504"
+   },
+   {
+    "title": "Britannica: Charles III (king of France)",
+    "url": "https://britannica.com/biography/Charles-III-king-of-France"
+   },
+   {
+    "title": "Britannica: Charles III (king of France)",
+    "url": "https://www.britannica.com/biography/Charles-III-king-of-France"
+   }
+  ],
+  "facts": [
+   "His mother was Adelaide of Paris, his father's second wife.",
+   "As a child he was passed over twice, first for Charles the Fat and then for Count Odo.",
+   "He granted Rollo's Vikings the land that became Normandy.",
+   "His nickname, from the Latin Simplex, can also be read as 'the Straightforward'."
+  ]
+ },
+ {
+  "id": "life-louis-the-blind",
+  "qid": "Q310435",
+  "name": "Life of Louis the Blind",
+  "kind": "life",
+  "span": true,
+  "year": 880,
+  "date": "0880",
+  "end": "0928",
+  "region": "Provence",
+  "country": "France",
+  "realm": "Kingdom of Provence",
+  "place": {
+   "name": "Arles",
+   "qid": "Q48292",
+   "lat": 43.6769,
+   "lon": 4.6286
+  },
+  "names": {
+   "fr": "Louis III l'Aveugle",
+   "de": "Ludwig der Blinde"
+  },
+  "people": [
+   "Q310435"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Louis the Blind (revision 1377100500)",
+    "url": "https://en.wikipedia.org/wiki/Louis_the_Blind?oldid=1377100500"
+   },
+   {
+    "title": "Britannica: Louis III (Holy Roman emperor)",
+    "url": "https://www.britannica.com/biography/Louis-III-Holy-Roman-emperor"
+   }
+  ],
+  "facts": [
+   "He was a grandson of Emperor Louis II through his mother.",
+   "He was blinded and lost Italy after only a few years as emperor.",
+   "He handed most royal power to his kinsman Hugh, who moved the capital to Arles.",
+   "He went on calling himself Roman emperor for the rest of his life."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-abd-al-rahman-iii",
+  "qid": "Q190418",
+  "name": "Life of Abd al-Rahman III",
+  "kind": "life",
+  "span": true,
+  "year": 889,
+  "date": "0889",
+  "end": "0961-10-15",
+  "circa": true,
+  "slack": 5,
+  "region": "Al-Andalus",
+  "country": "Spain",
+  "realm": "Caliphate of Córdoba",
+  "place": {
+   "name": "Córdoba",
+   "qid": "Q5818",
+   "lat": 37.89,
+   "lon": -4.78
+  },
+  "names": {
+   "fr": "Abd al-Rahman III",
+   "de": "Abd ar-Rahman III."
+  },
+  "people": [
+   "Q190418"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Abd al-Rahman III (revision 1386988247)",
+    "url": "https://en.wikipedia.org/wiki/Abd_al-Rahman_III?oldid=1386988247"
+   },
+   {
+    "title": "World History Encyclopedia: Abd al-Rahman III",
+    "url": "https://www.worldhistory.org/Abd_al-Rahman_III/"
+   },
+   {
+    "title": "Britannica: ʿAbd al-Raḥmān III",
+    "url": "https://www.britannica.com/biography/Abd-al-Rahman-III"
+   }
+  ],
+  "facts": [
+   "His mother Muzna was a Christian concubine, and his paternal grandmother a Navarrese princess.",
+   "He spent his youth in his mother's harem and was said to know the local Mozarabic language.",
+   "He raised his emirate to a caliphate and built the palace-city of Medina Azahara.",
+   "Blue-eyed and reddish-blond, he reportedly dyed his hair and beard black to look more Arab."
+  ]
+ },
+ {
+  "id": "life-olga-of-kiev",
+  "qid": "Q193198",
+  "name": "Life of Olga of Kiev",
+  "kind": "life",
+  "span": true,
+  "year": 890,
+  "date": "0890",
+  "end": "0969-07-11",
+  "circa": true,
+  "slack": 5,
+  "region": "Kievan Rus'",
+  "country": "Ukraine",
+  "realm": "Kievan Rus'",
+  "place": {
+   "name": "Kyiv",
+   "qid": "Q1899",
+   "lat": 50.45,
+   "lon": 30.5236
+  },
+  "names": {
+   "fr": "Olga de Kiev",
+   "de": "Olga von Kiew"
+  },
+  "people": [
+   "Q193198"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Olga of Kiev (revision 1384780078)",
+    "url": "https://en.wikipedia.org/wiki/Olga_of_Kiev?oldid=1384780078"
+   },
+   {
+    "title": "Britannica: Saint Olga",
+    "url": "https://www.britannica.com/biography/Saint-Olga"
+   }
+  ],
+  "facts": [
+   "She ruled Kievan Rus' as regent for her son Sviatoslav.",
+   "She took a terrible revenge on the Drevlians, who had killed her husband Igor.",
+   "She was baptised in Constantinople and took the name Helena.",
+   "Her grandson Vladimir made Christianity the religion of Rus'."
+  ]
+ },
+ {
+  "id": "life-rudolph-france",
+  "qid": "Q273273",
+  "name": "Life of King Rudolph of France",
+  "kind": "life",
+  "span": true,
+  "year": 890,
+  "date": "0890",
+  "end": "0936-01",
+  "region": "Burgundy",
+  "country": "France",
+  "realm": "West Francia",
+  "place": {
+   "name": "Auxerre",
+   "qid": "Q167600",
+   "lat": 47.7975,
+   "lon": 3.5669
+  },
+  "names": {
+   "fr": "Raoul de Bourgogne",
+   "de": "Rudolf von Burgund"
+  },
+  "people": [
+   "Q273273"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Rudolph of France (revision 1371524501)",
+    "url": "https://en.wikipedia.org/wiki/Rudolph_of_France?oldid=1371524501"
+   },
+   {
+    "title": "Britannica: Rudolf (king of France)",
+    "url": "https://www.britannica.com/biography/Rudolf-king-of-France"
+   }
+  ],
+  "facts": [
+   "Duke of Burgundy, he was elected king after his father-in-law Robert I fell in battle.",
+   "He was wounded in an ambush while fighting the Normans near Fauquembergues.",
+   "He made peace with his old rival Herbert II of Vermandois."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-louis-child",
+  "qid": "Q157099",
+  "name": "Life of Louis the Child",
+  "kind": "life",
+  "span": true,
+  "year": 893,
+  "date": "0893",
+  "end": "0911-09",
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "East Francia",
+  "place": {
+   "name": "Frankfurt am Main",
+   "qid": "Q1794",
+   "lat": 50.1106,
+   "lon": 8.6822
+  },
+  "names": {
+   "fr": "Louis IV l'Enfant",
+   "de": "Ludwig das Kind"
+  },
+  "people": [
+   "Q157099"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Louis the Child (revision 1385839124)",
+    "url": "https://en.wikipedia.org/wiki/Louis_the_Child?oldid=1385839124"
+   },
+   {
+    "title": "Britannica: Louis IV (king of the East Franks)",
+    "url": "https://www.britannica.com/biography/Louis-IV-king-of-the-East-Franks"
+   }
+  ],
+  "facts": [
+   "He was the only legitimate son of Arnulf of Carinthia and his wife Ota.",
+   "As a boy king he relied on Hatto of Mainz and Bishop Solomon of Constance as his chief councillors.",
+   "His reign was overshadowed by Magyar raids, including the crushing Bavarian defeat at Pressburg.",
+   "He was the last East Frankish ruler of the Carolingian dynasty."
+  ]
+ },
+ {
+  "id": "life-william-longsword",
+  "qid": "Q313017",
+  "name": "Life of William Longsword",
+  "kind": "life",
+  "span": true,
+  "year": 893,
+  "date": "0893",
+  "end": "0942-12-17",
+  "region": "Normandy",
+  "country": "France",
+  "realm": "Duchy of Normandy",
+  "place": {
+   "name": "Picquigny",
+   "qid": "Q587061",
+   "lat": 49.9442,
+   "lon": 2.1436
+  },
+  "names": {
+   "fr": "Guillaume Ier de Normandie",
+   "de": "Wilhelm I."
+  },
+  "people": [
+   "Q313017"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: William Longsword (revision 1380753837)",
+    "url": "https://en.wikipedia.org/wiki/William_Longsword?oldid=1380753837"
+   },
+   {
+    "title": "Britannica: William I (duke of Normandy)",
+    "url": "https://www.britannica.com/EBchecked/topic/644059/William-I"
+   }
+  ],
+  "facts": [
+   "He was the son of the Viking Rollo and succeeded him as ruler of Normandy.",
+   "He crushed a rebellion of Normans who felt he had become too Gallicised.",
+   "He helped persuade the exiled Louis d'Outremer to return from England and become king of the Franks.",
+   "King Rudolph granted him lordship over the Cotentin Peninsula and the Channel Islands, taken from the Bretons."
+  ],
+  "circa": true,
+  "slack": 10,
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-aethelstan",
+  "qid": "Q170017",
+  "name": "Life of Æthelstan",
+  "kind": "life",
+  "span": true,
+  "year": 894,
+  "date": "0894",
+  "end": "0939-10-27",
+  "circa": true,
+  "slack": 1,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Gloucester",
+   "qid": "Q170497",
+   "lat": 51.8653,
+   "lon": -2.2458
+  },
+  "names": {
+   "fr": "Æthelstan",
+   "de": "Æthelstan"
+  },
+  "people": [
+   "Q170017"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Æthelstan (revision 1387592963)",
+    "url": "https://en.wikipedia.org/wiki/%C3%86thelstan?oldid=1387592963"
+   },
+   {
+    "title": "History Hit: Who Was Athelstan and Why Was His Reign So Significant?",
+    "url": "https://www.historyhit.com/?p=1261"
+   },
+   {
+    "title": "Britannica: Athelstan",
+    "url": "https://www.britannica.com/biography/Athelstan"
+   }
+  ],
+  "facts": [
+   "He was the eldest son of Edward the Elder and his first wife Ecgwynn.",
+   "He was probably raised at the Mercian court of his aunt Æthelflæd.",
+   "Modern historians regard him as the first King of England.",
+   "Grandson of Alfred the Great, he won the Battle of Brunanburh."
+  ]
+ },
+ {
+  "id": "life-eric-bloodaxe",
+  "qid": "Q213791",
+  "name": "Life of Eric Bloodaxe",
+  "kind": "life",
+  "span": true,
+  "year": 895,
+  "date": "0895",
+  "end": "0954",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Northumbria",
+  "place": {
+   "name": "Stainmore",
+   "qid": "Q2412710",
+   "lat": 54.5279,
+   "lon": -2.2598
+  },
+  "names": {
+   "fr": "Éric à la Hache sanglante",
+   "de": "Erik I."
+  },
+  "people": [
+   "Q213791"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Eric Bloodaxe (revision 1374682904)",
+    "url": "https://en.wikipedia.org/wiki/Eric_Bloodaxe?oldid=1374682904"
+   },
+   {
+    "title": "Encyclopedia.com: Stainmore, battle of",
+    "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/stainmore-battle"
+   }
+  ],
+  "facts": [
+   "One of his nicknames was 'Brother-Slayer'.",
+   "He briefly was king of Norway before being driven out by his half-brother Haakon.",
+   "He was the last Viking king to rule at York."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-hugh-the-great",
+  "qid": "Q317933",
+  "name": "Life of Hugh the Great",
+  "kind": "life",
+  "span": true,
+  "year": 898,
+  "date": "0898",
+  "end": "0956-06-16",
+  "circa": true,
+  "slack": 5,
+  "region": "France",
+  "country": "France",
+  "realm": "West Francia",
+  "place": {
+   "name": "Dourdan",
+   "qid": "Q646609",
+   "lat": 48.5289,
+   "lon": 2.0108
+  },
+  "names": {
+   "fr": "Hugues le Grand",
+   "de": "Hugo der Große"
+  },
+  "people": [
+   "Q317933"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Hugh the Great (revision 1378515833)",
+    "url": "https://en.wikipedia.org/wiki/Hugh_the_Great?oldid=1378515833"
+   },
+   {
+    "title": "Britannica: Hugh the Great",
+    "url": "https://www.britannica.com/biography/Hugh-the-Great"
+   }
+  ],
+  "facts": [
+   "He was duke of the Franks and the most powerful magnate in the kingdom.",
+   "He refused the crown after his father, King Robert I, died in battle at Soissons.",
+   "He brought the young Louis IV back from England to be king.",
+   "His son Hugh Capet founded a royal dynasty."
+  ]
+ }
+]

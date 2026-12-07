@@ -786,6 +786,7 @@ def check():
 ICONS = {
     "birth": (birth, "people"),
     "death": (death, "people"),
+    "life": (birth, "people"),           # a lifetime (Lifetimes test): shares the birth art for now
     "accession": (crown, "people"),
     "coronation": (crown, "people"),
     "reign": (crown, "people"),

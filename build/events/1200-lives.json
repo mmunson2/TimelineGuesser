@@ -1,0 +1,3960 @@
+[
+ {
+  "id": "life-matthew-paris",
+  "qid": "Q369366",
+  "name": "Life of Matthew Paris",
+  "kind": "life",
+  "span": true,
+  "year": 1200,
+  "date": "1200",
+  "end": "1259",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "St Albans",
+   "qid": "Q6226",
+   "lat": 51.755,
+   "lon": -0.336
+  },
+  "names": {
+   "fr": "Matthieu Paris",
+   "de": "Matthäus Paris"
+  },
+  "people": [
+   "Q369366"
+  ],
+  "themes": [
+   "learning",
+   "art",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Matthew Paris (revision 1385562012)",
+    "url": "https://en.wikipedia.org/wiki/Matthew_Paris?oldid=1385562012"
+   },
+   {
+    "title": "Britannica: Matthew Paris",
+    "url": "https://www.britannica.com/biography/Matthew-Paris"
+   }
+  ],
+  "facts": [
+   "The monk of St Albans wrote the Chronica Majora, carrying on the chronicle of Roger of Wendover.",
+   "He illustrated many of his own books with tinted drawings and drew four maps of Great Britain.",
+   "He was once sent to Norway with a message from Louis IX and asked to reform a Benedictine abbey there."
+  ]
+ },
+ {
+  "id": "life-theobald-i-of-navarre",
+  "qid": "Q314562",
+  "name": "Life of Theobald I of Navarre",
+  "kind": "life",
+  "span": true,
+  "year": 1201,
+  "date": "1201-05-30",
+  "end": "1253-07-08",
+  "region": "Navarre",
+  "country": "Spain",
+  "realm": "Kingdom of Navarre",
+  "place": {
+   "name": "Pamplona",
+   "qid": "Q10282",
+   "lat": 42.8167,
+   "lon": -1.65
+  },
+  "names": {
+   "fr": "Thibaut Ier de Navarre",
+   "de": "Theobald I."
+  },
+  "people": [
+   "Q314562"
+  ],
+  "themes": [
+   "monarchy",
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Theobald I of Navarre (revision 1385267791)",
+    "url": "https://en.wikipedia.org/wiki/Theobald_I_of_Navarre?oldid=1385267791"
+   },
+   {
+    "title": "Britannica: Theobald I",
+    "url": "https://britannica.com/biography/Theobald-I-king-of-Navarre"
+   }
+  ],
+  "facts": [
+   "The count of Champagne became the first Frenchman to rule Navarre.",
+   "He launched the Barons' Crusade.",
+   "Chroniclers spread rumours of a love affair with the French queen-regent Blanche of Castile.",
+   "Called 'the Troubadour', he left many songs, some with their music."
+  ]
+ },
+ {
+  "id": "life-haakon-iv",
+  "qid": "Q316039",
+  "name": "Life of Haakon IV of Norway",
+  "kind": "life",
+  "span": true,
+  "year": 1204,
+  "date": "1204",
+  "end": "1263-12-16",
+  "region": "Orkney",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Norway",
+  "place": {
+   "name": "Bishop's Palace",
+   "qid": "Q4917434",
+   "lat": 58.9803,
+   "lon": -2.9569
+  },
+  "names": {
+   "fr": "Håkon IV de Norvège",
+   "de": "Håkon IV."
+  },
+  "people": [
+   "Q316039"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Haakon IV (revision 1384825088)",
+    "url": "https://en.wikipedia.org/wiki/Haakon_IV?oldid=1384825088"
+   },
+   {
+    "title": "Britannica: Haakon IV Haakonsson",
+    "url": "https://www.britannica.com/biography/Haakon-IV-Haakonsson"
+   }
+  ],
+  "facts": [
+   "The Norwegian king ended his country's long civil wars, and his reign is seen as its golden age.",
+   "He brought Greenland and Iceland under the Norwegian crown.",
+   "He built a European-style stone palace on the royal estate in Bergen.",
+   "He fought an indecisive clash with the Scots at Largs."
+  ]
+ },
+ {
+  "id": "life-henry-i-of-castile",
+  "qid": "Q348943",
+  "name": "Life of Henry I of Castile",
+  "kind": "life",
+  "span": true,
+  "year": 1204,
+  "date": "1204-04-14",
+  "end": "1217-06-06",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Kingdom of Castile",
+  "place": {
+   "name": "Palencia",
+   "qid": "Q8378",
+   "lat": 42.0167,
+   "lon": -4.5333
+  },
+  "names": {
+   "fr": "Henri Ier de Castille",
+   "de": "Heinrich I."
+  },
+  "people": [
+   "Q348943"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry I of Castile (revision 1351418899)",
+    "url": "https://en.wikipedia.org/wiki/Henry_I_of_Castile?oldid=1351418899"
+   },
+   {
+    "title": "Britannica: Henry I (king of Castile)",
+    "url": "https://www.britannica.com/biography/Henry-I-king-of-Castile"
+   }
+  ],
+  "facts": [
+   "He was the only surviving son of Alfonso VIII of Castile and Eleanor of England.",
+   "He was named after his grandfather, King Henry II of England.",
+   "He became king at ten, a puppet torn between his sister Berengaria and his guardian, Count Álvaro Núñez de Lara.",
+   "His sister Berengaria succeeded him and passed the crown to her son Ferdinand III."
+  ]
+ },
+ {
+  "id": "life-bela-iv-of-hungary",
+  "qid": "Q152370",
+  "name": "Life of Béla IV of Hungary",
+  "kind": "life",
+  "span": true,
+  "year": 1206,
+  "date": "1206",
+  "end": "1270-05-03",
+  "region": "Hungary",
+  "country": "Hungary",
+  "realm": "Kingdom of Hungary",
+  "place": {
+   "name": "Rabbits' Island (Margaret Island), Buda",
+   "qid": "Q193478",
+   "lat": 47.5267,
+   "lon": 19.0472
+  },
+  "names": {
+   "fr": "Béla IV",
+   "de": "Béla IV."
+  },
+  "people": [
+   "Q152370"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Béla IV of Hungary (revision 1376968429)",
+    "url": "https://en.wikipedia.org/wiki/B%C3%A9la_IV_of_Hungary?oldid=1376968429"
+   },
+   {
+    "title": "Britannica: Bela IV",
+    "url": "https://www.britannica.com/biography/Bela-IV"
+   }
+  ],
+  "facts": [
+   "The eldest son of Andrew II was crowned in his father's lifetime by a group of powerful nobles.",
+   "After the Mongols destroyed his army at Mohi, he was chased all the way to the Adriatic coast.",
+   "He rebuilt his kingdom after the Mongol invasion and is called its second founder.",
+   "His sister was Elizabeth of Hungary, and three of his daughters, Margaret among them, were venerated as saints."
+  ]
+ },
+ {
+  "id": "life-elizabeth-of-hungary",
+  "qid": "Q159862",
+  "name": "Life of Elizabeth of Hungary",
+  "kind": "life",
+  "span": true,
+  "year": 1207,
+  "date": "1207-07-07",
+  "end": "1231-11-17",
+  "region": "Hesse",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Marburg",
+   "qid": "Q3869",
+   "lat": 50.8167,
+   "lon": 8.7667
+  },
+  "names": {
+   "fr": "Élisabeth de Hongrie",
+   "de": "Elisabeth von Thüringen"
+  },
+  "people": [
+   "Q159862"
+  ],
+  "themes": [
+   "church",
+   "society",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Elizabeth of Hungary (revision 1386535071)",
+    "url": "https://en.wikipedia.org/wiki/Elizabeth_of_Hungary?oldid=1386535071"
+   },
+   {
+    "title": "Britannica: St. Elizabeth of Hungary",
+    "url": "https://www.britannica.com/biography/Saint-Elizabeth-of-Hungary"
+   }
+  ],
+  "facts": [
+   "A daughter of King Andrew II of Hungary, she was sent as a small child to Thuringia, to marry the landgrave's son.",
+   "Her aunt was Saint Hedwig, duchess of Silesia.",
+   "Widowed when her husband died on his way to crusade, she used her dowry to build a hospital where she nursed the sick herself.",
+   "She is the saint of the miracle of the roses."
+  ]
+ },
+ {
+  "id": "life-henry-iii-of-england",
+  "qid": "Q160311",
+  "name": "Life of Henry III of England",
+  "kind": "life",
+  "span": true,
+  "year": 1207,
+  "date": "1207-10-01",
+  "end": "1272-11-16",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Palace of Westminster",
+   "qid": "Q62408",
+   "lat": 51.4994,
+   "lon": -0.1242
+  },
+  "names": {
+   "fr": "Henri III",
+   "de": "Heinrich III."
+  },
+  "people": [
+   "Q160311"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry III of England (revision 1386736407)",
+    "url": "https://en.wikipedia.org/wiki/Henry_III_of_England?oldid=1386736407"
+   },
+   {
+    "title": "Britannica: Henry III: Facts & Related Content",
+    "url": "https://www.britannica.com/facts/Henry-III-king-of-England-1207-1272"
+   }
+  ],
+  "facts": [
+   "The eldest son of King John and Isabella of Angoulême became king at nine, in the middle of a civil war.",
+   "He was called Henry of Winchester, after his birthplace.",
+   "A lavish patron of building, he rebuilt Westminster Abbey in honour of Edward the Confessor.",
+   "Rebel barons led by Simon de Montfort defeated and captured him at the Battle of Lewes."
+  ]
+ },
+ {
+  "id": "life-rumi",
+  "qid": "Q43347",
+  "name": "Life of Rumi",
+  "kind": "life",
+  "span": true,
+  "year": 1207,
+  "date": "1207",
+  "end": "1273-12-17",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Sultanate of Rum",
+  "place": {
+   "name": "Konya",
+   "qid": "Q79857",
+   "lat": 37.8728,
+   "lon": 32.4921
+  },
+  "names": {
+   "fr": "Djalâl ad-Dîn Rûmî",
+   "de": "Dschalal ad-Din ar-Rumi"
+  },
+  "people": [
+   "Q43347"
+  ],
+  "themes": [
+   "art",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Rumi (revision 1382808974)",
+    "url": "https://en.wikipedia.org/wiki/Rumi?oldid=1382808974"
+   },
+   {
+    "title": "Britannica: Rumi",
+    "url": "https://www.britannica.com/biography/Rumi"
+   }
+  ],
+  "facts": [
+   "The Sufi mystic and poet lived most of his life under the Seljuk Sultanate of Rum.",
+   "He dictated the six books of the Masnavi to a favourite student.",
+   "His ghazals were gathered as the Diwan of Shams Tabrizi, named for his beloved companion.",
+   "His son and followers founded the Mevlevi order of whirling dervishes on his teachings."
+  ]
+ },
+ {
+  "id": "life-james-i-of-aragon",
+  "qid": "Q212052",
+  "name": "Life of James I of Aragon",
+  "kind": "life",
+  "span": true,
+  "year": 1208,
+  "date": "1208-02-02",
+  "end": "1276-07-27",
+  "region": "Aragon",
+  "country": "Spain",
+  "realm": "Crown of Aragon",
+  "place": {
+   "name": "Valencia",
+   "qid": "Q8818",
+   "lat": 39.47,
+   "lon": -0.3764
+  },
+  "names": {
+   "fr": "Jacques Ier d'Aragon",
+   "de": "Jakob I."
+  },
+  "people": [
+   "Q212052"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: James I of Aragon (revision 1373561089)",
+    "url": "https://en.wikipedia.org/wiki/James_I_of_Aragon?oldid=1373561089"
+   },
+   {
+    "title": "Britannica: James I (king of Aragon)",
+    "url": "https://www.britannica.com/facts/James-I-king-of-Aragon"
+   },
+   {
+    "title": "Britannica: James I, king of Aragon",
+    "url": "https://www.britannica.com/print/article/299915"
+   }
+  ],
+  "facts": [
+   "He was the only son of Peter II of Aragon and Marie of Montpellier.",
+   "At two he was betrothed to a daughter of Simon de Montfort and sent to be raised in his care.",
+   "He won the Balearic Islands and the kingdom of Valencia from the Muslims, earning the name 'the Conqueror'.",
+   "His reign, begun as a small child, is the longest of any Iberian monarch."
+  ]
+ },
+ {
+  "id": "life-simon-de-montfort-6th-earl-of-leicester",
+  "qid": "Q310092",
+  "name": "Life of Simon de Montfort",
+  "kind": "life",
+  "span": true,
+  "year": 1208,
+  "date": "1208",
+  "end": "1265-08-04",
+  "circa": true,
+  "slack": 2,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Evesham",
+   "qid": "Q585963",
+   "lat": 52.09,
+   "lon": -1.95
+  },
+  "names": {
+   "fr": "Simon V de Montfort",
+   "de": "Simon de Montfort, 6. Earl of Leicester"
+  },
+  "people": [
+   "Q310092"
+  ],
+  "themes": [
+   "monarchy",
+   "law",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Simon de Montfort, 6th Earl of Leicester (revision 1387848329)",
+    "url": "https://en.wikipedia.org/wiki/Simon_de_Montfort%2C_6th_Earl_of_Leicester?oldid=1387848329"
+   },
+   {
+    "title": "Britannica: Simon de Montfort, earl of Leicester",
+    "url": "https://www.britannica.com/biography/Simon-de-Montfort-earl-of-Leicester"
+   },
+   {
+    "title": "Wikipedia: Simon de Montfort, 6th Earl of Leicester (revision 1387848329)",
+    "url": "https://en.wikipedia.org/wiki/Simon_de_Montfort,_6th_Earl_of_Leicester?oldid=1387848329"
+   }
+  ],
+  "facts": [
+   "His father of the same name led the crusade against the Cathars.",
+   "The French-born nobleman led the barons in revolt against Henry III.",
+   "He called a parliament that included ordinary citizens from the towns, and is seen as a founder of parliamentary democracy.",
+   "For just over a year he ruled England, until Prince Edward's army defeated him."
+  ]
+ },
+ {
+  "id": "life-celestine-v",
+  "qid": "Q118081",
+  "name": "Life of Pope Celestine V",
+  "kind": "life",
+  "span": true,
+  "year": 1209,
+  "date": "1209",
+  "end": "1296-05-19",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Fumone",
+   "qid": "Q116884",
+   "lat": 41.725,
+   "lon": 13.2911
+  },
+  "names": {
+   "fr": "Célestin V",
+   "de": "Coelestin V."
+  },
+  "people": [
+   "Q118081"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Celestine V (revision 1366333420)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Celestine_V?oldid=1366333420"
+   },
+   {
+    "title": "Britannica: Saint Celestine V",
+    "url": "https://www.britannica.com/biography/Saint-Celestine-V"
+   }
+  ],
+  "facts": [
+   "The hermit and monk founded an order of monks that took the name he later chose as pope.",
+   "His election ended a deadlock of two years, the last papal election held outside a conclave.",
+   "He was the first pope to resign of his own will, after only five months.",
+   "He ruled from Naples under the complete power of King Charles II, and his successor annulled nearly all his acts."
+  ],
+  "circa": true,
+  "slack": 5,
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-richard-of-cornwall",
+  "qid": "Q314527",
+  "name": "Life of Richard of Cornwall",
+  "kind": "life",
+  "span": true,
+  "year": 1209,
+  "date": "1209-01-05",
+  "end": "1272-04-02",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Berkhamsted Castle",
+   "qid": "Q4892150",
+   "lat": 51.7641,
+   "lon": -0.5588
+  },
+  "names": {
+   "fr": "Richard de Cornouailles",
+   "de": "Richard von Cornwall"
+  },
+  "people": [
+   "Q314527"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Richard of Cornwall (revision 1380614560)",
+    "url": "https://en.wikipedia.org/wiki/Richard_of_Cornwall?oldid=1380614560"
+   },
+   {
+    "title": "Britannica: Richard, earl of Cornwall",
+    "url": "https://www.britannica.com/biography/Richard"
+   }
+  ],
+  "facts": [
+   "He was the second son of King John and Isabella of Angoulême.",
+   "At sixteen he was given Cornwall by his brother, and its revenues made him one of the richest men in Europe.",
+   "He was elected King of the Romans.",
+   "After losing a battle to rebel barons he hid in a windmill, but was found and imprisoned."
+  ]
+ },
+ {
+  "id": "life-afonso-iii-of-portugal",
+  "qid": "Q295850",
+  "name": "Life of Afonso III of Portugal",
+  "kind": "life",
+  "span": true,
+  "year": 1210,
+  "date": "1210-05-05",
+  "end": "1279-02-16",
+  "region": "Portugal",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Lisbon",
+   "qid": "Q597",
+   "lat": 38.708,
+   "lon": -9.139
+  },
+  "names": {
+   "fr": "Alphonse III de Portugal",
+   "de": "Alfons III."
+  },
+  "people": [
+   "Q295850"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Afonso III of Portugal (revision 1384319689)",
+    "url": "https://en.wikipedia.org/wiki/Afonso_III_of_Portugal?oldid=1384319689"
+   },
+   {
+    "title": "Britannica: Afonso III",
+    "url": "https://www.britannica.com/biography/Afonso-III"
+   }
+  ],
+  "facts": [
+   "As a second son he lived mostly in France as count of Boulogne, until a pope ordered his brother Sancho II replaced by him.",
+   "He completed Portugal's Reconquista by taking the Algarve.",
+   "His Cortes at Leiria was the first Portuguese parliament to seat townsmen beside nobles and clergy.",
+   "A treaty with Castile fixed the southern border on the Guadiana, where it still runs."
+  ]
+ },
+ {
+  "id": "life-pope-gregory-x",
+  "qid": "Q161740",
+  "name": "Life of Pope Gregory X",
+  "kind": "life",
+  "span": true,
+  "year": 1210,
+  "date": "1210",
+  "end": "1276-01-10",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Arezzo",
+   "qid": "Q13378",
+   "lat": 43.4631,
+   "lon": 11.8781
+  },
+  "names": {
+   "fr": "Grégoire X",
+   "de": "Gregor X."
+  },
+  "people": [
+   "Q161740"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Gregory X (revision 1387156640)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Gregory_X?oldid=1387156640"
+   },
+   {
+    "title": "Britannica: Blessed Gregory X",
+    "url": "https://www.britannica.com/biography/Blessed-Gregory-X"
+   }
+  ],
+  "facts": [
+   "He was chosen at the end of the longest papal election in history.",
+   "News of his election reached him at Acre, where he was on crusade with the future Edward I.",
+   "He called the Second Council of Lyon and laid down the rules for the papal conclave.",
+   "He was a member of the Third Order of St Francis."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-pope-nicholas-iii",
+  "qid": "Q170859",
+  "name": "Life of Pope Nicholas III",
+  "kind": "life",
+  "span": true,
+  "year": 1210,
+  "end": "1280-08-22",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Viterbo",
+   "qid": "Q13395",
+   "lat": 42.4186,
+   "lon": 12.1042
+  },
+  "names": {
+   "fr": "Nicolas III",
+   "de": "Nikolaus III."
+  },
+  "people": [
+   "Q170859"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Nicholas III (revision 1387156697)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Nicholas_III?oldid=1387156697"
+   },
+   {
+    "title": "Britannica: Nicholas III",
+    "url": "https://www.britannica.com/biography/Nicholas-III-pope"
+   }
+  ],
+  "facts": [
+   "He was born into the Orsini, a Roman noble family that had already produced several popes.",
+   "Innocent IV made him a cardinal.",
+   "Dante placed him in Hell among those guilty of simony, the selling of church offices.",
+   "He reigned as pope for less than three years."
+  ]
+ },
+ {
+  "id": "life-isabella-ii-of-jerusalem",
+  "qid": "Q233809",
+  "name": "Life of Isabella II of Jerusalem",
+  "kind": "life",
+  "span": true,
+  "year": 1212,
+  "date": "1212",
+  "end": "1228-05",
+  "region": "Apulia",
+  "country": "Italy",
+  "realm": "Kingdom of Sicily",
+  "place": {
+   "name": "Andria",
+   "qid": "Q13486",
+   "lat": 41.2317,
+   "lon": 16.3083
+  },
+  "names": {
+   "fr": "Isabelle II de Jérusalem",
+   "de": "Isabella II."
+  },
+  "people": [
+   "Q233809"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Isabella II of Jerusalem (revision 1384962751)",
+    "url": "https://en.wikipedia.org/wiki/Isabella_II_of_Jerusalem?oldid=1384962751"
+   },
+   {
+    "title": "Britannica: Isabella II (queen of Jerusalem)",
+    "url": "https://www.britannica.com/biography/Isabella-II-queen-of-Jerusalem"
+   }
+  ],
+  "facts": [
+   "She inherited the crown of Jerusalem from her mother, Maria of Montferrat, while still a baby.",
+   "Her father, John of Brienne, ruled during her long minority and regarded himself as king.",
+   "The queen of Jerusalem was married to the emperor Frederick II.",
+   "Her son Conrad succeeded her under Frederick's tutelage."
+  ]
+ },
+ {
+  "id": "life-louis-ix-of-france",
+  "qid": "Q346",
+  "name": "Life of Saint Louis",
+  "kind": "life",
+  "span": true,
+  "year": 1214,
+  "date": "1214-04-25",
+  "end": "1270-08-25",
+  "region": "Tunisia",
+  "country": "Tunisia",
+  "realm": "Hafsid Sultanate",
+  "place": {
+   "name": "Tunis",
+   "qid": "Q3572",
+   "lat": 36.8008,
+   "lon": 10.18
+  },
+  "names": {
+   "fr": "Louis IX de France",
+   "de": "Ludwig IX."
+  },
+  "people": [
+   "Q346"
+  ],
+  "themes": [
+   "monarchy",
+   "war",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Louis IX of France (revision 1387105769)",
+    "url": "https://en.wikipedia.org/wiki/Louis_IX_of_France?oldid=1387105769"
+   },
+   {
+    "title": "Britannica: Louis IX",
+    "url": "https://www.britannica.com/biography/Louis-IX"
+   },
+   {
+    "title": "Britannica: Louis IX",
+    "url": "https://www.britannica.com:443/biography/Louis-IX"
+   }
+  ],
+  "facts": [
+   "He became king as a boy, with his mother Blanche of Castile ruling as regent.",
+   "He built the Sainte-Chapelle in Paris as a shrine for the Crown of Thorns.",
+   "He led a crusade to Egypt, where he was taken prisoner and released for a ransom.",
+   "He is the only king of France to be made a saint."
+  ]
+ },
+ {
+  "id": "life-baldwin-ii-latin-emperor",
+  "qid": "Q269573",
+  "name": "Life of Baldwin II, Latin Emperor",
+  "kind": "life",
+  "span": true,
+  "year": 1217,
+  "date": "1217",
+  "end": "1273-10",
+  "region": "Apulia",
+  "country": "Italy",
+  "realm": "Kingdom of Sicily",
+  "place": {
+   "name": "Barletta",
+   "qid": "Q13470",
+   "lat": 41.3167,
+   "lon": 16.2833
+  },
+  "names": {
+   "fr": "Baudouin II de Courtenay",
+   "de": "Balduin II."
+  },
+  "people": [
+   "Q269573"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Baldwin II, Latin Emperor (revision 1387302671)",
+    "url": "https://en.wikipedia.org/wiki/Baldwin_II,_Latin_Emperor?oldid=1387302671"
+   },
+   {
+    "title": "Britannica: Baldwin II Porphyrogenitus",
+    "url": "https://www.britannica.com/print/article/50067"
+   }
+  ],
+  "facts": [
+   "Desperate for money, his regents pawned the Crown of Thorns to Venetian creditors.",
+   "He travelled repeatedly to the West to raise troops and money for his shrinking empire.",
+   "When the Byzantines broke into Constantinople, he fled so fast that he left his crown and sceptre behind.",
+   "He was the last Latin emperor of Constantinople."
+  ]
+ },
+ {
+  "id": "life-rudolf-i-of-germany",
+  "qid": "Q76956",
+  "name": "Life of Rudolf of Habsburg",
+  "kind": "life",
+  "span": true,
+  "year": 1218,
+  "date": "1218-05-01",
+  "end": "1291-07-15",
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Speyer",
+   "qid": "Q6829",
+   "lat": 49.3166,
+   "lon": 8.4336
+  },
+  "names": {
+   "fr": "Rodolphe Ier",
+   "de": "Rudolf I."
+  },
+  "people": [
+   "Q76956"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Rudolf I of Germany (revision 1385897555)",
+    "url": "https://en.wikipedia.org/wiki/Rudolf_I_of_Germany?oldid=1385897555"
+   },
+   {
+    "title": "Britannica: Rudolf I (king of Germany)",
+    "url": "https://www.britannica.com/topic/Rudolf-I-king-of-Germany"
+   }
+  ],
+  "facts": [
+   "Born into a fairly minor noble family, he built his power through campaigns, alliances and castles.",
+   "A chronicler said the Emperor Frederick II was his godfather.",
+   "He was the first of his house to be King of the Romans, founding the power of the Habsburgs.",
+   "Dante placed him outside the gates of purgatory, as one who neglected what he ought to have done."
+  ]
+ },
+ {
+  "id": "life-roger-bacon",
+  "qid": "Q171677",
+  "name": "Life of Roger Bacon",
+  "kind": "life",
+  "span": true,
+  "year": 1219,
+  "date": "1219",
+  "end": "1292",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Oxford",
+   "qid": "Q34217",
+   "lat": 51.7519,
+   "lon": -1.2578
+  },
+  "names": {
+   "fr": "Roger Bacon",
+   "de": "Roger Bacon"
+  },
+  "people": [
+   "Q171677"
+  ],
+  "themes": [
+   "science",
+   "learning",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Roger Bacon (revision 1385561395)",
+    "url": "https://en.wikipedia.org/wiki/Roger_Bacon?oldid=1385561395"
+   },
+   {
+    "title": "Britannica: Roger Bacon",
+    "url": "https://www.britannica.com/biography/Roger-Bacon"
+   }
+  ],
+  "facts": [
+   "The English Franciscan friar studied and lectured on Aristotle at Oxford.",
+   "He sent a pope his Opus Majus, on optics, mathematics, alchemy and astronomy.",
+   "He was later given the scholastic title Doctor Mirabilis.",
+   "Later ages remembered him as a wizard with a talking brazen head."
+  ]
+ },
+ {
+  "id": "life-alexander-nevsky",
+  "qid": "Q174044",
+  "name": "Life of Alexander Nevsky",
+  "kind": "life",
+  "span": true,
+  "year": 1220,
+  "date": "1220",
+  "end": "1263-11-14",
+  "region": "Russia",
+  "country": "Russia",
+  "realm": "Grand Principality of Vladimir",
+  "place": {
+   "name": "Gorodets",
+   "qid": "Q134506",
+   "lat": 56.6503,
+   "lon": 43.4703
+  },
+  "names": {
+   "fr": "Alexandre Nevski",
+   "de": "Alexander Jaroslawitsch Newski"
+  },
+  "people": [
+   "Q174044"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alexander Nevsky (revision 1386303829)",
+    "url": "https://en.wikipedia.org/wiki/Alexander_Nevsky?oldid=1386303829"
+   },
+   {
+    "title": "Britannica: Saint Alexander Nevsky",
+    "url": "https://www.britannica.com/biography/Saint-Alexander-Nevsky"
+   }
+  ],
+  "facts": [
+   "He was Prince of Novgorod and later Grand Prince of Vladimir.",
+   "He beat Swedish invaders on the Neva and German crusaders in the Battle on the Ice.",
+   "He agreed to pay tribute to the Golden Horde and travelled to its khan at Sarai.",
+   "He was later made a saint of the Orthodox Church."
+  ]
+ },
+ {
+  "id": "life-llywelyn-ap-gruffudd",
+  "qid": "Q369651",
+  "name": "Life of Llywelyn ap Gruffudd",
+  "kind": "life",
+  "span": true,
+  "year": 1220,
+  "date": "1220",
+  "end": "1282-12-11",
+  "region": "Wales",
+  "country": "United Kingdom",
+  "realm": "Principality of Wales",
+  "place": {
+   "name": "Cilmeri, near Builth Wells",
+   "qid": "Q1003123",
+   "lat": 52.1497,
+   "lon": -3.4572
+  },
+  "names": {
+   "fr": "Llywelyn le Dernier",
+   "de": "Llywelyn ap Gruffydd"
+  },
+  "people": [
+   "Q369651"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Llywelyn ap Gruffudd (revision 1386250344)",
+    "url": "https://en.wikipedia.org/wiki/Llywelyn_ap_Gruffudd?oldid=1386250344"
+   },
+   {
+    "title": "Historic UK: The Battle of Orewin Bridge",
+    "url": "https://www.historic-uk.com/HistoryUK/HistoryofWales/The-Battle-of-Orewin-Bridge"
+   }
+  ],
+  "facts": [
+   "He beat his brothers Owain and Dafydd at Bryn Derwin to become sole ruler of Gwynedd.",
+   "Henry III recognised him as Prince of Wales in the Treaty of Montgomery.",
+   "He married Eleanor de Montfort, daughter of Simon de Montfort, after Edward I had held her captive.",
+   "He is remembered as Llywelyn the Last."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-alfonso-x-of-castile",
+  "qid": "Q47595",
+  "name": "Life of Alfonso the Wise",
+  "kind": "life",
+  "span": true,
+  "year": 1221,
+  "date": "1221-11-23",
+  "end": "1284-04-04",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Seville",
+   "qid": "Q8717",
+   "lat": 37.3886,
+   "lon": -5.995
+  },
+  "names": {
+   "fr": "Alphonse X de Castille",
+   "de": "Alfons X."
+  },
+  "people": [
+   "Q47595"
+  ],
+  "themes": [
+   "monarchy",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alfonso X of Castile (revision 1385561332)",
+    "url": "https://en.wikipedia.org/wiki/Alfonso_X_of_Castile?oldid=1385561332"
+   },
+   {
+    "title": "Britannica: Alfonso X",
+    "url": "https://www.britannica.com/biography/Alfonso-X"
+   }
+  ],
+  "facts": [
+   "He was the eldest son of Ferdinand III, who would unite Castile and León.",
+   "He was behind the Siete Partidas law code and the Alfonsine astronomical tables.",
+   "He was chosen king of Germany by one faction of the electors.",
+   "His second son Sancho rebelled against him, and only a handful of cities stayed loyal."
+  ]
+ },
+ {
+  "id": "life-bonaventure",
+  "qid": "Q43746",
+  "name": "Life of Bonaventure",
+  "kind": "life",
+  "span": true,
+  "year": 1221,
+  "date": "1221",
+  "end": "1274-07-15",
+  "region": "France",
+  "country": "France",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Lyon",
+   "qid": "Q456",
+   "lat": 45.7675,
+   "lon": 4.835
+  },
+  "names": {
+   "fr": "Bonaventure de Bagnoregio",
+   "de": "Bonaventura"
+  },
+  "people": [
+   "Q43746"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bonaventure (revision 1387156773)",
+    "url": "https://en.wikipedia.org/wiki/Bonaventure?oldid=1387156773"
+   },
+   {
+    "title": "Britannica: Saint Bonaventure",
+    "url": "https://www.britannica.com/summary/Saint-Bonaventure"
+   }
+  ],
+  "facts": [
+   "He took his master's degree at Paris alongside his friend Thomas Aquinas.",
+   "He led the Franciscan order as its minister general and wrote a life of Francis of Assisi.",
+   "He helped secure the election of Gregory X, who made him a cardinal.",
+   "He was later called the 'Seraphic Doctor'."
+  ]
+ },
+ {
+  "id": "life-margaret-of-provence",
+  "qid": "Q230889",
+  "name": "Life of Margaret of Provence",
+  "kind": "life",
+  "span": true,
+  "year": 1221,
+  "date": "1221",
+  "end": "1295-12-20",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3522
+  },
+  "names": {
+   "fr": "Marguerite de Provence",
+   "de": "Margarete von der Provence"
+  },
+  "people": [
+   "Q230889"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Margaret of Provence (revision 1387155453)",
+    "url": "https://en.wikipedia.org/wiki/Margaret_of_Provence?oldid=1387155453"
+   },
+   {
+    "title": "Britannica: Margaret of Provence",
+    "url": "https://www.britannica.com/biography/Margaret-of-Provence"
+   }
+  ],
+  "facts": [
+   "She was the eldest of four daughters of the count of Provence, all of whom became queens.",
+   "Captured on crusade, her husband Saint Louis was ransomed with silver she gathered; she briefly led the crusade herself.",
+   "As a widow she raised troops to defend her rights in Provence against her brother-in-law Charles of Anjou.",
+   "She founded a convent of Poor Clares in Paris."
+  ]
+ },
+ {
+  "id": "life-eleanor-of-provence",
+  "qid": "Q228885",
+  "name": "Life of Eleanor of Provence",
+  "kind": "life",
+  "span": true,
+  "year": 1223,
+  "date": "1223",
+  "end": "1291-06-25",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Amesbury",
+   "qid": "Q470299",
+   "lat": 51.173,
+   "lon": -1.78
+  },
+  "names": {
+   "fr": "Éléonore de Provence",
+   "de": "Eleonore von der Provence"
+  },
+  "people": [
+   "Q228885"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Eleanor of Provence (revision 1380904226)",
+    "url": "https://en.wikipedia.org/wiki/Eleanor_of_Provence?oldid=1380904226"
+   },
+   {
+    "title": "Britannica: Eleanor of Provence",
+    "url": "https://www.britannica.com/biography/Eleanor-of-Provence"
+   }
+  ],
+  "facts": [
+   "The daughter of the count of Provence married Henry III and was the mother of Edward I.",
+   "Londoners resented the Savoyard relatives she brought to England.",
+   "Londoners once pelted her barge with stones, mud and rotten eggs.",
+   "She stoutly defended her husband against the rebel Simon de Montfort."
+  ]
+ },
+ {
+  "id": "life-michael-viii-palaiologos",
+  "qid": "Q200033",
+  "name": "Life of Michael VIII Palaiologos",
+  "kind": "life",
+  "span": true,
+  "year": 1224,
+  "date": "1224",
+  "end": "1282-12-11",
+  "region": "Thrace",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Pachomios, Thrace",
+   "qid": "Q41741",
+   "lat": 40.97,
+   "lon": 27.51
+  },
+  "names": {
+   "fr": "Michel VIII Paléologue",
+   "de": "Michael VIII."
+  },
+  "people": [
+   "Q200033"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Michael VIII Palaiologos (revision 1383854562)",
+    "url": "https://en.wikipedia.org/wiki/Michael_VIII_Palaiologos?oldid=1383854562"
+   },
+   {
+    "title": "Britannica: Michael VIII Palaeologus",
+    "url": "https://www.britannica.com/biography/Michael-VIII-Palaeologus"
+   }
+  ],
+  "facts": [
+   "He won back Constantinople and founded the dynasty that ruled Byzantium for almost two centuries.",
+   "He persecuted churchmen to force their union with Rome.",
+   "Stripping troops from Anatolia to defend Europe, he left the eastern frontier open to Turkish bands.",
+   "He once reburied the body of Basil II."
+  ]
+ },
+ {
+  "id": "life-thomas-aquinas",
+  "qid": "Q9438",
+  "name": "Life of Thomas Aquinas",
+  "kind": "life",
+  "span": true,
+  "year": 1225,
+  "date": "1225",
+  "end": "1274-03-07",
+  "circa": true,
+  "slack": 1,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Fossanova Abbey",
+   "qid": "Q1775258",
+   "lat": 41.4381,
+   "lon": 13.1957
+  },
+  "names": {
+   "fr": "Thomas d’Aquin",
+   "de": "Thomas von Aquin"
+  },
+  "people": [
+   "Q9438"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Thomas Aquinas (revision 1387847784)",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas?oldid=1387847784"
+   },
+   {
+    "title": "Britannica: St. Thomas Aquinas",
+    "url": "https://www.britannica.com/biography/Saint-Thomas-Aquinas"
+   }
+  ],
+  "facts": [
+   "His father was a knight in the service of the emperor Frederick II.",
+   "His family held him prisoner for almost a year to stop him joining the Dominican friars.",
+   "He wrote the Summa Theologica, marrying Aristotle to Christian doctrine.",
+   "He was later named the Angelic Doctor of the Church."
+  ]
+ },
+ {
+  "id": "life-charles-i-of-anjou",
+  "qid": "Q203829",
+  "name": "Life of Charles of Anjou",
+  "kind": "life",
+  "span": true,
+  "year": 1226,
+  "date": "1226",
+  "end": "1285-01-07",
+  "region": "Kingdom of Naples",
+  "country": "Italy",
+  "realm": "Kingdom of Sicily",
+  "place": {
+   "name": "Foggia",
+   "qid": "Q13464",
+   "lat": 41.4584,
+   "lon": 15.5519
+  },
+  "names": {
+   "fr": "Charles Ier d’Anjou",
+   "de": "Karl I."
+  },
+  "people": [
+   "Q203829"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles I of Anjou (revision 1381878194)",
+    "url": "https://en.wikipedia.org/wiki/Charles_I_of_Anjou?oldid=1381878194"
+   },
+   {
+    "title": "Britannica: Charles I (king of Naples and Sicily)",
+    "url": "https://www.britannica.com/biography/Charles-I-king-of-Naples-and-Sicily"
+   }
+  ],
+  "facts": [
+   "The youngest brother of Saint Louis took southern Italy by defeating Manfred.",
+   "He beat the young Conradin at Tagliacozzo.",
+   "He ruled lands stretching from Provence to Albania and Achaea.",
+   "He lost Sicily in a rising against his rule, the Sicilian Vespers."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-pope-nicholas-iv",
+  "qid": "Q103625",
+  "name": "Life of Pope Nicholas IV",
+  "kind": "life",
+  "span": true,
+  "year": 1227,
+  "date": "1227",
+  "end": "1292-04-04",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Nicolas IV",
+   "de": "Nikolaus IV."
+  },
+  "people": [
+   "Q103625"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Nicholas IV (revision 1359689698)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Nicholas_IV?oldid=1359689698"
+   },
+   {
+    "title": "Britannica: Nicholas IV",
+    "url": "https://www.britannica.com/biography/Nicholas-IV"
+   }
+  ],
+  "facts": [
+   "He was the first Franciscan to become pope.",
+   "Before his election he had been sent as papal legate to the Byzantine emperor Michael VIII.",
+   "He was elected after a long conclave in which several cardinals died of fever, and he alone stayed on."
+  ]
+ },
+ {
+  "id": "life-conrad-iv-of-germany",
+  "qid": "Q157179",
+  "name": "Life of Conrad IV of Germany",
+  "kind": "life",
+  "span": true,
+  "year": 1228,
+  "date": "1228",
+  "end": "1254-05-21",
+  "region": "Basilicata",
+  "country": "Italy",
+  "realm": "Kingdom of Sicily",
+  "place": {
+   "name": "Lavello",
+   "qid": "Q52593",
+   "lat": 41.05,
+   "lon": 15.8
+  },
+  "names": {
+   "fr": "Conrad IV du Saint-Empire",
+   "de": "Konrad IV."
+  },
+  "people": [
+   "Q157179"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Conrad IV of Germany (revision 1383180603)",
+    "url": "https://en.wikipedia.org/wiki/Conrad_IV_of_Germany?oldid=1383180603"
+   },
+   {
+    "title": "Britannica: Conrad IV",
+    "url": "https://www.britannica.com/biography/Conrad-IV"
+   }
+  ],
+  "facts": [
+   "He was the only son of the emperor Frederick II's second marriage, to the queen of Jerusalem.",
+   "He was king of Jerusalem from his infancy.",
+   "He invaded southern Italy with a Venetian fleet to win back his father's kingdom.",
+   "His half-brother Manfred and then his son Conradin fought on for Sicily, both losing to Charles of Anjou."
+  ]
+ },
+ {
+  "id": "life-boniface-viii",
+  "qid": "Q134646",
+  "name": "Life of Boniface VIII",
+  "kind": "life",
+  "span": true,
+  "year": 1230,
+  "date": "1230",
+  "end": "1303-10-11",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Boniface VIII",
+   "de": "Bonifatius VIII."
+  },
+  "people": [
+   "Q134646"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Boniface VIII (revision 1369994479)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Boniface_VIII?oldid=1369994479"
+   },
+   {
+    "title": "Britannica: Boniface VIII",
+    "url": "https://www.britannica.com/biography/Boniface-VIII"
+   }
+  ],
+  "facts": [
+   "He set up the first Catholic jubilee year in Rome.",
+   "He claimed supreme temporal power for the papacy, clashing with Philip IV of France.",
+   "Troops of the French king seized him at his palace in Anagni and held him for three days.",
+   "Dante placed him, ahead of time, among the simoniacs in Hell."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-manfred-king-of-sicily",
+  "qid": "Q164889",
+  "name": "Life of Manfred of Sicily",
+  "kind": "life",
+  "span": true,
+  "year": 1232,
+  "date": "1232",
+  "end": "1266",
+  "circa": true,
+  "slack": 1,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Kingdom of Sicily",
+  "place": {
+   "name": "Venosa",
+   "qid": "Q52691",
+   "lat": 40.9667,
+   "lon": 15.8167
+  },
+  "names": {
+   "fr": "Manfred Ier de Sicile",
+   "de": "Manfred"
+  },
+  "people": [
+   "Q164889"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Manfred, King of Sicily (revision 1380687653)",
+    "url": "https://en.wikipedia.org/wiki/Manfred%2C_King_of_Sicily?oldid=1380687653"
+   },
+   {
+    "title": "Britannica: Manfred (king of Sicily)",
+    "url": "https://www.britannica.com/biography/Manfred-king-of-Sicily"
+   }
+  ],
+  "facts": [
+   "He was a natural son of the emperor Frederick II, who treated him as legitimate.",
+   "He at first bore his mother's surname.",
+   "He studied in Paris and Bologna and shared his father's love of poetry and science.",
+   "He was the last Hohenstaufen king of Sicily."
+  ]
+ },
+ {
+  "id": "life-ottokar-ii-of-bohemia",
+  "qid": "Q150320",
+  "name": "Life of Ottokar II of Bohemia",
+  "kind": "life",
+  "span": true,
+  "year": 1233,
+  "date": "1233",
+  "end": "1278-08-26",
+  "region": "Austria",
+  "country": "Austria",
+  "realm": "Kingdom of Bohemia",
+  "place": {
+   "name": "Dürnkrut",
+   "qid": "Q660795",
+   "lat": 48.4711,
+   "lon": 16.8525
+  },
+  "names": {
+   "fr": "Ottokar II de Bohême",
+   "de": "Ottokar II. Přemysl"
+  },
+  "people": [
+   "Q150320"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ottokar II of Bohemia (revision 1386250350)",
+    "url": "https://en.wikipedia.org/wiki/Ottokar_II_of_Bohemia?oldid=1386250350"
+   },
+   {
+    "title": "Britannica: Otakar II",
+    "url": "https://www.britannica.com:443/biography/Otakar-II"
+   }
+  ],
+  "facts": [
+   "He was called the Iron and Golden King.",
+   "Under him the Přemyslid dynasty reached the peak of its power, ruling Austria, Styria and Carinthia as well as Bohemia.",
+   "He hoped for the imperial crown, but Rudolf of Habsburg was elected instead."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-edward-i-of-england",
+  "qid": "Q57798",
+  "name": "Life of Edward I of England",
+  "kind": "life",
+  "span": true,
+  "year": 1239,
+  "date": "1239-06-17",
+  "end": "1307-07-07",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Burgh by Sands",
+   "qid": "Q1015005",
+   "lat": 54.9231,
+   "lon": -3.0508
+  },
+  "names": {
+   "fr": "Édouard Ier",
+   "de": "Eduard I."
+  },
+  "people": [
+   "Q57798"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edward I (revision 1388346590)",
+    "url": "https://en.wikipedia.org/wiki/Edward_I?oldid=1388346590"
+   },
+   {
+    "title": "Britannica: Edward I",
+    "url": "https://britannica.com/biography/Edward-I-king-of-England"
+   },
+   {
+    "title": "Cumbria County History Trust: Death of a king, Burgh by Sands",
+    "url": "https://www.cumbriacountyhistory.org.uk/death-king-background-burgh-sands"
+   }
+  ],
+  "facts": [
+   "His father Henry III, devoted to Edward the Confessor, gave him an Anglo-Saxon name rare among the nobility.",
+   "His height earned him the nickname Longshanks.",
+   "As a prince he beat Simon de Montfort at Evesham.",
+   "As king he earned the name 'Hammer of the Scots'."
+  ]
+ },
+ {
+  "id": "life-peter-iii-of-aragon",
+  "qid": "Q312311",
+  "name": "Life of Peter III of Aragon",
+  "kind": "life",
+  "span": true,
+  "year": 1239,
+  "date": "1239",
+  "end": "1285-11-11",
+  "region": "Catalonia",
+  "country": "Spain",
+  "realm": "Crown of Aragon",
+  "place": {
+   "name": "Vilafranca del Penedès",
+   "qid": "Q835012",
+   "lat": 41.3447,
+   "lon": 1.6994
+  },
+  "names": {
+   "fr": "Pierre III",
+   "de": "Peter III."
+  },
+  "people": [
+   "Q312311"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Peter III of Aragon (revision 1383987633)",
+    "url": "https://en.wikipedia.org/wiki/Peter_III_of_Aragon?oldid=1383987633"
+   },
+   {
+    "title": "Britannica: Peter III (king of Aragon and Sicily)",
+    "url": "https://www.britannica.com/facts/Peter-III-king-of-Aragon-and-Sicily"
+   }
+  ],
+  "facts": [
+   "The eldest son of James I of Aragon gained his military experience in his father's wars against the Moors.",
+   "He married Constance, daughter and heiress of Manfred of Sicily.",
+   "After the Sicilian Vespers he conquered Sicily, pressing his wife's claim.",
+   "Dante pictured him singing beside his old rival Charles of Anjou."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-stephen-v-of-hungary",
+  "qid": "Q158038",
+  "name": "Life of Stephen V of Hungary",
+  "kind": "life",
+  "span": true,
+  "year": 1239,
+  "date": "1239",
+  "end": "1272-08-06",
+  "region": "Hungary",
+  "country": "Hungary",
+  "realm": "Kingdom of Hungary",
+  "place": {
+   "name": "Csepel Island",
+   "qid": "Q539391",
+   "lat": 47.25,
+   "lon": 18.95
+  },
+  "names": {
+   "fr": "Étienne V",
+   "de": "Stephan V."
+  },
+  "people": [
+   "Q158038"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Stephen V of Hungary (revision 1386497032)",
+    "url": "https://en.wikipedia.org/wiki/Stephen_V_of_Hungary?oldid=1386497032"
+   },
+   {
+    "title": "Britannica: Stephen V",
+    "url": "https://www.britannica.com/biography/Stephen-V"
+   }
+  ],
+  "facts": [
+   "His father Béla IV had him crowned king at the age of six.",
+   "As a child he married the daughter of a Cuman chieftain.",
+   "A rebel lord kidnapped his young son and heir, and he failed to take the castle where the boy was held.",
+   "He ruled as sole king for only two years."
+  ]
+ },
+ {
+  "id": "life-cimabue",
+  "qid": "Q15790",
+  "name": "Life of Cimabue",
+  "kind": "life",
+  "span": true,
+  "year": 1240,
+  "date": "1240",
+  "end": "1302",
+  "circa": true,
+  "slack": 5,
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Pisa",
+  "place": {
+   "name": "Pisa",
+   "qid": "Q13375",
+   "lat": 43.7167,
+   "lon": 10.4
+  },
+  "names": {
+   "fr": "Cimabue",
+   "de": "Cimabue"
+  },
+  "people": [
+   "Q15790"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cimabue (revision 1381302397)",
+    "url": "https://en.wikipedia.org/wiki/Cimabue?oldid=1381302397"
+   },
+   {
+    "title": "Britannica: Cimabue",
+    "url": "https://www.britannica.com/biography/Cimabue"
+   }
+  ],
+  "facts": [
+   "The Florentine painter broke from the Byzantine style, and is said to have deeply influenced Giotto.",
+   "His great Crucifix in Santa Croce, Florence, was badly damaged by the Arno flood and later restored.",
+   "He worked on an apse mosaic of Christ Enthroned in Pisa Cathedral.",
+   "His figure of Saint John the Evangelist in that mosaic is the only surviving work documented as his."
+  ]
+ },
+ {
+  "id": "life-jacques-de-molay",
+  "qid": "Q208215",
+  "name": "Life of Jacques de Molay",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 1240,
+  "end": "1314-03",
+  "circa": true,
+  "slack": 10,
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Île aux Juifs, Paris",
+   "qid": "Q190063",
+   "lat": 48.857,
+   "lon": 2.341
+  },
+  "names": {
+   "fr": "Jacques de Molay",
+   "de": "Jacques de Molay"
+  },
+  "people": [
+   "Q208215"
+  ],
+  "themes": [
+   "church",
+   "law"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Jacques de Molay (revision 1385269481)",
+    "url": "https://en.wikipedia.org/wiki/Jacques_de_Molay?oldid=1385269481"
+   },
+   {
+    "title": "Britannica: Jacques de Molay",
+    "url": "https://www.britannica.com/biography/Jacques-de-Molay"
+   }
+  ],
+  "facts": [
+   "He was the last grand master of the Knights Templar.",
+   "He tried to reform his order to suit the waning days of the Crusades in the Holy Land.",
+   "Philip IV of France, deeply in debt to the Templars, had him and many brothers arrested and tortured into false confessions.",
+   "Pope Clement V dissolved his order."
+  ]
+ },
+ {
+  "id": "life-alexander-iii-of-scotland",
+  "qid": "Q211109",
+  "name": "Life of Alexander III of Scotland",
+  "kind": "life",
+  "span": true,
+  "year": 1241,
+  "date": "1241-09-04",
+  "end": "1286-03-19",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Near Kinghorn, Fife",
+   "qid": "Q201149",
+   "lat": 56.069,
+   "lon": -3.174
+  },
+  "names": {
+   "fr": "Alexandre III d'Écosse",
+   "de": "Alexander III."
+  },
+  "people": [
+   "Q211109"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alexander III of Scotland (revision 1379082311)",
+    "url": "https://en.wikipedia.org/wiki/Alexander_III_of_Scotland?oldid=1379082311"
+   },
+   {
+    "title": "Britannica: Alexander III",
+    "url": "https://britannica.com/biography/Alexander-III-king-of-Scotland"
+   },
+   {
+    "title": "People of Medieval Scotland: Alexander III",
+    "url": "https://www.poms.ac.uk/record/person/360"
+   }
+  ],
+  "facts": [
+   "He was the only son of Alexander II and his second wife, Marie de Coucy.",
+   "He became king at seven, inaugurated at Scone.",
+   "He waited out a Norwegian invasion that ended at Largs, then won the Western Isles and the Isle of Man by the Treaty of Perth.",
+   "His only heir was his granddaughter, the Maid of Norway."
+  ]
+ },
+ {
+  "id": "life-eleanor-of-castile",
+  "qid": "Q59604",
+  "name": "Life of Eleanor of Castile",
+  "kind": "life",
+  "span": true,
+  "year": 1241,
+  "date": "1241",
+  "end": "1290-11-28",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Harby",
+   "qid": "Q2764376",
+   "lat": 53.2262,
+   "lon": -0.6809
+  },
+  "names": {
+   "fr": "Éléonore de Castille",
+   "de": "Eleonore von Kastilien"
+  },
+  "people": [
+   "Q59604"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Eleanor of Castile (revision 1383897746)",
+    "url": "https://en.wikipedia.org/wiki/Eleanor_of_Castile?oldid=1383897746"
+   },
+   {
+    "title": "English Heritage: Eleanor of Castile",
+    "url": "https://www.english-heritage.org.uk/members-area/past-lives/eleanor-of-castile"
+   }
+  ],
+  "facts": [
+   "Her half-brother was Alfonso X of Castile, whose court was known for its learning.",
+   "She married the future Edward I of England at the monastery of Las Huelgas in Burgos.",
+   "She went on crusade with her husband, who was wounded at Acre.",
+   "She was disliked for buying up land from those in debt to Jewish moneylenders."
+  ]
+ },
+ {
+  "id": "life-john-xxii",
+  "qid": "Q165568",
+  "name": "Life of Pope John XXII",
+  "kind": "life",
+  "span": true,
+  "year": 1244,
+  "date": "1244",
+  "end": "1334-12-04",
+  "region": "Provence",
+  "country": "France",
+  "realm": "Avignon Papacy",
+  "place": {
+   "name": "Avignon",
+   "qid": "Q6397",
+   "lat": 43.9486,
+   "lon": 4.8083
+  },
+  "names": {
+   "fr": "Jean XXII",
+   "de": "Johannes XXII."
+  },
+  "people": [
+   "Q165568"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope John XXII (revision 1368977667)",
+    "url": "https://en.wikipedia.org/wiki/Pope_John_XXII?oldid=1368977667"
+   },
+   {
+    "title": "Britannica: John XXII",
+    "url": "https://www.britannica.com/biography/John-XXII"
+   }
+  ],
+  "facts": [
+   "He was elected by cardinals locked in at Lyon.",
+   "He canonized Thomas Aquinas.",
+   "He fought the emperor Louis IV, who set up an antipope against him.",
+   "He was the longest-reigning of the popes at Avignon, which he made the Church's home."
+  ]
+ },
+ {
+  "id": "life-edmund-crouchback",
+  "qid": "Q447802",
+  "name": "Life of Edmund Crouchback",
+  "kind": "life",
+  "span": true,
+  "year": 1245,
+  "date": "1245",
+  "end": "1296-06-05",
+  "region": "Gascony",
+  "country": "France",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Bayonne",
+   "qid": "Q134674",
+   "lat": 43.4925,
+   "lon": -1.4764
+  },
+  "names": {
+   "fr": "Edmond de Lancastre",
+   "de": "Edmund Crouchback, 1. Earl of Lancaster"
+  },
+  "people": [
+   "Q447802"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edmund Crouchback (revision 1386622752)",
+    "url": "https://en.wikipedia.org/wiki/Edmund_Crouchback?oldid=1386622752"
+   },
+   {
+    "title": "Britannica: Edmund, 1st earl of Lancaster",
+    "url": "https://www.britannica.com/biography/Edmund-1st-Earl-of-Lancaster"
+   }
+  ],
+  "facts": [
+   "As a boy he was offered the crown of Sicily by the pope, but his father could not pay for it.",
+   "He was the loyal younger brother of Edward I.",
+   "He founded the House of Lancaster.",
+   "Tricked by Philip IV over Gascony, he led an army there."
+  ]
+ },
+ {
+  "id": "life-philip-iii-of-france",
+  "qid": "Q172203",
+  "name": "Life of Philip III of France",
+  "kind": "life",
+  "span": true,
+  "year": 1245,
+  "date": "1245-05-01",
+  "end": "1285-10-05",
+  "region": "Roussillon",
+  "country": "France",
+  "realm": "Kingdom of Majorca",
+  "place": {
+   "name": "Perpignan",
+   "qid": "Q6730",
+   "lat": 42.6975,
+   "lon": 2.8947
+  },
+  "names": {
+   "fr": "Philippe III de France",
+   "de": "Philipp III."
+  },
+  "people": [
+   "Q172203"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Philip III of France (revision 1386930034)",
+    "url": "https://en.wikipedia.org/wiki/Philip_III_of_France?oldid=1386930034"
+   },
+   {
+    "title": "Britannica: Philip III",
+    "url": "https://www.britannica.com/facts/Philip-III-king-of-France"
+   },
+   {
+    "title": "Britannica: Philip III",
+    "url": "https://www.britannica.com/print/article/456149"
+   }
+  ],
+  "facts": [
+   "He was the second son of Louis IX and Margaret of Provence, and became heir when his elder brother died.",
+   "He was with his father on the crusade to Tunis, and became king there.",
+   "He invaded Aragon on a papal crusade one historian called the most calamitous enterprise of the Capetian monarchy.",
+   "The king called the Bold was the father of Philip the Fair."
+  ]
+ },
+ {
+  "id": "life-isabella-of-aragon-queen-of-france",
+  "qid": "Q229419",
+  "name": "Life of Isabella of Aragon, Queen of France",
+  "kind": "life",
+  "span": true,
+  "year": 1247,
+  "date": "1247",
+  "end": "1271-01-28",
+  "region": "Calabria",
+  "country": "Italy",
+  "realm": "Kingdom of Sicily",
+  "place": {
+   "name": "Cosenza",
+   "qid": "Q13619",
+   "lat": 39.3,
+   "lon": 16.25
+  },
+  "names": {
+   "fr": "Isabelle d'Aragon",
+   "de": "Isabella von Aragón"
+  },
+  "people": [
+   "Q229419"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Isabella of Aragon, Queen of France (revision 1369331692)",
+    "url": "https://en.wikipedia.org/wiki/Isabella_of_Aragon,_Queen_of_France?oldid=1369331692"
+   },
+   {
+    "title": "Edward II blog (Kathryn Warner): 28 January 1271, death of Isabel of Aragon",
+    "url": "https://edwardthesecond.blogspot.com/2016/01/28-january-1271-death-of-isabel-of.html"
+   }
+  ],
+  "facts": [
+   "She was the youngest daughter of James I of Aragon.",
+   "Her betrothal to a French prince was part of the Treaty of Corbeil between her father and Louis IX.",
+   "She married the future Philip III of France.",
+   "She became queen of France while on crusade at Tunis, when her father-in-law Louis IX died there."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-john-of-scotland",
+  "qid": "Q310065",
+  "name": "Life of John of Scotland",
+  "kind": "life",
+  "span": true,
+  "year": 1248,
+  "date": "1248",
+  "end": "1314",
+  "region": "Picardy",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Château de Hélicourt, Picardy",
+   "qid": "Q5118889",
+   "lat": 49.9977,
+   "lon": 1.5751
+  },
+  "names": {
+   "fr": "Jean Balliol",
+   "de": "John Balliol"
+  },
+  "people": [
+   "Q310065"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John Balliol (revision 1382315637)",
+    "url": "https://en.wikipedia.org/wiki/John_Balliol?oldid=1382315637"
+   },
+   {
+    "title": "World History Encyclopedia: John Balliol",
+    "url": "https://www.worldhistory.org/John_Balliol/"
+   }
+  ],
+  "facts": [
+   "He was a competitor for the Scottish crown in the Great Cause, after the death of the Maid of Norway.",
+   "Edward I and a group of chosen noblemen picked him as king of Scots.",
+   "Scots called him Toom Tabard, the 'empty coat'.",
+   "After abdicating he was held in the Tower of London, then retired to his estates in France."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-clement-v",
+  "qid": "Q131463",
+  "name": "Life of Clement V",
+  "kind": "life",
+  "span": true,
+  "year": 1250,
+  "date": "1250",
+  "end": "1314-04-20",
+  "region": "Provence",
+  "country": "France",
+  "realm": "Kingdom of Arles",
+  "place": {
+   "name": "Roquemaure",
+   "qid": "Q322376",
+   "lat": 44.0517,
+   "lon": 4.7783
+  },
+  "names": {
+   "fr": "Clément V",
+   "de": "Clemens V."
+  },
+  "people": [
+   "Q131463"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Clement V (revision 1383116838)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Clement_V?oldid=1383116838"
+   },
+   {
+    "title": "Britannica: Clement V (article history)",
+    "url": "https://www.britannica.com/biography/Clement-V/article-history"
+   }
+  ],
+  "facts": [
+   "A Gascon who was neither Italian nor a cardinal, he was elected as a compromise.",
+   "A wall packed with spectators collapsed during his coronation, killing the Duke of Brittany.",
+   "He suppressed the Knights Templar.",
+   "He moved the papacy to Avignon."
+  ],
+  "circa": true,
+  "slack": 10,
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-conradin",
+  "qid": "Q158246",
+  "name": "Life of Conradin",
+  "kind": "life",
+  "span": true,
+  "year": 1252,
+  "date": "1252-03-25",
+  "end": "1268-10-29",
+  "region": "Naples",
+  "country": "Italy",
+  "realm": "Kingdom of Sicily",
+  "place": {
+   "name": "Naples",
+   "qid": "Q2634",
+   "lat": 40.8358,
+   "lon": 14.2486
+  },
+  "names": {
+   "fr": "Conradin",
+   "de": "Konradin"
+  },
+  "people": [
+   "Q158246"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Conradin (revision 1384615625)",
+    "url": "https://en.wikipedia.org/wiki/Conradin?oldid=1384615625"
+   },
+   {
+    "title": "Britannica: Conradin",
+    "url": "https://www.britannica.com/biography/Conradin"
+   }
+  ],
+  "facts": [
+   "His father, the German king Conrad IV, died when he was two.",
+   "He grew up at the court of his uncle, Duke Louis II of Bavaria.",
+   "He was called 'the Boy', and two songs written by him survive in the Codex Manesse.",
+   "He tried to win back Sicily for his family, but Charles of Anjou beat him at Tagliacozzo."
+  ]
+ },
+ {
+  "id": "life-marco-polo",
+  "qid": "Q6101",
+  "name": "Life of Marco Polo",
+  "kind": "life",
+  "span": true,
+  "year": 1254,
+  "date": "1254",
+  "end": "1324-01-08",
+  "circa": true,
+  "slack": 1,
+  "region": "Venice",
+  "country": "Italy",
+  "realm": "Republic of Venice",
+  "place": {
+   "name": "Venice",
+   "qid": "Q641",
+   "lat": 45.4397,
+   "lon": 12.3319
+  },
+  "names": {
+   "fr": "Marco Polo",
+   "de": "Marco Polo"
+  },
+  "people": [
+   "Q6101"
+  ],
+  "themes": [
+   "exploration",
+   "trade"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Marco Polo (revision 1382615098)",
+    "url": "https://en.wikipedia.org/wiki/Marco_Polo?oldid=1382615098"
+   },
+   {
+    "title": "Britannica: Marco Polo",
+    "url": "https://www.britannica.com/biography/Marco-Polo"
+   }
+  ],
+  "facts": [
+   "His father and uncle were Venetian merchants who had been to the court of Kublai Khan.",
+   "He served Kublai Khan for years.",
+   "While a prisoner of the Genoese, he dictated his stories to a cellmate, the romance writer Rustichello da Pisa.",
+   "His book gave Europe its first Western record of porcelain, paper money and gunpowder."
+  ]
+ },
+ {
+  "id": "life-osman-i",
+  "qid": "Q83100",
+  "name": "Life of Osman I",
+  "kind": "life",
+  "span": true,
+  "year": 1254,
+  "date": "1254",
+  "end": "1324",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Ottoman Beylik",
+  "place": {
+   "name": "Söğüt",
+   "qid": "Q768506",
+   "lat": 40.0186,
+   "lon": 30.1814
+  },
+  "names": {
+   "fr": "Osman Ier",
+   "de": "Osman I."
+  },
+  "people": [
+   "Q83100"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Osman I (revision 1384191914)",
+    "url": "https://en.wikipedia.org/wiki/Osman_I?oldid=1384191914"
+   },
+   {
+    "title": "Britannica: Osman I",
+    "url": "https://www.britannica.com/biography/Osman-I"
+   }
+  ],
+  "facts": [
+   "His father Ertuğrul was a Turkic chief who held the town of Söğüt on the Byzantine frontier.",
+   "He ruled one of many small Anatolian emirates, in Bithynia, and expanded it at the Byzantines' expense.",
+   "Late in his life his son Orhan led the long siege of Bursa.",
+   "The dynasty and empire that grew from his small frontier emirate took his name."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-albert-i-germany",
+  "qid": "Q153956",
+  "name": "Life of Albert I of Germany",
+  "kind": "life",
+  "span": true,
+  "year": 1255,
+  "date": "1255-07",
+  "end": "1308-05-01",
+  "region": "Switzerland",
+  "country": "Switzerland",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Windisch, on the Reuss",
+   "qid": "Q234492",
+   "lat": 47.4793,
+   "lon": 8.2183
+  },
+  "names": {
+   "fr": "Albert Ier",
+   "de": "Albrecht I."
+  },
+  "people": [
+   "Q153956"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Albert I of Germany (revision 1386250368)",
+    "url": "https://en.wikipedia.org/wiki/Albert_I_of_Germany?oldid=1386250368"
+   },
+   {
+    "title": "Britannica: Albert I",
+    "url": "https://www.britannica.com/print/article/12719"
+   },
+   {
+    "title": "Britannica: Albert I",
+    "url": "https://www.britannica.com/EBchecked/topic/12719/Albert-I"
+   }
+  ],
+  "facts": [
+   "He was the eldest son of Rudolf of Habsburg and Gertrude of Hohenberg.",
+   "His father gave him the duchies of Austria and Styria, taken from Ottokar II.",
+   "A battle wound left him with a hollow eye socket and the name 'the One-eyed'.",
+   "He became King of Germany."
+  ]
+ },
+ {
+  "id": "life-duccio",
+  "qid": "Q15792",
+  "name": "Life of Duccio",
+  "kind": "life",
+  "span": true,
+  "year": 1255,
+  "date": "1255",
+  "end": "1319",
+  "circa": true,
+  "slack": 5,
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Siena",
+  "place": {
+   "name": "Siena",
+   "qid": "Q2751",
+   "lat": 43.3183,
+   "lon": 11.3314
+  },
+  "names": {
+   "fr": "Duccio di Buoninsegna",
+   "de": "Duccio di Buoninsegna"
+  },
+  "people": [
+   "Q15792"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Duccio (revision 1387608264)",
+    "url": "https://en.wikipedia.org/wiki/Duccio?oldid=1387608264"
+   },
+   {
+    "title": "Britannica: Duccio",
+    "url": "https://www.britannica.com/biography/Duccio"
+   },
+   {
+    "title": "National Gallery of Art: Duccio di Buoninsegna",
+    "url": "https://www.nga.gov/collection/artist-info.1249.html"
+   }
+  ],
+  "facts": [
+   "His great Maestà for the high altar of Siena Cathedral is one of only two of his works that can be firmly dated.",
+   "The painter is credited with founding the Sienese school.",
+   "Archives record his many debts and fines.",
+   "Some records say he was married with seven children."
+  ]
+ },
+ {
+  "id": "life-gertrude-the-great",
+  "qid": "Q61934",
+  "name": "Life of Gertrude the Great",
+  "kind": "life",
+  "span": true,
+  "year": 1256,
+  "date": "1256",
+  "end": "1302-11-17",
+  "region": "Saxony",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Helfta Monastery, Eisleben",
+   "qid": "Q484870",
+   "lat": 51.5167,
+   "lon": 11.55
+  },
+  "names": {
+   "fr": "Gertrude de Helfta",
+   "de": "Gertrud von Helfta"
+  },
+  "people": [
+   "Q61934"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Gertrude the Great (revision 1386539194)",
+    "url": "https://en.wikipedia.org/wiki/Gertrude_the_Great?oldid=1386539194"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): St. Gertrude the Great",
+    "url": "https://www.newadvent.org/cathen/06534a.htm"
+   }
+  ],
+  "facts": [
+   "She entered the convent school at five, possibly as an orphan, and never left the community.",
+   "From her mid-twenties she had visions that turned her from secular learning to scripture and theology.",
+   "Her Herald of Divine Love, partly written by fellow nuns, became an early landmark of devotion to the Sacred Heart.",
+   "The Saxon Benedictine mystic is one of the few women saints called 'the Great'."
+  ]
+ },
+ {
+  "id": "life-sancho-iv-of-castile",
+  "qid": "Q312110",
+  "name": "Life of Sancho IV of Castile",
+  "kind": "life",
+  "span": true,
+  "year": 1258,
+  "date": "1258",
+  "end": "1295-04-25",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Crown of Castile",
+  "place": {
+   "name": "Toledo",
+   "qid": "Q5836",
+   "lat": 39.8667,
+   "lon": -4.0333
+  },
+  "names": {
+   "fr": "Sanche IV de Castille",
+   "de": "Sancho IV."
+  },
+  "people": [
+   "Q312110"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sancho IV of Castile (revision 1375819020)",
+    "url": "https://en.wikipedia.org/wiki/Sancho_IV_of_Castile?oldid=1375819020"
+   },
+   {
+    "title": "Britannica: Sancho IV (king of Castile and León)",
+    "url": "https://www.britannica.com/biography/Sancho-IV-king-of-Castile-and-Leon"
+   }
+  ],
+  "facts": [
+   "A younger son of Alfonso X seized the succession from his nephews with the backing of the nobles.",
+   "Chroniclers said he executed thousands of his nephew's followers to secure his throne.",
+   "The king called the Brave relieved Tarifa, defended by Guzmán the Good, from a Marinid siege.",
+   "He made his wife María de Molina regent for their son, the future Ferdinand IV."
+  ]
+ },
+ {
+  "id": "life-meister-eckhart",
+  "qid": "Q76548",
+  "name": "Life of Meister Eckhart",
+  "kind": "life",
+  "span": true,
+  "year": 1260,
+  "date": "1260",
+  "end": "1328-01-28",
+  "circa": true,
+  "slack": 5,
+  "region": "Provence",
+  "country": "France",
+  "realm": "Papal States",
+  "place": {
+   "name": "Avignon",
+   "qid": "Q6397",
+   "lat": 43.9486,
+   "lon": 4.8083
+  },
+  "names": {
+   "fr": "Maître Eckhart",
+   "de": "Meister Eckhart"
+  },
+  "people": [
+   "Q76548"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Meister Eckhart (revision 1385562792)",
+    "url": "https://en.wikipedia.org/wiki/Meister_Eckhart?oldid=1385562792"
+   },
+   {
+    "title": "Britannica: Meister Eckhart (summary)",
+    "url": "https://www.britannica.com/summary/Meister-Eckhart"
+   }
+  ],
+  "facts": [
+   "The German Dominican was a theologian and mystic.",
+   "He worked with pious lay groups such as the Friends of God.",
+   "Excerpts of his Book of Divine Consolation were used against him when he was tried for heresy.",
+   "Pope John XXII condemned his teachings in the bull In Agro Dominico."
+  ]
+ },
+ {
+  "id": "life-denis-of-portugal",
+  "qid": "Q212890",
+  "name": "Life of Denis of Portugal",
+  "kind": "life",
+  "span": true,
+  "year": 1261,
+  "date": "1261",
+  "end": "1325-01-07",
+  "region": "Portugal",
+  "country": "Portugal",
+  "realm": "Kingdom of Portugal",
+  "place": {
+   "name": "Santarém",
+   "qid": "Q273877",
+   "lat": 39.2392,
+   "lon": -8.6869
+  },
+  "names": {
+   "fr": "Denis Ier de Portugal",
+   "de": "Dionysius"
+  },
+  "people": [
+   "Q212890"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Denis of Portugal (revision 1381290812)",
+    "url": "https://en.wikipedia.org/wiki/Denis_of_Portugal?oldid=1381290812"
+   },
+   {
+    "title": "Britannica: Dinis",
+    "url": "https://www.britannica.com/biography/Dinis"
+   }
+  ],
+  "facts": [
+   "He founded his country's first university.",
+   "He saved the surviving Templars by creating the Order of Christ.",
+   "He planted a great pine forest near Leiria that still stands, earning the name 'Farmer King'.",
+   "The 'Poet King' wrote troubadour love songs, the cantigas de amigo."
+  ]
+ },
+ {
+  "id": "life-beatrice-portinari",
+  "qid": "Q232913",
+  "name": "Life of Beatrice Portinari",
+  "kind": "life",
+  "span": true,
+  "year": 1265,
+  "date": "1265",
+  "end": "1290-06",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "names": {
+   "fr": "Béatrice Portinari",
+   "de": "Beatrice Portinari"
+  },
+  "people": [
+   "Q232913"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Beatrice Portinari (revision 1379926369)",
+    "url": "https://en.wikipedia.org/wiki/Beatrice_Portinari?oldid=1379926369"
+   },
+   {
+    "title": "Britannica: Beatrice",
+    "url": "https://www.britannica.com/biography/Beatrice-Italian-noble"
+   }
+  ],
+  "facts": [
+   "She married the banker Simone de' Bardi.",
+   "A poet said he first met her at a May Day party when they were both nine, and loved her all his life.",
+   "He wrote poems to her memory, gathered as the Vita Nuova.",
+   "She is Dante's guide through Paradise in the Divine Comedy."
+  ],
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-dante",
+  "qid": "Q1067",
+  "name": "Life of Dante Alighieri",
+  "kind": "life",
+  "span": true,
+  "year": 1265,
+  "date": "1265-05",
+  "end": "1321-09-14",
+  "circa": true,
+  "slack": 1,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Ravenna",
+   "qid": "Q13364",
+   "lat": 44.4161,
+   "lon": 12.2017
+  },
+  "names": {
+   "fr": "Dante Alighieri",
+   "de": "Dante Alighieri"
+  },
+  "people": [
+   "Q1067"
+  ],
+  "themes": [
+   "art",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Dante Alighieri (revision 1387768014)",
+    "url": "https://en.wikipedia.org/wiki/Dante_Alighieri?oldid=1387768014"
+   },
+   {
+    "title": "Britannica: Dante Alighieri",
+    "url": "https://www.britannica.com/biography/Dante-Alighieri"
+   }
+  ],
+  "facts": [
+   "He broke with Latin and wrote in his native Tuscan, and defended the vernacular in a scholarly treatise.",
+   "He wrote the Divine Comedy, the greatest literary work in the Italian language.",
+   "His native Florence condemned him to death and never let him return.",
+   "He spent his last years in Ravenna as the guest of its lord, Guido da Polenta."
+  ]
+ },
+ {
+  "id": "life-duns-scotus",
+  "qid": "Q190089",
+  "name": "Life of John Duns Scotus",
+  "kind": "life",
+  "span": true,
+  "year": 1265,
+  "date": "1265",
+  "end": "1308-11-08",
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Cologne",
+   "qid": "Q365",
+   "lat": 50.9422,
+   "lon": 6.9578
+  },
+  "names": {
+   "fr": "Jean Duns Scot",
+   "de": "Johannes Duns Scotus"
+  },
+  "people": [
+   "Q190089"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Duns Scotus (revision 1386844839)",
+    "url": "https://en.wikipedia.org/wiki/Duns_Scotus?oldid=1386844839"
+   },
+   {
+    "title": "Britannica: Blessed John Duns Scotus",
+    "url": "https://www.britannica.com/biography/Blessed-John-Duns-Scotus"
+   }
+  ],
+  "facts": [
+   "The Franciscan from the Scottish Borders studied at the friars' school in Oxford.",
+   "He was called the 'Subtle Doctor' for his penetrating thought.",
+   "He is best known for the univocity of being, the formal distinction and the idea of haecceity.",
+   "He was sent from Paris to Cologne so suddenly that he left with few belongings."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-giotto",
+  "qid": "Q7814",
+  "name": "Life of Giotto",
+  "kind": "life",
+  "span": true,
+  "year": 1267,
+  "date": "1267",
+  "end": "1337-01-08",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Republic of Florence",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "names": {
+   "fr": "Giotto",
+   "de": "Giotto di Bondone"
+  },
+  "people": [
+   "Q7814"
+  ],
+  "themes": [
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Giotto (revision 1387456701)",
+    "url": "https://en.wikipedia.org/wiki/Giotto?oldid=1387456701"
+   },
+   {
+    "title": "Britannica: Giotto (quick facts)",
+    "url": "https://britannica.com/facts/Giotto-di-Bondone"
+   }
+  ],
+  "facts": [
+   "The painter is credited with breaking from the Byzantine style.",
+   "His masterwork is the fresco cycle of the Scrovegni Chapel in Padua.",
+   "King Robert of Anjou called him to Naples, where he stayed with his pupils for several years.",
+   "His city chose him to design the new campanile of its cathedral."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-philip-iv",
+  "qid": "Q130969",
+  "name": "Life of Philip IV of France",
+  "kind": "life",
+  "span": true,
+  "year": 1268,
+  "date": "1268",
+  "end": "1314-11-29",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Fontainebleau",
+   "qid": "Q182872",
+   "lat": 48.4089,
+   "lon": 2.7017
+  },
+  "names": {
+   "fr": "Philippe IV de France",
+   "de": "Philipp IV."
+  },
+  "people": [
+   "Q130969"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Philip IV of France (revision 1384508534)",
+    "url": "https://en.wikipedia.org/wiki/Philip_IV_of_France?oldid=1384508534"
+   },
+   {
+    "title": "Britannica: Philip IV",
+    "url": "https://britannica.com/biography/Philip-IV-king-of-France"
+   },
+   {
+    "title": "Britannica: Philip IV",
+    "url": "https://www.britannica.com/biography/Philip-IV-king-of-France"
+   }
+  ],
+  "facts": [
+   "He was the son of Philip III and Isabella of Aragon, and grandson of Saint Louis.",
+   "His good looks earned him the name 'the Fair'; his rigid temper, 'the Iron King'.",
+   "A bishop who opposed him said: 'He is neither man nor beast. He is a statue.'",
+   "He crushed the Knights Templar, and his three sons each became king in turn."
+  ]
+ },
+ {
+  "id": "life-william-wallace",
+  "qid": "Q82457",
+  "name": "Life of William Wallace",
+  "kind": "life",
+  "span": true,
+  "year": 1270,
+  "date": "1270",
+  "end": "1305-08-23",
+  "circa": true,
+  "slack": 3,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Smithfield, London",
+   "qid": "Q3182018",
+   "lat": 51.5187,
+   "lon": -0.1034
+  },
+  "names": {
+   "fr": "William Wallace",
+   "de": "William Wallace"
+  },
+  "people": [
+   "Q82457"
+  ],
+  "themes": [
+   "war",
+   "law"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: William Wallace (revision 1384993300)",
+    "url": "https://en.wikipedia.org/wiki/William_Wallace?oldid=1384993300"
+   },
+   {
+    "title": "Britannica: William Wallace",
+    "url": "https://www.britannica.com/biography/William-Wallace"
+   }
+  ],
+  "facts": [
+   "He came from the lesser nobility; his own seal, on a letter to the Hanse city of Lübeck, names his father as Alan Wallace.",
+   "Along with Andrew Moray he won the Battle of Stirling Bridge.",
+   "He was appointed Guardian of Scotland, but was defeated at Falkirk.",
+   "Edward I had him hanged, drawn and quartered for treason."
+  ]
+ },
+ {
+  "id": "life-wenceslaus-ii-of-bohemia",
+  "qid": "Q155581",
+  "name": "Life of Wenceslaus II of Bohemia",
+  "kind": "life",
+  "span": true,
+  "year": 1271,
+  "date": "1271-09-27",
+  "end": "1305-06-21",
+  "region": "Bohemia",
+  "country": "Czech Republic",
+  "realm": "Kingdom of Bohemia",
+  "place": {
+   "name": "Prague",
+   "qid": "Q1085",
+   "lat": 50.0875,
+   "lon": 14.4214
+  },
+  "names": {
+   "fr": "Venceslas II de Bohême",
+   "de": "Wenzel II."
+  },
+  "people": [
+   "Q155581"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Wenceslaus II of Bohemia (revision 1387586424)",
+    "url": "https://en.wikipedia.org/wiki/Wenceslaus_II_of_Bohemia?oldid=1387586424"
+   },
+   {
+    "title": "Britannica: Wenceslas II",
+    "url": "https://www.britannica.com/biography/Wenceslas-II"
+   }
+  ],
+  "facts": [
+   "He was the only surviving son of Ottokar II.",
+   "After his father's death the margrave of Brandenburg ran the kingdom and held him captive.",
+   "Silver found at Kutná Hora let him issue the Prague groschen, a leading European coin for centuries.",
+   "He won crowns for his family in Bohemia, Poland and Hungary."
+  ]
+ },
+ {
+  "id": "life-joan-i-navarre",
+  "qid": "Q229189",
+  "name": "Life of Joan I of Navarre",
+  "kind": "life",
+  "span": true,
+  "year": 1273,
+  "date": "1273-01-14",
+  "end": "1305-04-02",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Château de Vincennes",
+   "qid": "Q663673",
+   "lat": 48.8428,
+   "lon": 2.4358
+  },
+  "names": {
+   "fr": "Jeanne Ire de Navarre",
+   "de": "Johanna I."
+  },
+  "people": [
+   "Q229189"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Joan I of Navarre (revision 1368555920)",
+    "url": "https://en.wikipedia.org/wiki/Joan_I_of_Navarre?oldid=1368555920"
+   },
+   {
+    "title": "Britannica: Joan I (queen of France)",
+    "url": "https://www.britannica.com/biography/Joan-I-queen-of-France"
+   }
+  ],
+  "facts": [
+   "She became queen of Navarre and countess of Champagne as a baby.",
+   "She was raised at the French court alongside Philip, the prince she would marry.",
+   "She ruled Champagne herself, once raising an army and capturing an invading count.",
+   "Her will founded a college in Paris that bore the name of her kingdom."
+  ]
+ },
+ {
+  "id": "life-robert-the-bruce",
+  "qid": "Q187312",
+  "name": "Life of Robert the Bruce",
+  "kind": "life",
+  "span": true,
+  "year": 1274,
+  "date": "1274-07-11",
+  "end": "1329-06-07",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Manor of Cardross, near Dumbarton",
+   "qid": "Q212088",
+   "lat": 55.9667,
+   "lon": -4.6333
+  },
+  "names": {
+   "fr": "Robert Ier d'Écosse",
+   "de": "Robert I."
+  },
+  "people": [
+   "Q187312"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Robert the Bruce (revision 1387113277)",
+    "url": "https://en.wikipedia.org/wiki/Robert_the_Bruce?oldid=1387113277"
+   },
+   {
+    "title": "World History Encyclopedia: Robert the Bruce",
+    "url": "https://www.worldhistory.org/Robert_the_Bruce/"
+   },
+   {
+    "title": "Britannica: Robert the Bruce",
+    "url": "https://www.britannica.com/biography/Robert-the-Bruce"
+   }
+  ],
+  "facts": [
+   "His grandfather was one of the claimants to the Scottish throne in the 'Great Cause'.",
+   "He was involved in killing his rival John Comyn at Dumfries, and was excommunicated.",
+   "He was made king in defiance of Edward I.",
+   "He led Scotland in its first war of independence and won at Bannockburn."
+  ]
+ },
+ {
+  "id": "life-henry-vii-emperor",
+  "qid": "Q152717",
+  "name": "Life of Emperor Henry VII",
+  "kind": "life",
+  "span": true,
+  "year": 1275,
+  "date": "1275",
+  "end": "1313-08-24",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Buonconvento",
+   "qid": "Q91119",
+   "lat": 43.1333,
+   "lon": 11.4833
+  },
+  "names": {
+   "fr": "Henri VII du Saint-Empire",
+   "de": "Heinrich VII."
+  },
+  "people": [
+   "Q152717"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry VII, Holy Roman Emperor (revision 1376924083)",
+    "url": "https://en.wikipedia.org/wiki/Henry_VII,_Holy_Roman_Emperor?oldid=1376924083"
+   },
+   {
+    "title": "Britannica: Henry VII",
+    "url": "https://www.britannica.com/EBchecked/topic/261932/Henry-VII"
+   }
+  ],
+  "facts": [
+   "The count of Luxembourg was raised at the French court.",
+   "He was the first emperor from the House of Luxembourg.",
+   "He reinvigorated the imperial cause in Italy, torn between Guelphs and Ghibellines.",
+   "Dante hailed him as the saviour who would bring imperial rule back to Italy."
+  ]
+ },
+ {
+  "id": "life-benedict-xii",
+  "qid": "Q170389",
+  "name": "Life of Pope Benedict XII",
+  "kind": "life",
+  "span": true,
+  "year": 1280,
+  "date": "1280",
+  "end": "1342-04-25",
+  "region": "Provence",
+  "country": "France",
+  "realm": "Papal States",
+  "place": {
+   "name": "Avignon",
+   "qid": "Q6397",
+   "lat": 43.9486,
+   "lon": 4.8083
+  },
+  "names": {
+   "fr": "Benoît XII",
+   "de": "Benedikt XII."
+  },
+  "people": [
+   "Q170389"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Benedict XII (revision 1357281674)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Benedict_XII?oldid=1357281674"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Pope Benedict XII",
+    "url": "https://www.newadvent.org/cathen/02430a.htm"
+   }
+  ],
+  "facts": [
+   "As Bishop Jacques Fournier he hunted Cathars, and his records of Montaillou became the basis of a famous village history.",
+   "On his surprise election he told the cardinals they had chosen an ignoramus.",
+   "Unable to move the papacy back to Rome, he began the great Palace of the Popes at Avignon.",
+   "The Cistercian pope reformed the monastic orders and opposed nepotism."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-orhan",
+  "qid": "Q133168",
+  "name": "Life of Orhan",
+  "kind": "life",
+  "span": true,
+  "year": 1281,
+  "date": "1281",
+  "end": "1362-03",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Ottoman Beylik",
+  "place": {
+   "name": "Bursa",
+   "qid": "Q40738",
+   "lat": 40.1913,
+   "lon": 29.0805
+  },
+  "names": {
+   "fr": "Orhan",
+   "de": "Orhan I."
+  },
+  "people": [
+   "Q133168"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Orhan (revision 1387182649)",
+    "url": "https://en.wikipedia.org/wiki/Orhan?oldid=1387182649"
+   },
+   {
+    "title": "Britannica: Orhan",
+    "url": "https://www.britannica.com/biography/Orhan"
+   }
+  ],
+  "facts": [
+   "He was the son of Osman, the founder of his dynasty, and ruled for more than three decades.",
+   "He won Bursa by persuading its Byzantine commander to give it up.",
+   "He married Theodora, daughter of the Byzantine regent John Kantakouzenos, who hired Ottoman warriors in a civil war.",
+   "His favourite son and likely heir, Suleyman Pasha, died before him after a fall from his horse."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-louis-iv-of-bavaria",
+  "qid": "Q57161",
+  "name": "Life of Louis IV of Bavaria",
+  "kind": "life",
+  "span": true,
+  "year": 1282,
+  "date": "1282",
+  "end": "1347-10-11",
+  "region": "Bavaria",
+  "country": "Germany",
+  "realm": "Duchy of Bavaria",
+  "place": {
+   "name": "Puch",
+   "qid": "Q1645984",
+   "lat": 48.1889,
+   "lon": 11.2211
+  },
+  "names": {
+   "fr": "Louis IV de Bavière",
+   "de": "Ludwig IV."
+  },
+  "people": [
+   "Q57161"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Louis IV, Holy Roman Emperor (revision 1384588096)",
+    "url": "https://en.wikipedia.org/wiki/Louis_IV,_Holy_Roman_Emperor?oldid=1384588096"
+   },
+   {
+    "title": "Britannica: Louis IV (Holy Roman emperor)",
+    "url": "https://www.britannica.com/biography/Louis-IV-Holy-Roman-emperor"
+   }
+  ],
+  "facts": [
+   "He beat his Habsburg rival Frederick the Fair at Mühldorf.",
+   "Excommunicated by Pope John XXII, he tried to depose him and set up an antipope.",
+   "Dissident Franciscans such as William of Ockham joined him and followed him to his court in Munich.",
+   "He was the last Bavarian king of Germany for four centuries."
+  ]
+ },
+ {
+  "id": "life-margaret-maid-of-norway",
+  "qid": "Q229159",
+  "name": "Life of Margaret, Maid of Norway",
+  "kind": "life",
+  "span": true,
+  "year": 1283,
+  "date": "1283",
+  "end": "1290-09",
+  "region": "Orkney",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Norway",
+  "place": {
+   "name": "Kirkwall",
+   "qid": "Q208329",
+   "lat": 58.9811,
+   "lon": -2.96
+  },
+  "names": {
+   "fr": "Marguerite de Norvège",
+   "de": "Margarete, Jungfrau von Norwegen"
+  },
+  "people": [
+   "Q229159"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Margaret, Maid of Norway (revision 1383284187)",
+    "url": "https://en.wikipedia.org/wiki/Margaret%2C_Maid_of_Norway?oldid=1383284187"
+   },
+   {
+    "title": "Britannica: Margaret (queen of Scotland)",
+    "url": "https://www.britannica.com/biography/Margaret-queen-of-Scotland"
+   },
+   {
+    "title": "Wikipedia: Margaret, Maid of Norway (revision 1383284187)",
+    "url": "https://en.wikipedia.org/wiki/Margaret,_Maid_of_Norway?oldid=1383284187"
+   }
+  ],
+  "facts": [
+   "She was the daughter of King Eric II of Norway and a Scottish princess.",
+   "She was raised in Bergen in the care of the city's bishop.",
+   "As a small child she inherited the Scottish crown from her grandfather Alexander III, but stayed in Norway.",
+   "A marriage was arranged for her with the future Edward II of England."
+  ]
+ },
+ {
+  "id": "life-edward-ii-of-england",
+  "qid": "Q5236",
+  "name": "Life of Edward II of England",
+  "kind": "life",
+  "span": true,
+  "year": 1284,
+  "date": "1284-04-25",
+  "end": "1327-09-21",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Berkeley Castle",
+   "qid": "Q4891993",
+   "lat": 51.6886,
+   "lon": -2.4569
+  },
+  "names": {
+   "fr": "Édouard II",
+   "de": "Eduard II."
+  },
+  "people": [
+   "Q5236"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edward II (revision 1386236556)",
+    "url": "https://en.wikipedia.org/wiki/Edward_II?oldid=1386236556"
+   },
+   {
+    "title": "Britannica: Edward II (king of England)",
+    "url": "https://www.britannica.com/facts/Edward-II-king-of-England"
+   },
+   {
+    "title": "Britannica: Edward II",
+    "url": "https://www.britannica.com/biography/Edward-II-king-of-England"
+   }
+  ],
+  "facts": [
+   "He was born a fourth son, and became heir when his last surviving elder brother died.",
+   "His close bond with his favourite Piers Gaveston enraged the barons, who seized and executed Gaveston.",
+   "He lost to Robert the Bruce at Bannockburn.",
+   "He was deposed in favour of his son after his wife Isabella and Roger Mortimer invaded."
+  ]
+ },
+ {
+  "id": "life-roger-mortimer",
+  "qid": "Q312990",
+  "name": "Life of Roger Mortimer",
+  "kind": "life",
+  "span": true,
+  "year": 1287,
+  "date": "1287-04-25",
+  "end": "1330-11-29",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Tyburn, London",
+   "qid": "Q141607809",
+   "lat": 51.5132,
+   "lon": -0.1606
+  },
+  "names": {
+   "fr": "Roger Mortimer",
+   "de": "Roger Mortimer, 1. Earl of March"
+  },
+  "people": [
+   "Q312990"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Roger Mortimer, 1st Earl of March (revision 1372495292)",
+    "url": "https://en.wikipedia.org/wiki/Roger_Mortimer,_1st_Earl_of_March?oldid=1372495292"
+   },
+   {
+    "title": "World History Encyclopedia: Roger Mortimer",
+    "url": "https://www.worldhistory.org/Roger_Mortimer/"
+   },
+   {
+    "title": "Wikipedia: Roger Mortimer, 1st Earl of March (revision 1372495292)",
+    "url": "https://en.wikipedia.org/wiki/Roger_Mortimer%2C_1st_Earl_of_March?oldid=1372495292"
+   },
+   {
+    "title": "Britannica: Roger Mortimer, 1st earl of March",
+    "url": "https://www.britannica.com/print/article/364165"
+   }
+  ],
+  "facts": [
+   "He was born into a family of powerful lords of the Welsh Marches.",
+   "Through his mother he was a great-grandson of John of Brienne, emperor of Constantinople.",
+   "He escaped from the Tower of London and became the lover of Edward II's queen, Isabella.",
+   "Together they overthrew Edward II, and he ruled England in all but name for three years."
+  ]
+ },
+ {
+  "id": "life-william-of-ockham",
+  "qid": "Q43936",
+  "name": "Life of William of Ockham",
+  "kind": "life",
+  "span": true,
+  "year": 1287,
+  "date": "1287",
+  "end": "1347-04-10",
+  "circa": true,
+  "slack": 5,
+  "region": "Bavaria",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Munich",
+   "qid": "Q1726",
+   "lat": 48.1375,
+   "lon": 11.575
+  },
+  "names": {
+   "fr": "Guillaume d'Ockham",
+   "de": "Wilhelm von Ockham"
+  },
+  "people": [
+   "Q43936"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: William of Ockham (revision 1385563384)",
+    "url": "https://en.wikipedia.org/wiki/William_of_Ockham?oldid=1385563384"
+   },
+   {
+    "title": "Stanford Encyclopedia of Philosophy: William of Ockham",
+    "url": "https://plato.stanford.edu/entries/ockham/"
+   }
+  ],
+  "facts": [
+   "The English Franciscan studied at Oxford, and was summoned to the papal court at Avignon to defend his writings.",
+   "He fled Avignon with dissident Franciscans and lived under the protection of Emperor Louis IV of Bavaria.",
+   "He and his fellow 'Michaelists' campaigned to have the popes deposed over the question of apostolic poverty.",
+   "He is best known for the principle of parsimony called his 'razor'."
+  ]
+ },
+ {
+  "id": "life-charles-i-hungary",
+  "qid": "Q213061",
+  "name": "Life of Charles I of Hungary",
+  "kind": "life",
+  "span": true,
+  "year": 1288,
+  "date": "1288",
+  "end": "1342-07-16",
+  "region": "Hungary",
+  "country": "Hungary",
+  "realm": "Kingdom of Hungary",
+  "place": {
+   "name": "Visegrád",
+   "qid": "Q548097",
+   "lat": 47.7858,
+   "lon": 18.9702
+  },
+  "names": {
+   "fr": "Charles Robert de Hongrie",
+   "de": "Karl I."
+  },
+  "people": [
+   "Q213061"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles I of Hungary (revision 1364430559)",
+    "url": "https://en.wikipedia.org/wiki/Charles_I_of_Hungary?oldid=1364430559"
+   },
+   {
+    "title": "Britannica: Charles I (king of Hungary)",
+    "url": "https://www.britannica.com/biography/Charles-I-king-of-Hungary"
+   }
+  ],
+  "facts": [
+   "The Angevin arrived in Dalmatia aged twelve to claim the Hungarian crown.",
+   "New gold mines opened under him made his kingdom Europe's largest producer of gold.",
+   "He founded the Order of Saint George, the first secular order of knights.",
+   "A nobleman, Felician Záh, once burst into his dinner with a sword and wounded the king and queen."
+  ]
+ },
+ {
+  "id": "life-louis-x-of-france",
+  "qid": "Q8384",
+  "name": "Life of Louis X of France",
+  "kind": "life",
+  "span": true,
+  "year": 1289,
+  "date": "1289-10-04",
+  "end": "1316-06-05",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Château de Vincennes",
+   "qid": "Q663673",
+   "lat": 48.8428,
+   "lon": 2.4358
+  },
+  "names": {
+   "fr": "Louis X de France",
+   "de": "Ludwig X."
+  },
+  "people": [
+   "Q8384"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Louis X of France (revision 1359864399)",
+    "url": "https://en.wikipedia.org/wiki/Louis_X_of_France?oldid=1359864399"
+   },
+   {
+    "title": "Britannica: Louis X",
+    "url": "https://www.britannica.com/biography/Louis-X"
+   }
+  ],
+  "facts": [
+   "The eldest son of Philip the Fair inherited Navarre from his mother while still a teenager.",
+   "His first wife Margaret was imprisoned for infidelity in the Tour de Nesle affair.",
+   "He emancipated serfs who could buy their freedom and readmitted Jews to France.",
+   "Known as the Quarrelsome, he was a keen player of real tennis and is said to have built the first indoor courts."
+  ]
+ },
+ {
+  "id": "life-wenceslaus-iii",
+  "qid": "Q54040",
+  "name": "Life of Wenceslaus III of Bohemia",
+  "kind": "life",
+  "span": true,
+  "year": 1289,
+  "date": "1289-10-06",
+  "end": "1306-08-04",
+  "region": "Moravia",
+  "country": "Czech Republic",
+  "realm": "Kingdom of Bohemia",
+  "place": {
+   "name": "Olomouc",
+   "qid": "Q81137",
+   "lat": 49.5939,
+   "lon": 17.2508
+  },
+  "names": {
+   "fr": "Venceslas III de Bohême",
+   "de": "Wenzel III."
+  },
+  "people": [
+   "Q54040"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Wenceslaus III of Bohemia (revision 1367242240)",
+    "url": "https://en.wikipedia.org/wiki/Wenceslaus_III_of_Bohemia?oldid=1367242240"
+   },
+   {
+    "title": "Britannica: Wenceslas III",
+    "url": "https://www.britannica.com/biography/Wenceslas-III"
+   }
+  ],
+  "facts": [
+   "He was the only son of Wenceslaus II and Judith of Habsburg to survive infancy.",
+   "As a child he was elected king of Hungary, signing his charters there as Ladislaus.",
+   "He gave up his Hungarian crown to fight for Poland.",
+   "He was the last king of Bohemia from the native Přemyslid dynasty."
+  ]
+ },
+ {
+  "id": "life-clement-vi",
+  "qid": "Q170863",
+  "name": "Life of Pope Clement VI",
+  "kind": "life",
+  "span": true,
+  "year": 1291,
+  "date": "1291",
+  "end": "1352-12-06",
+  "region": "Provence",
+  "country": "France",
+  "realm": "Avignon Papacy",
+  "place": {
+   "name": "Avignon",
+   "qid": "Q6397",
+   "lat": 43.9486,
+   "lon": 4.8083
+  },
+  "names": {
+   "fr": "Clément VI",
+   "de": "Clemens VI."
+  },
+  "people": [
+   "Q170863"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Clement VI (revision 1378835837)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Clement_VI?oldid=1378835837"
+   },
+   {
+    "title": "1911 Encyclopaedia Britannica (Wikisource): Clement VI",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Clement/Clement_VI"
+   },
+   {
+    "title": "Britannica: Clement VI",
+    "url": "https://www.britannica.com/biography/Clement-VI"
+   }
+  ],
+  "facts": [
+   "He was born Pierre Roger, son of the lord of a château in the Limousin.",
+   "He bought the city of Avignon from Queen Joanna of Naples, and filled his court with composers of the new Ars Nova style.",
+   "He said he 'lived as a sinner among sinners'.",
+   "As pope during the Black Death he granted remission of sins to all who died of the plague."
+  ]
+ },
+ {
+  "id": "life-philip-v-france",
+  "qid": "Q8433",
+  "name": "Life of Philip V of France",
+  "kind": "life",
+  "span": true,
+  "year": 1291,
+  "date": "1291",
+  "end": "1322-01-03",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Longchamp Abbey, Paris",
+   "qid": "Q333995",
+   "lat": 48.8583,
+   "lon": 2.2339
+  },
+  "names": {
+   "fr": "Philippe V de France",
+   "de": "Philipp V."
+  },
+  "people": [
+   "Q8433"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Philip V of France (revision 1388140641)",
+    "url": "https://en.wikipedia.org/wiki/Philip_V_of_France?oldid=1388140641"
+   },
+   {
+    "title": "Britannica: Philip V",
+    "url": "https://www.britannica.com/biography/Philip-V-king-of-France"
+   }
+  ],
+  "facts": [
+   "'The Tall' was the second son of Philip the Fair.",
+   "His seizure of the throne set the rule later called the Salic law, keeping women from the French crown.",
+   "He pushed reforms of the coinage and of weights and measures.",
+   "He had only daughters, so the crown passed to his younger brother Charles."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-john-vi-kantakouzenos",
+  "qid": "Q37084",
+  "name": "Life of John VI Kantakouzenos",
+  "kind": "life",
+  "span": true,
+  "year": 1292,
+  "date": "1292",
+  "end": "1383-06-15",
+  "region": "Peloponnese",
+  "country": "Greece",
+  "realm": "Despotate of the Morea",
+  "place": {
+   "name": "Mystras",
+   "qid": "Q19053",
+   "lat": 37.074,
+   "lon": 22.3673
+  },
+  "names": {
+   "fr": "Jean VI Cantacuzène",
+   "de": "Johannes VI."
+  },
+  "people": [
+   "Q37084"
+  ],
+  "themes": [
+   "monarchy",
+   "war",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John VI Kantakouzenos (revision 1384683147)",
+    "url": "https://en.wikipedia.org/wiki/John_VI_Kantakouzenos?oldid=1384683147"
+   },
+   {
+    "title": "Britannica: John VI Cantacuzenus",
+    "url": "https://www.britannica.com/EBchecked/topic/304830"
+   }
+  ],
+  "facts": [
+   "He was the closest friend and chief minister of Andronikos III.",
+   "Overthrown as regent, he fought a long civil war aided by Umur Bey and the Ottomans, and gave his daughter to Orhan.",
+   "As emperor he lost Gallipoli to the Ottomans, giving them their foothold in Europe.",
+   "Deposed by his former ward, he became the monk Joasaph and wrote a history of his times."
+  ]
+ },
+ {
+  "id": "life-philip-vi-of-france",
+  "qid": "Q170586",
+  "name": "Life of Philip VI of France",
+  "kind": "life",
+  "span": true,
+  "year": 1293,
+  "date": "1293",
+  "end": "1350-08-22",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Coulombs Abbey, Nogent-le-Roi",
+   "qid": "Q501821",
+   "lat": 48.6475,
+   "lon": 1.5294
+  },
+  "names": {
+   "fr": "Philippe VI de France",
+   "de": "Philipp VI."
+  },
+  "people": [
+   "Q170586"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Philip VI of France (revision 1369999214)",
+    "url": "https://en.wikipedia.org/wiki/Philip_VI_of_France?oldid=1369999214"
+   },
+   {
+    "title": "Britannica: Philip VI",
+    "url": "https://www.britannica.com/biography/Philip-VI"
+   }
+  ],
+  "facts": [
+   "His father, Charles of Valois, strove all his life for a throne and never won one.",
+   "He became the first Valois king of France, and his claim was disputed by Edward III of England.",
+   "His fleet was annihilated at Sluys and his army beaten at Crécy.",
+   "Late in his reign he bought the Dauphiné for his grandson."
+  ]
+ },
+ {
+  "id": "life-charles-iv-of-france",
+  "qid": "Q174964",
+  "name": "Life of Charles IV of France",
+  "kind": "life",
+  "span": true,
+  "year": 1294,
+  "date": "1294-06",
+  "end": "1328-02-01",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Château de Vincennes",
+   "qid": "Q663673",
+   "lat": 48.8428,
+   "lon": 2.4358
+  },
+  "names": {
+   "fr": "Charles IV de France",
+   "de": "Karl IV."
+  },
+  "people": [
+   "Q174964"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles IV of France (revision 1383485609)",
+    "url": "https://en.wikipedia.org/wiki/Charles_IV_of_France?oldid=1383485609"
+   },
+   {
+    "title": "Britannica: Charles IV (king of France)",
+    "url": "https://www.britannica.com/facts/Charles-IV-king-of-France"
+   },
+   {
+    "title": "Britannica: Charles IV (king of France)",
+    "url": "https://britannica.com/EBchecked/topic/106943/Charles-IV"
+   }
+  ],
+  "facts": [
+   "He was the third son of Philip the Fair and Joan of Navarre.",
+   "His first wife was imprisoned in the Tour de Nesle scandal, and he refused to release her.",
+   "He took the Duchy of Guyenne from Edward II in the War of Saint-Sardos.",
+   "He was the last king of the direct Capetian line."
+  ]
+ },
+ {
+  "id": "life-isabella-of-france",
+  "qid": "Q228642",
+  "name": "Life of Isabella of France",
+  "kind": "life",
+  "span": true,
+  "year": 1295,
+  "date": "1295",
+  "end": "1358-08-22",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Hertford Castle",
+   "qid": "Q2363520",
+   "lat": 51.7964,
+   "lon": -0.0794
+  },
+  "names": {
+   "fr": "Isabelle de France",
+   "de": "Isabelle de France"
+  },
+  "people": [
+   "Q228642"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Isabella of France (revision 1378302247)",
+    "url": "https://en.wikipedia.org/wiki/Isabella_of_France?oldid=1378302247"
+   },
+   {
+    "title": "EBSCO Research Starters: Isabella of France",
+    "url": "https://ebsco.com/research-starters/biography/isabella-france"
+   }
+  ],
+  "facts": [
+   "She was the only surviving daughter of Philip IV of France and Joan I of Navarre.",
+   "She married Edward II and was the mother of Edward III.",
+   "The 'She-Wolf of France' and her lover Roger Mortimer overthrew Edward II.",
+   "She left most of her property, including Castle Rising, to her favourite grandson, the Black Prince."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-john-of-bohemia",
+  "qid": "Q155167",
+  "name": "Life of John of Bohemia",
+  "kind": "life",
+  "span": true,
+  "year": 1296,
+  "date": "1296",
+  "end": "1346-08-26",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Crécy-en-Ponthieu",
+   "qid": "Q61765",
+   "lat": 50.2522,
+   "lon": 1.8831
+  },
+  "names": {
+   "fr": "Jean Ier de Bohême",
+   "de": "Johann von Böhmen"
+  },
+  "people": [
+   "Q155167"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John of Bohemia (revision 1386250340)",
+    "url": "https://en.wikipedia.org/wiki/John_of_Bohemia?oldid=1386250340"
+   },
+   {
+    "title": "Britannica: John (king of Bohemia)",
+    "url": "https://www.britannica.com/EBchecked/topic/304514/John"
+   }
+  ],
+  "facts": [
+   "He was the eldest son of the emperor Henry VII, born in Luxembourg and raised in Paris.",
+   "His father arranged his marriage at fourteen to Elizabeth, heiress of Bohemia.",
+   "A rival for the Polish crown, he supported the Teutonic Knights against Poland.",
+   "He lost his sight to an eye disease while crusading in Lithuania, and later allied with Philip VI of France."
+  ]
+ },
+ {
+  "id": "life-andronikos-iii-palaiologos",
+  "qid": "Q37063",
+  "name": "Life of Andronikos III Palaiologos",
+  "kind": "life",
+  "span": true,
+  "year": 1297,
+  "date": "1297",
+  "end": "1341-06-15",
+  "region": "Byzantium",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Andronic III Paléologue",
+   "de": "Andronikos III."
+  },
+  "people": [
+   "Q37063"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Andronikos III Palaiologos (revision 1387474684)",
+    "url": "https://en.wikipedia.org/wiki/Andronikos_III_Palaiologos?oldid=1387474684"
+   },
+   {
+    "title": "Britannica: Andronicus III Palaeologus",
+    "url": "https://britannica.com/biography/Andronicus-III-Palaeologus"
+   }
+  ],
+  "facts": [
+   "He rebelled against his grandfather Andronikos II and forced him to abdicate.",
+   "His closest friend, John Kantakouzenos, became his chief minister.",
+   "He won back Chios, Lesbos and Phocaea from the Genoese.",
+   "He was defeated by the Bulgarians at Rusokastro."
+  ]
+ }
+]

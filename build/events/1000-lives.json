@@ -1,0 +1,3976 @@
+[
+ {
+  "id": "life-robert-i-normandy",
+  "qid": "Q41380",
+  "name": "Life of Robert the Magnificent",
+  "kind": "life",
+  "span": true,
+  "year": 1000,
+  "date": "1000",
+  "end": "1035-07-02",
+  "region": "Anatolia",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Nicaea",
+   "qid": "Q739037",
+   "lat": 40.429,
+   "lon": 29.7195
+  },
+  "names": {
+   "fr": "Robert Ier de Normandie",
+   "de": "Robert I."
+  },
+  "people": [
+   "Q41380"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Robert I, Duke of Normandy (revision 1365575215)",
+    "url": "https://en.wikipedia.org/wiki/Robert_I_of_Normandy?oldid=1365575215"
+   },
+   {
+    "title": "Britannica: Robert I (duke of Normandy)",
+    "url": "https://britannica.com/biography/Robert-I-duke-of-Normandy"
+   }
+  ],
+  "facts": [
+   "Son of Duke Richard II, he revolted unsuccessfully against his brother Richard III and then succeeded him as duke of Normandy.",
+   "He once tried to invade England for his cousins, Emma's sons Edward and Alfred, but winds scattered his fleet.",
+   "He sheltered the young Henry I of France against his mother and was rewarded with the French Vexin.",
+   "He made his illegitimate son William, the future conqueror of England, his heir before setting out for Jerusalem."
+  ],
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-stephen-ix",
+  "qid": "Q58568",
+  "name": "Life of Pope Stephen IX",
+  "kind": "life",
+  "span": true,
+  "year": 1000,
+  "date": "1000",
+  "end": "1058-03-29",
+  "circa": true,
+  "slack": 5,
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Florence",
+   "qid": "Q2044",
+   "lat": 43.7714,
+   "lon": 11.2542
+  },
+  "names": {
+   "fr": "Étienne IX",
+   "de": "Stephan IX."
+  },
+  "people": [
+   "Q58568"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Stephen IX (revision 1357286626)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Stephen_IX?oldid=1357286626"
+   },
+   {
+    "title": "Britannica: Stephen IX (or X)",
+    "url": "https://britannica.com/biography/Stephen-IX-or-X"
+   }
+  ],
+  "facts": [
+   "Born into the family that ruled the Duchy of Lorraine, he began his church career as a canon in Liège.",
+   "Pope Leo IX made him papal chancellor and sent him as a legate to Constantinople, where the failed talks led to the East–West Schism.",
+   "He was elected abbot of Montecassino and kept the post after becoming pope.",
+   "As pope he enforced the Gregorian Reform and planned to crown his brother Godfrey the Bearded emperor."
+  ]
+ },
+ {
+  "id": "life-duncan-i-of-scotland",
+  "qid": "Q26326",
+  "name": "Life of Duncan I of Scotland",
+  "kind": "life",
+  "span": true,
+  "year": 1001,
+  "date": "1001",
+  "end": "1040-08-14",
+  "circa": true,
+  "slack": 5,
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Alba",
+  "place": {
+   "name": "Elgin",
+   "qid": "Q841074",
+   "lat": 57.6464,
+   "lon": -3.3153
+  },
+  "names": {
+   "fr": "Duncan Ier d'Écosse",
+   "de": "Duncan I."
+  },
+  "people": [
+   "Q26326"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Duncan I of Scotland (revision 1381022739)",
+    "url": "https://en.wikipedia.org/wiki/Duncan_I_of_Scotland?oldid=1381022739"
+   },
+   {
+    "title": "Britannica: Macbeth, king of Scots",
+    "url": "https://www.britannica.com/biography/Macbeth-king-of-Scots"
+   }
+  ],
+  "facts": [
+   "His Gaelic nickname meant 'the Sick' or 'the Diseased'.",
+   "He succeeded his grandfather Malcolm II as king of Alba, apparently without opposition, while still a young man.",
+   "He led a large Scots army south to besiege Durham, but the expedition ended in disaster.",
+   "He is the historical King Duncan of Shakespeare's Macbeth, and his sons included the future Malcolm III and Donald III."
+  ]
+ },
+ {
+  "id": "life-nikephoros-iii",
+  "qid": "Q41689",
+  "name": "Life of Nikephoros III Botaneiates",
+  "kind": "life",
+  "span": true,
+  "year": 1001,
+  "date": "1001",
+  "end": "1081",
+  "circa": true,
+  "slack": 5,
+  "region": "Byzantium",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Nicéphore III Botaniatès",
+   "de": "Nikephoros III."
+  },
+  "people": [
+   "Q41689"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nikephoros III Botaneiates (revision 1377254575)",
+    "url": "https://en.wikipedia.org/wiki/Nikephoros_III_Botaneiates?oldid=1377254575"
+   },
+   {
+    "title": "Britannica: Nicephorus III Botaneiates",
+    "url": "https://www.britannica.com/biography/Nicephorus-III-Botaneiates"
+   }
+  ],
+  "facts": [
+   "A Byzantine general from a military family of Anatolia, he fought in the Pecheneg revolt and helped Isaac Komnenos to the throne.",
+   "He had been a candidate for the widowed empress Eudokia's hand, but lost out to Romanos Diogenes.",
+   "He seized the throne after angering Michael VII with blunt pleas for help against the Seljuks, and married Maria of Alania.",
+   "Alexios Komnenos took Constantinople from him, and he abdicated to become a monk."
+  ]
+ },
+ {
+  "id": "life-pope-leo-ix",
+  "qid": "Q58559",
+  "name": "Life of Pope Leo IX",
+  "kind": "life",
+  "span": true,
+  "year": 1002,
+  "date": "1002-06-21",
+  "end": "1054-04-19",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Léon IX",
+   "de": "Leo IX."
+  },
+  "people": [
+   "Q58559"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Leo IX (revision 1383953364)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Leo_IX?oldid=1383953364"
+   },
+   {
+    "title": "Britannica: Saint Leo IX",
+    "url": "https://www.britannica.com/biography/Saint-Leo-IX"
+   }
+  ],
+  "facts": [
+   "Born Bruno, son of the Count of Nordgau in Alsace, he was a kinsman of the emperor Conrad II and became bishop of Toul.",
+   "He travelled widely, holding reforming councils against simony and married clergy at Reims and Mainz.",
+   "His army was beaten by the Normans in southern Italy, and he was held captive by them.",
+   "His legates in Constantinople excommunicated the Patriarch, a break remembered as the Great Schism."
+  ]
+ },
+ {
+  "id": "life-edward-confessor",
+  "qid": "Q130005",
+  "name": "Life of Edward the Confessor",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 1003,
+  "end": "1066-01-05",
+  "circa": true,
+  "slack": 10,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Westminster",
+   "qid": "Q189960",
+   "lat": 51.4995,
+   "lon": -0.1333
+  },
+  "names": {
+   "fr": "Édouard le Confesseur",
+   "de": "Eduard der Bekenner"
+  },
+  "people": [
+   "Q130005"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edward the Confessor (revision 1386589829)",
+    "url": "https://en.wikipedia.org/wiki/Edward_the_Confessor?oldid=1386589829"
+   },
+   {
+    "title": "Britannica: Edward (king of England, 1002-1066)",
+    "url": "https://www.britannica.com/biography/Edward-king-of-England-1002-1066"
+   },
+   {
+    "title": "World History Encyclopedia: Edward the Confessor",
+    "url": "https://www.worldhistory.org/Edward_the_Confessor/"
+   }
+  ],
+  "facts": [
+   "The son of Æthelred the Unready and Emma of Normandy, he spent most of his early life in exile in Normandy.",
+   "He succeeded his half-brother Harthacnut and restored the House of Wessex after Danish rule.",
+   "His long reign saw the rise of the House of Godwin, whose return from exile some say ended his real power.",
+   "Remembered as unworldly and pious, he was later canonised and was one of England's national saints."
+  ]
+ },
+ {
+  "id": "life-clement-ii",
+  "qid": "Q58573",
+  "name": "Life of Pope Clement II",
+  "kind": "life",
+  "span": true,
+  "year": 1005,
+  "date": "1005",
+  "end": "1047-10-09",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "near Pesaro",
+   "qid": "Q13134",
+   "lat": 43.9102,
+   "lon": 12.9133
+  },
+  "names": {
+   "fr": "Clément II",
+   "de": "Clemens II."
+  },
+  "people": [
+   "Q58573"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Clement II (revision 1366642738)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Clement_II?oldid=1366642738"
+   },
+   {
+    "title": "Britannica: Clement II",
+    "url": "https://www.britannica.com/biography/Clement-II"
+   }
+  ],
+  "facts": [
+   "A Saxon count's son, he was bishop of Bamberg and kept that see while pope.",
+   "He went to Italy with King Henry III, whose Council of Sutri deposed rival popes and put him forward in their place.",
+   "He was the first of the German reforming popes, and he crowned Henry III emperor.",
+   "His short pontificate brought stricter bans on simony."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-macbeth",
+  "qid": "Q244403",
+  "name": "Life of Macbeth",
+  "kind": "life",
+  "span": true,
+  "year": 1005,
+  "date": "1005",
+  "end": "1057-08-15",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Alba",
+  "place": {
+   "name": "Lumphanan, Aberdeenshire",
+   "qid": "Q4567587",
+   "lat": 57.1281,
+   "lon": -2.6867
+  },
+  "names": {
+   "fr": "Macbeth Ier d'Écosse",
+   "de": "Macbeth"
+  },
+  "people": [
+   "Q244403"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Macbeth, King of Scotland (revision 1378648979)",
+    "url": "https://en.wikipedia.org/wiki/Macbeth,_King_of_Scotland?oldid=1378648979"
+   },
+   {
+    "title": "Britannica: Macbeth (king of Scots)",
+    "url": "https://britannica.com/biography/Macbeth-king-of-Scots"
+   },
+   {
+    "title": "Wikipedia: Macbeth, King of Scotland (revision 1378648979)",
+    "url": "https://en.wikipedia.org/wiki/Macbeth%2C_King_of_Scotland?oldid=1378648979"
+   },
+   {
+    "title": "World History Encyclopedia: Macbeth, King of Scotland",
+    "url": "https://www.worldhistory.org/Macbeth_King_of_Scotland/"
+   }
+  ],
+  "facts": [
+   "Nicknamed the Red King, he may have been a grandson of Malcolm II.",
+   "As Mormaer of Moray he married Gruoch, widow of the rival he had probably killed.",
+   "He became king after his cousin Duncan invaded Moray and was killed by his troops, and faced an English invasion led by Siward.",
+   "His reign was mostly peaceful, unlike the tyrant of Shakespeare's play, and his stepson Lulach succeeded him."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-peter-damian",
+  "qid": "Q258369",
+  "name": "Life of Peter Damian",
+  "kind": "life",
+  "span": true,
+  "year": 1007,
+  "end": "1072-02",
+  "circa": true,
+  "slack": 1,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Faenza",
+   "qid": "Q52981",
+   "lat": 44.2856,
+   "lon": 11.8833
+  },
+  "names": {
+   "fr": "Pierre Damien",
+   "de": "Petrus Damiani"
+  },
+  "people": [
+   "Q258369"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Peter Damian (revision 1385559743)",
+    "url": "https://en.wikipedia.org/wiki/Peter_Damian?oldid=1385559743"
+   },
+   {
+    "title": "Britannica: St. Peter Damian",
+    "url": "https://www.britannica.com/biography/Saint-Peter-Damian"
+   }
+  ],
+  "facts": [
+   "Orphaned young, he was made a swineherd by one elder brother before another brother, Damianus, had him educated.",
+   "He gave up a famous teaching career in Parma and Ravenna to become a hermit at Fonte Avellana.",
+   "A reforming cardinal in the circle of Leo IX, he wrote a famous letter on God's power to Desiderius of Monte Cassino.",
+   "Dante placed him high in Paradise, and he was later named a Doctor of the Church."
+  ]
+ },
+ {
+  "id": "life-henry-i-of-france",
+  "qid": "Q178908",
+  "name": "Life of Henry I of France",
+  "kind": "life",
+  "span": true,
+  "year": 1008,
+  "date": "1008-05-04",
+  "end": "1060-08-04",
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Vitry-aux-Loges",
+   "qid": "Q506947",
+   "lat": 47.94,
+   "lon": 2.2661
+  },
+  "names": {
+   "fr": "Henri Ier de France",
+   "de": "Heinrich I."
+  },
+  "people": [
+   "Q178908"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry I of France (revision 1359278155)",
+    "url": "https://en.wikipedia.org/wiki/Henry_I_of_France?oldid=1359278155"
+   },
+   {
+    "title": "Britannica: Henry I, king of France",
+    "url": "https://www.britannica.com/biography/Henry-I-king-of-France"
+   }
+  ],
+  "facts": [
+   "The son of King Robert II and Constance of Arles, he was crowned at Reims while his father still lived.",
+   "Under him the royal demesne of France shrank to its smallest size, making him a byword for weak early Capetian kingship.",
+   "He first helped the young Duke William of Normandy against his barons, then turned on him and lost at Mortemer and Varaville.",
+   "He met Emperor Henry III three times at Ivois and married Anne of Kiev, a princess of the Rus'."
+  ]
+ },
+ {
+  "id": "life-pope-alexander-ii",
+  "qid": "Q171112",
+  "name": "Life of Pope Alexander II",
+  "kind": "life",
+  "span": true,
+  "year": 1010,
+  "end": "1073-04-21",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Alexandre II",
+   "de": "Alexander II."
+  },
+  "people": [
+   "Q171112"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Alexander II (revision 1382087107)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Alexander_II?oldid=1382087107"
+   },
+   {
+    "title": "Britannica: Alexander II",
+    "url": "https://www.britannica.com/biography/Alexander-II-pope"
+   }
+  ],
+  "facts": [
+   "Born Anselm of Baggio near Milan, he backed the Pataria movement against simony there.",
+   "His was the first papal election made by the cardinals alone, and the German court set up a rival pope against him.",
+   "He worked closely with Hildebrand, who succeeded him as Gregory VII.",
+   "He gave his blessing to William of Normandy's invasion of England."
+  ]
+ },
+ {
+  "id": "life-ferdinand-i-of-leon",
+  "qid": "Q296863",
+  "name": "Life of Ferdinand I of León",
+  "kind": "life",
+  "span": true,
+  "year": 1012,
+  "date": "1012",
+  "end": "1065-12",
+  "circa": true,
+  "slack": 5,
+  "region": "León",
+  "country": "Spain",
+  "realm": "Kingdom of León",
+  "place": {
+   "name": "León",
+   "qid": "Q15699",
+   "lat": 42.5989,
+   "lon": -5.5669
+  },
+  "names": {
+   "fr": "Ferdinand Ier",
+   "de": "Ferdinand I."
+  },
+  "people": [
+   "Q296863"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ferdinand I of León (revision 1386250325)",
+    "url": "https://en.wikipedia.org/wiki/Ferdinand_I_of_Le%C3%B3n?oldid=1386250325"
+   },
+   {
+    "title": "Britannica: Ferdinand I",
+    "url": "https://www.britannica.com/biography/Ferdinand-I-king-of-Castile-and-Leon"
+   }
+  ],
+  "facts": [
+   "A younger son of Sancho III of Pamplona, he became count of Castile on his uncle's death.",
+   "He became King of León by defeating his brother-in-law Bermudo III in battle.",
+   "Tradition says he was the first to be crowned Emperor of Spain.",
+   "His campaigns forced Muslim taifa kingdoms such as Toledo and Zaragoza to pay him tribute."
+  ]
+ },
+ {
+  "id": "life-hermann-reichenau",
+  "qid": "Q68490",
+  "name": "Life of Hermann of Reichenau",
+  "kind": "life",
+  "span": true,
+  "year": 1013,
+  "date": "1013",
+  "end": "1054-09-24",
+  "region": "Swabia",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Reichenau Abbey, Lake Constance",
+   "qid": "Q679114",
+   "lat": 47.6987,
+   "lon": 9.0621
+  },
+  "names": {
+   "fr": "Hermann Contract",
+   "de": "Hermann von Reichenau"
+  },
+  "people": [
+   "Q68490"
+  ],
+  "themes": [
+   "learning",
+   "church",
+   "science"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Hermann of Reichenau (revision 1385559887)",
+    "url": "https://en.wikipedia.org/wiki/Hermann_of_Reichenau?oldid=1385559887"
+   },
+   {
+    "title": "Britannica: Hermann von Reichenau",
+    "url": "https://britannica.com/biography/Hermann-von-Reichenau"
+   }
+  ],
+  "facts": [
+   "Placed in a monastery at seven, he could hardly move or speak because of his disability: he was 'Herman the Cripple'.",
+   "A monk of Reichenau, he wrote on music theory, mathematics and astronomy, and his astrolabe instructions led some to credit him with inventing it.",
+   "His world chronicle ran from the birth of Christ to his own day, and was continued by his pupil Berthold.",
+   "The hymns Salve Regina and Alma Redemptoris Mater have traditionally been credited to him."
+  ]
+ },
+ {
+  "id": "life-andrew-i-hungary",
+  "qid": "Q299400",
+  "name": "Life of Andrew I of Hungary",
+  "kind": "life",
+  "span": true,
+  "year": 1015,
+  "date": "1015",
+  "end": "1060",
+  "circa": true,
+  "slack": 5,
+  "region": "Hungary",
+  "country": "Hungary",
+  "realm": "Kingdom of Hungary",
+  "place": {
+   "name": "Zirc",
+   "qid": "Q205607",
+   "lat": 47.2633,
+   "lon": 17.8725
+  },
+  "names": {
+   "fr": "André Ier de Hongrie",
+   "de": "Andreas I."
+  },
+  "people": [
+   "Q299400"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Andrew I of Hungary (revision 1362876841)",
+    "url": "https://en.wikipedia.org/wiki/Andrew_I_of_Hungary?oldid=1362876841"
+   },
+   {
+    "title": "Zirc tourism: History of the town",
+    "url": "https://turizmus.zirc.hu/en/HISTORY_OF_THE_TOWN"
+   }
+  ],
+  "facts": [
+   "A son of Vazul of the Árpád dynasty, he spent about fifteen years in exile before taking the throne.",
+   "He came to power on a pagan revolt against King Peter Orseolo, yet went on to strengthen Catholicism in his kingdom.",
+   "He defended his kingdom's independence against the Holy Roman Empire.",
+   "The charter of Tihany Abbey, which he founded, holds the earliest surviving written Hungarian."
+  ]
+ },
+ {
+  "id": "life-bela-i-of-hungary",
+  "qid": "Q311351",
+  "name": "Life of Béla I of Hungary",
+  "kind": "life",
+  "span": true,
+  "year": 1015,
+  "date": "1015",
+  "end": "1063-09-11",
+  "circa": true,
+  "slack": 5,
+  "region": "Hungary",
+  "country": "Hungary",
+  "realm": "Kingdom of Hungary",
+  "place": {
+   "name": "Dömös",
+   "qid": "Q946405",
+   "lat": 47.7648,
+   "lon": 18.9144
+  },
+  "names": {
+   "fr": "Béla Ier de Hongrie",
+   "de": "Béla I."
+  },
+  "people": [
+   "Q311351"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Béla I of Hungary (revision 1372372576)",
+    "url": "https://en.wikipedia.org/wiki/B%C3%A9la_I_of_Hungary?oldid=1372372576"
+   },
+   {
+    "title": "Britannica: Bela I",
+    "url": "https://www.britannica.com/biography/Bela-I"
+   }
+  ],
+  "facts": [
+   "His nicknames were 'the Boxer' and 'the Wisent'.",
+   "He fled Hungary as a youth after his father Vazul was executed, and married a daughter of the Polish king Mieszko II.",
+   "His brother Andrew made him ruler of a duchy covering about a third of the kingdom, until a quarrel over Andrew's son Solomon.",
+   "He seized the throne from his brother, reformed the coinage and crushed the last pagan uprising in Hungary."
+  ]
+ },
+ {
+  "id": "life-harald-hardrada",
+  "qid": "Q203647",
+  "name": "Life of Harald Hardrada",
+  "kind": "life",
+  "span": true,
+  "year": 1015,
+  "date": "1015",
+  "end": "1066-09-25",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Stamford Bridge",
+   "qid": "Q2270867",
+   "lat": 53.989,
+   "lon": -0.9125
+  },
+  "names": {
+   "fr": "Harald III",
+   "de": "Harald III."
+  },
+  "people": [
+   "Q203647"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Harald Hardrada (revision 1387010245)",
+    "url": "https://en.wikipedia.org/wiki/Harald_Hardrada?oldid=1387010245"
+   },
+   {
+    "title": "Britannica: Battle of Stamford Bridge",
+    "url": "https://www.britannica.com/event/Battle-of-Stamford-Bridge"
+   }
+  ],
+  "facts": [
+   "As a teenager he fought beside his half-brother Olaf Haraldsson at Stiklestad, then went into exile in Kievan Rus'.",
+   "He rose to command the Varangian Guard in Constantinople and sent his wealth to Yaroslav the Wise for safekeeping.",
+   "Back in Norway he shared the throne with his nephew Magnus the Good and spent years raiding Denmark against Sweyn.",
+   "Adam of Bremen called him the 'Thunderbolt of the North'."
+  ]
+ },
+ {
+  "id": "life-pope-gregory-vii",
+  "qid": "Q133063",
+  "name": "Life of Pope Gregory VII",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 1015,
+  "end": "1085-05-25",
+  "circa": true,
+  "slack": 10,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Principality of Salerno",
+  "place": {
+   "name": "Salerno",
+   "qid": "Q1083",
+   "lat": 40.6806,
+   "lon": 14.7594
+  },
+  "names": {
+   "fr": "Grégoire VII",
+   "de": "Gregor VII."
+  },
+  "people": [
+   "Q133063"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Gregory VII (revision 1386446445)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Gregory_VII?oldid=1386446445"
+   },
+   {
+    "title": "Britannica: Pontificate of St. Gregory VII",
+    "url": "https://www.britannica.com/biography/Saint-Gregory-VII/Pontificate"
+   },
+   {
+    "title": "Britannica: St. Gregory VII",
+    "url": "https://www.britannica.com/biography/Saint-Gregory-VII"
+   }
+  ],
+  "facts": [
+   "Born Hildebrand, the son of a blacksmith from Sovana in Tuscany, he followed the deposed Pope Gregory VI into exile in Cologne.",
+   "For years he was the power behind the popes as papal administrator and archdeacon.",
+   "He gave his name to a sweeping reform of the Church and was the first pope to strictly enforce celibacy on the clergy.",
+   "He excommunicated Henry IV three times in the Investiture Controversy, and Henry set up the antipope Clement III against him."
+  ]
+ },
+ {
+  "id": "life-robert-guiscard",
+  "qid": "Q203792",
+  "name": "Life of Robert Guiscard",
+  "kind": "life",
+  "span": true,
+  "year": 1015,
+  "date": "1015",
+  "end": "1085-07-17",
+  "region": "Greece",
+  "country": "Greece",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Cephalonia",
+   "qid": "Q178488",
+   "lat": 38.265,
+   "lon": 20.5525
+  },
+  "names": {
+   "fr": "Robert Guiscard",
+   "de": "Robert Guiskard"
+  },
+  "people": [
+   "Q203792"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Robert Guiscard (revision 1387313194)",
+    "url": "https://en.wikipedia.org/wiki/Robert_Guiscard?oldid=1387313194"
+   },
+   {
+    "title": "Britannica: Robert, duke of Apulia",
+    "url": "https://www.britannica.com/EBchecked/topic/505335/Robert"
+   }
+  ],
+  "facts": [
+   "His nickname Guiscard is usually rendered 'the Cunning' or 'the Weasel'.",
+   "The sixth son of Tancred de Hauteville, a minor Norman knight, he arrived in southern Italy leading a band of robbers.",
+   "With his younger brother Roger he conquered southern Italy and Sicily, and Pope Nicholas II made him Duke of Apulia and Calabria.",
+   "He rescued Pope Gregory VII from the emperor's siege of Rome and campaigned against the Byzantine Empire."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-casimir-i-the-restorer",
+  "qid": "Q53455",
+  "name": "Life of Casimir I the Restorer",
+  "kind": "life",
+  "span": true,
+  "year": 1016,
+  "date": "1016",
+  "end": "1058",
+  "region": "Poland",
+  "country": "Poland",
+  "realm": "Duchy of Poland",
+  "place": {
+   "name": "Poznań",
+   "qid": "Q268",
+   "lat": 52.4083,
+   "lon": 16.9336
+  },
+  "names": {
+   "fr": "Casimir Ier le Restaurateur",
+   "de": "Kasimir I."
+  },
+  "people": [
+   "Q53455"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Casimir I the Restorer (revision 1368748881)",
+    "url": "https://en.wikipedia.org/wiki/Casimir_I_the_Restorer?oldid=1368748881"
+   },
+   {
+    "title": "Britannica: Casimir I",
+    "url": "https://www.britannica.com/biography/Casimir-I"
+   }
+  ],
+  "facts": [
+   "A Piast, he was the son of Mieszko II Lambert and Richeza of Lotharingia.",
+   "He married Maria Dobroniega, sister of Yaroslav the Wise, and used Kievan help to retake his lands.",
+   "He reunited Masovia, Silesia and Pomerania with Poland after years of turmoil and a Bohemian invasion.",
+   "He moved the capital to Kraków and rebuilt the Wawel Cathedral, but never managed to be crowned king."
+  ]
+ },
+ {
+  "id": "life-edward-the-exile",
+  "qid": "Q117647",
+  "name": "Life of Edward the Exile",
+  "kind": "life",
+  "span": true,
+  "year": 1016,
+  "date": "1016",
+  "end": "1057-04-19",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "London",
+   "qid": "Q84",
+   "lat": 51.5072,
+   "lon": -0.1275
+  },
+  "names": {
+   "fr": "Édouard l'Exilé",
+   "de": "Eduard Ætheling"
+  },
+  "people": [
+   "Q117647"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edward the Exile (revision 1360778114)",
+    "url": "https://en.wikipedia.org/wiki/Edward_the_Exile?oldid=1360778114"
+   },
+   {
+    "title": "Encyclopedia.com: Edward the Atheling",
+    "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/edward-atheling"
+   }
+  ],
+  "facts": [
+   "He was a son of Edmund Ironside, sent abroad as a baby after Cnut defeated his father.",
+   "He grew up far away, mostly in the Kingdom of Hungary.",
+   "His kinsman Edward the Confessor called him home to England as a possible heir.",
+   "His son Edgar Ætheling and daughter Margaret, later Queen of Scots, were among the last of the House of Wessex."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-harold-harefoot",
+  "qid": "Q188627",
+  "name": "Life of Harold Harefoot",
+  "kind": "life",
+  "span": true,
+  "year": 1016,
+  "date": "1016",
+  "end": "1040-03-17",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Oxford",
+   "qid": "Q34217",
+   "lat": 51.7519,
+   "lon": -1.2578
+  },
+  "names": {
+   "fr": "Harold Pied-de-Lièvre",
+   "de": "Harald I."
+  },
+  "people": [
+   "Q188627"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Harold Harefoot (revision 1386271786)",
+    "url": "https://en.wikipedia.org/wiki/Harold_Harefoot?oldid=1386271786"
+   },
+   {
+    "title": "Britannica: Harold I",
+    "url": "https://www.britannica.com/biography/Harold-I"
+   }
+  ],
+  "facts": [
+   "His nickname was later read as meaning he was 'fleet of foot'.",
+   "The son of Cnut and Ælfgifu of Northampton, he ruled England as regent for his absent half-brother Harthacnut.",
+   "The Archbishop of Canterbury reportedly refused to crown him, so Earl Leofric and other nobles had him proclaimed king.",
+   "When his stepbrother Ælfred returned to England, he was seized by Earl Godwin, handed to his men and blinded."
+  ]
+ },
+ {
+  "id": "life-henry-iii-hre",
+  "qid": "Q153023",
+  "name": "Life of Emperor Henry III",
+  "kind": "life",
+  "span": true,
+  "year": 1016,
+  "date": "1016",
+  "end": "1056-10-05",
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Bodfeld, in the Harz",
+   "qid": "Q889822",
+   "lat": 51.7885,
+   "lon": 10.8386
+  },
+  "names": {
+   "fr": "Henri III",
+   "de": "Heinrich III."
+  },
+  "people": [
+   "Q153023"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry III, Holy Roman Emperor (revision 1376712270)",
+    "url": "https://en.wikipedia.org/wiki/Henry_III,_Holy_Roman_Emperor?oldid=1376712270"
+   },
+   {
+    "title": "Britannica: Henry III (Holy Roman emperor)",
+    "url": "https://www.britannica.com/biography/Henry-III-Holy-Roman-emperor"
+   }
+  ],
+  "facts": [
+   "A Salian, the eldest son of Conrad II and Gisela of Swabia, he was made Duke of Bavaria as a boy and co-ruler soon after.",
+   "Called the Pious, he ended a papal schism and was crowned emperor by Clement II, setting reforming popes on the throne.",
+   "He fought years of conflict in Lorraine and made the Saxon town of Goslar an imperial residence.",
+   "His son and heir was the future Henry IV of the Walk to Canossa."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-harthacnut",
+  "qid": "Q190091",
+  "name": "Life of Harthacnut",
+  "kind": "life",
+  "span": true,
+  "year": 1017,
+  "date": "1017",
+  "end": "1042-06-08",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Lambeth",
+   "qid": "Q148349",
+   "lat": 51.4903,
+   "lon": -0.1193
+  },
+  "names": {
+   "fr": "Hardeknut",
+   "de": "Hardiknut"
+  },
+  "people": [
+   "Q190091"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Harthacnut (revision 1385002949)",
+    "url": "https://en.wikipedia.org/wiki/Harthacnut?oldid=1385002949"
+   },
+   {
+    "title": "Vauxhall History: Harthacnut (c. 1018-1042)",
+    "url": "https://vauxhallhistory.org/harthacnut-c-1018-1042/"
+   }
+  ],
+  "facts": [
+   "He was the son of Cnut the Great and Emma of Normandy.",
+   "He was King of Denmark while his half-brother Harold Harefoot ruled England in his place.",
+   "He was the last monarch of the North Sea Empire of England and Denmark, and the last Dane to rule England.",
+   "His half-brother Edward the Confessor succeeded him on the English throne."
+  ]
+ },
+ {
+  "id": "life-victor-ii",
+  "qid": "Q58563",
+  "name": "Life of Pope Victor II",
+  "kind": "life",
+  "span": true,
+  "year": 1018,
+  "date": "1018",
+  "end": "1057-07-28",
+  "region": "Tuscany",
+  "country": "Italy",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Arezzo",
+   "qid": "Q13378",
+   "lat": 43.4631,
+   "lon": 11.8781
+  },
+  "names": {
+   "fr": "Victor II",
+   "de": "Viktor II."
+  },
+  "people": [
+   "Q58563"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Victor II (revision 1359690533)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Victor_II?oldid=1359690533"
+   },
+   {
+    "title": "Britannica: Victor II",
+    "url": "https://www.britannica.com/biography/Victor-II"
+   }
+  ],
+  "facts": [
+   "Born Gebhard, son of a Swabian count, he was a kinsman and close adviser of Emperor Henry III.",
+   "He was made Bishop of Eichstätt in his twenties.",
+   "Henry III made him pope, one of a run of German popes who led the Gregorian Reform.",
+   "He was with Henry III when the emperor died, and was left guarding the interests of the young Henry IV."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-sweyn-ii-denmark",
+  "qid": "Q246812",
+  "name": "Life of Sweyn Estridsson",
+  "kind": "life",
+  "span": true,
+  "year": 1019,
+  "date": "1019",
+  "end": "1076-04-28",
+  "region": "Denmark",
+  "country": "Denmark",
+  "realm": "Kingdom of Denmark",
+  "place": {
+   "name": "Søderup, near Aabenraa",
+   "qid": "Q154897",
+   "lat": 55.04,
+   "lon": 9.27
+  },
+  "names": {
+   "fr": "Sven II de Danemark",
+   "de": "Sven Estridsson"
+  },
+  "people": [
+   "Q246812"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sweyn II of Denmark (revision 1388392167)",
+    "url": "https://en.wikipedia.org/wiki/Sweyn_II_of_Denmark?oldid=1388392167"
+   },
+   {
+    "title": "Britannica: Sweyn II Estridsen",
+    "url": "https://www.britannica.com/biography/Sweyn-II-Estridsen"
+   }
+  ],
+  "facts": [
+   "Born in England, he was a nephew of Cnut the Great and a grandson of Sweyn Forkbeard.",
+   "He fought for and then against Magnus the Good, winning fame at Lyrskov Heath before taking the Danish throne.",
+   "He nearly lost his life fighting Harald Hardrada's fleet at the naval Battle of Niså.",
+   "He fathered some twenty children, five of whom became kings of Denmark."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-edith-wessex",
+  "qid": "Q259564",
+  "name": "Life of Queen Edith",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 1020,
+  "end": "1075-12-18",
+  "circa": true,
+  "slack": 10,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Winchester",
+   "qid": "Q172157",
+   "lat": 51.0633,
+   "lon": -1.3086
+  },
+  "names": {
+   "fr": "Édith de Wessex",
+   "de": "Edith von Wessex"
+  },
+  "people": [
+   "Q259564"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edith of Wessex (revision 1379905755)",
+    "url": "https://en.wikipedia.org/wiki/Edith_of_Wessex?oldid=1379905755"
+   },
+   {
+    "title": "Encyclopedia.com: Edith (c. 1025–1075)",
+    "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/edith-c-1025-1075"
+   }
+  ],
+  "facts": [
+   "The eldest daughter of Earl Godwin, the most powerful earl in England, she was a sister of King Harold.",
+   "She was Queen of England as wife of Edward the Confessor, and unusually for her day she was crowned.",
+   "Raised at Wilton Abbey, she spoke English, Danish, French, Irish and Latin.",
+   "She commissioned the Life of King Edward, the main source for her own life."
+  ]
+ },
+ {
+  "id": "life-harold-godwinson",
+  "qid": "Q159597",
+  "name": "Life of Harold Godwinson",
+  "kind": "life",
+  "span": true,
+  "year": 1020,
+  "date": "1020",
+  "end": "1066-10-14",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Battle, near Hastings",
+   "qid": "Q737593",
+   "lat": 50.9167,
+   "lon": 0.4833
+  },
+  "names": {
+   "fr": "Harold Godwinson",
+   "de": "Harald II."
+  },
+  "people": [
+   "Q159597"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Harold Godwinson (revision 1386981657)",
+    "url": "https://en.wikipedia.org/wiki/Harold_Godwinson?oldid=1386981657"
+   },
+   {
+    "title": "Britannica: Harold II",
+    "url": "https://www.britannica.com/biography/Harold-II"
+   }
+  ],
+  "facts": [
+   "A son of Earl Godwin of Wessex, he was Earl of East Anglia and then succeeded to his father's earldom.",
+   "He was brother-in-law to Edward the Confessor, and the Witan chose him as king after Edward died childless.",
+   "He was probably the first English monarch crowned in Westminster Abbey, and founded Waltham Abbey.",
+   "He beat the Norwegian king Harald Hardrada at Stamford Bridge, then marched south to meet William of Normandy."
+  ]
+ },
+ {
+  "id": "life-magnus-the-good",
+  "qid": "Q310999",
+  "name": "Life of Magnus the Good",
+  "kind": "life",
+  "span": true,
+  "year": 1024,
+  "date": "1024",
+  "end": "1047-10-25",
+  "region": "Denmark",
+  "country": "Denmark",
+  "realm": "Kingdom of Denmark",
+  "place": {
+   "name": "Zealand",
+   "qid": "Q25535",
+   "lat": 55.57,
+   "lon": 11.89
+  },
+  "names": {
+   "fr": "Magnus Ier de Norvège",
+   "de": "Magnus I."
+  },
+  "people": [
+   "Q310999"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Magnus the Good (revision 1378709039)",
+    "url": "https://en.wikipedia.org/wiki/Magnus_the_Good?oldid=1378709039"
+   },
+   {
+    "title": "Britannica: Magnus I Olafsson",
+    "url": "https://www.britannica.com/biography/Magnus-I-Olafsson"
+   }
+  ],
+  "facts": [
+   "An illegitimate son of Saint Olaf, he was crowned King of Norway at about eleven.",
+   "A pact with Harthacnut, that whoever died first would be succeeded by the other, made him King of Denmark too.",
+   "He wielded his father's axe Hel when he crushed a Wendish invasion at Lyrskov Heath.",
+   "He grew up in exile in Kievan Rus' and came home as a boy once Cnut's regents had been driven out of Norway."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-pope-victor-iii",
+  "qid": "Q227724",
+  "name": "Life of Pope Victor III",
+  "kind": "life",
+  "span": true,
+  "year": 1026,
+  "date": "1026",
+  "end": "1087-09-16",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Principality of Capua",
+  "place": {
+   "name": "Abbey of Monte Cassino",
+   "qid": "Q334051",
+   "lat": 41.49,
+   "lon": 13.814
+  },
+  "names": {
+   "fr": "Victor III",
+   "de": "Viktor III."
+  },
+  "people": [
+   "Q227724"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Victor III (revision 1375220175)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Victor_III?oldid=1375220175"
+   },
+   {
+    "title": "Britannica: Blessed Victor III",
+    "url": "https://britannica.com/biography/Blessed-Victor-III"
+   }
+  ],
+  "facts": [
+   "Born in the region of Benevento, he entered the monastery of St Sophia there as a young man.",
+   "As Abbot Desiderius he rebuilt Monte Cassino and made its scriptorium famous.",
+   "He was so reluctant to be pope that he fell ill at his own coronation.",
+   "He succeeded Gregory VII, and is the last lawful pope to take the name Victor."
+  ]
+ },
+ {
+  "id": "life-tostig-godwinson",
+  "qid": "Q345420",
+  "name": "Life of Tostig Godwinson",
+  "kind": "life",
+  "span": true,
+  "year": 1026,
+  "date": "1026",
+  "end": "1066-09-25",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Stamford Bridge, near York",
+   "qid": "Q2270867",
+   "lat": 53.989,
+   "lon": -0.9125
+  },
+  "names": {
+   "fr": "Tostig Godwinson",
+   "de": "Toste Godwinson"
+  },
+  "people": [
+   "Q345420"
+  ],
+  "themes": [
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Tostig Godwinson (revision 1378709543)",
+    "url": "https://en.wikipedia.org/wiki/Tostig_Godwinson?oldid=1378709543"
+   },
+   {
+    "title": "Britannica: Tostig, earl of Northumbria",
+    "url": "https://britannica.com/biography/Tostig-Earl-of-Northumbria"
+   }
+  ],
+  "facts": [
+   "A son of Earl Godwin, he was once on close terms with Edward the Confessor and visited the pope in Rome with the archbishop of York.",
+   "As earl of Northumbria he was driven out when the thegns of Yorkshire rose against him.",
+   "Exiled with his brother Harold's consent, he joined the Norwegian king Harald Hardrada's invasion of England.",
+   "He fell beside Harald Hardrada at Stamford Bridge, fighting his own brother."
+  ]
+ },
+ {
+  "id": "life-william-conqueror",
+  "qid": "Q37594",
+  "name": "Life of William the Conqueror",
+  "kind": "life",
+  "span": true,
+  "year": 1027,
+  "end": "1087-09-09",
+  "circa": true,
+  "slack": 1,
+  "region": "Normandy",
+  "country": "France",
+  "realm": "Duchy of Normandy",
+  "place": {
+   "name": "Priory of Saint Gervase, Rouen",
+   "qid": "Q30974",
+   "lat": 49.4431,
+   "lon": 1.1025
+  },
+  "names": {
+   "fr": "Guillaume le Conquérant",
+   "de": "Wilhelm I."
+  },
+  "people": [
+   "Q37594"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: William the Conqueror (revision 1386685703)",
+    "url": "https://en.wikipedia.org/wiki/William_the_Conqueror?oldid=1386685703"
+   },
+   {
+    "title": "Britannica: William I, Death",
+    "url": "https://www.britannica.com/biography/William-I-king-of-England/Death"
+   },
+   {
+    "title": "Britannica: William I (king of England)",
+    "url": "https://britannica.com/facts/William-I-king-of-England"
+   }
+  ],
+  "facts": [
+   "The illegitimate son of Duke Robert I of Normandy and Herleva, he was known as William the Bastard.",
+   "Succeeding as a boy, he spent years subduing the Norman barons and married Matilda of Flanders.",
+   "He invaded England and defeated Harold Godwinson at Hastings, becoming the first Norman king of England.",
+   "He ordered the great survey of English landholding later called the Domesday Book."
+  ]
+ },
+ {
+  "id": "life-bruno-of-cologne",
+  "qid": "Q312314",
+  "name": "Life of Bruno of Cologne",
+  "kind": "life",
+  "span": true,
+  "year": 1030,
+  "date": "1030",
+  "end": "1101-10-06",
+  "region": "Calabria",
+  "country": "Italy",
+  "realm": "Kingdom of Sicily",
+  "place": {
+   "name": "Serra San Bruno",
+   "qid": "Q1775991",
+   "lat": 38.566,
+   "lon": 16.3186
+  },
+  "names": {
+   "fr": "Bruno le Chartreux",
+   "de": "Bruno von Köln"
+  },
+  "people": [
+   "Q312314"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bruno of Cologne (revision 1386535593)",
+    "url": "https://en.wikipedia.org/wiki/Bruno_of_Cologne?oldid=1386535593"
+   },
+   {
+    "title": "Britannica: Saint Bruno the Carthusian",
+    "url": "https://www.britannica.com/facts/Saint-Bruno-the-Carthusian"
+   }
+  ],
+  "facts": [
+   "Born in Cologne, he studied theology at Reims and became a celebrated teacher there.",
+   "One of his pupils became Pope Urban II, whom he later served as a close adviser.",
+   "He founded the Carthusian order and started its first two monasteries himself.",
+   "He spent his last years at a hermitage in Calabria under the patronage of Count Roger."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-lulach",
+  "qid": "Q117633",
+  "name": "Life of Lulach",
+  "kind": "life",
+  "span": true,
+  "year": 1030,
+  "date": "1030",
+  "end": "1058-03-17",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Alba",
+  "place": {
+   "name": "Aberdeenshire",
+   "qid": "Q3290674",
+   "lat": 57.1667,
+   "lon": -2.6667
+  },
+  "names": {
+   "fr": "Lulach Ier d'Écosse",
+   "de": "Lulach"
+  },
+  "people": [
+   "Q117633"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lulach (revision 1359169303)",
+    "url": "https://en.wikipedia.org/wiki/Lulach?oldid=1359169303"
+   },
+   {
+    "title": "The Royal Family: Lulach (r. 1057-1058)",
+    "url": "https://www.royal.uk/lulach-r-1057-1058"
+   }
+  ],
+  "facts": [
+   "His nicknames meant 'the Unfortunate' and 'the Simple-minded', perhaps the work of his enemies.",
+   "A son of Gruoch by her first husband, the Mormaer of Moray, he was the stepson of Macbeth.",
+   "Macbeth's followers put him on the throne, and his inauguration at Scone is the first of a Scottish king with details recorded.",
+   "He ruled only a few months before Malcolm III overthrew him."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-odo-bayeux",
+  "qid": "Q49961",
+  "name": "Life of Odo of Bayeux",
+  "kind": "life",
+  "span": true,
+  "year": 1030,
+  "end": "1097",
+  "circa": true,
+  "slack": 5,
+  "region": "Sicily",
+  "country": "Italy",
+  "realm": "County of Sicily",
+  "place": {
+   "name": "Palermo",
+   "qid": "Q2656",
+   "lat": 38.1157,
+   "lon": 13.3613
+  },
+  "names": {
+   "fr": "Odon de Bayeux",
+   "de": "Odo von Bayeux"
+  },
+  "people": [
+   "Q49961"
+  ],
+  "themes": [
+   "church",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Odo of Bayeux (revision 1381498937)",
+    "url": "https://en.wikipedia.org/wiki/Odo_of_Bayeux?oldid=1381498937"
+   },
+   {
+    "title": "Britannica: Odo of Bayeux",
+    "url": "https://britannica.com/biography/Odo-of-Bayeux"
+   }
+  ],
+  "facts": [
+   "A maternal half-brother of William the Conqueror, he was made bishop of Bayeux while still a youth.",
+   "He probably commissioned the Bayeux Tapestry and was one of the few proven companions of William at Hastings.",
+   "Made Earl of Kent, he was for a time William's chief administrator in England.",
+   "He fell out with William over his plans for military adventures in Italy and was imprisoned."
+  ]
+ },
+ {
+  "id": "life-romanos-iv",
+  "qid": "Q41834",
+  "name": "Life of Romanos IV Diogenes",
+  "kind": "life",
+  "span": true,
+  "year": 1030,
+  "date": "1030",
+  "end": "1072-08-04",
+  "region": "Byzantium",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Prote, Sea of Marmara",
+   "qid": "Q579117",
+   "lat": 40.9131,
+   "lon": 29.05
+  },
+  "names": {
+   "fr": "Romain IV Diogène",
+   "de": "Romanos IV."
+  },
+  "people": [
+   "Q41834"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Romanos IV Diogenes (revision 1377720002)",
+    "url": "https://en.wikipedia.org/wiki/Romanos_IV_Diogenes?oldid=1377720002"
+   },
+   {
+    "title": "Britannica: Romanus IV Diogenes",
+    "url": "https://www.britannica.com/biography/Romanus-IV-Diogenes"
+   }
+  ],
+  "facts": [
+   "A general of the Cappadocian military aristocracy, he served in Syria and on the Danube frontier.",
+   "Awaiting sentence for plotting, he was pardoned by the regent Eudokia, who chose him as her husband.",
+   "As emperor he set out to rebuild the army and halt the Seljuk Turks' advance into Anatolia.",
+   "He is best known for losing the Battle of Manzikert to Alp Arslan and being taken prisoner."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-malcolm-iii-scotland",
+  "qid": "Q68508",
+  "name": "Life of Malcolm III of Scotland",
+  "kind": "life",
+  "span": true,
+  "year": 1031,
+  "date": "1031",
+  "end": "1093-11-13",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Alnmouth, near Alnwick",
+   "qid": "Q1424908",
+   "lat": 55.388,
+   "lon": -1.615
+  },
+  "names": {
+   "fr": "Malcolm III",
+   "de": "Malcolm III."
+  },
+  "people": [
+   "Q68508"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Malcolm III of Scotland (revision 1385483734)",
+    "url": "https://en.wikipedia.org/wiki/Malcolm_III_of_Scotland?oldid=1385483734"
+   },
+   {
+    "title": "Britannica: Malcolm III Canmore",
+    "url": "https://www.britannica.com/biography/Malcolm-III-Canmore"
+   }
+  ],
+  "facts": [
+   "Nicknamed 'Canmore', 'big head' or 'great chief', he ruled Scotland for some thirty-five years.",
+   "A son of King Duncan, he overthrew Macbeth's stepson Lulach to take the throne.",
+   "He invaded England at least five times.",
+   "His second wife, Margaret, was later canonised, and his line ruled Scotland for two centuries."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-matilda-flanders",
+  "qid": "Q391944",
+  "name": "Life of Matilda of Flanders",
+  "kind": "life",
+  "span": true,
+  "year": 1031,
+  "date": "1031",
+  "end": "1083-11-02",
+  "circa": true,
+  "slack": 5,
+  "region": "Normandy",
+  "country": "France",
+  "realm": "Duchy of Normandy",
+  "place": {
+   "name": "Caen",
+   "qid": "Q41185",
+   "lat": 49.1814,
+   "lon": -0.3636
+  },
+  "names": {
+   "fr": "Mathilde de Flandre",
+   "de": "Mathilde von Flandern"
+  },
+  "people": [
+   "Q391944"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Matilda of Flanders (revision 1384350444)",
+    "url": "https://en.wikipedia.org/wiki/Matilda_of_Flanders?oldid=1384350444"
+   },
+   {
+    "title": "Encyclopedia.com: Matilda of Flanders (c. 1031–1083)",
+    "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/matilda-flanders-c-1031-1083"
+   }
+  ],
+  "facts": [
+   "A daughter of Baldwin V, Count of Flanders, she was descended from Charlemagne and Alfred the Great.",
+   "She was the wife of William the Conqueror and was crowned Queen of England after the conquest.",
+   "She governed Normandy as regent while her husband campaigned in England.",
+   "She bore at least nine children, including two kings of England, William II and Henry I."
+  ]
+ },
+ {
+  "id": "life-roger-i-of-sicily",
+  "qid": "Q315297",
+  "name": "Life of Roger I of Sicily",
+  "kind": "life",
+  "span": true,
+  "year": 1031,
+  "date": "1031",
+  "end": "1101-06-22",
+  "region": "Calabria",
+  "country": "Italy",
+  "realm": "County of Sicily",
+  "place": {
+   "name": "Mileto",
+   "qid": "Q54720",
+   "lat": 38.6078,
+   "lon": 16.0675
+  },
+  "names": {
+   "fr": "Roger Ier de Sicile",
+   "de": "Roger I."
+  },
+  "people": [
+   "Q315297"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Roger I of Sicily (revision 1381246308)",
+    "url": "https://en.wikipedia.org/wiki/Roger_I_of_Sicily?oldid=1381246308"
+   },
+   {
+    "title": "Britannica: Roger I",
+    "url": "https://www.britannica.com/biography/Roger-I"
+   }
+  ],
+  "facts": [
+   "Nicknamed 'Roger Bosso', he was the youngest son of Tancred de Hauteville and a brother of Robert Guiscard.",
+   "With his brother he took Palermo, and over three decades he conquered the whole of Sicily from its emirs.",
+   "He became the first Grand Count of Sicily, and he conquered Malta too.",
+   "His son, also Roger, would go on to become the first King of Sicily."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-anselm-of-canterbury",
+  "qid": "Q43939",
+  "name": "Life of Anselm of Canterbury",
+  "kind": "life",
+  "span": true,
+  "year": 1033,
+  "date": "1033",
+  "end": "1109-04-21",
+  "circa": true,
+  "slack": 1,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Canterbury",
+   "qid": "Q29303",
+   "lat": 51.2783,
+   "lon": 1.0775
+  },
+  "names": {
+   "fr": "Anselme de Cantorbéry",
+   "de": "Anselm von Canterbury"
+  },
+  "people": [
+   "Q43939"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Anselm of Canterbury (revision 1385559628)",
+    "url": "https://en.wikipedia.org/wiki/Anselm_of_Canterbury?oldid=1385559628"
+   },
+   {
+    "title": "Britannica: St. Anselm of Canterbury",
+    "url": "https://www.britannica.com/biography/Saint-Anselm-of-Canterbury"
+   }
+  ],
+  "facts": [
+   "Born in Aosta, he made his name as a monk and abbot at Bec in Normandy.",
+   "He devised the ontological argument for the existence of God and is sometimes called the founder of Scholasticism.",
+   "As Archbishop of Canterbury he was twice exiled for defying William II and Henry I in the Investiture Controversy.",
+   "In exile he took part in the Council of Bari, persuading southern Italian Greek bishops to adopt the Roman Rite."
+  ]
+ },
+ {
+  "id": "life-pope-urban-ii",
+  "qid": "Q30578",
+  "name": "Life of Pope Urban II",
+  "kind": "life",
+  "span": true,
+  "year": 1035,
+  "date": "1035",
+  "end": "1099-07-29",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Urbain II",
+   "de": "Urban II."
+  },
+  "people": [
+   "Q30578"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Urban II (revision 1385953456)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Urban_II?oldid=1385953456"
+   },
+   {
+    "title": "Britannica: Urban II",
+    "url": "https://www.britannica.com/biography/Urban-II"
+   }
+  ],
+  "facts": [
+   "Before becoming pope he was grand prior of the great abbey of Cluny and a cardinal under Gregory VII.",
+   "He set up the papal Curia on the model of a royal court.",
+   "He fought the emperor Henry IV's antipope Clement III and arranged Matilda of Tuscany's marriage to Welf of Bavaria.",
+   "At the Council of Clermont he preached the expedition that became the First Crusade."
+  ]
+ },
+ {
+  "id": "life-alfonso-vi-of-leon-and-castile",
+  "qid": "Q235080",
+  "name": "Life of Alfonso VI of León and Castile",
+  "kind": "life",
+  "span": true,
+  "year": 1040,
+  "date": "1040",
+  "end": "1109-07-01",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Kingdom of León and Castile",
+  "place": {
+   "name": "Toledo",
+   "qid": "Q5836",
+   "lat": 39.8667,
+   "lon": -4.0333
+  },
+  "names": {
+   "fr": "Alphonse VI",
+   "de": "Alfons VI."
+  },
+  "people": [
+   "Q235080"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alfonso VI of León and Castile (revision 1388080846)",
+    "url": "https://en.wikipedia.org/wiki/Alfonso_VI_of_Le%C3%B3n_and_Castile?oldid=1388080846"
+   },
+   {
+    "title": "Britannica: Alfonso VI",
+    "url": "https://britannica.com/print/article/14679"
+   }
+  ],
+  "facts": [
+   "A son of Ferdinand I, he was nicknamed the Brave and ruled León, Galicia and Castile.",
+   "He called himself 'most victorious king of Toledo, and of Spain and Galicia' after conquering Toledo.",
+   "His conquests provoked an Almoravid invasion, and he lost the battles of Sagrajas and Consuegra.",
+   "He was a contemporary of El Cid, who took Valencia in his time, and he left his realm to his daughter Urraca."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-ladislaus-i-of-hungary",
+  "qid": "Q26486",
+  "name": "Life of Ladislaus I of Hungary",
+  "kind": "life",
+  "span": true,
+  "year": 1040,
+  "date": "1040",
+  "end": "1095-07-29",
+  "region": "Hungary",
+  "country": "Slovakia",
+  "realm": "Kingdom of Hungary",
+  "place": {
+   "name": "Nitra",
+   "qid": "Q26397",
+   "lat": 48.3147,
+   "lon": 18.0875
+  },
+  "names": {
+   "fr": "Ladislas Ier de Hongrie",
+   "de": "Ladislaus I."
+  },
+  "people": [
+   "Q26486"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ladislaus I of Hungary (revision 1386534220)",
+    "url": "https://en.wikipedia.org/wiki/Ladislaus_I_of_Hungary?oldid=1386534220"
+   },
+   {
+    "title": "Britannica: Ladislas I",
+    "url": "https://www.britannica.com/biography/Ladislas-I"
+   }
+  ],
+  "facts": [
+   "A son of King Béla I, he grew up in Poland and was his brother Géza's chief adviser before taking the Hungarian throne himself.",
+   "A popular legend tells of him fighting a Cuman raider to rescue an abducted girl.",
+   "He had Hungary's first saints canonised, including King Stephen, and brought in harsh laws to restore order.",
+   "He occupied almost all of Croatia and took its crown, and his daughter Piroska married the Byzantine emperor John II."
+  ]
+ },
+ {
+  "id": "life-matilda-tuscany",
+  "qid": "Q464162",
+  "name": "Life of Matilda of Tuscany",
+  "kind": "life",
+  "span": true,
+  "year": 1040,
+  "end": "1115-07-24",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "March of Tuscany",
+  "place": {
+   "name": "Bondeno di Roncore, near Mantua",
+   "qid": "Q2198892",
+   "lat": 44.9342,
+   "lon": 10.8381
+  },
+  "names": {
+   "fr": "Mathilde de Toscane",
+   "de": "Mathilde von Tuszien"
+  },
+  "people": [
+   "Q464162"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Matilda of Tuscany (revision 1384997779)",
+    "url": "https://en.wikipedia.org/wiki/Matilda_of_Tuscany?oldid=1384997779"
+   },
+   {
+    "title": "Britannica: Matilda of Canossa",
+    "url": "https://www.britannica.com/print/article/369347"
+   }
+  ],
+  "facts": [
+   "Known as the Great Countess, she ruled Tuscany and much of central Italy from her castle of Canossa.",
+   "It was at her castle of Canossa that King Henry IV did penance before Pope Gregory VII.",
+   "In the Investiture Controversy she put all her military and material resources at the service of the papacy.",
+   "Childless, she was the last of the House of Canossa and gave lavishly to the abbey of Polirone."
+  ]
+ },
+ {
+  "id": "life-rashi",
+  "qid": "Q26456",
+  "name": "Life of Rashi",
+  "kind": "life",
+  "span": true,
+  "year": 1040,
+  "date": "1040",
+  "end": "1105-07-13",
+  "circa": true,
+  "slack": 1,
+  "region": "Champagne",
+  "country": "France",
+  "realm": "County of Champagne",
+  "place": {
+   "name": "Troyes",
+   "qid": "Q5489",
+   "lat": 48.2989,
+   "lon": 4.0781
+  },
+  "names": {
+   "fr": "Rachi",
+   "de": "Raschi"
+  },
+  "people": [
+   "Q26456"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Rashi (revision 1388214484)",
+    "url": "https://en.wikipedia.org/wiki/Rashi?oldid=1388214484"
+   },
+   {
+    "title": "Britannica: Rashi",
+    "url": "https://www.britannica.com/biography/Rashi"
+   }
+  ],
+  "facts": [
+   "His name is an acronym of Rabbi Shlomo Yitzchaki.",
+   "He studied in Worms under pupils of Gershom ben Judah before returning home to Troyes to head its rabbinical court.",
+   "His commentary on the Talmud has been printed in every edition of it ever since the first.",
+   "His commentary on the Five Books of Moses has inspired hundreds of supercommentaries."
+  ]
+ },
+ {
+  "id": "life-canute-iv-of-denmark",
+  "qid": "Q212284",
+  "name": "Life of Canute IV of Denmark",
+  "kind": "life",
+  "span": true,
+  "year": 1042,
+  "date": "1042",
+  "end": "1086-07-10",
+  "region": "Denmark",
+  "country": "Denmark",
+  "realm": "Kingdom of Denmark",
+  "place": {
+   "name": "Odense",
+   "qid": "Q25331",
+   "lat": 55.4,
+   "lon": 10.3833
+  },
+  "names": {
+   "fr": "Knut IV de Danemark",
+   "de": "Knut IV."
+  },
+  "people": [
+   "Q212284"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Canute IV of Denmark (revision 1388261079)",
+    "url": "https://en.wikipedia.org/wiki/Canute_IV_of_Denmark?oldid=1388261079"
+   },
+   {
+    "title": "Britannica: Canute IV",
+    "url": "https://www.britannica.com/biography/Canute-IV"
+   }
+  ],
+  "facts": [
+   "One of the many sons of Sweyn Estridsson, he took part in Danish raids on England as a young man.",
+   "He married Adela of Flanders and later gathered a great fleet to claim the English crown, but it never sailed.",
+   "His harsh demands for tithes and fines turned the magnates and peasants against him.",
+   "He was the first Danish king to be made a saint and became the patron saint of Denmark."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-el-cid",
+  "qid": "Q43958",
+  "name": "Life of El Cid",
+  "kind": "life",
+  "span": true,
+  "year": 1043,
+  "date": "1043",
+  "end": "1099-07-10",
+  "circa": true,
+  "slack": 5,
+  "region": "Valencia",
+  "country": "Spain",
+  "realm": "Principality of Valencia",
+  "place": {
+   "name": "City of Valencia",
+   "qid": "Q24017120",
+   "lat": 39.4561,
+   "lon": -0.3546
+  },
+  "names": {
+   "fr": "Rodrigo Díaz de Vivar",
+   "de": "El Cid"
+  },
+  "people": [
+   "Q43958"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: El Cid (revision 1379714824)",
+    "url": "https://en.wikipedia.org/wiki/El_Cid?oldid=1379714824"
+   },
+   {
+    "title": "Britannica: The Cid",
+    "url": "https://www.britannica.com/biography/the-Cid"
+   }
+  ],
+  "facts": [
+   "His honorific came from the Arabic as-Sayyid, 'the Lord', earned while fighting for both Christian and Muslim rulers.",
+   "Raised at the court of Ferdinand the Great, he was standard-bearer to Sancho II of Castile in his wars against his brothers.",
+   "He took Valencia from the Moors and ruled it as a principality.",
+   "He became the hero of the greatest medieval Spanish epic poem, the Cantar de mio Cid."
+  ]
+ },
+ {
+  "id": "life-margaret-scotland",
+  "qid": "Q230507",
+  "name": "Life of Saint Margaret of Scotland",
+  "kind": "life",
+  "span": true,
+  "year": 1045,
+  "date": "1045",
+  "end": "1093-11-16",
+  "circa": true,
+  "slack": 5,
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Alba",
+  "place": {
+   "name": "Edinburgh Castle",
+   "qid": "Q23436",
+   "lat": 55.9486,
+   "lon": -3.1999
+  },
+  "names": {
+   "fr": "Marguerite d'Écosse",
+   "de": "Margareta von Schottland"
+  },
+  "people": [
+   "Q230507"
+  ],
+  "themes": [
+   "church",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Saint Margaret of Scotland (revision 1387441377)",
+    "url": "https://en.wikipedia.org/wiki/Saint_Margaret_of_Scotland?oldid=1387441377"
+   },
+   {
+    "title": "Encyclopedia.com: Margaret, St. (c. 1046–1093)",
+    "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/margaret-st-c-1046-1093"
+   }
+  ],
+  "facts": [
+   "Born in Hungary to the exiled English prince Edward, she was the sister of Edgar Ætheling.",
+   "She married King Malcolm III of Scotland after her family fled north following the Norman conquest.",
+   "Her ferry for pilgrims across the Firth of Forth gave North and South Queensferry their names.",
+   "She was the mother of three kings of Scotland and of Matilda, queen of England."
+  ]
+ },
+ {
+  "id": "life-alexios-i",
+  "qid": "Q41600",
+  "name": "Life of Alexios I Komnenos",
+  "kind": "life",
+  "span": true,
+  "year": 1048,
+  "date": "1048",
+  "end": "1118-08-15",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Alexis Ier Comnène",
+   "de": "Alexios I."
+  },
+  "people": [
+   "Q41600"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alexios I Komnenos (revision 1371797032)",
+    "url": "https://en.wikipedia.org/wiki/Alexios_I_Komnenos?oldid=1371797032"
+   },
+   {
+    "title": "Britannica: Alexius I Comnenus",
+    "url": "https://www.britannica.com/biography/Alexius-I-Comnenus"
+   }
+  ],
+  "facts": [
+   "A nephew of Isaac Komnenos, he served three emperors as a general before seizing the throne from Nikephoros Botaneiates.",
+   "He drove back a Norman invasion led by Robert Guiscard and his son Bohemond, and crushed the Pechenegs at Levounion.",
+   "His envoys' appeal to Pope Urban II at Piacenza helped set the First Crusade in motion.",
+   "His daughter Anna wrote the story of his reign and named it after him."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-bohemond-i",
+  "qid": "Q220806",
+  "name": "Life of Bohemond of Antioch",
+  "kind": "life",
+  "span": true,
+  "year": 1050,
+  "date": "1050",
+  "end": "1111-03",
+  "region": "Apulia",
+  "country": "Italy",
+  "realm": "Duchy of Apulia",
+  "place": {
+   "name": "Canosa di Puglia",
+   "qid": "Q23187",
+   "lat": 41.2167,
+   "lon": 16.0667
+  },
+  "names": {
+   "fr": "Bohémond de Tarente",
+   "de": "Bohemund von Tarent"
+  },
+  "people": [
+   "Q220806"
+  ],
+  "themes": [
+   "war",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bohemond I of Antioch (revision 1380131965)",
+    "url": "https://en.wikipedia.org/wiki/Bohemond_I_of_Antioch?oldid=1380131965"
+   },
+   {
+    "title": "EBSCO Research Starters: Bohemond I",
+    "url": "https://www.ebsco.com/research-starters/biography/bohemond-i"
+   }
+  ],
+  "facts": [
+   "He was christened Mark but nicknamed after a legendary giant.",
+   "The son of Robert Guiscard, he campaigned with his father against the Byzantine Empire.",
+   "He led Normans on the First Crusade and made himself prince of Antioch.",
+   "Captured by the Turks at Melitene, he was later freed and married Constance, sister of Louis VI of France."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-henry-iv-emperor",
+  "qid": "Q60094",
+  "name": "Life of Emperor Henry IV",
+  "kind": "life",
+  "span": true,
+  "year": 1050,
+  "date": "1050-11-11",
+  "end": "1106-08-07",
+  "region": "Holy Roman Empire",
+  "country": "Belgium",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Liège",
+   "qid": "Q3992",
+   "lat": 50.6397,
+   "lon": 5.5706
+  },
+  "names": {
+   "fr": "Henri IV du Saint-Empire",
+   "de": "Heinrich IV."
+  },
+  "people": [
+   "Q60094"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry IV, Holy Roman Emperor (revision 1380676146)",
+    "url": "https://en.wikipedia.org/wiki/Henry_IV,_Holy_Roman_Emperor?oldid=1380676146"
+   },
+   {
+    "title": "Britannica: Henry IV (Holy Roman emperor)",
+    "url": "https://www.britannica.com/biography/Henry-IV-Holy-Roman-emperor"
+   },
+   {
+    "title": "Wikipedia: Henry IV, Holy Roman Emperor (revision 1380676146)",
+    "url": "https://en.wikipedia.org/wiki/Henry_IV%2C_Holy_Roman_Emperor?oldid=1380676146"
+   }
+  ],
+  "facts": [
+   "The son of Emperor Henry III and Agnes of Poitou, he was kidnapped as a boy king by Archbishop Anno of Cologne.",
+   "He clashed with Pope Gregory VII over investiture and stood as a penitent before him at Canossa.",
+   "He faced the rival kings Rudolf of Rheinfelden and Hermann of Salm, and was crowned emperor by the antipope Clement III.",
+   "He fought Matilda of Tuscany in Italy and was forced to abdicate by his own son Henry."
+  ]
+ },
+ {
+  "id": "life-olaf-iii-of-norway",
+  "qid": "Q316042",
+  "name": "Life of Olaf III of Norway",
+  "kind": "life",
+  "span": true,
+  "year": 1050,
+  "date": "1050",
+  "end": "1093-09-22",
+  "region": "Norway",
+  "country": "Sweden",
+  "realm": "Kingdom of Norway",
+  "place": {
+   "name": "Ranrike",
+   "qid": "Q2568218",
+   "lat": 58.9862,
+   "lon": 11.3
+  },
+  "names": {
+   "fr": "Olaf III de Norvège",
+   "de": "Olav III."
+  },
+  "people": [
+   "Q316042"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Olaf III of Norway (revision 1379350208)",
+    "url": "https://en.wikipedia.org/wiki/Olaf_III_of_Norway?oldid=1379350208"
+   },
+   {
+    "title": "Britannica: Olaf III Haraldsson",
+    "url": "https://www.britannica.com/biography/Olaf-III-Haraldsson"
+   }
+  ],
+  "facts": [
+   "A son of Harald Hardrada, he was at Stamford Bridge when his father fell there.",
+   "He was known as Olaf the Peaceful, and his reign was a rare long peace for Norway.",
+   "He is traditionally credited with founding the city of Bergen.",
+   "He first shared the kingdom with his brother Magnus, and Snorri Sturluson later wrote his saga."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-pope-paschal-ii",
+  "qid": "Q227967",
+  "name": "Life of Pope Paschal II",
+  "kind": "life",
+  "span": true,
+  "year": 1050,
+  "end": "1118-01-21",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Pascal II",
+   "de": "Paschalis II."
+  },
+  "people": [
+   "Q227967"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Paschal II (revision 1360837256)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Paschal_II?oldid=1360837256"
+   },
+   {
+    "title": "Britannica: Paschal II",
+    "url": "https://www.britannica.com/biography/Paschal-II"
+   }
+  ],
+  "facts": [
+   "Born near Forlì, he became a monk of Cluny as a boy and was made a cardinal by Gregory VII.",
+   "He succeeded Urban II, and his reign of almost twenty years was exceptionally long for a medieval pope.",
+   "He settled the investiture quarrel in England between Archbishop Anselm and Henry I.",
+   "He fought the Investiture Controversy against the emperors Henry IV and Henry V."
+  ]
+ },
+ {
+  "id": "life-robert-curthose",
+  "qid": "Q220994",
+  "name": "Life of Robert Curthose",
+  "kind": "life",
+  "span": true,
+  "year": 1051,
+  "date": "1051",
+  "end": "1134-02",
+  "region": "Wales",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Cardiff Castle",
+   "qid": "Q1035742",
+   "lat": 51.4823,
+   "lon": -3.1811
+  },
+  "names": {
+   "fr": "Robert II de Normandie",
+   "de": "Robert II."
+  },
+  "people": [
+   "Q220994"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Robert Curthose (revision 1386676453)",
+    "url": "https://en.wikipedia.org/wiki/Robert_Curthose?oldid=1386676453"
+   },
+   {
+    "title": "Historic England: The effigy and chest tomb of Robert Curthose, Gloucester Cathedral",
+    "url": "https://historicengland.org.uk/images-books/photos/item/AA48/08703"
+   }
+  ],
+  "facts": [
+   "The eldest son of William the Conqueror, he took his nickname from the Norman French for 'short stockings'.",
+   "He rebelled against his father, and as Duke of Normandy twice failed to win the English throne from his brothers.",
+   "He mortgaged his duchy to go on the First Crusade, where he was an important commander.",
+   "Beaten by his brother Henry I at Tinchebray, he spent the rest of his life a prisoner."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-philip-i-france",
+  "qid": "Q58907",
+  "name": "Life of Philip I of France",
+  "kind": "life",
+  "span": true,
+  "year": 1052,
+  "end": "1108-07-29",
+  "circa": true,
+  "slack": 1,
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Castle of Melun",
+   "qid": "Q41139",
+   "lat": 48.5397,
+   "lon": 2.6592
+  },
+  "names": {
+   "fr": "Philippe Ier de France",
+   "de": "Philipp I."
+  },
+  "people": [
+   "Q58907"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Philip I of France (revision 1377227698)",
+    "url": "https://en.wikipedia.org/wiki/Philip_I_of_France?oldid=1377227698"
+   },
+   {
+    "title": "Britannica: Philip I (king of France)",
+    "url": "https://www.britannica.com/facts/Philip-I-king-of-France"
+   }
+  ],
+  "facts": [
+   "The son of Henry I and Anne of Kiev, he bore a Greek name chosen by his mother.",
+   "Crowned at Reims as a boy, he began his reign under the regency of Baldwin V of Flanders.",
+   "Called the Amorous, he put away his queen to marry the countess Bertrade, and was excommunicated for it more than once.",
+   "Over a reign of nearly half a century he added the Vexin and Bourges to the royal domain."
+  ]
+ },
+ {
+  "id": "life-william-rufus",
+  "qid": "Q102005",
+  "name": "Life of William Rufus",
+  "kind": "life",
+  "span": true,
+  "year": 1057,
+  "date": "1057",
+  "end": "1100-08-02",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "New Forest, Hampshire",
+   "qid": "Q14524921",
+   "lat": 50.8667,
+   "lon": -1.5667
+  },
+  "names": {
+   "fr": "Guillaume le Roux",
+   "de": "Wilhelm II."
+  },
+  "people": [
+   "Q102005"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: William II of England (revision 1385631238)",
+    "url": "https://en.wikipedia.org/wiki/William_II_of_England?oldid=1385631238"
+   },
+   {
+    "title": "Britannica: William II, king of England",
+    "url": "https://www.britannica.com/biography/William-II-king-of-England"
+   }
+  ],
+  "facts": [
+   "The third son of William the Conqueror, he was probably nicknamed for his red hair.",
+   "He inherited England while his elder brother Robert Curthose got Normandy.",
+   "He never married or had children, and he began building the original Westminster Hall.",
+   "He brought Scotland firmly under his lordship and recovered Maine."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-baldwin-i-jerusalem",
+  "qid": "Q51717",
+  "name": "Life of Baldwin I of Jerusalem",
+  "kind": "life",
+  "span": true,
+  "year": 1058,
+  "date": "1058",
+  "end": "1118",
+  "region": "Holy Land",
+  "country": "Palestine",
+  "realm": "Kingdom of Jerusalem",
+  "place": {
+   "name": "Church of the Nativity, Bethlehem",
+   "qid": "Q5776",
+   "lat": 31.7054,
+   "lon": 35.2024
+  },
+  "names": {
+   "fr": "Baudouin Ier de Jérusalem",
+   "de": "Balduin I."
+  },
+  "people": [
+   "Q51717"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Baldwin I of Jerusalem (revision 1383284612)",
+    "url": "https://en.wikipedia.org/wiki/Baldwin_I_of_Jerusalem?oldid=1383284612"
+   },
+   {
+    "title": "Encyclopedia.com: Baldwin I",
+    "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/baldwin-i"
+   },
+   {
+    "title": "Britannica: Baldwin I, king of Jerusalem",
+    "url": "https://www.britannica.com/biography/Baldwin-I-king-of-Jerusalem"
+   }
+  ],
+  "facts": [
+   "The youngest son of Eustace II of Boulogne, he gave up a church career to become a knight.",
+   "On the First Crusade he seized Edessa after a riot against its ruler, founding the first crusader state.",
+   "He succeeded his brother Godfrey of Bouillon in Jerusalem, and was crowned king in Bethlehem.",
+   "With Genoese and Venetian fleets he took Acre, Beirut and Sidon, but never Ascalon or Tyre."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-adela-of-normandy",
+  "qid": "Q237886",
+  "name": "Life of Adela of Normandy",
+  "kind": "life",
+  "span": true,
+  "year": 1066,
+  "date": "1066",
+  "end": "1137-03-08",
+  "circa": true,
+  "slack": 5,
+  "region": "Burgundy",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Marcigny",
+   "qid": "Q279310",
+   "lat": 46.2747,
+   "lon": 4.0414
+  },
+  "names": {
+   "fr": "Adèle de Normandie",
+   "de": "Adela von Blois"
+  },
+  "people": [
+   "Q237886"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Adela of Normandy (revision 1380743626)",
+    "url": "https://en.wikipedia.org/wiki/Adela_of_Normandy?oldid=1380743626"
+   },
+   {
+    "title": "Encyclopedia.com: Adela of Blois",
+    "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/adela-blois-1062-c-1137"
+   }
+  ],
+  "facts": [
+   "She was a daughter of William the Conqueror and Matilda of Flanders, and the favourite sister of Henry I of England.",
+   "She married Stephen-Henry, Count of Blois, at Chartres Cathedral.",
+   "She ruled Blois as regent while her husband was on crusade, and urged him to go back after he deserted.",
+   "Her son Stephen took the English throne from her niece Matilda, starting the Anarchy."
+  ]
+ },
+ {
+  "id": "life-henry-count-of-portugal",
+  "qid": "Q319625",
+  "name": "Life of Henry of Burgundy",
+  "kind": "life",
+  "span": true,
+  "year": 1066,
+  "date": "1066",
+  "end": "1112-05-22",
+  "circa": true,
+  "slack": 5,
+  "region": "León",
+  "country": "Spain",
+  "realm": "Kingdom of León",
+  "place": {
+   "name": "Astorga",
+   "qid": "Q465078",
+   "lat": 42.4575,
+   "lon": -6.0569
+  },
+  "names": {
+   "fr": "Henri de Bourgogne",
+   "de": "Heinrich von Burgund"
+  },
+  "people": [
+   "Q319625"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry, Count of Portugal (revision 1384545600)",
+    "url": "https://en.wikipedia.org/wiki/Henry,_Count_of_Portugal?oldid=1384545600"
+   },
+   {
+    "title": "Britannica: Henry, king of Portugal",
+    "url": "https://www.britannica.com/biography/Henry-king-of-Portugal-1057-1112"
+   }
+  ],
+  "facts": [
+   "A member of the Capetian House of Burgundy, born in Dijon, he came to Spain and married a daughter of Alfonso VI.",
+   "He was given the County of Portugal to rule.",
+   "He was a kinsman of his brother-in-law Raymond of Burgundy, though how they were related is unclear.",
+   "His son Afonso Henriques became the first King of Portugal."
+  ]
+ },
+ {
+  "id": "life-henry-i-of-england",
+  "qid": "Q101384",
+  "name": "Life of Henry I of England",
+  "kind": "life",
+  "span": true,
+  "year": 1068,
+  "end": "1135-12-01",
+  "circa": true,
+  "slack": 1,
+  "region": "Normandy",
+  "country": "France",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Lyons-la-Forêt",
+   "qid": "Q115476",
+   "lat": 49.399,
+   "lon": 1.476
+  },
+  "names": {
+   "fr": "Henri Ier Beauclerc",
+   "de": "Heinrich I."
+  },
+  "people": [
+   "Q101384"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry I of England (revision 1382486195)",
+    "url": "https://en.wikipedia.org/wiki/Henry_I_of_England?oldid=1382486195"
+   },
+   {
+    "title": "Britannica: Henry I (king of England)",
+    "url": "https://www.britannica.com/biography/Henry-I-king-of-England"
+   },
+   {
+    "title": "BBC History Magazine: King Henry I dies after eating too many lampreys",
+    "url": "https://www.pressreader.com/uk/bbc-history-magazine/20221027/281745568295092"
+   }
+  ],
+  "facts": [
+   "The youngest son of William the Conqueror, he was taught Latin and the liberal arts and known as Beauclerc.",
+   "He seized the English throne on his brother William Rufus's death, and beat his brother Robert at Tinchebray.",
+   "He quarrelled with Archbishop Anselm and strengthened royal government with the exchequer and travelling justices.",
+   "His only legitimate son drowned in the White Ship, so he named his daughter Matilda as heir."
+  ]
+ },
+ {
+  "id": "life-coloman-king-of-hungary",
+  "qid": "Q83066",
+  "name": "Life of Coloman of Hungary",
+  "kind": "life",
+  "span": true,
+  "year": 1070,
+  "date": "1070",
+  "end": "1116-02-03",
+  "circa": true,
+  "slack": 5,
+  "region": "Hungary",
+  "country": "Hungary",
+  "realm": "Kingdom of Hungary",
+  "place": {
+   "name": "Székesfehérvár",
+   "qid": "Q130212",
+   "lat": 47.191,
+   "lon": 18.4108
+  },
+  "names": {
+   "fr": "Coloman de Hongrie",
+   "de": "Koloman"
+  },
+  "people": [
+   "Q83066"
+  ],
+  "themes": [
+   "monarchy",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Coloman, King of Hungary (revision 1386427008)",
+    "url": "https://en.wikipedia.org/wiki/Coloman,_King_of_Hungary?oldid=1386427008"
+   },
+   {
+    "title": "Britannica: Coloman",
+    "url": "https://www.britannica.com/biography/Coloman"
+   }
+  ],
+  "facts": [
+   "Hungarians called him the Learned or the Book-Lover because of the books he owned.",
+   "Chronicles describe him as half-blind and humpbacked, and his uncle Ladislaus first trained him for the Church.",
+   "He dealt with the crusader bands crossing Hungary, and conquered Croatia, whose last native king died fighting his army.",
+   "He had his brother Álmos and nephew Béla blinded after Álmos plotted against him again and again."
+  ]
+ },
+ {
+  "id": "life-magnus-barefoot",
+  "qid": "Q311996",
+  "name": "Life of Magnus Barefoot",
+  "kind": "life",
+  "span": true,
+  "year": 1073,
+  "date": "1073",
+  "end": "1103-08-24",
+  "region": "Ireland",
+  "country": "United Kingdom",
+  "realm": "Ulaid",
+  "place": {
+   "name": "River Quoile, near Downpatrick",
+   "qid": "Q3332405",
+   "lat": 54.37,
+   "lon": -5.6772
+  },
+  "names": {
+   "fr": "Magnus III de Norvège",
+   "de": "Magnus III."
+  },
+  "people": [
+   "Q311996"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Magnus Barefoot (revision 1361715225)",
+    "url": "https://en.wikipedia.org/wiki/Magnus_Barefoot?oldid=1361715225"
+   },
+   {
+    "title": "Annals of Ulster (CELT, University College Cork)",
+    "url": "https://celt.ucc.ie/published/T100001A/text674.html"
+   },
+   {
+    "title": "Store norske leksikon: Magnus 3 Berrføtt",
+    "url": "https://snl.no/Magnus_3_Berrf%C3%B8tt"
+   }
+  ],
+  "facts": [
+   "His byname may come from the Gaelic short tunic he wore, which left his legs bare.",
+   "The only son of Olaf the Peaceful, he co-ruled Norway uneasily with his cousin Haakon at first.",
+   "He raided Orkney, the Hebrides and Man, built forts on Man and gained the support of Anglesey against the Normans.",
+   "He made peace with Sweden by marrying a daughter of King Inge, and allied with the Irish king Muirchertach Ua Briain."
+  ]
+ },
+ {
+  "id": "life-edgar-scotland",
+  "qid": "Q332140",
+  "name": "Life of Edgar, King of Scots",
+  "kind": "life",
+  "span": true,
+  "year": 1074,
+  "date": "1074",
+  "end": "1107-01-08",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Edinburgh",
+   "qid": "Q23436",
+   "lat": 55.9533,
+   "lon": -3.1892
+  },
+  "names": {
+   "fr": "Edgar Ier d'Écosse",
+   "de": "Edgar"
+  },
+  "people": [
+   "Q332140"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Edgar, King of Scotland (revision 1378906702)",
+    "url": "https://en.wikipedia.org/wiki/Edgar,_King_of_Scotland?oldid=1378906702"
+   },
+   {
+    "title": "The Royal Family: Edgar (r. 1097-1107)",
+    "url": "https://www.royal.uk/edgar-r-1097-1107"
+   },
+   {
+    "title": "Wikipedia: Edgar, King of Scotland (revision 1378906702)",
+    "url": "https://en.wikipedia.org/wiki/Edgar%2C_King_of_Scotland?oldid=1378906702"
+   }
+  ],
+  "facts": [
+   "A son of Malcolm III and Saint Margaret, he was nicknamed Probus, 'the Valiant'.",
+   "He won the throne from his uncle Donald III and his own brother Edmund, backed by his uncle Edgar Ætheling.",
+   "He seems to have recognised the Norwegian king Magnus Barefoot's claim to the Hebrides and Kintyre.",
+   "He founded a priory at Coldingham and sought help from Anselm of Canterbury for Dunfermline Abbey."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-lothair-iii-holy-roman-emperor",
+  "qid": "Q77189",
+  "name": "Life of Lothair III",
+  "kind": "life",
+  "span": true,
+  "year": 1075,
+  "date": "1075",
+  "end": "1137-12",
+  "region": "Tyrol",
+  "country": "Austria",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Breitenwang",
+   "qid": "Q656017",
+   "lat": 47.4889,
+   "lon": 10.7278
+  },
+  "names": {
+   "fr": "Lothaire de Supplinbourg",
+   "de": "Lothar III."
+  },
+  "people": [
+   "Q77189"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lothair III, Holy Roman Emperor (revision 1370940184)",
+    "url": "https://en.wikipedia.org/wiki/Lothair_III,_Holy_Roman_Emperor?oldid=1370940184"
+   },
+   {
+    "title": "Britannica: Lothar II, Holy Roman emperor",
+    "url": "https://www.britannica.com/print/article/348497"
+   }
+  ],
+  "facts": [
+   "The son of a Saxon count killed fighting Henry IV, he became Duke of Saxony and later King of Germany.",
+   "His reign was troubled by the Hohenstaufens, who set up Conrad as a rival king against him.",
+   "He was crowned emperor in Rome by Pope Innocent II, whom he backed against a rival pope.",
+   "He married his only daughter Gertrude to the Welf duke Henry of Bavaria, and campaigned against the Norman kingdom of Sicily."
+  ]
+ },
+ {
+  "id": "life-alexander-i-of-scotland",
+  "qid": "Q60843",
+  "name": "Life of Alexander I of Scotland",
+  "kind": "life",
+  "span": true,
+  "year": 1078,
+  "date": "1078",
+  "end": "1124-04-23",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Stirling Castle",
+   "qid": "Q756268",
+   "lat": 56.1239,
+   "lon": -3.9478
+  },
+  "names": {
+   "fr": "Alexandre Ier d'Écosse",
+   "de": "Alexander I."
+  },
+  "people": [
+   "Q60843"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alexander I of Scotland (revision 1364246682)",
+    "url": "https://en.wikipedia.org/wiki/Alexander_I_of_Scotland?oldid=1364246682"
+   },
+   {
+    "title": "World History Encyclopedia: Alexander I of Scotland",
+    "url": "https://www.worldhistory.org/Alexander_I_of_Scotland/"
+   }
+  ],
+  "facts": [
+   "He was nicknamed 'the Fierce' only after his death.",
+   "A son of Malcolm III and Saint Margaret, he succeeded his brother Edgar and was followed by his brother David.",
+   "He founded a priory on the island of Inchcolm in thanks for surviving a storm at sea nearby.",
+   "His wife Sybilla was an illegitimate daughter of Henry I of England."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-peter-abelard",
+  "qid": "Q4295",
+  "name": "Life of Peter Abelard",
+  "kind": "life",
+  "span": true,
+  "year": 1079,
+  "end": "1142-04-21",
+  "circa": true,
+  "slack": 1,
+  "region": "Burgundy",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Priory of Saint-Marcel, near Chalon-sur-Saône",
+   "qid": "Q203645",
+   "lat": 46.7811,
+   "lon": 4.8539
+  },
+  "names": {
+   "fr": "Pierre Abélard",
+   "de": "Petrus Abaelardus"
+  },
+  "people": [
+   "Q4295"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Peter Abelard (revision 1377313470)",
+    "url": "https://en.wikipedia.org/wiki/Peter_Abelard?oldid=1377313470"
+   },
+   {
+    "title": "Stanford Encyclopedia of Philosophy: Peter Abelard",
+    "url": "https://plato.stanford.edu/entries/abelard/"
+   },
+   {
+    "title": "Britannica: Peter Abelard",
+    "url": "https://www.britannica.com/biography/Peter-Abelard"
+   }
+  ],
+  "facts": [
+   "The eldest son of a Breton knight, he became the most famous lecturer in Paris and a master of dialectic.",
+   "His love affair with his student Héloïse ended his teaching career and is what history remembers him for best.",
+   "He was celebrated for his treatment of the problem of universals, and was condemned for his teaching on the Trinity.",
+   "He wrote The History of My Calamities, an early autobiography."
+  ]
+ },
+ {
+  "id": "life-matilda-of-scotland",
+  "qid": "Q232761",
+  "name": "Life of Matilda of Scotland",
+  "kind": "life",
+  "span": true,
+  "year": 1080,
+  "date": "1080",
+  "end": "1118-05-01",
+  "circa": true,
+  "slack": 5,
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Palace of Westminster",
+   "qid": "Q62408",
+   "lat": 51.4994,
+   "lon": -0.1242
+  },
+  "names": {
+   "fr": "Mathilde d'Écosse",
+   "de": "Edith von Schottland"
+  },
+  "people": [
+   "Q232761"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Matilda of Scotland (revision 1375964987)",
+    "url": "https://en.wikipedia.org/wiki/Matilda_of_Scotland?oldid=1375964987"
+   },
+   {
+    "title": "Westminster Abbey: Matilda (Maud), wife of Henry I",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/matilda-maud-wife-of-henry-i"
+   }
+  ],
+  "facts": [
+   "Christened Edith, she was a daughter of Malcolm III of Scotland and descended from the old English royal house.",
+   "Henry I married her to tie his rule to the House of Wessex, once it was shown she had never become a nun.",
+   "She acted as regent while the king was away, led a literary court, and was remembered as 'Good Queen Maud'.",
+   "Her son William Adelin drowned in the White Ship, and through her daughter she is an ancestor of all later English monarchs."
+  ]
+ },
+ {
+  "id": "life-pope-eugene-iii",
+  "qid": "Q167610",
+  "name": "Life of Pope Eugene III",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 1080,
+  "end": "1153-07-08",
+  "circa": true,
+  "slack": 10,
+  "region": "Papal States",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Tivoli",
+   "qid": "Q159605",
+   "lat": 41.9667,
+   "lon": 12.8
+  },
+  "names": {
+   "fr": "Eugène III",
+   "de": "Eugen III."
+  },
+  "people": [
+   "Q167610"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Eugene III (revision 1379529847)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Eugene_III?oldid=1379529847"
+   },
+   {
+    "title": "Britannica: Blessed Eugenius III",
+    "url": "https://www.britannica.com/biography/Blessed-Eugenius-III"
+   }
+  ],
+  "facts": [
+   "Born near Pisa, he was a canon of the cathedral there before becoming a monk.",
+   "He was a pupil and friend of Bernard of Clairvaux, who protested at his election as a mere rustic.",
+   "He was the first Cistercian to become pope.",
+   "When Edessa fell to the Muslims, he proclaimed the Second Crusade."
+  ]
+ },
+ {
+  "id": "life-suger",
+  "qid": "Q137934",
+  "name": "Life of Abbot Suger",
+  "kind": "life",
+  "span": true,
+  "year": 1080,
+  "date": "1080",
+  "end": "1151-01-13",
+  "circa": true,
+  "slack": 5,
+  "region": "Paris",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Saint-Denis",
+   "qid": "Q160506",
+   "lat": 48.9356,
+   "lon": 2.3539
+  },
+  "names": {
+   "fr": "Suger",
+   "de": "Suger von Saint-Denis"
+  },
+  "people": [
+   "Q137934"
+  ],
+  "themes": [
+   "architecture",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Suger (revision 1386932922)",
+    "url": "https://en.wikipedia.org/wiki/Suger?oldid=1386932922"
+   },
+   {
+    "title": "Britannica: Suger",
+    "url": "https://www.britannica.com/biography/Suger"
+   }
+  ],
+  "facts": [
+   "Given to the abbey of Saint-Denis as an oblate as a boy, he claimed humble origins.",
+   "He was sent as a royal envoy to the fleeing Pope Gelasius II and to the court of Calixtus II.",
+   "He was chief adviser to Louis VI and to his son Louis VII, and ruled France as regent during the Second Crusade.",
+   "His rebuilding of his abbey church at Saint-Denis is credited with creating the Gothic style."
+  ]
+ },
+ {
+  "id": "life-urraca-of-leon-and-castile",
+  "qid": "Q128701",
+  "name": "Life of Urraca of León and Castile",
+  "kind": "life",
+  "span": true,
+  "year": 1080,
+  "date": "1080",
+  "end": "1126-03-08",
+  "region": "Castile",
+  "country": "Spain",
+  "realm": "Kingdom of León and Castile",
+  "place": {
+   "name": "Castle of Saldaña",
+   "qid": "Q5757750",
+   "lat": 42.5269,
+   "lon": -4.7367
+  },
+  "names": {
+   "fr": "Urraque Ire de León",
+   "de": "Urraca I."
+  },
+  "people": [
+   "Q128701"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Urraca of León and Castile (revision 1387540293)",
+    "url": "https://en.wikipedia.org/wiki/Urraca_of_Le%C3%B3n_and_Castile?oldid=1387540293"
+   },
+   {
+    "title": "Britannica: Urraca",
+    "url": "https://www.britannica.com/biography/Urraca"
+   }
+  ],
+  "facts": [
+   "She was nicknamed the Reckless.",
+   "The only child of Alfonso VI and Constance of Burgundy, she first married Raymond of Burgundy.",
+   "She inherited her father's kingdoms after her brother was killed at Uclés, and claimed the title Empress of All Spain.",
+   "She is considered the first western European queen to reign in her own right, and was succeeded by her son Alfonso VII."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-henry-v-emperor",
+  "qid": "Q151707",
+  "name": "Life of Emperor Henry V",
+  "kind": "life",
+  "span": true,
+  "year": 1081,
+  "date": "1081",
+  "end": "1125-05-23",
+  "region": "Holy Roman Empire",
+  "country": "Netherlands",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Utrecht",
+   "qid": "Q803",
+   "lat": 52.0908,
+   "lon": 5.1217
+  },
+  "names": {
+   "fr": "Henri V du Saint-Empire",
+   "de": "Heinrich V."
+  },
+  "people": [
+   "Q151707"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Henry V, Holy Roman Emperor (revision 1381902659)",
+    "url": "https://en.wikipedia.org/wiki/Henry_V%2C_Holy_Roman_Emperor?oldid=1381902659"
+   },
+   {
+    "title": "Britannica: Henry V, Holy Roman emperor",
+    "url": "https://www.britannica.com/facts/Henry-V-Holy-Roman-emperor"
+   }
+  ],
+  "facts": [
+   "The last Salian ruler, he sided with his father's enemies and forced the old emperor to abdicate.",
+   "He captured Pope Paschal II and forced him to perform his imperial coronation.",
+   "He ended the Investiture Controversy with Pope Callixtus II in the Concordat of Worms.",
+   "Once crowned emperor he fell back on autocratic rule, until the princes forced him to make terms with the papacy."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-louis-vi",
+  "qid": "Q165883",
+  "name": "Life of Louis the Fat",
+  "kind": "life",
+  "span": true,
+  "year": 1081,
+  "date": "1081-12-01",
+  "end": "1137-08-01",
+  "circa": true,
+  "slack": 1,
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Béthisy-Saint-Pierre, near Senlis",
+   "qid": "Q48622322",
+   "lat": 49.302,
+   "lon": 2.8072
+  },
+  "names": {
+   "fr": "Louis VI",
+   "de": "Ludwig VI."
+  },
+  "people": [
+   "Q165883"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Louis VI of France (revision 1377728175)",
+    "url": "https://en.wikipedia.org/wiki/Louis_VI_of_France?oldid=1377728175"
+   },
+   {
+    "title": "Britannica: Louis VI",
+    "url": "https://www.britannica.com/biography/Louis-VI"
+   }
+  ],
+  "facts": [
+   "He was the son of Philip I of France and Bertha of Holland.",
+   "He spent his reign fighting the robber barons around Paris and Henry I of England over Normandy.",
+   "By his forties he had grown so heavy he could hardly lead his armies, hence his nickname.",
+   "His life was written up in praise by his loyal adviser Suger, abbot of Saint-Denis."
+  ]
+ },
+ {
+  "id": "life-anna-komnene",
+  "qid": "Q179284",
+  "name": "Life of Anna Komnene",
+  "kind": "life",
+  "span": true,
+  "year": 1083,
+  "date": "1083-12-01",
+  "end": "1153",
+  "region": "Byzantium",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Porphyra Chamber, Great Palace of Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Anne Comnène",
+   "de": "Anna Komnena"
+  },
+  "people": [
+   "Q179284"
+  ],
+  "themes": [
+   "learning",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Anna Komnene (revision 1387323267)",
+    "url": "https://en.wikipedia.org/wiki/Anna_Komnene?oldid=1387323267"
+   },
+   {
+    "title": "Britannica: Anna Comnena",
+    "url": "https://www.britannica.com/biography/Anna-Comnena"
+   }
+  ],
+  "facts": [
+   "Born 'in the purple', she was the daughter of Emperor Alexios I Komnenos.",
+   "As a child she was betrothed to Constantine Doukas, then heir to the throne, until her brother John displaced them.",
+   "She married Nikephoros Bryennios and is commonly believed to have plotted to put him on the throne in place of her brother.",
+   "Her history of her father's reign, the Alexiad, is a key source for the early Crusades."
+  ]
+ },
+ {
+  "id": "life-pope-innocent-ii",
+  "qid": "Q170386",
+  "name": "Life of Pope Innocent II",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 1083,
+  "end": "1143-09-24",
+  "circa": true,
+  "slack": 10,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Papal States",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Innocent II",
+   "de": "Innozenz II."
+  },
+  "people": [
+   "Q170386"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Innocent II (revision 1376230968)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Innocent_II?oldid=1376230968"
+   },
+   {
+    "title": "Britannica: Innocent II",
+    "url": "https://www.britannica.com/EBchecked/topic/288620/Innocent-II"
+   }
+  ],
+  "facts": [
+   "A Roman and former Cluniac monk, he was sent to Worms to conclude the concordat with Emperor Henry V.",
+   "His election was disputed, and for years he struggled against the supporters of Anacletus II.",
+   "Bernard of Clairvaux championed his cause in France.",
+   "He crowned Lothair III emperor in return for his support, and presided over the Second Lateran Council."
+  ]
+ },
+ {
+  "id": "life-david-i-of-scotland",
+  "qid": "Q216787",
+  "name": "Life of David I of Scotland",
+  "kind": "life",
+  "span": true,
+  "year": 1084,
+  "date": "1084",
+  "end": "1153-05-24",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Scotland",
+  "place": {
+   "name": "Carlisle",
+   "qid": "Q192896",
+   "lat": 54.8947,
+   "lon": -2.9364
+  },
+  "names": {
+   "fr": "David Ier d'Écosse",
+   "de": "David I."
+  },
+  "people": [
+   "Q216787"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: David I of Scotland (revision 1379050083)",
+    "url": "https://en.wikipedia.org/wiki/David_I_of_Scotland?oldid=1379050083"
+   },
+   {
+    "title": "Britannica: David I",
+    "url": "https://www.britannica.com/biography/David-I"
+   }
+  ],
+  "facts": [
+   "The youngest son of Malcolm III and Queen Margaret, he spent his youth at the court of Henry I of England.",
+   "Before becoming king he ruled as Prince of the Cumbrians, and he took the throne after his brother Alexander.",
+   "He backed his niece Empress Matilda against King Stephen and was defeated at the Battle of the Standard.",
+   "His reign brought burghs, monasteries and Norman knights to Scotland, changes called the Davidian Revolution."
+  ]
+ },
+ {
+  "id": "life-john-ii-komnenos",
+  "qid": "Q41628",
+  "name": "Life of John II Komnenos",
+  "kind": "life",
+  "span": true,
+  "year": 1087,
+  "date": "1087",
+  "end": "1143-04-08",
+  "region": "Cilicia",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Mount Taurus, Cilicia",
+   "qid": "Q620864",
+   "lat": 36.985,
+   "lon": 35.12
+  },
+  "names": {
+   "fr": "Jean II Comnène",
+   "de": "Johannes II."
+  },
+  "people": [
+   "Q41628"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: John II Komnenos (revision 1371676352)",
+    "url": "https://en.wikipedia.org/wiki/John_II_Komnenos?oldid=1371676352"
+   },
+   {
+    "title": "Britannica: John II Comnenus",
+    "url": "https://www.britannica.com/biography/John-II-Comnenus"
+   }
+  ],
+  "facts": [
+   "He was called 'John the Beautiful', though the name referred to his character rather than his looks.",
+   "The eldest son of Alexios I Komnenos and Irene Doukaina, he was born to a reigning emperor.",
+   "He defeated the Pechenegs, Hungarians and Serbs in the Balkans and led many campaigns against the Turks in Asia Minor.",
+   "He marched into Muslim Syria with the Crusader states, but was let down by his Crusader allies."
+  ]
+ },
+ {
+  "id": "life-sigurd-crusader",
+  "qid": "Q313005",
+  "name": "Life of Sigurd the Crusader",
+  "kind": "life",
+  "span": true,
+  "year": 1089,
+  "date": "1089",
+  "end": "1130-03-26",
+  "region": "Norway",
+  "country": "Norway",
+  "realm": "Kingdom of Norway",
+  "place": {
+   "name": "Oslo",
+   "qid": "Q585",
+   "lat": 59.9133,
+   "lon": 10.7389
+  },
+  "names": {
+   "fr": "Sigurd Ier Jorsalafari Magnusson de Norvège",
+   "de": "Sigurd I."
+  },
+  "people": [
+   "Q313005"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sigurd the Crusader (revision 1379237985)",
+    "url": "https://en.wikipedia.org/wiki/Sigurd_the_Crusader?oldid=1379237985"
+   },
+   {
+    "title": "Britannica: Sigurd I Magnusson",
+    "url": "https://www.britannica.com/biography/Sigurd-I-Magnusson"
+   },
+   {
+    "title": "Store norske leksikon: Sigurd Jorsalfare",
+    "url": "https://snl.no/Sigurd_Jorsalfare"
+   }
+  ],
+  "facts": [
+   "As a boy he went with his father Magnus Barefoot on his western expedition and was made Earl of Orkney.",
+   "He ruled Norway together with his half-brothers Øystein and Olaf, in what is seen as a golden age.",
+   "He led the Norwegian Crusade and is regarded as the first king to take part in a crusade himself.",
+   "On his way home he gave all his ships to the emperor in Constantinople, and many of his men joined the Varangian Guard."
+  ]
+ },
+ {
+  "id": "life-bernard-of-clairvaux",
+  "qid": "Q188411",
+  "name": "Life of Bernard of Clairvaux",
+  "kind": "life",
+  "span": true,
+  "year": 1090,
+  "date": "1090",
+  "end": "1153-08-20",
+  "circa": true,
+  "slack": 1,
+  "region": "Champagne",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Clairvaux Abbey",
+   "qid": "Q647070",
+   "lat": 48.1472,
+   "lon": 4.7889
+  },
+  "names": {
+   "fr": "Bernard de Clairvaux",
+   "de": "Bernhard von Clairvaux"
+  },
+  "people": [
+   "Q188411"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bernard of Clairvaux (revision 1386533287)",
+    "url": "https://en.wikipedia.org/wiki/Bernard_of_Clairvaux?oldid=1386533287"
+   },
+   {
+    "title": "Britannica: St. Bernard of Clairvaux",
+    "url": "https://www.britannica.com/biography/Saint-Bernard-of-Clairvaux"
+   }
+  ],
+  "facts": [
+   "Born into a noble family near Dijon, he was sent to found the abbey of Clairvaux soon after becoming a monk at Cîteaux.",
+   "He traced the outlines of the Rule of the Knights Templar at the Council of Troyes.",
+   "In a papal schism he argued for Innocent II against the antipope Anacletus II.",
+   "His famous sermon at Vézelay drew many into the Second Crusade, which went on to fail."
+  ]
+ },
+ {
+  "id": "life-heloise",
+  "qid": "Q5656",
+  "name": "Life of Héloïse",
+  "kind": "life",
+  "span": true,
+  "year": 1090,
+  "date": "1090",
+  "end": "1164-05-16",
+  "region": "Champagne",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Paraclete Abbey, near Nogent-sur-Seine",
+   "qid": "Q380385",
+   "lat": 48.467,
+   "lon": 3.5697
+  },
+  "names": {
+   "fr": "Héloïse",
+   "de": "Heloisa"
+  },
+  "people": [
+   "Q5656"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Heloise (revision 1385560606)",
+    "url": "https://en.wikipedia.org/wiki/Heloise?oldid=1385560606"
+   },
+   {
+    "title": "Britannica: Héloïse",
+    "url": "https://www.britannica.com/biography/Heloise-French-nun"
+   }
+  ],
+  "facts": [
+   "Her letters to Peter Abelard are counted among the foundations of French literature.",
+   "Her uncle Fulbert, a canon of Notre Dame, brought her to Paris from her childhood home at Argenteuil.",
+   "She named her son by Abelard Astrolabe, after the instrument for reading the stars.",
+   "As abbess she also had a name as a physician."
+  ],
+  "circa": true,
+  "slack": 10,
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-stephen",
+  "qid": "Q60849",
+  "name": "Life of King Stephen",
+  "kind": "life",
+  "span": true,
+  "year": 1092,
+  "date": "1092",
+  "end": "1154-10-25",
+  "region": "England",
+  "country": "United Kingdom",
+  "realm": "Kingdom of England",
+  "place": {
+   "name": "Dover",
+   "qid": "Q179224",
+   "lat": 51.1275,
+   "lon": 1.3122
+  },
+  "names": {
+   "fr": "Étienne d'Angleterre",
+   "de": "Stephan"
+  },
+  "people": [
+   "Q60849"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Stephen, King of England (revision 1375940733)",
+    "url": "https://en.wikipedia.org/wiki/Stephen%2C_King_of_England?oldid=1375940733"
+   },
+   {
+    "title": "Westminster Abbey: Stephen",
+    "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/stephen"
+   }
+  ],
+  "facts": [
+   "A grandson of William the Conqueror through his mother Adela, he was raised at the court of his uncle Henry I.",
+   "He narrowly escaped drowning in the White Ship, which took Henry I's only legitimate son.",
+   "He seized the English throne despite his oaths to support Henry I's daughter, the Empress Matilda.",
+   "His reign is remembered as the Anarchy, a long civil war in which he was captured at Lincoln."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-conrad-iii-of-germany",
+  "qid": "Q157133",
+  "name": "Life of Conrad III of Germany",
+  "kind": "life",
+  "span": true,
+  "year": 1093,
+  "date": "1093",
+  "end": "1152-02-15",
+  "region": "Germany",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Bamberg",
+   "qid": "Q3936",
+   "lat": 49.8917,
+   "lon": 10.8917
+  },
+  "names": {
+   "fr": "Conrad III de Hohenstaufen",
+   "de": "Konrad III."
+  },
+  "people": [
+   "Q157133"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Conrad III of Germany (revision 1386793412)",
+    "url": "https://en.wikipedia.org/wiki/Conrad_III_of_Germany?oldid=1386793412"
+   },
+   {
+    "title": "Britannica: Conrad III",
+    "url": "https://www.britannica.com/biography/Conrad-III"
+   }
+  ],
+  "facts": [
+   "A grandson of Henry IV through his mother, he was the first king of the Hohenstaufen family.",
+   "He had been anti-king against his predecessor Lothair III and was crowned King of Italy at Monza.",
+   "On the Second Crusade with Louis VII he was beaten at Dorylaeum and later failed in sieges in the Holy Land.",
+   "His reign saw the start of the conflicts between Guelphs and Ghibellines, and his nephew Frederick Barbarossa succeeded him."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-roger-ii-of-sicily",
+  "qid": "Q193901",
+  "name": "Life of Roger II of Sicily",
+  "kind": "life",
+  "span": true,
+  "year": 1095,
+  "date": "1095-12-22",
+  "end": "1154-02-26",
+  "region": "Sicily",
+  "country": "Italy",
+  "realm": "Kingdom of Sicily",
+  "place": {
+   "name": "Palermo",
+   "qid": "Q2656",
+   "lat": 38.1157,
+   "lon": 13.3613
+  },
+  "names": {
+   "fr": "Roger II de Sicile",
+   "de": "Roger II."
+  },
+  "people": [
+   "Q193901"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Roger II of Sicily (revision 1380652304)",
+    "url": "https://en.wikipedia.org/wiki/Roger_II_of_Sicily?oldid=1380652304"
+   },
+   {
+    "title": "Britannica: Roger II",
+    "url": "https://www.britannica.com/biography/Roger-II"
+   }
+  ],
+  "facts": [
+   "The youngest son of the Norman count Roger I, he began as a boy count of Sicily under his mother Adelaide's regency.",
+   "He added Apulia and Calabria to his lands and was crowned the first king of Sicily.",
+   "Lothair III, Pisa, Genoa and the Byzantine emperor John II all opposed the growth of his kingdom.",
+   "He even styled himself King of Africa after his conquests along the North African coast."
+  ]
+ },
+ {
+  "id": "life-peter-lombard",
+  "qid": "Q315347",
+  "name": "Life of Peter Lombard",
+  "kind": "life",
+  "span": true,
+  "year": 1096,
+  "end": "1160-08",
+  "circa": true,
+  "slack": 5,
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of France",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3522
+  },
+  "names": {
+   "fr": "Pierre Lombard",
+   "de": "Petrus Lombardus"
+  },
+  "people": [
+   "Q315347"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Peter Lombard (revision 1385560814)",
+    "url": "https://en.wikipedia.org/wiki/Peter_Lombard?oldid=1385560814"
+   },
+   {
+    "title": "Britannica: Peter Lombard",
+    "url": "https://www.britannica.com/biography/Peter-Lombard"
+   }
+  ],
+  "facts": [
+   "Bernard of Clairvaux recommended him to the canons of Saint-Victor when he arrived in Paris.",
+   "He taught for years at the cathedral school of Notre-Dame, meeting Peter Abelard and Hugh of St. Victor.",
+   "The Italian theologian ended his career as Bishop of Paris.",
+   "Universities knew him as the 'Master of the Sentences', after his standard textbook of theology."
+  ],
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-hildegard",
+  "qid": "Q70991",
+  "name": "Life of Hildegard of Bingen",
+  "kind": "life",
+  "span": true,
+  "year": 1098,
+  "end": "1179-09-17",
+  "circa": true,
+  "slack": 1,
+  "region": "Rhineland",
+  "country": "Germany",
+  "realm": "Holy Roman Empire",
+  "place": {
+   "name": "Rupertsberg Abbey, Bingen",
+   "qid": "Q557972",
+   "lat": 49.9658,
+   "lon": 7.8892
+  },
+  "names": {
+   "fr": "Hildegarde de Bingen",
+   "de": "Hildegard von Bingen"
+  },
+  "people": [
+   "Q70991"
+  ],
+  "themes": [
+   "church",
+   "learning",
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Hildegard of Bingen (revision 1388224435)",
+    "url": "https://en.wikipedia.org/wiki/Hildegard_of_Bingen?oldid=1388224435"
+   },
+   {
+    "title": "Deutsche Biographie: Hildegard von Bingen",
+    "url": "https://www.deutsche-biographie.de/pnd118550993.html"
+   },
+   {
+    "title": "Britannica: St. Hildegard",
+    "url": "https://www.britannica.com/biography/Saint-Hildegard"
+   }
+  ],
+  "facts": [
+   "Sickly from birth, she was given to the Benedictine monastery of Disibodenberg and said she had seen visions from a young age.",
+   "Known as the Sibyl of the Rhine, she founded the convents of Rupertsberg and Eibingen.",
+   "She wrote on plants and medicine, and even invented a language of her own, the Lingua Ignota.",
+   "More of her chants survive than of any other composer of the Middle Ages, and her Ordo Virtutum is an early morality play."
+  ]
+ }
+]

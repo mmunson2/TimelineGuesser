@@ -93,7 +93,7 @@ DATE_PROPS = dict((k, props) for k, _, props, _ in harvest.GROUPS)
 DATE_PROPS.update({"birth": ["P569"], "death": ["P570"], "reign": ["P580"],
                    "coronation": ["P585"], "law": ["P571", "P585", "P577"],
                    "religion": ["P585", "P580", "P571"], "invention": ["P575", "P571", "P577"],
-                   "exploration": ["P580", "P585"]})
+                   "exploration": ["P580", "P585"], "life": ["P569"]})
 PERSON_KINDS = {"birth", "death", "accession"}
 THEMES = {"monarchy", "war", "church", "learning", "art", "architecture", "law",
           "trade", "exploration", "science", "disaster", "society"}
@@ -108,12 +108,16 @@ def kinds_in_strings():
     return set(re.findall(r'"(\w+)":', block.group(1))) if block else set()
 
 
-def load(only=None):
+def load(only=None, drafts=False):
+    """Every entry; a life still holding its `_pool` (build/lives.py) is a
+    draft and left out unless `drafts`."""
     events = []
     pattern = (only + ".json") if only else "*.json"
     for path in sorted(glob.glob(os.path.join(EVENTS_DIR, pattern))):
         with open(path, encoding="utf-8") as f:
             for e in json.load(f):
+                if "_pool" in e and not drafts:
+                    continue
                 e["_file"] = os.path.basename(path)
                 events.append(e)
     return events
@@ -146,10 +150,15 @@ def check_entry(e, kinds, seen):
     if e["kind"] not in kinds:
         errors.append("kind %r has no label in i18n/en.js" % e["kind"])
     year = e["year"]
-    if not isinstance(year, int) or not ERA["from"] <= year <= ERA["to"]:
+    # A life (the Lifetimes test) may start before the era; it is filed by
+    # its birth clamped into the era, in <century>-lives.json.
+    filed = min(max(year, ERA["from"]), ERA["to"]) if e["kind"] == "life" and isinstance(year, int) else year
+    if not isinstance(year, int) or not ERA["from"] <= filed <= ERA["to"]:
         errors.append("year %r outside the era" % year)
-    elif not e["_file"].startswith(century_file(year)[:4]):
-        errors.append("belongs in %s" % century_file(year))
+    elif not e["_file"].startswith(century_file(filed)[:4]):
+        errors.append("belongs in %s" % century_file(filed))
+    elif e["kind"] == "life" and not (e["_file"].endswith("-lives.json") and e.get("span")):
+        errors.append("a life is a span, in a -lives.json file")
     if e.get("date") and not str(e["date"]).startswith("%04d" % year):
         errors.append("date %s is not in year %s" % (e["date"], year))
     if not 1 <= len(e["themes"]) <= 3 or set(e["themes"]) - THEMES:

@@ -194,6 +194,14 @@ def main():
             assert len(kinds) == n and "death" not in kinds, kinds
             page.click("#reset")
             page.wait_for_timeout(200)
+            # Lifetimes: lives instead of births and deaths, and lives nowhere else.
+            page.click("#splash-lifetimes")
+            page.wait_for_timeout(200)
+            kinds = page.evaluate("TimelineGuesser.rounds.map(r => r.ev.kind)")
+            assert len(kinds) == n and not {"birth", "death"} & set(kinds), kinds
+            assert not any(e["kind"] == "life" for e in page.evaluate("TimelineGuesser.events")), "a life outside its test"
+            page.click("#reset")
+            page.wait_for_timeout(200)
 
             # Explore.
             page.click("#splash-explore")

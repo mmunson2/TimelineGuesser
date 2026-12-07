@@ -127,7 +127,8 @@ window.STRINGS = {
     "easy": "Easy",
     "medium": "Medium",
     "hard": "Hard",
-    "nodeaths": "No deaths"
+    "nodeaths": "No deaths",
+    "lifetimes": "Lifetimes"
   },
 
   "mode": {
@@ -169,6 +170,7 @@ window.STRINGS = {
     "music": "Music",
     "treatise": "Treatise",
     "period": "Era",
+    "life": "Lifetime",
     "other": "Event"
   },
 

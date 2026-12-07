@@ -1,0 +1,2159 @@
+[
+ {
+  "id": "life-john-iv-pope",
+  "qid": "Q199491",
+  "name": "Life of Pope John IV",
+  "kind": "life",
+  "span": true,
+  "year": 600,
+  "date": "0600",
+  "end": "0642-10-12",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Jean IV",
+   "de": "Johannes IV."
+  },
+  "people": [
+   "Q199491"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope John IV (revision 1371743133)",
+    "url": "https://en.wikipedia.org/wiki/Pope_John_IV?oldid=1371743133"
+   },
+   {
+    "title": "Britannica: John IV",
+    "url": "https://www.britannica.com/biography/John-IV-pope"
+   }
+  ],
+  "facts": [
+   "He was a Dalmatian, from Iadera, the son of an advocate, and archdeacon of Rome when elected.",
+   "He sent Abbot Martin with money to ransom captives taken by Slavs in Dalmatia and Istria.",
+   "He built an oratory at the Lateran for Dalmatian saints' relics, with a mosaic of himself holding it.",
+   "He condemned Monothelitism and wrote to the Irish about their date for Easter."
+  ]
+ },
+ {
+  "id": "life-dagobert-i",
+  "qid": "Q109860",
+  "name": "Life of Dagobert I",
+  "kind": "life",
+  "span": true,
+  "year": 603,
+  "date": "0603",
+  "end": "0639-01-19",
+  "circa": true,
+  "slack": 5,
+  "region": "France",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Épinay-sur-Seine",
+   "qid": "Q206961",
+   "lat": 48.9553,
+   "lon": 2.3092
+  },
+  "names": {
+   "fr": "Dagobert Ier",
+   "de": "Dagobert I."
+  },
+  "people": [
+   "Q109860"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Dagobert I (revision 1385627653)",
+    "url": "https://en.wikipedia.org/wiki/Dagobert_I?oldid=1385627653"
+   },
+   {
+    "title": "Britannica: Dagobert I",
+    "url": "https://www.britannica.com/biography/Dagobert-I"
+   }
+  ],
+  "facts": [
+   "A grandson of Fredegund, he was raised in Austrasia under the care of Arnulf of Metz and Pepin of Landen.",
+   "He is remembered as the last Merovingian king to wield real power before the mayors of the palace took over.",
+   "He had made his young son Sigebert king of Austrasia to placate its nobles.",
+   "A French nursery rhyme, 'Le bon roi Dagobert', mocks him being rescued from silly scrapes by his adviser Saint Eligius."
+  ],
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-leo-ii-pope",
+  "qid": "Q103328",
+  "name": "Life of Pope Leo II",
+  "kind": "life",
+  "span": true,
+  "year": 611,
+  "date": "0611",
+  "end": "0683-06-28",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Léon II",
+   "de": "Leo II."
+  },
+  "people": [
+   "Q103328"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Leo II (revision 1366129813)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Leo_II?oldid=1366129813"
+   },
+   {
+    "title": "Britannica: Saint Leo II",
+    "url": "https://www.britannica.com/biography/Saint-Leo-II"
+   }
+  ],
+  "facts": [
+   "A Sicilian, he was known as an eloquent preacher with an interest in music.",
+   "He may have been among the Sicilian clergy driven to Rome by the Caliphate's raids on Sicily.",
+   "He confirmed the council that condemned Monothelitism, and the condemnation of his predecessor Honorius.",
+   "He moved martyrs' relics from the catacombs to churches inside the walls, apparently because of Lombard raids."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-heraclius-constantine",
+  "qid": "Q41615",
+  "name": "Life of Heraclius Constantine",
+  "kind": "life",
+  "span": true,
+  "year": 612,
+  "date": "0612",
+  "end": "0641-05-25",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Chalcedon",
+   "qid": "Q337381",
+   "lat": 40.9844,
+   "lon": 29.0272
+  },
+  "names": {
+   "fr": "Constantin III",
+   "de": "Konstantin III."
+  },
+  "people": [
+   "Q41615"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Heraclius Constantine (revision 1386251835)",
+    "url": "https://en.wikipedia.org/wiki/Heraclius_Constantine?oldid=1386251835"
+   },
+   {
+    "title": "Britannica: Constantine III",
+    "url": "https://www.britannica.com/biography/Constantine-III-Byzantine-emperor"
+   }
+  ],
+  "facts": [
+   "The eldest son of Emperor Heraclius and his first wife Fabia Eudokia, he was crowned co-emperor as a baby.",
+   "As a teenager he took part in the defence of Constantinople when Persians and Avars besieged it.",
+   "He reigned alone for only about three months, sharing the throne with his half-brother Heraclonas.",
+   "Fearing his stepmother Martina, he sent a vast sum to the army to secure his sons' succession; he is often numbered Constantine III."
+  ]
+ },
+ {
+  "id": "life-donus",
+  "qid": "Q103545",
+  "name": "Life of Pope Donus",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 618,
+  "end": "0678-04-11",
+  "circa": true,
+  "slack": 10,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Donus",
+   "de": "Donus"
+  },
+  "people": [
+   "Q103545"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Donus (revision 1361413442)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Donus?oldid=1361413442"
+   },
+   {
+    "title": "Britannica: Donus",
+    "url": "https://www.britannica.com/biography/Donus"
+   }
+  ],
+  "facts": [
+   "He was already elderly when chosen, the son of a Roman named Maurice.",
+   "He paved the atrium of St Peter's with large blocks of white marble.",
+   "He broke up a colony of Nestorian monks he found in a Syrian monastery in Rome.",
+   "Under him the archbishop of Ravenna returned to obedience, ending a schism."
+  ]
+ },
+ {
+  "id": "life-pope-agatho",
+  "qid": "Q104467",
+  "name": "Life of Pope Agatho",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 621,
+  "end": "0681-01-10",
+  "circa": true,
+  "slack": 10,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8933,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Agathon",
+   "de": "Agatho"
+  },
+  "people": [
+   "Q104467"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Agatho (revision 1366127810)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Agatho?oldid=1366127810"
+   },
+   {
+    "title": "Britannica: Saint Agatho",
+    "url": "https://www.britannica.com/biography/Saint-Agatho"
+   }
+  ],
+  "facts": [
+   "Church records claim he served as a centenarian, making him the longest-lived pope, though modern research doubts it.",
+   "A Sicilian of Greek origin, he had been a monk in Palermo and treasurer of the Roman church.",
+   "He heard the appeal of Wilfrid of York against Archbishop Theodore's carving up of his diocese.",
+   "During his papacy the Sixth Ecumenical Council met in Constantinople to deal with Monothelitism."
+  ]
+ },
+ {
+  "id": "life-marwan-i",
+  "qid": "Q298577",
+  "name": "Life of Marwan I",
+  "kind": "life",
+  "span": true,
+  "year": 623,
+  "date": "0623",
+  "end": "0685",
+  "region": "Syria",
+  "country": "Syria",
+  "realm": "Umayyad Caliphate",
+  "place": {
+   "name": "Jabiyah",
+   "qid": "Q3607443",
+   "lat": 32.9189,
+   "lon": 35.9967
+  },
+  "names": {
+   "fr": "Marwān Ier",
+   "de": "Marwan I."
+  },
+  "people": [
+   "Q298577"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Marwan I (revision 1387011487)",
+    "url": "https://en.wikipedia.org/wiki/Marwan_I?oldid=1387011487"
+   },
+   {
+    "title": "Britannica: Marwān I ibn al-Ḥakam",
+    "url": "https://www.britannica.com/biography/Marwan-I-ibn-al-Hakam"
+   }
+  ],
+  "facts": [
+   "He served his cousin, Caliph Uthman, as governor of Fars and as secretary, and was wounded defending him.",
+   "He fought for Aisha's party at the Battle of the Camel and later governed Medina under Mu'awiya.",
+   "Loyalist Syrian tribal chiefs chose him as caliph over the young Khalid, son of Yazid.",
+   "He founded the Marwanid house, which ruled until the Umayyad dynasty fell."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-ibn-al-zubayr",
+  "qid": "Q307665",
+  "name": "Life of Abd Allah ibn al-Zubayr",
+  "kind": "life",
+  "span": true,
+  "year": 624,
+  "date": "0624",
+  "end": "0692",
+  "region": "Arabia",
+  "country": "Saudi Arabia",
+  "realm": "Zubayrid Caliphate",
+  "place": {
+   "name": "Mecca",
+   "qid": "Q5806",
+   "lat": 21.4225,
+   "lon": 39.8233
+  },
+  "names": {
+   "fr": "Abdullah ibn az-Zubayr",
+   "de": "ʿAbdallāh ibn az-Zubair"
+  },
+  "people": [
+   "Q307665"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Abd Allah ibn al-Zubayr (revision 1386365773)",
+    "url": "https://en.wikipedia.org/wiki/Abd_Allah_ibn_al-Zubayr?oldid=1386365773"
+   },
+   {
+    "title": "Britannica: ʿAbd Allāh ibn al-Zubayr",
+    "url": "https://www.britannica.com/biography/Abd-Allah-ibn-al-Zubayr"
+   }
+  ],
+  "facts": [
+   "He was a grandson of Abu Bakr and the first child born to the Muslim emigrants in Medina.",
+   "He fought for his aunt Aisha against Ali, and opposed Mu'awiya's choice of Yazid as heir.",
+   "When Yazid died he declared himself 'commander of the faithful' and led a rival caliphate from Mecca.",
+   "The Kaaba was badly damaged when a Syrian army bombarded his stronghold."
+  ]
+ },
+ {
+  "id": "life-yazdegerd-iii",
+  "qid": "Q208463",
+  "name": "Life of Yazdegerd III",
+  "kind": "life",
+  "span": true,
+  "year": 624,
+  "date": "0624",
+  "end": "0652",
+  "region": "Persia",
+  "country": "Iran",
+  "realm": "Sasanian Empire",
+  "place": {
+   "name": "Istakhr",
+   "qid": "Q862251",
+   "lat": 29.9817,
+   "lon": 52.9094
+  },
+  "names": {
+   "fr": "Yazdgard III",
+   "de": "Yazdegerd III."
+  },
+  "people": [
+   "Q208463"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Yazdegerd III (revision 1382582149)",
+    "url": "https://en.wikipedia.org/wiki/Yazdegerd_III?oldid=1382582149"
+   },
+   {
+    "title": "Britannica: Yazdegerd III",
+    "url": "https://www.britannica.com/biography/Yazdegerd-III"
+   }
+  ],
+  "facts": [
+   "A grandson of Khosrow II, he was among the few survivors of a massacre of his family by Kavad II.",
+   "He was installed on the throne as a boy by rival magnates, and reigned as a figurehead.",
+   "After a crushing defeat at al-Qadisiyyah and the fall of Ctesiphon, he fled from province to province.",
+   "He was the last Sasanian shah, and his death ended the last pre-Islamic Iranian empire."
+  ]
+ },
+ {
+  "id": "life-hasan-ibn-ali",
+  "qid": "Q182914",
+  "name": "Life of Hasan ibn Ali",
+  "kind": "life",
+  "span": true,
+  "year": 625,
+  "date": "0625",
+  "end": "0669",
+  "region": "Iraq",
+  "country": "Iraq",
+  "realm": "Rashidun Caliphate",
+  "place": {
+   "name": "Kufa",
+   "qid": "Q186234",
+   "lat": 32.03,
+   "lon": 44.4
+  },
+  "names": {
+   "fr": "Al-Hassan ibn Ali",
+   "de": "Hasan ibn ʿAlī"
+  },
+  "people": [
+   "Q182914"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Hasan ibn Ali (revision 1387570405)",
+    "url": "https://en.wikipedia.org/wiki/Hasan_ibn_Ali?oldid=1387570405"
+   },
+   {
+    "title": "Britannica: Hasan",
+    "url": "https://www.britannica.com/biography/Hasan"
+   }
+  ],
+  "facts": [
+   "The eldest son of Ali and Fatima, he was raised in his grandfather Muhammad's household.",
+   "Shia Muslims count him as their second Imam, after his father.",
+   "He fought alongside his father in the campaigns of the First Fitna.",
+   "Proclaimed caliph in Kufa, he gave up the caliphate to Mu'awiya within months."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-gertrude-nivelles",
+  "qid": "Q235619",
+  "name": "Life of Gertrude of Nivelles",
+  "kind": "life",
+  "span": true,
+  "year": 626,
+  "date": "0626",
+  "end": "0659-03-17",
+  "circa": true,
+  "slack": 2,
+  "region": "Brabant",
+  "country": "Belgium",
+  "realm": "Austrasia",
+  "place": {
+   "name": "Nivelles",
+   "qid": "Q319463",
+   "lat": 50.5833,
+   "lon": 4.3167
+  },
+  "names": {
+   "fr": "Gertrude de Nivelles",
+   "de": "Gertrud von Nivelles"
+  },
+  "people": [
+   "Q235619"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Gertrude of Nivelles (revision 1386537056)",
+    "url": "https://en.wikipedia.org/wiki/Gertrude_of_Nivelles?oldid=1386537056"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): St. Gertrude of Nivelles",
+    "url": "https://www.newadvent.org/cathen/06533c.htm"
+   },
+   {
+    "title": "Encyclopedia.com: Gertrude of Nivelles (626–659)",
+    "url": "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/gertrude-nivelles-626-659"
+   }
+  ],
+  "facts": [
+   "Her father was Pepin of Landen, and her sister Begga's marriage founded the Carolingian line.",
+   "As a girl at King Dagobert's court she refused a duke's son, declaring she would marry only Christ.",
+   "With her mother Itta she founded the abbey of Nivelles, which she later ruled.",
+   "She welcomed Irish monks to her abbey, among them Ultan."
+  ]
+ },
+ {
+  "id": "life-constans-ii",
+  "qid": "Q41613",
+  "name": "Life of Constans II",
+  "kind": "life",
+  "span": true,
+  "year": 630,
+  "date": "0630",
+  "end": "0668",
+  "region": "Sicily",
+  "country": "Italy",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Syracuse",
+   "qid": "Q13670",
+   "lat": 37.0692,
+   "lon": 15.2875
+  },
+  "names": {
+   "fr": "Constant II",
+   "de": "Konstans II."
+  },
+  "people": [
+   "Q41613"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Constans II (revision 1387164930)",
+    "url": "https://en.wikipedia.org/wiki/Constans_II?oldid=1387164930"
+   },
+   {
+    "title": "De Imperatoribus Romanis: Constans II",
+    "url": "https://roman-emperors.sites.luc.edu/constan2.htm"
+   },
+   {
+    "title": "World History Encyclopedia: Constans II",
+    "url": "https://www.worldhistory.org/Constans_II/"
+   }
+  ],
+  "facts": [
+   "A grandson of Heraclius, he was nicknamed 'the Bearded' and was the last emperor known to have served as consul.",
+   "His Typos forbade all discussion of Christ's natures in the Monothelite dispute.",
+   "His reign coincided with Arab invasions under Umar, Uthman and Mu'awiya.",
+   "Hated in his capital, he moved his court to Sicily, after becoming the first emperor to visit Rome since the fall of the West."
+  ]
+ },
+ {
+  "id": "life-pope-conon",
+  "qid": "Q171537",
+  "name": "Life of Pope Conon",
+  "kind": "life",
+  "span": true,
+  "year": 630,
+  "date": "0630",
+  "end": "0687-09-21",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8933,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Conon",
+   "de": "Konon"
+  },
+  "people": [
+   "Q171537"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Conon (revision 1359688086)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Conon?oldid=1359688086"
+   },
+   {
+    "title": "Encyclopedia.com: Conon, Pope",
+    "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/conon-pope"
+   }
+  ],
+  "facts": [
+   "A Greek, he was the son of an officer from the Thracesian Theme and was educated in Sicily.",
+   "Rome's clergy and soldiers, unable to agree, set aside their own candidates for the old man of venerable appearance.",
+   "He consecrated the Irish missionary Kilian as a bishop and sent him to preach in Franconia.",
+   "He was in favour with Emperor Justinian II, who remitted taxes owed by several papal estates."
+  ]
+ },
+ {
+  "id": "life-clovis-ii",
+  "qid": "Q309919",
+  "name": "Life of Clovis II",
+  "kind": "life",
+  "span": true,
+  "year": 633,
+  "date": "0633",
+  "end": "0657",
+  "circa": true,
+  "slack": 5,
+  "region": "Francia",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Saint-Denis",
+   "qid": "Q160506",
+   "lat": 48.9356,
+   "lon": 2.3539
+  },
+  "names": {
+   "fr": "Clovis II",
+   "de": "Chlodwig II."
+  },
+  "people": [
+   "Q309919"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Clovis II (revision 1359525487)",
+    "url": "https://en.wikipedia.org/wiki/Clovis_II?oldid=1359525487"
+   },
+   {
+    "title": "Britannica: Clovis II",
+    "url": "https://www.britannica.com/biography/Clovis-II"
+   }
+  ],
+  "facts": [
+   "A son of Dagobert I, he was King of the Franks in Neustria and Burgundy while his brother Sigebert ruled Austrasia.",
+   "He was a minor for almost the whole of his reign, first under his mother Nanthild's regency, then under powerful mayors of the palace.",
+   "His wife Balthild was an Anglo-Saxon who had been sold into slavery in Gaul.",
+   "All three of his sons became kings after him."
+  ]
+ },
+ {
+  "id": "life-cuthbert-lindisfarne",
+  "qid": "Q504518",
+  "name": "Life of Saint Cuthbert",
+  "kind": "life",
+  "span": true,
+  "year": 634,
+  "date": "0634",
+  "end": "0687-03-20",
+  "circa": true,
+  "slack": 2,
+  "region": "Northumbria",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Northumbria",
+  "place": {
+   "name": "Inner Farne",
+   "qid": "Q666887",
+   "lat": 55.622,
+   "lon": -1.628
+  },
+  "names": {
+   "fr": "Cuthbert",
+   "de": "Cuthbert von Lindisfarne"
+  },
+  "people": [
+   "Q504518"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cuthbert (revision 1387561963)",
+    "url": "https://en.wikipedia.org/wiki/Cuthbert?oldid=1387561963"
+   },
+   {
+    "title": "Newcastle University Co-Curate: Saint Cuthbert (634-687)",
+    "url": "https://co-curate.ncl.ac.uk/saint-cuthbert"
+   },
+   {
+    "title": "Britannica: Saint Cuthbert",
+    "url": "https://www.britannica.com/biography/Saint-Cuthbert"
+   }
+  ],
+  "facts": [
+   "As a youth he saw a vision on the night Saint Aidan died, and decided to become a monk.",
+   "He seems to have served as a soldier before joining the monastery at Melrose.",
+   "Associated with Lindisfarne, he only reluctantly agreed to become a bishop after a visit from King Ecgfrith himself.",
+   "He became Northumbria's patron saint, with a cult centred on his tomb at Durham."
+  ]
+ },
+ {
+  "id": "life-benedict-ii-pope",
+  "qid": "Q163787",
+  "name": "Life of Pope Benedict II",
+  "kind": "life",
+  "span": true,
+  "year": 635,
+  "date": "0635",
+  "end": "0685-05-08",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Benoît II",
+   "de": "Benedikt II."
+  },
+  "people": [
+   "Q163787"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Benedict II (revision 1383777411)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Benedict_II?oldid=1383777411"
+   },
+   {
+    "title": "Britannica: Saint Benedict II",
+    "url": "https://www.britannica.com/biography/Saint-Benedict-II"
+   }
+  ],
+  "facts": [
+   "A Roman, perhaps of the Savelli family, as a boy he was sent to the schola cantorum and stood out for his singing.",
+   "He had waited about a year for Emperor Constantine IV's permission to be consecrated.",
+   "He obtained a decree that abolished imperial confirmation of popes or let the exarch of Ravenna give it.",
+   "He symbolically adopted the emperor's sons, among them the future Justinian II."
+  ]
+ },
+ {
+  "id": "life-pepin-herstal",
+  "qid": "Q91392",
+  "name": "Life of Pepin of Herstal",
+  "kind": "life",
+  "span": true,
+  "year": 635,
+  "date": "0635",
+  "end": "0714-12-16",
+  "circa": true,
+  "slack": 5,
+  "region": "Francia",
+  "country": "Belgium",
+  "realm": "Francia",
+  "place": {
+   "name": "Jupille",
+   "qid": "Q1713746",
+   "lat": 50.6469,
+   "lon": 5.6328
+  },
+  "names": {
+   "fr": "Pépin de Herstal",
+   "de": "Pippin der Mittlere"
+  },
+  "people": [
+   "Q91392"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pepin of Herstal (revision 1381025537)",
+    "url": "https://en.wikipedia.org/wiki/Pepin_of_Herstal?oldid=1381025537"
+   },
+   {
+    "title": "Britannica: Pippin II",
+    "url": "https://www.britannica.com/biography/Pippin-II-Carolingian-mayor"
+   }
+  ],
+  "facts": [
+   "The son of Ansegisel, he united the Pippinid and Arnulfing houses in what became the Carolingian dynasty.",
+   "As mayor of the palace he conquered Neustria and Burgundy and ruled all the Franks while kings reigned in name.",
+   "He subdued the Alemanni, Frisians and Franconians and began the evangelisation of Germany.",
+   "His wife Plectrude persuaded him to name a young grandson, Theudoald, as heir, over his son Charles Martel."
+  ],
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-pope-john-v",
+  "qid": "Q199533",
+  "name": "Life of Pope John V",
+  "kind": "life",
+  "span": true,
+  "year": 635,
+  "date": "0635",
+  "end": "0686-08-02",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8933,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Jean V",
+   "de": "Johannes V."
+  },
+  "people": [
+   "Q199533"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope John V (revision 1357283034)",
+    "url": "https://en.wikipedia.org/wiki/Pope_John_V?oldid=1357283034"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Pope John V",
+    "url": "https://www.newadvent.org/cathen/08422c.htm"
+   }
+  ],
+  "facts": [
+   "Born in Antioch, he had been papal legate to the council in Constantinople that condemned Monothelitism.",
+   "He was the first pope of the Byzantine era consecrated without waiting for the emperor's consent.",
+   "He began a line of ten popes in a row of Eastern origin.",
+   "The emperor greatly reduced taxes on the papal estates in Sicily and Calabria during his papacy."
+  ]
+ },
+ {
+  "id": "life-yazid-i",
+  "qid": "Q217442",
+  "name": "Life of Yazid I",
+  "kind": "life",
+  "span": true,
+  "year": 642,
+  "date": "0642",
+  "end": "0683",
+  "region": "Syria",
+  "country": "Syria",
+  "realm": "Umayyad Caliphate",
+  "place": {
+   "name": "Damascus",
+   "qid": "Q3766",
+   "lat": 33.5131,
+   "lon": 36.3094
+  },
+  "names": {
+   "fr": "Yazīd Ier",
+   "de": "Yazid I."
+  },
+  "people": [
+   "Q217442"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Yazid I (revision 1385623789)",
+    "url": "https://en.wikipedia.org/wiki/Yazid_I?oldid=1385623789"
+   },
+   {
+    "title": "New World Encyclopedia: Yazid I",
+    "url": "https://newworldencyclopedia.org/entry/Yazid_I"
+   }
+  ],
+  "facts": [
+   "His mother Maysun was the daughter of a chieftain of the Bedouin Banu Kalb.",
+   "During his father Mu'awiya's reign he led campaigns against Byzantium, including an attack on Constantinople.",
+   "He was the first caliph to inherit the office, and Husayn and Ibn al-Zubayr refused to recognise him.",
+   "His forces killed Muhammad's grandson Husayn at Karbala, starting the Second Fitna."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-abd-al-malik",
+  "qid": "Q36788",
+  "name": "Life of Abd al-Malik ibn Marwan",
+  "kind": "life",
+  "span": true,
+  "year": 644,
+  "date": "0644",
+  "end": "0705",
+  "circa": true,
+  "slack": 5,
+  "region": "Syria",
+  "country": "Syria",
+  "realm": "Umayyad Caliphate",
+  "place": {
+   "name": "Damascus",
+   "qid": "Q3766",
+   "lat": 33.5131,
+   "lon": 36.3094
+  },
+  "names": {
+   "fr": "Abd al-Malik",
+   "de": "Abd al-Malik"
+  },
+  "people": [
+   "Q36788"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Abd al-Malik ibn Marwan (revision 1387591522)",
+    "url": "https://en.wikipedia.org/wiki/Abd_al-Malik_ibn_Marwan?oldid=1387591522"
+   },
+   {
+    "title": "Britannica: ʿAbd al-Malik summary",
+    "url": "https://www.britannica.com/summary/Abd-al-Malik-Umayyad-caliph"
+   }
+  ],
+  "facts": [
+   "As a young man in Medina he had witnessed the assassination of Caliph Uthman.",
+   "He succeeded his father Marwan as Umayyad caliph and defeated the rival caliph Ibn al-Zubayr.",
+   "He replaced Byzantine and Sasanian coins with a single Islamic currency and made Arabic the language of government.",
+   "He founded the Dome of the Rock in Jerusalem."
+  ]
+ },
+ {
+  "id": "life-constantine-iv",
+  "qid": "Q41605",
+  "name": "Life of Constantine IV",
+  "kind": "life",
+  "span": true,
+  "year": 650,
+  "date": "0650",
+  "end": "0685-07-10",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Constantin IV",
+   "de": "Konstantin IV."
+  },
+  "people": [
+   "Q41605"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Constantine IV (revision 1386534470)",
+    "url": "https://en.wikipedia.org/wiki/Constantine_IV?oldid=1386534470"
+   },
+   {
+    "title": "World History Encyclopedia: Constantine IV",
+    "url": "https://www.worldhistory.org/Constantine_IV/"
+   }
+  ],
+  "facts": [
+   "The eldest son of Constans II, he is often wrongly called 'the Bearded', a nickname that belonged to his father.",
+   "His successful defence of Constantinople was the first serious check to decades of Arab expansion.",
+   "He called the Sixth Ecumenical Council, which ended the Monothelite controversy.",
+   "He had his two brothers' noses slit so that they could never rule, and named his son after Justinian."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-hubert-of-liege",
+  "qid": "Q159834",
+  "name": "Life of Saint Hubert",
+  "kind": "life",
+  "span": true,
+  "year": 650,
+  "end": "0727-05-30",
+  "circa": true,
+  "slack": 5,
+  "region": "Low Countries",
+  "country": "Belgium",
+  "realm": "Francia",
+  "place": {
+   "name": "Voeren",
+   "qid": "Q460479",
+   "lat": 50.75,
+   "lon": 5.7833
+  },
+  "names": {
+   "fr": "Hubert de Liège",
+   "de": "Hubertus von Lüttich"
+  },
+  "people": [
+   "Q159834"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Hubert of Liège (revision 1386535171)",
+    "url": "https://en.wikipedia.org/wiki/Hubert_of_Liège?oldid=1386535171"
+   },
+   {
+    "title": "Encyclopaedia Britannica (1911): Hubert, St (via StudyLight)",
+    "url": "https://studylight.org/encyclopedias/eng/bri/s/st-18.html?print=yes"
+   }
+  ],
+  "facts": [
+   "The eldest son of a Frankish duke, he was sent as a youth to the Neustrian court of Theuderic III.",
+   "He moved the relics of his murdered mentor Lambert from Maastricht and became the first bishop of Liège.",
+   "Known as the 'Apostle of the Ardennes', his legend is entangled with that of the martyr Saint Eustace.",
+   "He is the patron saint of hunters, and 'Saint Hubert's Key' was used against rabies."
+  ]
+ },
+ {
+  "id": "life-john-vii",
+  "qid": "Q199496",
+  "name": "Life of Pope John VII",
+  "kind": "life",
+  "span": true,
+  "year": 650,
+  "date": "0650",
+  "end": "0707-10-18",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome (Byzantine Empire)",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Jean VII",
+   "de": "Johannes VII."
+  },
+  "people": [
+   "Q199496"
+  ],
+  "themes": [
+   "church",
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope John VII (revision 1357283047)",
+    "url": "https://en.wikipedia.org/wiki/Pope_John_VII?oldid=1357283047"
+   },
+   {
+    "title": "Britannica: John VII",
+    "url": "https://www.britannica.com/biography/John-VII"
+   }
+  ],
+  "facts": [
+   "A Greek from Calabria, he was the first pope whose father was a Byzantine official.",
+   "He got on better with the Lombards than with Emperor Justinian II.",
+   "Pressed by Justinian II to approve a council's canons, he sent them back untouched.",
+   "He built an oratory to the Virgin in Old St Peter's; fragments of its mosaics survive in the Vatican Grottoes."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-sergius-i",
+  "qid": "Q173086",
+  "name": "Life of Pope Sergius I",
+  "kind": "life",
+  "span": true,
+  "year": 650,
+  "date": "0650",
+  "end": "0701-09-08",
+  "circa": true,
+  "slack": 3,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Serge Ier",
+   "de": "Sergius I."
+  },
+  "people": [
+   "Q173086"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Sergius I (revision 1368544342)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Sergius_I?oldid=1368544342"
+   },
+   {
+    "title": "Catholic-Hierarchy: Pope Sergius I",
+    "url": "https://catholic-hierarchy.org/bishop/bsergi.html"
+   },
+   {
+    "title": "Britannica: Saint Sergius I",
+    "url": "https://www.britannica.com/biography/Saint-Sergius-I"
+   }
+  ],
+  "facts": [
+   "He came from a Syrian family from Antioch that had settled in Palermo.",
+   "He was chosen after rival factions backing two other candidates fought over the Lateran Palace.",
+   "He baptised the West Saxon king Cædwalla in Rome and ordained Willibrord bishop of the Frisians.",
+   "Roman crowds and soldiers stopped the emperor's men from taking him to Constantinople after he rejected the Quinisext Council."
+  ]
+ },
+ {
+  "id": "life-sisinnius",
+  "qid": "Q103277",
+  "name": "Life of Pope Sisinnius",
+  "kind": "life",
+  "span": true,
+  "year": 650,
+  "date": "0650",
+  "end": "0708-02-04",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Sisinnius",
+   "de": "Sisinnius"
+  },
+  "people": [
+   "Q103277"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Sisinnius (revision 1367091056)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Sisinnius?oldid=1367091056"
+   },
+   {
+    "title": "Prosopography of the Byzantine Empire: Sisinnios 35",
+    "url": "https://pbe.kcl.ac.uk/data/D69/F40.htm"
+   }
+  ],
+  "facts": [
+   "A Syrian whose father was named John, little is known of his early career.",
+   "His election waited months for confirmation from the exarch of Ravenna.",
+   "He was so crippled by gout that he could not feed himself.",
+   "In his twenty days as pope he consecrated a bishop for Corsica and ordered Rome's walls strengthened."
+  ]
+ },
+ {
+  "id": "life-john-vi",
+  "qid": "Q199487",
+  "name": "Life of Pope John VI",
+  "kind": "life",
+  "span": true,
+  "year": 655,
+  "date": "0655",
+  "end": "0705-01-11",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Jean VI",
+   "de": "Johannes VI."
+  },
+  "people": [
+   "Q199487"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope John VI (revision 1363825176)",
+    "url": "https://en.wikipedia.org/wiki/Pope_John_VI?oldid=1363825176"
+   },
+   {
+    "title": "Britannica: John VI",
+    "url": "https://www.britannica.com/biography/John-VI-pope"
+   }
+  ],
+  "facts": [
+   "A Greek from Ephesus, he heard the appeal of Wilfrid of York before a synod of Greek-speaking bishops.",
+   "He sent priests with money into a Lombard camp to ransom captives.",
+   "He persuaded Duke Gisulf of Benevento to pull back from imperial territory.",
+   "He shielded the exarch Theophylact, sent by Emperor Tiberius III, from the anger of the Romans."
+  ]
+ },
+ {
+  "id": "life-willibrord",
+  "qid": "Q160714",
+  "name": "Life of Willibrord",
+  "kind": "life",
+  "span": true,
+  "year": 658,
+  "date": "0658",
+  "end": "0739-11-07",
+  "region": "Austrasia",
+  "country": "Luxembourg",
+  "realm": "Francia",
+  "place": {
+   "name": "Echternach",
+   "qid": "Q204317",
+   "lat": 49.8117,
+   "lon": 6.4217
+  },
+  "names": {
+   "fr": "Willibrord d'Utrecht",
+   "de": "Willibrord"
+  },
+  "people": [
+   "Q160714"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Willibrord (revision 1386534291)",
+    "url": "https://en.wikipedia.org/wiki/Willibrord?oldid=1386534291"
+   },
+   {
+    "title": "Britannica: Saint Willibrord",
+    "url": "https://britannica.com/biography/Saint-Willibrord"
+   }
+  ],
+  "facts": [
+   "A Northumbrian, he was given as a boy to Ripon Abbey and spent years at Rath Melsigi in Ireland.",
+   "At Pepin of Herstal's request he led a mission to the pagan Frisians, and became the first Bishop of Utrecht.",
+   "The pagan Frisian king Radbod once drove him out, burning churches and killing missionaries.",
+   "Known as the Apostle to the Frisians, he founded the Abbey of Echternach."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-anastasius-ii",
+  "qid": "Q41620",
+  "name": "Life of Anastasius II",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 659,
+  "end": "0719-06-01",
+  "circa": true,
+  "slack": 10,
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Anastase II",
+   "de": "Anastasios II."
+  },
+  "people": [
+   "Q41620"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Anastasius II (emperor) (revision 1367051745)",
+    "url": "https://en.wikipedia.org/wiki/Anastasius_II_%28emperor%29?oldid=1367051745"
+   },
+   {
+    "title": "De Imperatoribus Romanis: Anastasius II",
+    "url": "https://roman-emperors.sites.luc.edu/anastasii.htm"
+   }
+  ],
+  "facts": [
+   "Born Artemios, he served as an imperial secretary and took a new name when soldiers made him emperor.",
+   "His reign fell in the Twenty Years' Anarchy, when emperors in Constantinople rose and fell in quick succession.",
+   "He set aside a Monothelite patriarch and appointed Germanus to win favour with Pope Constantine.",
+   "Deposed by Theodosius III, he later rebelled against Leo III with Bulgarian troops and gold from Khan Tervel."
+  ]
+ },
+ {
+  "id": "life-caedwalla-wessex",
+  "qid": "Q545062",
+  "name": "Life of Cædwalla of Wessex",
+  "kind": "life",
+  "span": true,
+  "year": 659,
+  "date": "0659",
+  "end": "0689-04-20",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8933,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Cædwalla",
+   "de": "Caedwalla"
+  },
+  "people": [
+   "Q545062"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cædwalla (revision 1373013948)",
+    "url": "https://en.wikipedia.org/wiki/C%C3%A6dwalla?oldid=1373013948"
+   },
+   {
+    "title": "Britannica: Caedwalla",
+    "url": "https://www.britannica.com/biography/Caedwalla"
+   }
+  ],
+  "facts": [
+   "His name comes from the Welsh Cadwallon.",
+   "Exiled from Wessex as a youth, he attacked the South Saxons and killed their king Æthelwealh.",
+   "As king of Wessex he conquered the Isle of Wight and Surrey and made his brother Mul king of Kent.",
+   "Still unbaptised, he gave up his throne and travelled to Rome to be baptised by Pope Sergius."
+  ]
+ },
+ {
+  "id": "life-leontius-tiberius",
+  "qid": "Q44386",
+  "name": "Life of Leontius",
+  "kind": "life",
+  "span": true,
+  "year": 660,
+  "date": "0660",
+  "end": "0706-02-15",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Léonce",
+   "de": "Leontios"
+  },
+  "people": [
+   "Q44386"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Leontius (revision 1367051437)",
+    "url": "https://en.wikipedia.org/wiki/Leontius?oldid=1367051437"
+   },
+   {
+    "title": "Executed Today: 706",
+    "url": "https://www.executedtoday.com/tag/706/"
+   }
+  ],
+  "facts": [
+   "Born in Isauria, he commanded the Anatolic Theme under Constantine IV.",
+   "Imprisoned by Justinian II after a crushing defeat at Sebastopolis, he was later released and overthrew him.",
+   "Seizing the throne, he had Justinian's nose cut off in the Hippodrome but spared his life.",
+   "He was overthrown in turn by Apsimarus, an officer from a failed expedition to recover Carthage, who reigned as Tiberius III."
+  ]
+ },
+ {
+  "id": "life-pope-constantine",
+  "qid": "Q103314",
+  "name": "Life of Pope Constantine",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 664,
+  "end": "0715-04-09",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Constantin",
+   "de": "Konstantin I."
+  },
+  "people": [
+   "Q103314"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Constantine (revision 1357282232)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Constantine?oldid=1357282232"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): Pope Constantine",
+    "url": "https://www.newadvent.org/cathen/04294b.htm"
+   },
+   {
+    "title": "Britannica: Constantine (pope)",
+    "url": "https://www.britannica.com/biography/Constantine-pope"
+   }
+  ],
+  "facts": [
+   "Born in Tyre to a Greek family, he was the only true pope to bear an emperor's Eastern name.",
+   "He had been a papal legate to the Third Council of Constantinople.",
+   "Summoned by Justinian II, he went to Constantinople himself and compromised over the canons of the Quinisext Council.",
+   "No other pope visited Constantinople for well over a thousand years after him."
+  ]
+ },
+ {
+  "id": "life-justinian-ii",
+  "qid": "Q42021",
+  "name": "Life of Justinian II",
+  "kind": "life",
+  "span": true,
+  "year": 668,
+  "date": "0668",
+  "end": "0711-11-04",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Damatrys, Bithynia (east of Constantinople)",
+   "qid": "Q373189",
+   "lat": 40.97,
+   "lon": 29.25
+  },
+  "names": {
+   "fr": "Justinien II",
+   "de": "Justinian II."
+  },
+  "people": [
+   "Q42021"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Justinian II (revision 1380905214)",
+    "url": "https://en.wikipedia.org/wiki/Justinian_II?oldid=1380905214"
+   },
+   {
+    "title": "Britannica: Justinian II",
+    "url": "https://www.britannica.com/biography/Justinian-II"
+   }
+  ],
+  "facts": [
+   "His father Constantine IV named him after the great emperor of the previous century, to echo that age of renewal.",
+   "He was the first emperor to put the image of Christ on his coins.",
+   "Deposed in a popular uprising, he lost his nose, which earned him the nickname 'the Slit-Nosed'.",
+   "He returned to the throne with a Bulgarian army, and his second reign was even more despotic than the first."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-gregory-ii",
+  "qid": "Q103321",
+  "name": "Life of Pope Gregory II",
+  "kind": "life",
+  "span": true,
+  "year": 669,
+  "date": "0669",
+  "end": "0731-02-11",
+  "circa": true,
+  "slack": 1,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Grégoire II",
+   "de": "Gregor II."
+  },
+  "people": [
+   "Q103321"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Gregory II (revision 1368251622)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Gregory_II?oldid=1368251622"
+   },
+   {
+    "title": "Britannica: Saint Gregory II",
+    "url": "https://www.britannica.com/biography/Saint-Gregory-II"
+   }
+  ],
+  "facts": [
+   "He was born into a noble Roman family, the son of Marcellus and Honesta, and ran the papal library before his election.",
+   "He gave the missionary Wynfreth the name Boniface and sent him to Germania.",
+   "He defied the iconoclast emperor Leo III over the veneration of images.",
+   "The Lombard king Liutprand gave him Sutri and some hill towns, the first papal land beyond the Duchy of Rome."
+  ]
+ },
+ {
+  "id": "life-chilperic-ii",
+  "qid": "Q109240",
+  "name": "Life of Chilperic II",
+  "kind": "life",
+  "span": true,
+  "year": 670,
+  "date": "0670",
+  "end": "0721-02-13",
+  "region": "Francia",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Attigny",
+   "qid": "Q244711",
+   "lat": 49.4783,
+   "lon": 4.5783
+  },
+  "names": {
+   "fr": "Chilpéric II",
+   "de": "Chilperich II."
+  },
+  "people": [
+   "Q109240"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Chilperic II (revision 1386250301)",
+    "url": "https://en.wikipedia.org/wiki/Chilperic_II?oldid=1386250301"
+   },
+   {
+    "title": "Britannica: Chilperic II",
+    "url": "https://www.britannica.com/biography/Chilperic-II"
+   }
+  ],
+  "facts": [
+   "Hidden in a monastery as a baby after his parents were murdered, he lived there as 'Daniel' until middle age.",
+   "Raised on a shield as king by the Neustrians, he was meant to be a tool of the mayor Ragenfrid.",
+   "He led his troops in person against Charles Martel.",
+   "Defeated, he was handed over by Duke Odo of Aquitaine and gave up real power to Charles."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-bede",
+  "qid": "Q154938",
+  "name": "Life of Bede",
+  "kind": "life",
+  "span": true,
+  "year": 672,
+  "date": "0672",
+  "end": "0735-05-26",
+  "circa": true,
+  "slack": 1,
+  "region": "Northumbria",
+  "country": "United Kingdom",
+  "realm": "Kingdom of Northumbria",
+  "place": {
+   "name": "Jarrow",
+   "qid": "Q782155",
+   "lat": 54.9814,
+   "lon": -1.49
+  },
+  "names": {
+   "fr": "Bède le Vénérable",
+   "de": "Beda Venerabilis"
+  },
+  "people": [
+   "Q154938"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bede (revision 1387637395)",
+    "url": "https://en.wikipedia.org/wiki/Bede?oldid=1387637395"
+   },
+   {
+    "title": "Newcastle University Co-Curate: Venerable Bede (673-735 AD)",
+    "url": "https://co-curate.ncl.ac.uk/venerable-bede"
+   },
+   {
+    "title": "Britannica: St. Bede the Venerable",
+    "url": "https://www.britannica.com/biography/Saint-Bede-the-Venerable"
+   }
+  ],
+  "facts": [
+   "His family gave him to the monastery at Monkwearmouth at the age of seven, and he later joined Abbot Ceolfrith at Jarrow.",
+   "As a boy he survived a plague that killed most of the community at Jarrow.",
+   "Known as 'the Venerable', he wrote the Ecclesiastical History of the English People.",
+   "His history helped popularise dating years from the birth of Christ."
+  ]
+ },
+ {
+  "id": "life-boniface",
+  "qid": "Q160445",
+  "name": "Life of Saint Boniface",
+  "kind": "life",
+  "span": true,
+  "year": 675,
+  "date": "0675",
+  "end": "0754-06-05",
+  "circa": true,
+  "slack": 3,
+  "region": "Frisia",
+  "country": "Netherlands",
+  "realm": "Francia",
+  "place": {
+   "name": "Dokkum",
+   "qid": "Q41976",
+   "lat": 53.3253,
+   "lon": 5.9989
+  },
+  "names": {
+   "fr": "Boniface de Mayence",
+   "de": "Bonifatius"
+  },
+  "people": [
+   "Q160445"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Saint Boniface (revision 1386643372)",
+    "url": "https://en.wikipedia.org/wiki/Saint_Boniface?oldid=1386643372"
+   },
+   {
+    "title": "Britannica: Saint Boniface",
+    "url": "https://www.britannica.com/biography/Saint-Boniface"
+   },
+   {
+    "title": "Britannica: Saint Boniface",
+    "url": "https://www.britannica.com/summary/Saint-Boniface"
+   }
+  ],
+  "facts": [
+   "He was born Wynfreth, into a respected and prosperous family; later tradition places his birth at Crediton in Devon.",
+   "Against his father's wishes he went as a boy to a monastery at Exeter, then to Nursling near Winchester.",
+   "Leading the Anglo-Saxon mission to Germany, he became the 'Apostle to the Germans' and archbishop of Mainz.",
+   "He is remembered as a reformer of the Frankish Church, and lies buried at Fulda."
+  ]
+ },
+ {
+  "id": "life-childebert-iii",
+  "qid": "Q109223",
+  "name": "Life of Childebert III",
+  "kind": "life",
+  "span": true,
+  "year": 678,
+  "date": "0678",
+  "end": "0711-04-23",
+  "region": "Francia",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Clairoix, near Compiègne",
+   "qid": "Q669796",
+   "lat": 49.4431,
+   "lon": 2.8478
+  },
+  "names": {
+   "fr": "Childebert IV",
+   "de": "Childebert III."
+  },
+  "people": [
+   "Q109223"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Childebert III (revision 1381082478)",
+    "url": "https://en.wikipedia.org/wiki/Childebert_III?oldid=1381082478"
+   },
+   {
+    "title": "Britannica: Childebert III",
+    "url": "https://www.britannica.com/biography/Childebert-III"
+   }
+  ],
+  "facts": [
+   "A son of Theuderic III, he was seemingly a puppet of the mayor of the palace, Pepin of Herstal.",
+   "He was called 'the Just', perhaps for judgements he gave even against Pepin's family.",
+   "He spent nearly all his life on a royal estate on the Oise.",
+   "During his reign Bishop Aubert founded the monastery of Mont-Saint-Michel."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-zachary",
+  "qid": "Q139467",
+  "name": "Life of Pope Zachary",
+  "kind": "life",
+  "span": true,
+  "year": 679,
+  "date": "0679",
+  "end": "0752-03-15",
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Zacharie",
+   "de": "Zacharias"
+  },
+  "people": [
+   "Q139467"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Zachary (revision 1384728758)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Zachary?oldid=1384728758"
+   },
+   {
+    "title": "Britannica: Saint Zacharias",
+    "url": "https://www.britannica.com/biography/Saint-Zacharias"
+   }
+  ],
+  "facts": [
+   "Born into a family of Greek origin in Calabria, he was the last pope of the Byzantine Papacy.",
+   "He forbade the traffic of slaves in Rome and negotiated peace with the Lombards.",
+   "He built the original church of Santa Maria sopra Minerva.",
+   "He sanctioned Pepin the Short's seizure of the Frankish throne from the last Merovingian king."
+  ]
+ },
+ {
+  "id": "life-philippicus",
+  "qid": "Q44560",
+  "name": "Life of Philippikos Bardanes",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 681,
+  "end": "0714",
+  "circa": true,
+  "slack": 10,
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Philippicos",
+   "de": "Philippikos Bardanes"
+  },
+  "people": [
+   "Q44560"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Philippicus (revision 1387582339)",
+    "url": "https://en.wikipedia.org/wiki/Philippicus?oldid=1387582339"
+   },
+   {
+    "title": "Britannica: Philippicus Bardanes",
+    "url": "https://www.britannica.com/biography/Philippicus-Bardanes"
+   }
+  ],
+  "facts": [
+   "Born Bardanes, the son of a patrician of Armenian descent, he had been exiled to Cephalonia after dreaming that an eagle shaded his head.",
+   "He fled to the Khazars before the rebels of Cherson recalled him to overthrow Justinian II.",
+   "As emperor he backed monothelitism, and faced wars with the Bulgarians and the Umayyads.",
+   "A plot by the count of the Opsician army had him abducted and blinded."
+  ]
+ },
+ {
+  "id": "life-leo-iii-isaurian",
+  "qid": "Q31755",
+  "name": "Life of Leo III the Isaurian",
+  "kind": "life",
+  "span": true,
+  "year": 685,
+  "date": "0685",
+  "end": "0741-06-18",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Léon III l'Isaurien",
+   "de": "Leo III."
+  },
+  "people": [
+   "Q31755"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Leo III the Isaurian (revision 1380882600)",
+    "url": "https://en.wikipedia.org/wiki/Leo_III_the_Isaurian?oldid=1380882600"
+   },
+   {
+    "title": "Britannica: Leo III",
+    "url": "https://www.britannica.com/biography/Leo-III"
+   }
+  ],
+  "facts": [
+   "Born Konon in Germanikeia, he is said to have spoken Arabic as his native language.",
+   "He had commanded the Anatolic Theme and forced Theodosius III to abdicate, ending the Twenty Years' Anarchy.",
+   "He beat off a year-long Arab siege of his capital, helped by Greek fire.",
+   "He issued edicts against the veneration of images, starting a long iconoclast conflict."
+  ],
+  "circa": true,
+  "slack": 5,
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-pelagius",
+  "qid": "Q14655",
+  "name": "Life of Pelagius of Asturias",
+  "kind": "life",
+  "span": true,
+  "year": 685,
+  "date": "0685",
+  "end": "0737",
+  "circa": true,
+  "slack": 5,
+  "region": "Asturias",
+  "country": "Spain",
+  "realm": "Kingdom of Asturias",
+  "place": {
+   "name": "Cangas de Onís",
+   "qid": "Q3326365",
+   "lat": 43.3484,
+   "lon": -5.1275
+  },
+  "names": {
+   "fr": "Pélage le Conquérant",
+   "de": "Pelayo"
+  },
+  "people": [
+   "Q14655"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pelagius of Asturias (revision 1382946656)",
+    "url": "https://en.wikipedia.org/wiki/Pelagius_of_Asturias?oldid=1382946656"
+   },
+   {
+    "title": "Britannica: Battle of Covadonga",
+    "url": "https://www.britannica.com/topic/Battle-of-Covadonga"
+   },
+   {
+    "title": "Britannica: Pelayo",
+    "url": "https://www.britannica.com/EBchecked/topic/449116/Pelayo"
+   }
+  ],
+  "facts": [
+   "The chronicles say this nobleman had been exiled from Toledo by the Visigothic king Wittiza.",
+   "Gathering the Astures on a mountain called Auseva, he was elected their princeps and founded the Kingdom of Asturias.",
+   "Moorish chroniclers mocked his band of followers as 'thirty wild donkeys'.",
+   "He is credited with beginning the Christian Reconquista of Iberia; his daughter married the future Alfonso I."
+  ]
+ },
+ {
+  "id": "life-theodosius-iii",
+  "qid": "Q41836",
+  "name": "Life of Theodosios III",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 685,
+  "end": "0722",
+  "circa": true,
+  "slack": 10,
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Théodose III",
+   "de": "Theodosios III."
+  },
+  "people": [
+   "Q41836"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Theodosius III (revision 1375338742)",
+    "url": "https://en.wikipedia.org/wiki/Theodosius_III?oldid=1375338742"
+   },
+   {
+    "title": "De Imperatoribus Romanis: Theodosius III",
+    "url": "https://roman-emperors.sites.luc.edu/theodiii.htm"
+   }
+  ],
+  "facts": [
+   "Before his elevation he was a tax collector at Adramyttium.",
+   "The navy and troops of the Opsician Theme, in revolt, acclaimed him emperor much against his will.",
+   "He took the capital from Anastasius II after a siege of several months.",
+   "The generals Leo and Artabasdos never accepted him, and he ceded land and tribute to the Bulgarians under Khan Tervel."
+  ]
+ },
+ {
+  "id": "life-charles-martel",
+  "qid": "Q3301",
+  "name": "Life of Charles Martel",
+  "kind": "life",
+  "span": true,
+  "year": 688,
+  "date": "0688",
+  "end": "0741-10-22",
+  "circa": true,
+  "slack": 2,
+  "region": "Francia",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Quierzy",
+   "qid": "Q176873",
+   "lat": 49.5714,
+   "lon": 3.1442
+  },
+  "names": {
+   "fr": "Charles Martel",
+   "de": "Karl Martell"
+  },
+  "people": [
+   "Q3301"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charles Martel (revision 1388543632)",
+    "url": "https://en.wikipedia.org/wiki/Charles_Martel?oldid=1388543632"
+   },
+   {
+    "title": "Britannica: Charles Martel",
+    "url": "https://www.britannica.com/biography/Charles-Martel"
+   }
+  ],
+  "facts": [
+   "The son of Pepin of Herstal and the noblewoman Alpaida, he was a great-grandson of Arnulf, bishop of Metz.",
+   "His nickname means 'the Hammer', earned in campaigns that made the Franks masters of Gaul.",
+   "He defeated an Umayyad invasion of Aquitaine at the Battle of Tours.",
+   "For his last years he ruled with the Frankish throne left empty, appointing no Merovingian king at all."
+  ]
+ },
+ {
+  "id": "life-pope-elect-stephen",
+  "qid": "Q383322",
+  "name": "Life of Pope-elect Stephen",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 692,
+  "end": "0752-03-26",
+  "circa": true,
+  "slack": 10,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Lateran Palace, Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Étienne",
+   "de": "Stephan"
+  },
+  "people": [
+   "Q383322"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope-elect Stephen (revision 1359690600)",
+    "url": "https://en.wikipedia.org/wiki/Pope-elect_Stephen?oldid=1359690600"
+   },
+   {
+    "title": "Britannica: Stephen (II), unconsecrated pope",
+    "url": "https://www.britannica.com/biography/Stephen-II-unconsecrated-pope"
+   }
+  ],
+  "facts": [
+   "Born in Rome, he was made a cardinal-priest by Pope Zachary, with San Crisogono as his titular church.",
+   "He was unanimously chosen to succeed Pope Zachary but was never consecrated.",
+   "Long counted as a pope, he was later dropped from the official list, which is why later popes named Stephen have two numbers.",
+   "If counted as a pope, he had the shortest reign in papal history."
+  ]
+ },
+ {
+  "id": "life-alfonso-i-asturias",
+  "qid": "Q333609",
+  "name": "Life of Alfonso I of Asturias",
+  "kind": "life",
+  "span": true,
+  "year": 693,
+  "date": "0693",
+  "end": "0757",
+  "region": "Asturias",
+  "country": "Spain",
+  "realm": "Kingdom of Asturias",
+  "place": {
+   "name": "Cangas de Onís",
+   "qid": "Q225515",
+   "lat": 43.3504,
+   "lon": -5.1305
+  },
+  "names": {
+   "fr": "Alphonse Ier",
+   "de": "Alfons I."
+  },
+  "people": [
+   "Q333609"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alfonso I of Asturias (revision 1379587702)",
+    "url": "https://en.wikipedia.org/wiki/Alfonso_I_of_Asturias?oldid=1379587702"
+   },
+   {
+    "title": "Britannica: Alfonso I (king of Asturias)",
+    "url": "https://www.britannica.com/biography/Alfonso-I-king-of-Asturias"
+   }
+  ],
+  "facts": [
+   "He was the son-in-law of Pelagius, the victor of Covadonga.",
+   "Taking advantage of a Berber revolt, he reconquered Galicia and took León.",
+   "He deliberately emptied the land south of the mountains, creating a no-man's-land along the Duero.",
+   "He was remembered by the epithet 'the Catholic'."
+  ],
+  "circa": true,
+  "slack": 5,
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ }
+]

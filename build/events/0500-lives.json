@@ -1,0 +1,3216 @@
+[
+ {
+  "id": "life-anastasius-i",
+  "qid": "Q173470",
+  "name": "Life of Anastasius I",
+  "kind": "life",
+  "span": true,
+  "year": 430,
+  "date": "0430",
+  "end": "0518-07-09",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Anastase Ier",
+   "de": "Anastasios I."
+  },
+  "people": [
+   "Q173470"
+  ],
+  "themes": [
+   "monarchy",
+   "trade"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Anastasius I Dicorus (revision 1387725385)",
+    "url": "https://en.wikipedia.org/wiki/Anastasius_I_Dicorus?oldid=1387725385"
+   },
+   {
+    "title": "Britannica: Anastasius I",
+    "url": "https://www.britannica.com/biography/Anastasius-I"
+   }
+  ],
+  "facts": [
+   "His mismatched eyes, one black and one blue, earned him a Greek nickname meaning 'two-pupiled'.",
+   "A career civil servant, he was picked for the Eastern Roman throne by the late emperor Zeno's widow Ariadne, who then married him.",
+   "His reforms of government and coinage left a large budget surplus that his successors, notably Justinian, could spend.",
+   "A Monophysite Christian, he was the last emperor in Constantinople to reject the Council of Chalcedon."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-remigius",
+  "qid": "Q367208",
+  "name": "Life of Saint Remigius",
+  "kind": "life",
+  "span": true,
+  "year": 437,
+  "date": "0437",
+  "end": "0533-01-13",
+  "region": "France",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Reims",
+   "qid": "Q41876",
+   "lat": 49.2653,
+   "lon": 4.0286
+  },
+  "names": {
+   "fr": "Remi de Reims",
+   "de": "Remigius von Reims"
+  },
+  "people": [
+   "Q367208"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Saint Remigius (revision 1386538153)",
+    "url": "https://en.wikipedia.org/wiki/Saint_Remigius?oldid=1386538153"
+   },
+   {
+    "title": "Britannica: Saint Remigius of Reims",
+    "url": "https://www.britannica.com/biography/Saint-Remigius-of-Reims"
+   }
+  ],
+  "facts": [
+   "Born into the Gallo-Roman elite near Laon, he was chosen bishop of Reims while still a layman.",
+   "Sidonius Apollinaris admired his speeches, which are now lost.",
+   "Called the Apostle of the Franks, he baptised King Clovis at Reims along with thousands of his followers.",
+   "He worked with Clovis's Burgundian wife Clotilde and the cleric Vedast to bring the king to Christianity."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-justin-i",
+  "qid": "Q183445",
+  "name": "Life of Justin I",
+  "kind": "life",
+  "span": true,
+  "year": 450,
+  "date": "0450",
+  "end": "0527-08-01",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Justin Ier",
+   "de": "Justin I."
+  },
+  "people": [
+   "Q183445"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Justin I (revision 1386781665)",
+    "url": "https://en.wikipedia.org/wiki/Justin_I?oldid=1386781665"
+   },
+   {
+    "title": "Britannica: Justin I",
+    "url": "https://www.britannica.com/biography/Justin-I"
+   }
+  ],
+  "facts": [
+   "Born a peasant near Naissus, he rose through the army to command the imperial guard in Constantinople.",
+   "Already an old man, he outmanoeuvred his rivals to succeed Emperor Anastasius and founded a dynasty that included his nephew Justinian.",
+   "A firm Chalcedonian, he ended the Acacian schism between the churches of Rome and Constantinople.",
+   "He changed the law so that repentant actresses could marry senators, clearing the way for his nephew to wed Theodora."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-pope-hormisdas",
+  "qid": "Q160931",
+  "name": "Life of Pope Hormisdas",
+  "kind": "life",
+  "span": true,
+  "year": 450,
+  "date": "0450",
+  "end": "0523-08-06",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Ostrogothic Kingdom",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Hormisdas",
+   "de": "Hormisdas"
+  },
+  "people": [
+   "Q160931"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Hormisdas (revision 1386863058)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Hormisdas?oldid=1386863058"
+   },
+   {
+    "title": "Britannica: Saint Hormisdas",
+    "url": "https://www.britannica.com/biography/Saint-Hormisdas"
+   }
+  ],
+  "facts": [
+   "His Persian name was probably given in honour of an exiled Persian noble.",
+   "Married before he became a deacon, his son also became pope, as Silverius.",
+   "He backed Pope Symmachus during the Laurentian schism and served as notary at a Roman synod.",
+   "He ended the Acacian schism, and the reunion of Rome and Constantinople was ratified before a large crowd."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-brigid-kildare",
+  "qid": "Q80979",
+  "name": "Life of Saint Brigid",
+  "kind": "life",
+  "span": true,
+  "year": 451,
+  "date": "0451",
+  "end": "0525",
+  "region": "Ireland",
+  "country": "Ireland",
+  "realm": "Kingdom of Leinster",
+  "place": {
+   "name": "Kildare",
+   "qid": "Q917865",
+   "lat": 53.1569,
+   "lon": -6.909
+  },
+  "names": {
+   "fr": "Brigitte d'Irlande",
+   "de": "Brigida von Kildare"
+  },
+  "people": [
+   "Q80979"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Brigid of Kildare (revision 1388279593)",
+    "url": "https://en.wikipedia.org/wiki/Brigid_of_Kildare?oldid=1388279593"
+   },
+   {
+    "title": "Britannica: St. Brigid of Ireland",
+    "url": "https://www.britannica.com/biography/Saint-Brigit-of-Ireland"
+   }
+  ],
+  "facts": [
+   "Her lives name her mother as Broicsech, an enslaved Christian woman, and say she was fostered in a druid's household.",
+   "She invited the hermit Conleth to join her, and he became the first bishop of her foundation.",
+   "She shares her name with a Celtic goddess, and some historians see the saint as the goddess Christianised.",
+   "Founder of the abbey of Kildare, she is one of Ireland's three patron saints, with Patrick and Columba."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-theodoric-the-great",
+  "qid": "Q105105",
+  "name": "Life of Theodoric the Great",
+  "kind": "life",
+  "span": true,
+  "year": 454,
+  "date": "0454",
+  "end": "0526-08-30",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Ostrogothic Kingdom",
+  "place": {
+   "name": "Ravenna",
+   "qid": "Q13364",
+   "lat": 44.4161,
+   "lon": 12.2017
+  },
+  "names": {
+   "fr": "Théodoric le Grand",
+   "de": "Theoderich der Große"
+  },
+  "people": [
+   "Q105105"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Theodoric the Great (revision 1378143879)",
+    "url": "https://en.wikipedia.org/wiki/Theodoric_the_Great?oldid=1378143879"
+   },
+   {
+    "title": "Britannica: Theodoric",
+    "url": "https://www.britannica.com/eb/article-9026834/Theodoric"
+   }
+  ],
+  "facts": [
+   "Taken as a boy hostage to Constantinople, he received an East Roman education before returning to the Goths in Pannonia.",
+   "Sent by Emperor Zeno, he invaded Italy and overthrew its king Odoacer.",
+   "As Ostrogothic king of Italy he kept Roman law and scholarship and also brought the Visigothic kingdom of Spain under his control.",
+   "He lived on in Germanic legend as Dietrich von Bern."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-pope-symmachus",
+  "qid": "Q160935",
+  "name": "Life of Pope Symmachus",
+  "kind": "life",
+  "span": true,
+  "year": 460,
+  "date": "0460",
+  "end": "0514-07-19",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Ostrogothic Kingdom",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Symmaque",
+   "de": "Symmachus"
+  },
+  "people": [
+   "Q160935"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Symmachus (revision 1379478448)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Symmachus?oldid=1379478448"
+   },
+   {
+    "title": "Britannica: Saint Symmachus",
+    "url": "https://www.britannica.com/biography/Saint-Symmachus"
+   }
+  ],
+  "facts": [
+   "Born a pagan on Sardinia, he was baptised in Rome and rose to archdeacon.",
+   "On the day he was elected, a rival faction elected Laurentius, and the Arian Gothic king Theodoric had to arbitrate.",
+   "Accused of celebrating Easter on the wrong date, among other charges, he fled a royal summons, but a synod refused to judge him.",
+   "He sent money and clothes to Catholic bishops exiled by the Vandals."
+  ]
+ },
+ {
+  "id": "life-clovis-i",
+  "qid": "Q82339",
+  "name": "Life of Clovis I",
+  "kind": "life",
+  "span": true,
+  "year": 466,
+  "date": "0466",
+  "end": "0511-11-27",
+  "circa": true,
+  "slack": 5,
+  "region": "France",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3522
+  },
+  "names": {
+   "fr": "Clovis Ier",
+   "de": "Chlodwig I."
+  },
+  "people": [
+   "Q82339"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Clovis I (revision 1388316975)",
+    "url": "https://en.wikipedia.org/wiki/Clovis_I?oldid=1388316975"
+   },
+   {
+    "title": "Britannica: Clovis I",
+    "url": "https://www.britannica.com/biography/Clovis-I"
+   }
+  ],
+  "facts": [
+   "He succeeded his father Childeric as king of the Salian Franks as a teenager.",
+   "He defeated Syagrius at Soissons, then conquered the Alemanni and the Visigothic kingdom of Aquitania.",
+   "The first king to unite the Franks and founder of the Merovingian dynasty, he was baptised a Catholic at his wife Clotilde's urging.",
+   "He called the bishops of Gaul to a synod at Orléans to bind the Church to the crown."
+  ]
+ },
+ {
+  "id": "life-pope-john-i",
+  "qid": "Q160916",
+  "name": "Life of Pope John I",
+  "kind": "life",
+  "span": true,
+  "year": 470,
+  "date": "0470",
+  "end": "0526-05-18",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Ostrogothic Kingdom",
+  "place": {
+   "name": "Ravenna",
+   "qid": "Q13364",
+   "lat": 44.4161,
+   "lon": 12.2017
+  },
+  "names": {
+   "fr": "Jean 1er",
+   "de": "Johannes I."
+  },
+  "people": [
+   "Q160916"
+  ],
+  "themes": [
+   "church",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope John I (revision 1385557798)",
+    "url": "https://en.wikipedia.org/wiki/Pope_John_I?oldid=1385557798"
+   },
+   {
+    "title": "Britannica: Saint John I",
+    "url": "https://www.britannica.com/biography/Saint-John-I"
+   }
+  ],
+  "facts": [
+   "With the monk Dionysius Exiguus he helped standardise how the Western Church calculated Easter.",
+   "As a deacon he had backed the antipope Laurentius, then begged Pope Symmachus's pardon.",
+   "He was sent to Constantinople by the Arian Gothic king Theodoric to win better treatment for Arians there.",
+   "On his return, Theodoric had him imprisoned on suspicion of conspiring with Emperor Justin."
+  ]
+ },
+ {
+  "id": "life-pope-john-ii",
+  "qid": "Q168736",
+  "name": "Life of Pope John II",
+  "kind": "life",
+  "span": true,
+  "year": 470,
+  "date": "0470",
+  "end": "0535-05-08",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Ostrogothic Kingdom",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Jean II",
+   "de": "Johannes II."
+  },
+  "people": [
+   "Q168736"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope John II (revision 1377319063)",
+    "url": "https://en.wikipedia.org/wiki/Pope_John_II?oldid=1377319063"
+   },
+   {
+    "title": "Britannica: John II (pope)",
+    "url": "https://www.britannica.com/biography/John-II-pope"
+   }
+  ],
+  "facts": [
+   "He was born in Rome, the son of Praeiectus, and served as a priest at St Clement's on the Caelian Hill.",
+   "Carved marble screens he gave to St Clement's still bear his monogram.",
+   "Born Mercurius, he is usually counted the first pope to adopt a new papal name.",
+   "He removed the adulterous Bishop Contumeliosus of Riez and approved an edict of Emperor Justinian."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-dionysius-exiguus",
+  "qid": "Q274091",
+  "name": "Life of Dionysius Exiguus",
+  "kind": "life",
+  "span": true,
+  "year": 470,
+  "date": "0470",
+  "end": "0544",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Denys le Petit",
+   "de": "Dionysius Exiguus"
+  },
+  "people": [
+   "Q274091"
+  ],
+  "themes": [
+   "church",
+   "learning",
+   "science"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Dionysius Exiguus (revision 1386534077)",
+    "url": "https://en.wikipedia.org/wiki/Dionysius_Exiguus?oldid=1386534077"
+   },
+   {
+    "title": "OrthodoxWiki: Dionysius Exiguus",
+    "url": "https://orthodoxwiki.org/Dionysius_Exiguus"
+   }
+  ],
+  "facts": [
+   "Born in Scythia Minor, near the Black Sea, he lived in Rome as a monk for decades.",
+   "He translated hundreds of church canons from Greek into Latin, a collection that long guided the Western Church.",
+   "At a pope's request he drew up a table of future Easter dates that almost all churches came to adopt.",
+   "He invented the Anno Domini system of numbering years from the birth of Christ."
+  ]
+ },
+ {
+  "id": "life-gildas",
+  "qid": "Q352995",
+  "name": "Life of Gildas",
+  "kind": "life",
+  "span": true,
+  "year": 470,
+  "date": "0470",
+  "end": "0570",
+  "region": "Brittany",
+  "country": "France",
+  "realm": "Brittany",
+  "place": {
+   "name": "Saint-Gildas-de-Rhuys",
+   "qid": "Q389916",
+   "lat": 47.518,
+   "lon": -2.7816
+  },
+  "names": {
+   "fr": "Gildas le Sage",
+   "de": "Gildas"
+  },
+  "people": [
+   "Q352995"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Gildas (revision 1386534020)",
+    "url": "https://en.wikipedia.org/wiki/Gildas?oldid=1386534020"
+   },
+   {
+    "title": "World History Encyclopedia: Gildas",
+    "url": "https://www.worldhistory.org/Gildas/"
+   }
+  ],
+  "facts": [
+   "Tradition makes him a king's son from the Brittonic north, schooled at the College of St Illtud.",
+   "He claimed to have been born in the year of the Battle of Mount Badon.",
+   "His furious sermon on the sins of British rulers is the only near-contemporary account of the Saxon arrival in Britain.",
+   "In later life he moved to Brittany and founded the monastery of Saint-Gildas-de-Rhuys."
+  ],
+  "circa": true,
+  "slack": 10,
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-pope-boniface-ii",
+  "qid": "Q103300",
+  "name": "Life of Pope Boniface II",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 472,
+  "end": "0532-10-17",
+  "circa": true,
+  "slack": 10,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Ostrogothic Kingdom",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Boniface II",
+   "de": "Bonifatius II."
+  },
+  "people": [
+   "Q103300"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Boniface II (revision 1371742630)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Boniface_II?oldid=1371742630"
+   },
+   {
+    "title": "Britannica: Boniface II",
+    "url": "https://www.britannica.com/biography/Boniface-II"
+   }
+  ],
+  "facts": [
+   "His father's name was Sigibuld.",
+   "Most of Rome's priests elected a rival, Dioscorus, who died only weeks later.",
+   "He had been named as successor by his predecessor, Felix IV, with the backing of the Ostrogothic court.",
+   "He was the first Germanic bishop of Rome."
+  ]
+ },
+ {
+  "id": "life-clotilde",
+  "qid": "Q232365",
+  "name": "Life of Saint Clotilde",
+  "kind": "life",
+  "span": true,
+  "year": 474,
+  "date": "0474",
+  "end": "0545-06-03",
+  "region": "France",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Tours",
+   "qid": "Q288",
+   "lat": 47.3928,
+   "lon": 0.6883
+  },
+  "names": {
+   "fr": "Sainte Clotilde, reine des Francs",
+   "de": "Chrodechild"
+  },
+  "people": [
+   "Q232365"
+  ],
+  "themes": [
+   "church",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Clotilde (revision 1386533896)",
+    "url": "https://en.wikipedia.org/wiki/Clotilde?oldid=1386533896"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): St. Clotilda",
+    "url": "https://www.newadvent.org/cathen/04066a.htm"
+   }
+  ],
+  "facts": [
+   "Her uncle Gundobad had killed her father to take Burgundy.",
+   "The Burgundian princess married the Frankish king Clovis and persuaded him to become a Catholic.",
+   "Thanks to her influence, the Franks remained Catholics rather than Arians.",
+   "In later legend she is invoked 'against sudden death and iniquitous husbands'."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-pope-silverius",
+  "qid": "Q149315",
+  "name": "Life of Pope Silverius",
+  "kind": "life",
+  "span": true,
+  "year": 477,
+  "date": "0477",
+  "end": "0537-12-02",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Palmarola, Pontine Islands",
+   "qid": "Q128134",
+   "lat": 40.9,
+   "lon": 12.9667
+  },
+  "names": {
+   "fr": "Silvère",
+   "de": "Silverius"
+  },
+  "people": [
+   "Q149315"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Silverius (revision 1378710470)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Silverius?oldid=1378710470"
+   },
+   {
+    "title": "Britannica: Saint Silverius",
+    "url": "https://www.britannica.com/biography/Saint-Silverius"
+   }
+  ],
+  "facts": [
+   "He was the son of an earlier pope, Hormisdas, and was raised to the papacy by the Gothic king Theodahad.",
+   "Only a subdeacon when chosen, he was a pro-Gothic pick on the eve of the Gothic War.",
+   "Accused of offering to betray Rome to the besieging Goths, he was deposed by Belisarius.",
+   "His successor Vigilius was said to have promised Empress Theodora favours in exchange for the papacy."
+  ]
+ },
+ {
+  "id": "life-benedict",
+  "qid": "Q44265",
+  "name": "Life of Saint Benedict",
+  "kind": "life",
+  "span": true,
+  "year": 480,
+  "date": "0480",
+  "end": "0547-03-21",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Ostrogothic Kingdom",
+  "place": {
+   "name": "Monte Cassino",
+   "qid": "Q334051",
+   "lat": 41.49,
+   "lon": 13.814
+  },
+  "names": {
+   "fr": "Benoît de Nursie",
+   "de": "Benedikt von Nursia"
+  },
+  "people": [
+   "Q44265"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Benedict of Nursia (revision 1386533271)",
+    "url": "https://en.wikipedia.org/wiki/Benedict_of_Nursia?oldid=1386533271"
+   },
+   {
+    "title": "Britannica: St. Benedict",
+    "url": "https://www.britannica.com/biography/Saint-Benedict-of-Nursia"
+   }
+  ],
+  "facts": [
+   "The son of a Roman noble of Nursia, he abandoned his studies in Rome to live as a hermit.",
+   "He founded twelve communities of monks at Subiaco before moving to Monte Cassino.",
+   "His Rule for monks, balancing prayer and work, became the model for monasteries across the West.",
+   "His sister Scholastica is counted the founder of the nuns of his order; long after, a pope named him patron saint of Europe."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-boethius",
+  "qid": "Q102851",
+  "name": "Life of Boethius",
+  "kind": "life",
+  "span": true,
+  "year": 480,
+  "date": "0480",
+  "end": "0524",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Ostrogothic Kingdom",
+  "place": {
+   "name": "Pavia",
+   "qid": "Q6259",
+   "lat": 45.1853,
+   "lon": 9.155
+  },
+  "names": {
+   "fr": "Boèce",
+   "de": "Boethius"
+  },
+  "people": [
+   "Q102851"
+  ],
+  "themes": [
+   "learning",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Boethius (revision 1385557640)",
+    "url": "https://en.wikipedia.org/wiki/Boethius?oldid=1385557640"
+   },
+   {
+    "title": "Britannica: Anicius Manlius Severinus Boethius",
+    "url": "https://www.britannica.com/biography/Anicius-Manlius-Severinus-Boethius"
+   }
+  ],
+  "facts": [
+   "A Roman senator and consul, he had set out to translate all of Aristotle and Plato from Greek into Latin.",
+   "Orphaned young, he was raised by the patrician Symmachus and became an adviser to the Ostrogothic king Theodoric.",
+   "He fell from power after defending a fellow ex-consul accused of treasonous letters to the emperor in Constantinople.",
+   "In prison he wrote The Consolation of Philosophy, a dialogue with Philosophy personified as a woman."
+  ]
+ },
+ {
+  "id": "life-scholastica",
+  "qid": "Q231300",
+  "name": "Life of Saint Scholastica",
+  "kind": "life",
+  "span": true,
+  "year": 480,
+  "date": "0480",
+  "end": "0543-02-10",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Ostrogothic Kingdom",
+  "place": {
+   "name": "near Monte Cassino",
+   "qid": "Q117602",
+   "lat": 41.5167,
+   "lon": 13.7667
+  },
+  "names": {
+   "fr": "Scolastique",
+   "de": "Scholastika von Nursia"
+  },
+  "people": [
+   "Q231300"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Scholastica (revision 1386533936)",
+    "url": "https://en.wikipedia.org/wiki/Scholastica?oldid=1386533936"
+   },
+   {
+    "title": "Vatican News: St. Scholastica, Virgin",
+    "url": "https://www.vaticannews.va/en/saints/02/10/st--scolastica--virgin--sister-di-s--benedetto.print.html"
+   }
+  ],
+  "facts": [
+   "A later tradition made her the twin of her famous brother; Gregory the Great calls her only his sister.",
+   "Born to wealthy parents in Nursia, she was dedicated to God from a young age.",
+   "She lived as a consecrated virgin a few miles from her brother's monastery, and is counted the founder of the Benedictine nuns.",
+   "At their last supper together she prayed up a storm so violent that Benedict could not leave."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-theodahad",
+  "qid": "Q312601",
+  "name": "Life of Theodahad",
+  "kind": "life",
+  "span": true,
+  "year": 480,
+  "date": "0480",
+  "end": "0536-12",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Ostrogothic Kingdom",
+  "place": {
+   "name": "Via Flaminia, on the road to Ravenna",
+   "qid": "Q374149",
+   "lat": 42.7303,
+   "lon": 12.5868
+  },
+  "names": {
+   "fr": "Théodat",
+   "de": "Theodahad"
+  },
+  "people": [
+   "Q312601"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Theodahad (revision 1386483025)",
+    "url": "https://en.wikipedia.org/wiki/Theodahad?oldid=1386483025"
+   },
+   {
+    "title": "Britannica: Theodahad",
+    "url": "https://www.britannica.com/biography/Theodahad"
+   }
+  ],
+  "facts": [
+   "A nephew of Theodoric the Great, he was better known for studying Plato than for fighting.",
+   "His cousin Amalasuintha made him co-ruler of the Ostrogothic kingdom after her son Athalaric died.",
+   "He had Amalasuintha imprisoned on an island in Lake Bolsena, where she was murdered, giving Justinian a pretext for war.",
+   "After Naples fell to Belisarius the Gothic army deposed him and acclaimed Witiges."
+  ]
+ },
+ {
+  "id": "life-justinian-i",
+  "qid": "Q41866",
+  "name": "Life of Justinian I",
+  "kind": "life",
+  "span": true,
+  "year": 482,
+  "date": "0482",
+  "end": "0565-11-14",
+  "region": "Byzantium",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Justinien",
+   "de": "Justinian I."
+  },
+  "people": [
+   "Q41866"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Justinian I (revision 1388248569)",
+    "url": "https://en.wikipedia.org/wiki/Justinian_I?oldid=1388248569"
+   },
+   {
+    "title": "Britannica: Justinian I",
+    "url": "https://www.britannica.com/biography/Justinian-I"
+   }
+  ],
+  "facts": [
+   "Born in a hamlet in Dardania, he became heir and co-emperor to his uncle Justin.",
+   "Early in his reign he nearly lost his throne in the Nika riots, and he later rebuilt Hagia Sophia.",
+   "His generals Belisarius and Narses reconquered North Africa from the Vandals and Italy from the Ostrogoths.",
+   "His rewriting of Roman law, the Corpus Juris Civilis, still underlies civil law in many modern states."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-brendan-navigator",
+  "qid": "Q208961",
+  "name": "Life of Brendan the Navigator",
+  "kind": "life",
+  "span": true,
+  "year": 484,
+  "date": "0484",
+  "end": "0577",
+  "circa": true,
+  "slack": 5,
+  "region": "Ireland",
+  "country": "Ireland",
+  "realm": "Connacht",
+  "place": {
+   "name": "Annaghdown",
+   "qid": "Q4066569",
+   "lat": 53.39,
+   "lon": -9.073
+  },
+  "names": {
+   "fr": "Brendan de Clonfert",
+   "de": "Brendan der Reisende"
+  },
+  "people": [
+   "Q208961"
+  ],
+  "themes": [
+   "church",
+   "exploration"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Brendan the Navigator (revision 1386534659)",
+    "url": "https://en.wikipedia.org/wiki/Brendan_the_Navigator?oldid=1386534659"
+   },
+   {
+    "title": "Britannica: Saint Brendan",
+    "url": "https://www.britannica.com/print/article/78795"
+   }
+  ],
+  "facts": [
+   "Born among the Altraige clan near Tralee, he is counted one of the Twelve Apostles of Ireland.",
+   "He founded monasteries at Ardfert and Clonfert, and is said to have studied under Gildas in Wales.",
+   "A famous tale tells of his voyage across the ocean in search of the Isle of the Blessed.",
+   "Later centuries made him patron saint of sailors, travellers and even whales."
+  ]
+ },
+ {
+  "id": "life-cassiodorus",
+  "qid": "Q192365",
+  "name": "Life of Cassiodorus",
+  "kind": "life",
+  "span": true,
+  "year": 485,
+  "date": "0485",
+  "end": "0585",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Vivarium, near Scylletium (Squillace)",
+   "qid": "Q1084264",
+   "lat": 38.807,
+   "lon": 16.5933
+  },
+  "names": {
+   "fr": "Cassiodore",
+   "de": "Cassiodor"
+  },
+  "people": [
+   "Q192365"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Cassiodorus (revision 1386534361)",
+    "url": "https://en.wikipedia.org/wiki/Cassiodorus?oldid=1386534361"
+   },
+   {
+    "title": "Britannica: Cassiodorus",
+    "url": "https://www.britannica.com/biography/Cassiodorus"
+   }
+  ],
+  "facts": [
+   "'Senator' was part of his surname, not his rank.",
+   "His father had served both Odoacer and Theodoric the Great as a minister.",
+   "He succeeded Boethius at the Ostrogothic court and drafted official letters for its kings.",
+   "In retirement he founded the monastery of Vivarium on his family estates and wrote guides to its monks' studies."
+  ]
+ },
+ {
+  "id": "life-pope-felix-iv",
+  "qid": "Q162080",
+  "name": "Life of Pope Felix IV",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 489,
+  "end": "0530-09-22",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Ostrogothic Kingdom",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Félix IV",
+   "de": "Felix III."
+  },
+  "people": [
+   "Q162080"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Felix IV (revision 1371742610)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Felix_IV?oldid=1371742610"
+   },
+   {
+    "title": "Britannica: Saint Felix IV",
+    "url": "https://www.britannica.com/biography/Saint-Felix-IV"
+   }
+  ],
+  "facts": [
+   "He built the church of Santi Cosma e Damiano in the imperial forums, on land given by Queen Amalasuntha.",
+   "He approved the teachings of the Council of Orange on grace and original sin.",
+   "He tried to name his own successor, Boniface, and the Senate responded by forbidding such talk during a pope's lifetime.",
+   "He had been Theodoric's chosen candidate after John I died in the king's prison."
+  ]
+ },
+ {
+  "id": "life-empress-theodora",
+  "qid": "Q204843",
+  "name": "Life of Empress Theodora",
+  "kind": "life",
+  "span": true,
+  "year": 490,
+  "date": "0490",
+  "end": "0548-06-28",
+  "circa": true,
+  "slack": 5,
+  "region": "Byzantium",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Théodora",
+   "de": "Theodora I."
+  },
+  "people": [
+   "Q204843"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Theodora (wife of Justinian I) (revision 1388136649)",
+    "url": "https://en.wikipedia.org/wiki/Theodora_(wife_of_Justinian_I)?oldid=1388136649"
+   },
+   {
+    "title": "Britannica: Theodora",
+    "url": "https://britannica.com/facts/Theodora-Byzantine-empress-died-548"
+   }
+  ],
+  "facts": [
+   "Her father had been a bear keeper at the Hippodrome, and she worked as an actress in her youth.",
+   "She married Justinian and was crowned empress when he took the throne, becoming one of his chief advisers.",
+   "She stiffened her husband's resolve during the Nika riots.",
+   "She and her husband backed opposite sides in the Chalcedonian schism, and she helped have Pope Silverius exiled."
+  ],
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-pope-vigilius",
+  "qid": "Q168734",
+  "name": "Life of Pope Vigilius",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 495,
+  "end": "0555-06-07",
+  "circa": true,
+  "slack": 10,
+  "region": "Sicily",
+  "country": "Italy",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Syracuse",
+   "qid": "Q13670",
+   "lat": 37.0692,
+   "lon": 15.2875
+  },
+  "names": {
+   "fr": "Vigile",
+   "de": "Vigilius"
+  },
+  "people": [
+   "Q168734"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Vigilius (revision 1385568620)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Vigilius?oldid=1385568620"
+   },
+   {
+    "title": "Britannica: Vigilius",
+    "url": "https://www.britannica.com/biography/Vigilius"
+   }
+  ],
+  "facts": [
+   "Born into the Roman aristocracy, he was the son of a consul.",
+   "He had served as the papal envoy in Constantinople and allied himself with Empress Theodora.",
+   "He became pope after Belisarius deposed Silverius, and is considered the first pope of the Byzantine papacy.",
+   "After refusing to sign Justinian's edict against the Three Chapters he was arrested and taken to Constantinople."
+  ]
+ },
+ {
+  "id": "life-amalasuntha",
+  "qid": "Q371670",
+  "name": "Life of Amalasuintha",
+  "kind": "life",
+  "span": true,
+  "year": 495,
+  "date": "0495",
+  "end": "0535-04-30",
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Ostrogothic Kingdom",
+  "place": {
+   "name": "Martana island, Lake Bolsena",
+   "qid": "Q1674451",
+   "lat": 42.5494,
+   "lon": 11.9524
+  },
+  "names": {
+   "fr": "Amalasonte",
+   "de": "Amalasuntha"
+  },
+  "people": [
+   "Q371670"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Amalasuintha (revision 1383734732)",
+    "url": "https://en.wikipedia.org/wiki/Amalasuintha?oldid=1383734732"
+   },
+   {
+    "title": "Britannica: Amalasuntha",
+    "url": "https://www.britannica.com/biography/Amalasuntha"
+   }
+  ],
+  "facts": [
+   "The only child of Theodoric the Great, she ruled the Ostrogothic kingdom as regent for her young son Athalaric.",
+   "Praised for speaking Greek, Gothic and Latin, she angered Gothic nobles by raising her son in the Roman manner.",
+   "After her son died she shared the throne with her cousin Theodahad, hoping to win over her critics.",
+   "Emperor Justinian used her killing as the pretext to invade Italy and begin the Gothic War."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-childebert-i",
+  "qid": "Q212852",
+  "name": "Life of Childebert I",
+  "kind": "life",
+  "span": true,
+  "year": 496,
+  "date": "0496",
+  "end": "0558-12-23",
+  "circa": true,
+  "slack": 5,
+  "region": "France",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3522
+  },
+  "names": {
+   "fr": "Childebert Ier",
+   "de": "Childebert I."
+  },
+  "people": [
+   "Q212852"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Childebert I (revision 1376368592)",
+    "url": "https://en.wikipedia.org/wiki/Childebert_I?oldid=1376368592"
+   },
+   {
+    "title": "Britannica: Childebert I",
+    "url": "https://www.britannica.com/biography/Childebert-I"
+   }
+  ],
+  "facts": [
+   "A son of Clovis and Clotilde, he received Paris as his share of his father's kingdom.",
+   "With his brother Chlothar he plotted to keep their dead brother Chlodomer's young sons from inheriting Orléans.",
+   "He marched into Spain to rescue his sister Chrotilda from her Arian husband, the Visigothic king Amalaric.",
+   "From a siege of Zaragoza he brought home the tunic of Saint Vincent and built an abbey for it outside Paris."
+  ]
+ },
+ {
+  "id": "life-chlothar-i",
+  "qid": "Q28984",
+  "name": "Life of Chlothar I",
+  "kind": "life",
+  "span": true,
+  "year": 498,
+  "date": "0498",
+  "end": "0561",
+  "region": "France",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Compiègne",
+   "qid": "Q180871",
+   "lat": 49.4179,
+   "lon": 2.8261
+  },
+  "names": {
+   "fr": "Clotaire Ier",
+   "de": "Chlothar I."
+  },
+  "people": [
+   "Q28984"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Chlothar I (revision 1378884326)",
+    "url": "https://en.wikipedia.org/wiki/Chlothar_I?oldid=1378884326"
+   },
+   {
+    "title": "Britannica: Chlotar I",
+    "url": "https://www.britannica.com/biography/Chlotar-I"
+   }
+  ],
+  "facts": [
+   "A son of Clovis and Clotilde, he spent most of his life expanding his share of the Frankish kingdom at his relatives' expense.",
+   "He had married his late wife's sister Aregund, and also Radegund, a Thuringian princess later made a saint.",
+   "He tried to tax the churches, and exiled the bishop of Trier who resisted.",
+   "He outlived his brothers and reunited all of Francia, only for it to be divided again among his four sons."
+  ]
+ },
+ {
+  "id": "life-belisarius",
+  "qid": "Q174943",
+  "name": "Life of Belisarius",
+  "kind": "life",
+  "span": true,
+  "year": 500,
+  "date": "0500",
+  "end": "0565-03",
+  "circa": true,
+  "slack": 5,
+  "region": "Byzantium",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Bélisaire",
+   "de": "Belisar"
+  },
+  "people": [
+   "Q174943"
+  ],
+  "themes": [
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Belisarius (revision 1386290697)",
+    "url": "https://en.wikipedia.org/wiki/Belisarius?oldid=1386290697"
+   },
+   {
+    "title": "Britannica: Belisarius",
+    "url": "https://www.britannica.com/facts/Belisarius"
+   }
+  ],
+  "facts": [
+   "The great general of Emperor Justinian, he is often called one of the 'Last of the Romans'.",
+   "He conquered the Vandal kingdom of North Africa in months, forcing King Gelimer to surrender.",
+   "During the Gothic War he retook Rome and held it through a long siege.",
+   "He was once tried for conspiracy against the emperor, then pardoned; a later legend claimed he was blinded and reduced to begging."
+  ]
+ },
+ {
+  "id": "life-pope-pelagius-i",
+  "qid": "Q170303",
+  "name": "Life of Pope Pelagius I",
+  "kind": "life",
+  "span": true,
+  "year": 505,
+  "date": "0505",
+  "end": "0561-03",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Pélage Ier",
+   "de": "Pelagius I."
+  },
+  "people": [
+   "Q170303"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Pelagius I (revision 1371676438)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Pelagius_I?oldid=1371676438"
+   },
+   {
+    "title": "Britannica: Pelagius I",
+    "url": "https://britannica.com/biography/Pelagius-I"
+   }
+  ],
+  "facts": [
+   "Born into a noble Roman family, he served as the papal envoy in Constantinople and won Justinian's favour.",
+   "While Pope Vigilius was away, he spent his own fortune feeding Rome during the Gothic king Totila's blockade.",
+   "At first he opposed Justinian's condemnation of the Three Chapters, then switched to the emperor's side.",
+   "Justinian's own candidate for the papacy, he was poorly received by the Western Church."
+  ]
+ },
+ {
+  "id": "life-justin-ii",
+  "qid": "Q183813",
+  "name": "Life of Justin II",
+  "kind": "life",
+  "span": true,
+  "year": 511,
+  "date": "0511",
+  "end": "0578-10-04",
+  "circa": true,
+  "slack": 5,
+  "region": "Byzantium",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Justin II",
+   "de": "Justin II."
+  },
+  "people": [
+   "Q183813"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Justin II (revision 1380138127)",
+    "url": "https://en.wikipedia.org/wiki/Justin_II?oldid=1380138127"
+   },
+   {
+    "title": "Britannica: Justin II",
+    "url": "https://www.britannica.com/biography/Justin-II"
+   }
+  ],
+  "facts": [
+   "He was Justinian's nephew, and his wife Sophia was Theodora's niece.",
+   "He paid off the state's debts, then ended the subsidies that had kept the Avars at peace.",
+   "His reign saw the Lombards invade Italy and a costly renewed war with Persia.",
+   "After the loss of Dara to the Persians he suffered fits of madness and adopted his general Tiberius as heir."
+  ],
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-pope-john-iii",
+  "qid": "Q103260",
+  "name": "Life of Pope John III",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 514,
+  "end": "0574-07-13",
+  "circa": true,
+  "slack": 10,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Jean III",
+   "de": "Johannes III."
+  },
+  "people": [
+   "Q103260"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope John III (revision 1382997896)",
+    "url": "https://en.wikipedia.org/wiki/Pope_John_III?oldid=1382997896"
+   },
+   {
+    "title": "Britannica: John III (pope)",
+    "url": "https://www.britannica.com/biography/John-III-pope"
+   }
+  ],
+  "facts": [
+   "Born Catelinus to a Roman senatorial family, he took a new name when he became pope.",
+   "His papacy was overshadowed by the Lombard invasion of Italy, during which the Lombards besieged Rome repeatedly.",
+   "He went to Naples to persuade the recalled general Narses to come back and defend Rome.",
+   "The move made him so unpopular that he withdrew to live in the catacombs on the Via Appia outside the city."
+  ]
+ },
+ {
+  "id": "life-charibert-i",
+  "qid": "Q243453",
+  "name": "Life of Charibert I",
+  "kind": "life",
+  "span": true,
+  "year": 517,
+  "date": "0517",
+  "end": "0567-12",
+  "circa": true,
+  "slack": 5,
+  "region": "France",
+  "country": "France",
+  "realm": "Kingdom of Paris",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3522
+  },
+  "names": {
+   "fr": "Caribert Ier",
+   "de": "Charibert I."
+  },
+  "people": [
+   "Q243453"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Charibert I (revision 1383054195)",
+    "url": "https://en.wikipedia.org/wiki/Charibert_I?oldid=1383054195"
+   },
+   {
+    "title": "Britannica: Charibert I",
+    "url": "https://www.britannica.com/biography/Charibert-I"
+   }
+  ],
+  "facts": [
+   "The son of Chlothar I, he ruled from Paris after his father's kingdom was divided.",
+   "Gregory of Tours thought him one of the most dissolute Merovingians, though eloquent and learned in the law.",
+   "He kept four wives at once, two of them sisters, and became the first Merovingian king to be excommunicated.",
+   "His daughter Bertha married the pagan King Æthelberht of Kent and smoothed the way for Augustine's mission."
+  ]
+ },
+ {
+  "id": "life-liuvigild",
+  "qid": "Q313065",
+  "name": "Life of Liuvigild",
+  "kind": "life",
+  "span": true,
+  "year": 519,
+  "date": "0519",
+  "end": "0586-04-21",
+  "region": "Spain",
+  "country": "Spain",
+  "realm": "Visigothic Kingdom",
+  "place": {
+   "name": "Toledo",
+   "qid": "Q5836",
+   "lat": 39.8667,
+   "lon": -4.0333
+  },
+  "names": {
+   "fr": "Léovigilde",
+   "de": "Leovigild"
+  },
+  "people": [
+   "Q313065"
+  ],
+  "themes": [
+   "monarchy",
+   "law"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Liuvigild (revision 1364854700)",
+    "url": "https://en.wikipedia.org/wiki/Liuvigild?oldid=1364854700"
+   },
+   {
+    "title": "Britannica: Leovigild",
+    "url": "https://www.britannica.com/biography/Leovigild"
+   }
+  ],
+  "facts": [
+   "His brother Liuva made him co-king and heir of the Visigoths.",
+   "His revised law code repealed old Roman laws forbidding marriage between Goths and Hispano-Romans.",
+   "He conquered the Suebi, ending their independence in Spain, and campaigned against the Byzantines in the south.",
+   "An Arian king, he put down the revolt of his own Catholic son Hermenegild; another son, Reccared, succeeded him."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-pope-pelagius-ii",
+  "qid": "Q151908",
+  "name": "Life of Pope Pelagius II",
+  "kind": "life",
+  "span": true,
+  "year": 520,
+  "date": "0520",
+  "end": "0590-02-07",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Pélage II",
+   "de": "Pelagius II."
+  },
+  "people": [
+   "Q151908"
+  ],
+  "themes": [
+   "church",
+   "disaster"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Pelagius II (revision 1381452497)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Pelagius_II?oldid=1381452497"
+   },
+   {
+    "title": "Britannica: Pelagius II",
+    "url": "https://www.britannica.com/biography/Pelagius-II"
+   }
+  ],
+  "facts": [
+   "His father's name, Winigild, suggests he was of Ostrogothic descent.",
+   "He succeeded Pope Benedict I without waiting for imperial confirmation.",
+   "Unable to get help from Emperor Maurice against the Lombards, he had to buy a truce.",
+   "He ordered the basilica of San Lorenzo fuori le Mura built over the place of Saint Lawrence's martyrdom."
+  ]
+ },
+ {
+  "id": "life-radegund",
+  "qid": "Q236974",
+  "name": "Life of Saint Radegund",
+  "kind": "life",
+  "span": true,
+  "year": 520,
+  "date": "0520",
+  "end": "0587-08-13",
+  "circa": true,
+  "slack": 3,
+  "region": "France",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Poitiers",
+   "qid": "Q6616",
+   "lat": 46.5811,
+   "lon": 0.3353
+  },
+  "names": {
+   "fr": "Radegonde",
+   "de": "Radegundis"
+  },
+  "people": [
+   "Q236974"
+  ],
+  "themes": [
+   "church",
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Radegund (revision 1386537219)",
+    "url": "https://en.wikipedia.org/wiki/Radegund?oldid=1386537219"
+   },
+   {
+    "title": "Britannica: St. Radegunda",
+    "url": "https://www.britannica.com/facts/St-Radegunda"
+   },
+   {
+    "title": "Encyclopedia.com: Radegund of Poitiers (518–587)",
+    "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/radegund-poitiers-518-587"
+   }
+  ],
+  "facts": [
+   "She was a daughter of Bertachar, one of the three kings of Thuringia.",
+   "As a child she was carried off to Gaul by the Frankish king Chlothar I, who later married her.",
+   "She founded the Abbey of the Holy Cross at Poitiers.",
+   "Venantius Fortunatus wrote the hymn Vexilla Regis to celebrate a relic of the True Cross she obtained from the emperor."
+  ]
+ },
+ {
+  "id": "life-tiberius-ii-constantine",
+  "qid": "Q31491",
+  "name": "Life of Tiberius II Constantine",
+  "kind": "life",
+  "span": true,
+  "year": 520,
+  "date": "0520",
+  "end": "0582-08-14",
+  "circa": true,
+  "slack": 5,
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Tibère II Constantin",
+   "de": "Tiberios I."
+  },
+  "people": [
+   "Q31491"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Tiberius II Constantine (revision 1387354821)",
+    "url": "https://en.wikipedia.org/wiki/Tiberius_II_Constantine?oldid=1387354821"
+   },
+   {
+    "title": "Britannica: Tiberius II Constantinus",
+    "url": "https://www.britannica.com/print/article/594882"
+   }
+  ],
+  "facts": [
+   "Born in Thrace, he probably spoke Greek as his native tongue.",
+   "He was made Caesar when Justin II, during a lull in his madness, adopted him as his son.",
+   "He refused to marry Justin's widow Sophia because he already had a wife, Ino.",
+   "His reign saw war with the Persians and Avar raids, and he spent freely the treasure his predecessor had hoarded."
+  ]
+ },
+ {
+  "id": "life-columba",
+  "qid": "Q236326",
+  "name": "Life of Saint Columba",
+  "kind": "life",
+  "span": true,
+  "year": 521,
+  "date": "0521",
+  "end": "0597-06-09",
+  "circa": true,
+  "slack": 2,
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "realm": "Dál Riata",
+  "place": {
+   "name": "Iona",
+   "qid": "Q610",
+   "lat": 56.33,
+   "lon": -6.41
+  },
+  "names": {
+   "fr": "Colomba d'Iona",
+   "de": "Columban von Iona"
+  },
+  "people": [
+   "Q236326"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Columba (revision 1386533305)",
+    "url": "https://en.wikipedia.org/wiki/Columba?oldid=1386533305"
+   },
+   {
+    "title": "Britannica: St. Columba",
+    "url": "https://www.britannica.com/facts/Saint-Columba"
+   },
+   {
+    "title": "Britannica: Saint Columba",
+    "url": "https://www.britannica.com/print/article/126890"
+   }
+  ],
+  "facts": [
+   "Born to Fedlimid and Eithne of the Cenél Conaill, he was claimed as a descendant of Niall of the Nine Hostages.",
+   "With twelve companions he crossed to the Hebrides and founded an abbey that spread Christianity to the Picts.",
+   "He is the patron saint of Derry and is remembered as the founder of Iona.",
+   "His life is known mainly from a Life written by Adomnán, one of his successors as abbot."
+  ]
+ },
+ {
+  "id": "life-pope-benedict-i",
+  "qid": "Q151902",
+  "name": "Life of Pope Benedict I",
+  "kind": "life",
+  "span": true,
+  "year": 525,
+  "date": "0525",
+  "end": "0579-07-30",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Benoît Ier",
+   "de": "Benedikt I."
+  },
+  "people": [
+   "Q151902"
+  ],
+  "themes": [
+   "church",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Benedict I (revision 1371741827)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Benedict_I?oldid=1371741827"
+   },
+   {
+    "title": "Britannica: Benedict I",
+    "url": "https://www.britannica.com/biography/Benedict-I"
+   }
+  ],
+  "facts": [
+   "A Roman, the son of Boniface, he was called Bonosus by the Greeks.",
+   "His consecration waited nearly a year for the emperor's confirmation, as the Lombard advance cut Rome off from Constantinople.",
+   "Famine made fortified towns surrender to the Lombards, and the emperor sent ships to Egypt for grain to feed Rome."
+  ]
+ },
+ {
+  "id": "life-alboin",
+  "qid": "Q152877",
+  "name": "Life of Alboin",
+  "kind": "life",
+  "span": true,
+  "year": 530,
+  "date": "0530",
+  "end": "0572-06-28",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Lombard Kingdom",
+  "place": {
+   "name": "Verona",
+   "qid": "Q2028",
+   "lat": 45.4386,
+   "lon": 10.9928
+  },
+  "names": {
+   "fr": "Alboïn",
+   "de": "Alboin"
+  },
+  "people": [
+   "Q152877"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alboin (revision 1378142884)",
+    "url": "https://en.wikipedia.org/wiki/Alboin?oldid=1378142884"
+   },
+   {
+    "title": "Britannica: Alboin",
+    "url": "https://www.britannica.com/biography/Alboin"
+   }
+  ],
+  "facts": [
+   "Allied with the Avars, the Lombard king destroyed the Gepids and killed their king Cunimund.",
+   "He took Cunimund's daughter Rosamund as his wife.",
+   "He led the Lombards out of Pannonia and conquered northern Italy, beginning centuries of Lombard rule there.",
+   "Paul the Deacon tells that at a drunken feast he made Rosamund drink from a cup made of her father's skull."
+  ]
+ },
+ {
+  "id": "life-pope-sabinian",
+  "qid": "Q170498",
+  "name": "Life of Pope Sabinian",
+  "kind": "life",
+  "span": true,
+  "year": 530,
+  "date": "0530",
+  "end": "0606-02-22",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8933,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Sabinien",
+   "de": "Sabinianus"
+  },
+  "people": [
+   "Q170498"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Sabinian (revision 1371743118)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Sabinian?oldid=1371743118"
+   },
+   {
+    "title": "University of Oxford, Cult of Saints: E01425, the short Life of Sabinianus, bishop of Rome 604-606, in the Liber Pontificalis",
+    "url": "https://portal.sds.ox.ac.uk/articles/online_resource/E01425_The_short_Life_of_Sabinianus_bishop_of_Rome_604-606_in_the_Liber_Pontificalis_written_in_Latin_in_Rome_early_in_the_7th_c_mentions_his_provision_of_lights_in_St_Peter_s_the_Apostle_S00036_his_funerary_procession_which_left_the_city_b/13807394/1"
+   }
+  ],
+  "facts": [
+   "Born at Blera near Viterbo, he was sent by Gregory the Great as envoy to the imperial court in Constantinople.",
+   "As envoy he angered his patron by his lack of resolve over the title 'ecumenical patriarch'.",
+   "Where Gregory the Great had handed out grain, his successor sold it to the Romans, and legends later had Gregory punishing him for greed.",
+   "A later writer credited him with ringing bells at the canonical hours, the root of the word 'o'clock'."
+  ]
+ },
+ {
+  "id": "life-chilperic-i",
+  "qid": "Q243118",
+  "name": "Life of Chilperic I",
+  "kind": "life",
+  "span": true,
+  "year": 537,
+  "date": "0537",
+  "end": "0584-09",
+  "region": "France",
+  "country": "France",
+  "realm": "Neustria",
+  "place": {
+   "name": "Chelles",
+   "qid": "Q272916",
+   "lat": 48.8786,
+   "lon": 2.5889
+  },
+  "names": {
+   "fr": "Chilpéric Ier",
+   "de": "Chilperich I."
+  },
+  "people": [
+   "Q243118"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Chilperic I (revision 1376368804)",
+    "url": "https://en.wikipedia.org/wiki/Chilperic_I?oldid=1376368804"
+   },
+   {
+    "title": "Britannica: Chilperic I",
+    "url": "https://www.britannica.com/print/article/111525"
+   }
+  ],
+  "facts": [
+   "A son of Chlothar I, he received Soissons as his share of the Frankish kingdom and long warred with his brother Sigebert.",
+   "He wrote verse, tried to reform the Frankish alphabet and eased Salic law's harshness towards women.",
+   "Gregory of Tours loathed him, calling him the Nero and Herod of his time.",
+   "His second wife Galswintha was found strangled in her bed, and within days he married his mistress Fredegund."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-gregory-of-tours",
+  "qid": "Q67841",
+  "name": "Life of Gregory of Tours",
+  "kind": "life",
+  "span": true,
+  "year": 538,
+  "date": "0538-11-30",
+  "end": "0594-11-17",
+  "circa": true,
+  "slack": 1,
+  "region": "France",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Tours",
+   "qid": "Q288",
+   "lat": 47.3928,
+   "lon": 0.6883
+  },
+  "names": {
+   "fr": "Grégoire de Tours",
+   "de": "Gregor von Tours"
+  },
+  "people": [
+   "Q67841"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Gregory of Tours (revision 1386533851)",
+    "url": "https://en.wikipedia.org/wiki/Gregory_of_Tours?oldid=1386533851"
+   },
+   {
+    "title": "Britannica: St. Gregory of Tours",
+    "url": "https://www.britannica.com/facts/Saint-Gregory-of-Tours"
+   },
+   {
+    "title": "Britannica: Saint Gregory of Tours (summary)",
+    "url": "https://www.britannica.com/summary/Saint-Gregory-of-Tours"
+   }
+  ],
+  "facts": [
+   "He was born Georgius Florentius, son of a senator of Clermont, into a family that held several bishoprics in Gaul.",
+   "A pilgrimage to the tomb of St Martin, made during a grave illness, drew him to the city whose bishop he later became.",
+   "He dealt with four Frankish kings, among them Chilperic and Guntram, and knew most of the leading Franks.",
+   "His Ten Books of Histories make him the 'father of French history' and the main source for the Merovingian Franks."
+  ]
+ },
+ {
+  "id": "life-maurice-emperor",
+  "qid": "Q181764",
+  "name": "Life of Maurice",
+  "kind": "life",
+  "span": true,
+  "year": 539,
+  "date": "0539",
+  "end": "0602-11-27",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Chalcedon",
+   "qid": "Q337381",
+   "lat": 40.9844,
+   "lon": 29.0272
+  },
+  "names": {
+   "fr": "Maurice",
+   "de": "Maurikios"
+  },
+  "people": [
+   "Q181764"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Maurice (emperor) (revision 1386533911)",
+    "url": "https://en.wikipedia.org/wiki/Maurice_(emperor)?oldid=1386533911"
+   },
+   {
+    "title": "Britannica: Maurice (Byzantine emperor)",
+    "url": "https://www.britannica.com/biography/Maurice-Byzantine-emperor"
+   },
+   {
+    "title": "Today I Found Out: November 27th - Off With Their Heads",
+    "url": "https://www.todayifoundout.com/index.php/2014/11/day-history-november-27th-heads/"
+   }
+  ],
+  "facts": [
+   "Born in Arabissus in Cappadocia, he was the first native Greek speaker on the throne in generations.",
+   "A successful general, he was chosen as heir and son-in-law by Emperor Tiberius II.",
+   "He ended the war with Persia victoriously and pushed the Avars back across the Danube.",
+   "He set up the exarchates of Italy and Africa, ruled by viceroys of the emperor."
+  ]
+ },
+ {
+  "id": "life-gregory-the-great",
+  "qid": "Q42827",
+  "name": "Life of Pope Gregory the Great",
+  "kind": "life",
+  "span": true,
+  "year": 540,
+  "date": "0540",
+  "end": "0604-03-12",
+  "circa": true,
+  "slack": 2,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Grégoire Ier",
+   "de": "Gregor der Große"
+  },
+  "people": [
+   "Q42827"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Gregory I (revision 1386906835)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Gregory_I?oldid=1386906835"
+   },
+   {
+    "title": "Britannica: St. Gregory the Great",
+    "url": "https://www.britannica.com/summary/St-Gregory-the-Great"
+   },
+   {
+    "title": "Britannica: St. Gregory the Great",
+    "url": "https://www.britannica.com/biography/Saint-Gregory-I"
+   }
+  ],
+  "facts": [
+   "His father Gordianus was a senator and for a time Prefect of the City; his mother Silvia is also a saint.",
+   "A senator's son and once prefect of his city, he turned his family's villa on the Caelian Hill into a monastery.",
+   "He sent Augustine of Canterbury and Paulinus to convert the English.",
+   "The Western plainchant later named after him was attributed to him only centuries afterwards."
+  ]
+ },
+ {
+  "id": "life-pope-boniface-iii",
+  "qid": "Q170297",
+  "name": "Life of Pope Boniface III",
+  "kind": "life",
+  "span": true,
+  "year": 540,
+  "date": "0540",
+  "end": "0607-11-12",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8933,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Boniface III",
+   "de": "Bonifatius III."
+  },
+  "people": [
+   "Q170297"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Boniface III (revision 1371743126)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Boniface_III?oldid=1371743126"
+   },
+   {
+    "title": "Encyclopedia.com: Boniface III, Pope",
+    "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/boniface-iii-pope"
+   }
+  ],
+  "facts": [
+   "Gregory the Great sent him as envoy to the imperial court, where he won the esteem of Emperor Phocas.",
+   "He forbade, on pain of excommunication, any talk of a pope's successor while the pope still lived.",
+   "He obtained a decree from Phocas that the see of Peter was 'the head of all the Churches'.",
+   "His papacy lasted less than a year, after a vacancy of almost a year waiting for his return from Constantinople."
+  ]
+ },
+ {
+  "id": "life-brunhilda-austrasia",
+  "qid": "Q230639",
+  "name": "Life of Brunhilda of Austrasia",
+  "kind": "life",
+  "span": true,
+  "year": 543,
+  "date": "0543",
+  "end": "0613",
+  "circa": true,
+  "slack": 5,
+  "region": "Burgundy",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Renève",
+   "qid": "Q55663",
+   "lat": 47.4042,
+   "lon": 5.4064
+  },
+  "names": {
+   "fr": "Brunehaut",
+   "de": "Brunichild"
+  },
+  "people": [
+   "Q230639"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Brunhilda of Austrasia (revision 1387435672)",
+    "url": "https://en.wikipedia.org/wiki/Brunhilda_of_Austrasia?oldid=1387435672"
+   },
+   {
+    "title": "Britannica: Brunhild",
+    "url": "https://www.britannica.com/biography/Brunhild-queen-of-Austrasia"
+   }
+  ],
+  "facts": [
+   "A Visigothic princess from Toledo, she married the Merovingian king Sigebert I of Austrasia.",
+   "She ruled as regent for her son, her grandsons and finally her great-grandson.",
+   "Her feud with Queen Fredegund began with the murder of her sister Galswintha and lasted decades.",
+   "She turned the Burgundian court against the Irish missionary Columbanus after he rebuked her grandson."
+  ],
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-columbanus",
+  "qid": "Q319653",
+  "name": "Life of Columbanus",
+  "kind": "life",
+  "span": true,
+  "year": 543,
+  "date": "0543",
+  "end": "0615-11-21",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Lombard Kingdom",
+  "place": {
+   "name": "Bobbio",
+   "qid": "Q11498",
+   "lat": 44.7715,
+   "lon": 9.3864
+  },
+  "names": {
+   "fr": "Colomban de Luxeuil",
+   "de": "Columban von Luxeuil"
+  },
+  "people": [
+   "Q319653"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Columbanus (revision 1386533298)",
+    "url": "https://en.wikipedia.org/wiki/Columbanus?oldid=1386533298"
+   },
+   {
+    "title": "Britannica: Saint Columban",
+    "url": "https://www.britannica.com/biography/Saint-Columban"
+   }
+  ],
+  "facts": [
+   "Born in the Irish kingdom of Leinster, this missionary founded monasteries in the Frankish and Lombard kingdoms.",
+   "His foundations included Luxeuil in Burgundy and Bobbio in Italy.",
+   "He fell foul of Queen Brunhilda after rebuking her grandson King Theuderic for keeping a concubine.",
+   "His companion Gallus stayed behind in the Alps, where the abbey of Saint Gall later grew up."
+  ]
+ },
+ {
+  "id": "life-fredegund",
+  "qid": "Q230898",
+  "name": "Life of Fredegund",
+  "kind": "life",
+  "span": true,
+  "year": 543,
+  "date": "0543",
+  "end": "0597-12-08",
+  "region": "France",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Paris",
+   "qid": "Q90",
+   "lat": 48.8567,
+   "lon": 2.3522
+  },
+  "names": {
+   "fr": "Frédégonde",
+   "de": "Fredegunde"
+  },
+  "people": [
+   "Q230898"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Fredegund (revision 1359726741)",
+    "url": "https://en.wikipedia.org/wiki/Fredegund?oldid=1359726741"
+   },
+   {
+    "title": "Britannica: Fredegund",
+    "url": "https://www.britannica.com/biography/Fredegund"
+   }
+  ],
+  "facts": [
+   "Born into a low-ranking family, she began as a servant of King Chilperic's first wife and persuaded him to send that wife to a convent.",
+   "Gregory of Tours paints her as murderous, and she was blamed for the killing of King Sigebert.",
+   "Her long feud with her sister-in-law Brunhilda dominated Frankish politics.",
+   "She ruled as regent for her young son Chlothar II."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-phocas",
+  "qid": "Q31556",
+  "name": "Life of Phocas",
+  "kind": "life",
+  "span": true,
+  "year": 547,
+  "date": "0547",
+  "end": "0610-10-05",
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Phocas",
+   "de": "Phokas"
+  },
+  "people": [
+   "Q31556"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Phocas (revision 1386235453)",
+    "url": "https://en.wikipedia.org/wiki/Phocas?oldid=1386235453"
+   },
+   {
+    "title": "Britannica: Phocas",
+    "url": "https://www.britannica.com/biography/Phocas"
+   }
+  ],
+  "facts": [
+   "A middle-ranking officer, he argued the army's case at the court of Emperor Maurice and had his beard pulled by an outraged patrician.",
+   "Soldiers ordered to winter north of the Danube mutinied and made him their leader, and he overthrew Maurice.",
+   "A gilded statue of him stood on a column in the Roman Forum, and Pope Gregory the Great praised him as a restorer of liberty.",
+   "His reign saw a massive Persian invasion of the eastern provinces and a revolt by the exarch of Africa."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-pope-boniface-iv",
+  "qid": "Q170505",
+  "name": "Life of Pope Boniface IV",
+  "kind": "life",
+  "span": true,
+  "year": 550,
+  "date": "0550",
+  "end": "0615-05-08",
+  "circa": true,
+  "slack": 5,
+  "region": "Rome",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8933,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Boniface IV",
+   "de": "Bonifatius IV."
+  },
+  "people": [
+   "Q170505"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Boniface IV (revision 1371742648)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Boniface_IV?oldid=1371742648"
+   },
+   {
+    "title": "Britannica: Saint Boniface IV",
+    "url": "https://www.britannica.com/biography/Saint-Boniface-IV"
+   }
+  ],
+  "facts": [
+   "The son of a physician named John, he had been a deacon under Gregory the Great.",
+   "With imperial permission he turned the Pantheon in Rome into a church.",
+   "He received Mellitus, the bishop of London, who carried a council's decrees back to England.",
+   "The Irish missionary Columbanus wrote to warn him that he was suspected of heresy."
+  ]
+ },
+ {
+  "id": "life-isidore-of-seville",
+  "qid": "Q166876",
+  "name": "Life of Isidore of Seville",
+  "kind": "life",
+  "span": true,
+  "year": 560,
+  "date": "0560",
+  "end": "0636-04-04",
+  "circa": true,
+  "slack": 3,
+  "region": "Spain",
+  "country": "Spain",
+  "realm": "Visigothic Kingdom",
+  "place": {
+   "name": "Seville",
+   "qid": "Q8717",
+   "lat": 37.3886,
+   "lon": -5.995
+  },
+  "names": {
+   "fr": "Isidore de Séville",
+   "de": "Isidor von Sevilla"
+  },
+  "people": [
+   "Q166876"
+  ],
+  "themes": [
+   "learning",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Isidore of Seville (revision 1386996061)",
+    "url": "https://en.wikipedia.org/wiki/Isidore_of_Seville?oldid=1386996061"
+   },
+   {
+    "title": "Britannica: St. Isidore of Sevilla",
+    "url": "https://www.britannica.com/biography/Saint-Isidore-of-Sevilla"
+   }
+  ],
+  "facts": [
+   "His family helped turn the Arian Visigothic kings Catholic, and he was influential at the court of King Sisebut.",
+   "He was schooled at the cathedral school of Seville under his elder brother Leander, whom he succeeded as archbishop.",
+   "His encyclopedia, the Etymologiae, preserved extracts of lost classical books and helped standardise the full stop, comma and colon.",
+   "He has been called 'the last scholar of the ancient world'."
+  ]
+ },
+ {
+  "id": "life-khosrow-ii",
+  "qid": "Q212732",
+  "name": "Life of Khosrow II",
+  "kind": "life",
+  "span": true,
+  "year": 570,
+  "date": "0570",
+  "end": "0628",
+  "region": "Persia",
+  "country": "Iraq",
+  "realm": "Sasanian Empire",
+  "place": {
+   "name": "Ctesiphon",
+   "qid": "Q192541",
+   "lat": 33.0936,
+   "lon": 44.5806
+  },
+  "names": {
+   "fr": "Khosro II",
+   "de": "Chosrau II."
+  },
+  "people": [
+   "Q212732"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Khosrow II (revision 1384396488)",
+    "url": "https://en.wikipedia.org/wiki/Khosrow_II?oldid=1384396488"
+   },
+   {
+    "title": "Britannica: Khosrow II",
+    "url": "https://www.britannica.com/biography/Khosrow-II"
+   }
+  ],
+  "facts": [
+   "His uncles Vistahm and Vinduyih overthrew his father Hormizd and put the young prince on the Persian throne.",
+   "Driven out by the rebel general Bahram Chobin, he won back his throne with the help of the emperor Maurice.",
+   "Claiming to avenge Maurice's murder, he made war on the Romans and conquered their rich Middle Eastern provinces.",
+   "Remembered as 'the Victorious', he is the hero of the romance Khosrow and Shirin."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-muhammad",
+  "qid": "Q9458",
+  "name": "Life of Muhammad",
+  "kind": "life",
+  "span": true,
+  "year": 570,
+  "date": "0570",
+  "end": "0632",
+  "circa": true,
+  "slack": 2,
+  "region": "Arabia",
+  "country": "Saudi Arabia",
+  "realm": "Mecca (Quraysh)",
+  "place": {
+   "name": "Mecca",
+   "qid": "Q5806",
+   "lat": 21.4225,
+   "lon": 39.8261
+  },
+  "names": {
+   "fr": "Mahomet",
+   "de": "Mohammed"
+  },
+  "people": [
+   "Q9458"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Muhammad (revision 1386456081)",
+    "url": "https://en.wikipedia.org/wiki/Muhammad?oldid=1386456081"
+   },
+   {
+    "title": "Britannica: Muhammad",
+    "url": "https://www.britannica.com/biography/Muhammad"
+   }
+  ],
+  "facts": [
+   "He was born into the Banu Hashim clan of the Quraysh, the dominant tribe of western Arabia.",
+   "Orphaned young, he was raised by his grandfather Abd al-Muttalib and then his uncle Abu Talib.",
+   "He reported a first revelation from the angel Gabriel in the cave of Hira and went on to found Islam.",
+   "Muslims regard him as the Seal of the Prophets, and his example, with the Quran, underpins Islamic belief."
+  ]
+ },
+ {
+  "id": "life-abu-bakr",
+  "qid": "Q334923",
+  "name": "Life of Abu Bakr",
+  "kind": "life",
+  "span": true,
+  "year": 573,
+  "date": "0573",
+  "end": "0634",
+  "circa": true,
+  "slack": 5,
+  "region": "Arabia",
+  "country": "Saudi Arabia",
+  "realm": "Rashidun Caliphate",
+  "place": {
+   "name": "Saqifa of the Banu Sa'ida, Medina",
+   "qid": "Q35484",
+   "lat": 24.47,
+   "lon": 39.61
+  },
+  "names": {
+   "fr": "Abou Bakr as-Siddiq",
+   "de": "Abū Bakr"
+  },
+  "people": [
+   "Q334923"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Abu Bakr (revision 1387982011)",
+    "url": "https://en.wikipedia.org/wiki/Abu_Bakr?oldid=1387982011"
+   },
+   {
+    "title": "Britannica: Abu Bakr",
+    "url": "https://www.britannica.com/biography/Abu-Bakr"
+   }
+  ],
+  "facts": [
+   "Among the earliest converts to Islam, he is considered the first Muslim missionary.",
+   "He accompanied Muhammad on his migration to Medina and led the prayers in his absence.",
+   "Muhammad's father-in-law and closest friend, he was given the title al-Siddiq, 'the Truthful'.",
+   "As the first caliph he spent his short reign crushing the Ridda revolts."
+  ]
+ },
+ {
+  "id": "life-uthman",
+  "qid": "Q37731",
+  "name": "Life of Uthman ibn Affan",
+  "kind": "life",
+  "span": true,
+  "year": 574,
+  "date": "0574",
+  "end": "0656",
+  "region": "Arabia",
+  "country": "Saudi Arabia",
+  "realm": "Rashidun Caliphate",
+  "place": {
+   "name": "Medina",
+   "qid": "Q35484",
+   "lat": 24.47,
+   "lon": 39.61
+  },
+  "names": {
+   "fr": "Othmân ibn Affân",
+   "de": "Uthman ibn Affan"
+  },
+  "people": [
+   "Q37731"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Uthman (revision 1386799430)",
+    "url": "https://en.wikipedia.org/wiki/Uthman?oldid=1386799430"
+   },
+   {
+    "title": "Encyclopedia.com: Uthman ibn Affan (r. 644–656)",
+    "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/uthman-ibn-affan-r-644-656"
+   }
+  ],
+  "facts": [
+   "A leading man of the Umayya family of Mecca, he married in turn two of Muhammad's daughters.",
+   "A council of six named by the dying Umar narrowed its choice to him and Ali.",
+   "He was the oldest man to become caliph, and the caliphate expanded to Khorasan and Ifriqiya under him.",
+   "He had a standard text of the Quran compiled, the basis of the Quran Muslims use today."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-heraclius",
+  "qid": "Q41852",
+  "name": "Life of Heraclius",
+  "kind": "life",
+  "span": true,
+  "year": 575,
+  "date": "0575",
+  "end": "0641-02-11",
+  "circa": true,
+  "slack": 5,
+  "region": "Byzantine Empire",
+  "country": "Turkey",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Constantinople",
+   "qid": "Q16869",
+   "lat": 41.0122,
+   "lon": 28.976
+  },
+  "names": {
+   "fr": "Héraclius",
+   "de": "Herakleios"
+  },
+  "people": [
+   "Q41852"
+  ],
+  "themes": [
+   "monarchy",
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Heraclius (revision 1388048922)",
+    "url": "https://en.wikipedia.org/wiki/Heraclius?oldid=1388048922"
+   },
+   {
+    "title": "World History Encyclopedia: Heraclius",
+    "url": "https://www.worldhistory.org/Heraclius/"
+   },
+   {
+    "title": "De Imperatoribus Romanis: Heraclius",
+    "url": "https://roman-emperors.sites.luc.edu/heraclis.htm"
+   }
+  ],
+  "facts": [
+   "He and his father, the Exarch of Africa, led a revolt against the unpopular emperor Phocas.",
+   "After Persian armies overran Syria and Egypt, he rebuilt the army and crushed the Persians at Nineveh.",
+   "He married his niece Martina as his second wife, scandalising both church and court.",
+   "He beat the Persians only to lose Syria and most of Egypt to the Arabs."
+  ]
+ },
+ {
+  "id": "life-maximus-confessor",
+  "qid": "Q206842",
+  "name": "Life of Maximus the Confessor",
+  "kind": "life",
+  "span": true,
+  "year": 579,
+  "date": "0579",
+  "end": "0662-08-13",
+  "region": "Lazica",
+  "country": "Georgia",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Tsageri",
+   "qid": "Q140314",
+   "lat": 42.6472,
+   "lon": 42.77
+  },
+  "names": {
+   "fr": "Maxime le Confesseur",
+   "de": "Maximus Confessor"
+  },
+  "people": [
+   "Q206842"
+  ],
+  "themes": [
+   "church",
+   "learning"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Maximus the Confessor (revision 1387064547)",
+    "url": "https://en.wikipedia.org/wiki/Maximus_the_Confessor?oldid=1387064547"
+   },
+   {
+    "title": "Schaff-Herzog Encyclopedia (CCEL): Maximus Confessor, Later Life, Trials, and Death",
+    "url": "https://ccel.org/ccel/schaff/encyc07/htm/ii.ix.xxviii.i.i.htm"
+   }
+  ],
+  "facts": [
+   "Before becoming a monk he had been a senior aide to Emperor Heraclius.",
+   "A theologian steeped in Plato and Aristotle, he is venerated by both Catholic and Orthodox churches.",
+   "He insisted, against the emperor and the patriarch, that Christ had both a human and a divine will.",
+   "His opposition to Monothelitism led to his trial for heresy and exile."
+  ],
+  "circa": true,
+  "slack": 5
+ },
+ {
+  "id": "life-arnulf-of-metz",
+  "qid": "Q337189",
+  "name": "Life of Arnulf of Metz",
+  "kind": "life",
+  "span": true,
+  "year": 582,
+  "date": "0582",
+  "end": "0643",
+  "circa": true,
+  "slack": 5,
+  "region": "Francia",
+  "country": "France",
+  "realm": "Austrasia",
+  "place": {
+   "name": "Remiremont",
+   "qid": "Q504853",
+   "lat": 48.0169,
+   "lon": 6.59
+  },
+  "names": {
+   "fr": "Arnoul de Metz",
+   "de": "Arnulf von Metz"
+  },
+  "people": [
+   "Q337189"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Arnulf of Metz (revision 1386534568)",
+    "url": "https://en.wikipedia.org/wiki/Arnulf_of_Metz?oldid=1386534568"
+   },
+   {
+    "title": "Britannica: Saint Arnulf of Metz",
+    "url": "https://www.britannica.com/biography/Saint-Arnulf-of-Metz"
+   }
+  ],
+  "facts": [
+   "Before becoming a bishop he served the Austrasian court as a soldier and governor, once in charge of six provinces.",
+   "With Pepin of Landen he led the Frankish nobles' opposition to Queen Brunhilda.",
+   "He retired to a mountain hermitage in the Vosges with his friend Romaric.",
+   "Later chronicles made this bishop of Metz the earliest named ancestor of Charlemagne."
+  ]
+ },
+ {
+  "id": "life-khalid-ibn-al-walid",
+  "qid": "Q26918",
+  "name": "Life of Khalid ibn al-Walid",
+  "kind": "life",
+  "span": true,
+  "year": 582,
+  "date": "0582",
+  "end": "0642",
+  "region": "Syria",
+  "country": "Syria",
+  "realm": "Rashidun Caliphate",
+  "place": {
+   "name": "Homs",
+   "qid": "Q131301",
+   "lat": 34.7308,
+   "lon": 36.7094
+  },
+  "names": {
+   "fr": "Khalid ibn al-Walid",
+   "de": "Chālid ibn al-Walīd"
+  },
+  "people": [
+   "Q26918"
+  ],
+  "themes": [
+   "war"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Khalid ibn al-Walid (revision 1388162596)",
+    "url": "https://en.wikipedia.org/wiki/Khalid_ibn_al-Walid?oldid=1388162596"
+   },
+   {
+    "title": "Britannica: Khālid ibn al-Walīd",
+    "url": "https://www.britannica.com/biography/Khalid-ibn-al-Walid"
+   }
+  ],
+  "facts": [
+   "Before converting, he led the cavalry that defeated the Muslims at Uhud.",
+   "Muhammad gave him the title 'the Sword of God'.",
+   "He led the Ridda wars in Arabia and the first campaigns in Sasanian Iraq.",
+   "After his victories over the Byzantines in Syria, Caliph Umar demoted and then dismissed him."
+  ]
+ },
+ {
+  "id": "life-umar",
+  "qid": "Q8467",
+  "name": "Life of Umar ibn Al-Khattāb",
+  "kind": "life",
+  "span": true,
+  "year": 583,
+  "date": "0583",
+  "end": "0644",
+  "circa": true,
+  "slack": 5,
+  "region": "Arabia",
+  "country": "Saudi Arabia",
+  "realm": "Rashidun Caliphate",
+  "place": {
+   "name": "Medina",
+   "qid": "Q35484",
+   "lat": 24.47,
+   "lon": 39.61
+  },
+  "names": {
+   "fr": "Omar ibn al-Khattâb",
+   "de": "Umar ibn al-Chattab"
+  },
+  "people": [
+   "Q8467"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Umar (revision 1386742033)",
+    "url": "https://en.wikipedia.org/wiki/Umar?oldid=1386742033"
+   },
+   {
+    "title": "Britannica: Umar I",
+    "url": "https://www.britannica.com/biography/Umar-I"
+   }
+  ],
+  "facts": [
+   "At first opposed to Muhammad, he converted and became the first Muslim to pray openly at the Kaaba.",
+   "Muhammad called him al-Faruq, 'the Distinguisher', and married his daughter.",
+   "Nominated by the dying caliph Abu Bakr, he took the title 'Commander of the Faithful'.",
+   "Under him the caliphate expanded at an unprecedented rate against Persia and Byzantium, and he introduced the Hijri calendar."
+  ]
+ },
+ {
+  "id": "life-honorius-i",
+  "qid": "Q170502",
+  "name": "Life of Pope Honorius I",
+  "kind": "life",
+  "span": true,
+  "year": 585,
+  "date": "0585",
+  "end": "0638-10-12",
+  "circa": true,
+  "slack": 5,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Honorius Ier",
+   "de": "Honorius I."
+  },
+  "people": [
+   "Q170502"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Honorius I (revision 1385558243)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Honorius_I?oldid=1385558243"
+   },
+   {
+    "title": "Britannica: Honorius I",
+    "url": "https://www.britannica.com/biography/Honorius-I"
+   }
+  ],
+  "facts": [
+   "He was a wealthy aristocrat from Campania, the son of a man with the honorary title of consul.",
+   "He sent Saint Birinus to convert the West Saxons and gave the pallium to the archbishops of York and Canterbury.",
+   "A later council in Constantinople anathematised him for following the Monothelites.",
+   "His condemnation became a key argument against papal infallibility at the First Vatican Council."
+  ]
+ },
+ {
+  "id": "life-eligius",
+  "qid": "Q360798",
+  "name": "Life of Saint Eligius",
+  "kind": "life",
+  "span": true,
+  "year": 588,
+  "date": "0588",
+  "end": "0660-12-01",
+  "region": "Picardy",
+  "country": "France",
+  "realm": "Francia",
+  "place": {
+   "name": "Noyon",
+   "qid": "Q49831",
+   "lat": 49.5817,
+   "lon": 2.9997
+  },
+  "names": {
+   "fr": "Éloi de Noyon",
+   "de": "Eligius von Noyon"
+  },
+  "people": [
+   "Q360798"
+  ],
+  "themes": [
+   "church",
+   "art"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Saint Eligius (revision 1386535060)",
+    "url": "https://en.wikipedia.org/wiki/Saint_Eligius?oldid=1386535060"
+   },
+   {
+    "title": "Catholic Encyclopedia (New Advent): St. Eligius",
+    "url": "https://www.newadvent.org/cathen/05386a.htm"
+   }
+  ],
+  "facts": [
+   "Trained as a goldsmith near Limoges, he rose to be the chief counsellor of King Dagobert.",
+   "He used his wealth and influence at court to ransom captive slaves.",
+   "As bishop of Noyon-Tournai he founded monasteries and worked to convert the pagans of Flanders.",
+   "Patron saint of goldsmiths and horses, he was known in French as Éloi."
+  ]
+ },
+ {
+  "id": "life-theodore-i-pope",
+  "qid": "Q104244",
+  "name": "Life of Pope Theodore I",
+  "kind": "life",
+  "span": true,
+  "check": {
+   "skip": "birth year estimated (lenient)"
+  },
+  "year": 589,
+  "end": "0649-05-14",
+  "circa": true,
+  "slack": 10,
+  "region": "Italy",
+  "country": "Italy",
+  "realm": "Duchy of Rome",
+  "place": {
+   "name": "Rome",
+   "qid": "Q220",
+   "lat": 41.8931,
+   "lon": 12.4828
+  },
+  "names": {
+   "fr": "Théodore Ier",
+   "de": "Theodor I."
+  },
+  "people": [
+   "Q104244"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Theodore I (revision 1371743136)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Theodore_I?oldid=1371743136"
+   },
+   {
+    "title": "Britannica: Theodore I",
+    "url": "https://www.britannica.com/biography/Theodore-I"
+   }
+  ],
+  "facts": [
+   "He is the only pope born in Jerusalem, the son of a bishop there.",
+   "He had fled to Rome with other Syrian clergy after the Muslim conquest of the Levant.",
+   "His papacy was dominated by the struggle against Monothelitism.",
+   "He planned a Lateran council against the Ecthesis, which his successor Martin held instead."
+  ]
+ },
+ {
+  "id": "life-martin-i-pope",
+  "qid": "Q172390",
+  "name": "Life of Pope Martin I",
+  "kind": "life",
+  "span": true,
+  "year": 590,
+  "date": "0590",
+  "end": "0655-09-16",
+  "region": "Crimea",
+  "country": "Ukraine",
+  "realm": "Byzantine Empire",
+  "place": {
+   "name": "Cherson",
+   "qid": "Q638445",
+   "lat": 44.6116,
+   "lon": 33.4933
+  },
+  "names": {
+   "fr": "Martin Ier",
+   "de": "Martin I."
+  },
+  "people": [
+   "Q172390"
+  ],
+  "themes": [
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pope Martin I (revision 1381503290)",
+    "url": "https://en.wikipedia.org/wiki/Pope_Martin_I?oldid=1381503290"
+   },
+   {
+    "title": "Britannica: St. Martin I",
+    "url": "https://www.britannica.com/biography/Saint-Martin-I"
+   }
+  ],
+  "facts": [
+   "Born near Todi in Umbria, he served as Pope Theodore I's envoy to Constantinople.",
+   "He was the only pope of the Byzantine papacy elected without waiting for imperial approval.",
+   "Emperor Constans II had him arrested for opposing Monothelitism and banished him to Cherson.",
+   "He is the last pope recognised as a martyr."
+  ],
+  "circa": true,
+  "slack": 5,
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-muawiya-i",
+  "qid": "Q181154",
+  "name": "Life of Mu'awiya I",
+  "kind": "life",
+  "span": true,
+  "year": 597,
+  "date": "0597",
+  "end": "0680",
+  "region": "Iraq",
+  "country": "Iraq",
+  "realm": "Umayyad Caliphate",
+  "place": {
+   "name": "Kufa",
+   "qid": "Q186234",
+   "lat": 32.03,
+   "lon": 44.4
+  },
+  "names": {
+   "fr": "Muʿāwiya Ier",
+   "de": "Muʿāwiya I."
+  },
+  "people": [
+   "Q181154"
+  ],
+  "themes": [
+   "monarchy"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mu'awiya I (revision 1388569806)",
+    "url": "https://en.wikipedia.org/wiki/Mu%27awiya_I?oldid=1388569806"
+   },
+   {
+    "title": "Britannica: Muʿāwiyah I",
+    "url": "https://www.britannica.com/biography/Muawiyah-I"
+   }
+  ],
+  "facts": [
+   "He and his father Abu Sufyan opposed Muhammad until the capture of Mecca, after which he became one of the Prophet's scribes.",
+   "As governor of Syria under his kinsman Uthman he launched the first Muslim naval campaigns against Byzantium.",
+   "After Ali's son Hasan abdicated in return for a financial settlement, he founded the Umayyad Caliphate.",
+   "He was the first caliph whose name appeared on coins, and he named his son Yazid as heir."
+  ],
+  "circa": true,
+  "slack": 5,
+  "check": {
+   "skip": "birth year lenient (earliest the article allows)"
+  }
+ },
+ {
+  "id": "life-ali",
+  "qid": "Q39619",
+  "name": "Life of Alī ibn Abī Ṭālib",
+  "kind": "life",
+  "span": true,
+  "year": 599,
+  "date": "0599",
+  "end": "0661",
+  "region": "Arabia",
+  "country": "Saudi Arabia",
+  "realm": "Rashidun Caliphate",
+  "place": {
+   "name": "Medina",
+   "qid": "Q35484",
+   "lat": 24.47,
+   "lon": 39.61
+  },
+  "names": {
+   "fr": "Ali ibn Abi Talib",
+   "de": "Alī"
+  },
+  "people": [
+   "Q39619"
+  ],
+  "themes": [
+   "monarchy",
+   "church"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ali (revision 1388181200)",
+    "url": "https://en.wikipedia.org/wiki/Ali?oldid=1388181200"
+   },
+   {
+    "title": "Britannica: ʿAlī",
+    "url": "https://www.britannica.com/biography/Ali-Muslim-caliph"
+   }
+  ],
+  "facts": [
+   "Raised in his cousin Muhammad's household, he was among the first to accept his teachings.",
+   "He married Muhammad's daughter Fatima and was the flag-bearer of his army.",
+   "He was chosen caliph after his predecessor was murdered by rebels, and Muhammad's widow Aisha campaigned against him.",
+   "Shia Muslims revere him as the first Imam."
+  ],
+  "circa": true,
+  "slack": 5
+ }
+]
