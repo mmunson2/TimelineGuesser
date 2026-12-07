@@ -19,7 +19,7 @@
   var NS = 'http://www.w3.org/2000/svg';
   var ROUNDS = 10;               // events in a run
   var PER_KIND = 6;              // at most this many battles (say) in a run
-  var KIND_CAP = { death: 3, life: 3 };   // tighter caps for kinds that would crowd a run
+  var KIND_CAP = { death: 3 };   // tighter caps for kinds that would crowd a run
   var MAX_POINTS = 1000;         // per event: ...
   var ORDER_POINTS = 500;        // ... this much for order ...
   var YEAR_POINTS = 500;         // ... and this much for the year
@@ -44,6 +44,7 @@
   var PAN_SPEED = 0.6;           // held arrow keys pan this share of the view per second (Shift: x3) ...
   var PAN_EASE = 0.12;           // ... reaching full speed / stopping over about this many seconds
   var TAP_SLOP = 6;
+  var BRACKET = 9;               // results: a span's bracket runs this far out from its pill ...
   var MISS_RISE = 16;            // results: the guess-to-answer line runs this far above the axis
   var EXPLORE_MAX = 15;          // Explore: at most this many labels in view ...
   var EXPLORE_DOTS = 600;        // ... and this many unlabelled dots on the line
@@ -60,12 +61,15 @@
   var X_PILL_H = PILL_H * XS, X_PILL_PAD = PILL_PAD * XS, X_ICON = 16 * XS;
   var LEVELS = { easy: 150, medium: 600, hard: Infinity };   // a run draws from this many of the best-known events
   // User-testing modes (splash, under a beaker): a level's draw with some
-  // kinds left out first (`skip`) and test-only kinds let in (`add`).
+  // kinds left out first (`skip`), or with each birth and death in the
+  // level's pool swapped for that person's lifetime (`lives`: the same
+  // people, so the same difficulty), and their own kind caps (`caps`).
   var TESTS = {
     nodeaths: { level: 'medium', skip: { death: true } },
-    lifetimes: { level: 'medium', skip: { birth: true, death: true }, add: { life: true } }
+    // A Medium run deals about five births and deaths: about as many lives.
+    lifetimes: { level: 'medium', lives: true, caps: { life: 5 } }
   };
-  var TEST_KINDS = { life: true };   // only in the TESTS that `add` them: not in levels or Explore
+  var TEST_KINDS = { life: true };   // only in the TESTS: not in levels or Explore
   var FONT = '600 12.5px ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
 
   var ERA = DATA.era;
@@ -73,7 +77,8 @@
   var ALL_EVENTS = DATA.events || [];
   var EVENTS = ALL_EVENTS.filter(function (e) { return !TEST_KINDS[e.kind]; });
   var BY_SCORE = EVENTS.slice().sort(function (a, b) { return b.score - a.score; });
-  var ALL_BY_SCORE = ALL_EVENTS.slice().sort(function (a, b) { return b.score - a.score; });
+  var LIFE_OF = {};              // a person's group -> their lifetime (Lifetimes test)
+  ALL_EVENTS.forEach(function (e) { if (e.kind === 'life' && e.group) LIFE_OF[e.group] = e; });
 
   // ------------------------------------------------------------------ helpers
   function $(id) { return document.getElementById(id); }
@@ -1177,23 +1182,27 @@
    * more than one). Rows tighten, down to LANE_MIN, until each side fits
    * its room (px). Returns each label's distance out from its side's base. */
   function stack(items, room) {
+    // A span's answer claims its whole bracket (reach), not just its pill.
+    function lo(it) { return it.reach ? Math.min(it.x0, it.reach[0]) : it.x0; }
+    function hi(it) { return it.reach ? Math.max(it.x1, it.reach[1]) : it.x1; }
     var order = items.map(function (it, i) { return i; })
-      .sort(function (a, b) { return items[a].x0 - items[b].x0; });
+      .sort(function (a, b) { return lo(items[a]) - lo(items[b]); });
     for (var laneH = LANE; ; laneH = Math.max(LANE_MIN, laneH - 2)) {
       var rows = { '-1': [], '1': [] }, off = [], over = false;
       order.forEach(function (i) {
-        var it = items[i], st = rows[it.side], need = Math.ceil((it.h + 4) / laneH);
+        var it = items[i], st = rows[it.side], h = it.h + (it.reach ? BRACKET : 0);
+        var need = Math.ceil((h + 4) / laneH), a = lo(it), b = hi(it);
         function clear(k) {
           for (var l = k; l < k + need; l++) {
-            if ((st[l] || []).some(function (o) { return it.x0 < o[1] + 4 && it.x1 > o[0] - 4; })) return false;
+            if ((st[l] || []).some(function (o) { return a < o[1] + 4 && b > o[0] - 4; })) return false;
           }
           return true;
         }
         var k = 0;
         while (!clear(k)) k++;
-        for (var l = k; l < k + need; l++) (st[l] = st[l] || []).push([it.x0, it.x1]);
+        for (var l = k; l < k + need; l++) (st[l] = st[l] || []).push([a, b]);
         off[i] = k * laneH;
-        if (off[i] + it.h > room[it.side]) over = true;
+        if (off[i] + h > room[it.side]) over = true;
       });
       if (!over || laneH <= LANE_MIN) return off;
     }
@@ -1254,6 +1263,40 @@
     return card.hidden ? 52 : card.offsetTop + card.offsetHeight + 8;
   }
 
+  /** Results: a span's answer (a lifetime, say) shows its whole range, not
+   * a point: its pill centred under the stretch of it on screen, or null
+   * for an event that is a single year. `reach` is the range in px. */
+  function spanItem(ev) {
+    if (endYear(ev) === ev.year) return null;
+    var a = xOf(ev.year), b = xOf(endYear(ev));
+    var ca = clamp(a, 6, vw - 6), cb = clamp(b, 6, vw - 6), mid = (ca + cb) / 2;
+    var it = flagItem(mid, ev.name, trueName(ev));
+    it.x0 = clamp(mid - it.w / 2, 6, Math.max(6, vw - it.w - 6));
+    it.x1 = it.x0 + it.w;
+    it.reach = [ca, cb];
+    it.ends = [a, b];
+    return it;
+  }
+
+  /** A span's answer: a band along the line from its first year to its
+   * last, with a dot at each end, dashed drops from both ends to a bracket
+   * that spans the range, and a short tick from the bracket's middle to
+   * the pill (top: the pill's top edge). */
+  function spanBracket(g, it, top) {
+    var a = it.ends[0], b = it.ends[1], ca = it.reach[0], cb = it.reach[1];
+    var below = it.side > 0, by = below ? top - BRACKET : top + it.h + BRACKET;
+    var mid = clamp((ca + cb) / 2, it.x0 + 8, it.x1 - 8);
+    g.appendChild(attrs(el('line'), { class: 'span-halo', x1: a, x2: b, y1: axisY, y2: axisY }));
+    g.appendChild(attrs(el('line'), { class: 'span', x1: a, x2: b, y1: axisY, y2: axisY }));
+    [a, b].forEach(function (x) {
+      if (x < -8 || x > vw + 8) return;   // an end off screen: the band just runs off
+      g.appendChild(attrs(el('line'), { class: 'answer-drop', x1: x, x2: x, y1: axisY, y2: by }));
+      g.appendChild(attrs(el('circle'), { class: 'answer-foot', cx: x, cy: axisY, r: 4 }));
+    });
+    var d = 'M' + ca + ' ' + by + 'H' + cb + 'M' + mid + ' ' + by + 'V' + (below ? top : top + it.h);
+    g.appendChild(attrs(el('path'), { class: 'answer-bracket', d: d }));
+  }
+
   function render() {
     axisY = Math.round(LANDSCAPE.matches ? vh - FOOT
       : exploring() ? vh / 2 : clamp(vh * 0.5, TOP_CLEAR + 60, vh - BOTTOM_CLEAR - 60));
@@ -1305,7 +1348,7 @@
     answers.textContent = '';
     if (!locked) return;
     var truths = rounds.map(function (r) {
-      var it = flagItem(xOf(truthFor(r)), r.ev.name, trueName(r.ev));
+      var it = spanItem(r.ev) || flagItem(xOf(truthFor(r)), r.ev.name, trueName(r.ev));
       it.r = r; it.side = LANDSCAPE.matches ? -1 : 1;
       return it;
     });
@@ -1313,20 +1356,28 @@
     // not faded), sitting right under the line.
     if (PHONE.matches && selected >= 0) truths = truths.filter(function (it) { return rounds.indexOf(it.r) === selected; });
     var offs = stack(truths, { '-1': axisY - artClear() - topClear() - flagsUp, '1': vh - BOTTOM_CLEAR - axisY - GROUND_CLEAR });
+    var unders = document.createDocumentFragment();   // spans' bands and brackets, behind every pill
     truths.forEach(function (it, i) {
-      var r = it.r, top = it.side < 0 ? axisY - artClear() - flagsUp - offs[i] - it.h : axisY + GROUND_CLEAR + offs[i];
+      var r = it.r, gap = it.reach ? BRACKET : 0;
+      var top = it.side < 0 ? axisY - artClear() - flagsUp - offs[i] - it.h - gap : axisY + GROUND_CLEAR + offs[i] + gap;
       var g = el('g');
       var picked = rounds.indexOf(r) === selected;
       g.setAttribute('class', 'answer ' + grade(r.points) + (picked ? ' selected' : selected >= 0 ? ' faded' : ''));
       g.setAttribute('data-i', rounds.indexOf(r));
-      if (endYear(r.ev) !== r.ev.year) {
-        g.appendChild(attrs(el('line'), { class: 'span', x1: xOf(r.ev.year), x2: xOf(endYear(r.ev)), y1: axisY, y2: axisY }));
+      if (it.reach) {
+        var under = el('g');
+        under.setAttribute('class', g.getAttribute('class'));
+        under.setAttribute('data-i', rounds.indexOf(r));
+        spanBracket(under, it, top);
+        unders.appendChild(under);
+      } else {
+        g.appendChild(attrs(el('line'), { class: 'answer-stem', x1: it.x, x2: it.x, y1: axisY, y2: it.side < 0 ? top + it.h : top }));
+        g.appendChild(attrs(el('circle'), { class: 'answer-foot', cx: it.x, cy: axisY, r: 4.5 }));
       }
-      g.appendChild(attrs(el('line'), { class: 'answer-stem', x1: it.x, x2: it.x, y1: axisY, y2: it.side < 0 ? top + it.h : top }));
-      g.appendChild(attrs(el('circle'), { class: 'answer-foot', cx: it.x, cy: axisY, r: 4.5 }));
       pillText(g, it, top, 'answer-pill', 'answer-text');
       answers.appendChild(g);
     });
+    answers.insertBefore(unders, answers.firstChild);
     var r = rounds[selected];
     if (!r) return;
     var gx = xOf(r.guess), tx = xOf(truthFor(r)), my = axisY - MISS_RISE;
@@ -1594,12 +1645,18 @@
    * squared) and no kind gets more than PER_KIND (KIND_CAP for some). Easier levels draw only
    * from the LEVELS[level] best-known events. */
   function pickEvents(random) {
-    var test = TESTS[level], skip = (test && test.skip) || {}, add = (test && test.add) || {};
-    var pool = ALL_BY_SCORE.filter(function (e) { return add[e.kind] || !(TEST_KINDS[e.kind] || skip[e.kind]); })
-      .slice(0, LEVELS[test ? test.level : level]), chosen = [], perKind = {}, years = {}, groups = {};
+    var test = TESTS[level] || {}, skip = test.skip || {}, caps = test.caps || {};
+    var pool = BY_SCORE.filter(function (e) { return !skip[e.kind]; }).slice(0, LEVELS[test.level || level]);
+    if (test.lives) {
+      var seen = {};
+      pool = pool.map(function (e) { return e.kind === 'birth' || e.kind === 'death' ? LIFE_OF[e.group] : e; })
+        .filter(function (e) { return e && !seen[e.id] && (seen[e.id] = true); })
+        .sort(function (a, b) { return b.score - a.score; });
+    }
+    var chosen = [], perKind = {}, years = {}, groups = {};
     while (chosen.length < ROUNDS && pool.length) {
       pool = pool.filter(function (e) { return !years[e.year] && !(e.group && groups[e.group]); });
-      var open = pool.filter(function (e) { return (perKind[e.kind] || 0) < (KIND_CAP[e.kind] || PER_KIND); });
+      var open = pool.filter(function (e) { return (perKind[e.kind] || 0) < (caps[e.kind] || KIND_CAP[e.kind] || PER_KIND); });
       if (!open.length) open = pool;
       if (!open.length) break;
       var total = open.reduce(function (s, e) { return s + e.score * e.score; }, 0);

@@ -423,7 +423,11 @@ main { flex: 1; display: flex; min-height: 0; }
 .flag[class*=" g"] .flag-pill { stroke: var(--grade); }
 .flag[class*=" g"] .flag-foot { fill: var(--grade); }
 .answer { cursor: pointer; }
-.answer .span { stroke: var(--grade); stroke-width: 9; stroke-linecap: round; opacity: .25; }
+.answer .span { stroke: var(--grade); stroke-width: 6; stroke-linecap: round; }
+.answer .span-halo { stroke: #f4ecd6; stroke-width: 10; stroke-linecap: round; }
+.answer-drop { stroke: var(--grade); stroke-width: 1.6; filter: drop-shadow(0 0 1px rgba(244, 236, 214, .85)); }
+/* A span's answer hangs from a bracket as wide as its range. */
+.answer-bracket { fill: none; stroke: var(--grade); stroke-width: 2; stroke-linecap: round; filter: drop-shadow(0 0 1px rgba(244, 236, 214, .85)); }
 .answer.faded { opacity: .22; transition: opacity .15s; }
 /* Results: the picked event's guess joined to its answer, the gap in years. */
 .miss { pointer-events: none; }
